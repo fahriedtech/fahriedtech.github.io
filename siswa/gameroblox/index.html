@@ -120,6 +120,9 @@
       <button id="btn-toggle-sound" class="btn-game bg-slate-900/55 backdrop-blur-md text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-white/35" title="Aktifkan atau matikan efek suara">
         🔊 Suara: ON
       </button>
+      <button id="btn-toggle-fullscreen" class="btn-game bg-slate-900/55 backdrop-blur-md text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-white/35" title="Masuk atau keluar mode layar penuh">
+        ⛶ Fullscreen
+      </button>
       <button id="btn-reset" class="btn-game bg-emerald-500 text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-emerald-300">
         🔄 Reset
       </button>
@@ -246,8 +249,18 @@
   <!-- MENU UTAMA (OVERLAY DENGAN STATUS BADGE SOAL.TXT)                       -->
   <!-- ======================================================================= -->
   <div id="main-menu-overlay" class="fixed inset-0 z-30 flex items-center justify-center bg-slate-950/65 backdrop-blur-sm p-4">
-    <div class="bg-gradient-to-b from-slate-800/95 to-slate-900/95 text-white w-full max-w-lg rounded-3xl border-2 border-sky-400/50 shadow-2xl p-6 text-center">
-      <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-600 text-3xl shadow-lg mb-3">
+    <div class="relative bg-gradient-to-b from-slate-800/95 to-slate-900/95 text-white w-full max-w-lg rounded-3xl border-2 border-sky-400/50 shadow-2xl p-6 text-center">
+      <!-- Tombol Utilitas Pojok Kanan Atas Menu (Suara & Fullscreen) -->
+      <div class="absolute top-3.5 right-3.5 flex items-center gap-1.5">
+        <button id="menu-btn-sound" class="btn-game bg-slate-700/80 hover:bg-slate-600 text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-white/25" title="Aktifkan atau matikan efek suara">
+          🔊
+        </button>
+        <button id="menu-btn-fullscreen" class="btn-game bg-slate-700/80 hover:bg-slate-600 text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-white/25" title="Masuk atau keluar mode layar penuh">
+          ⛶ Fullscreen
+        </button>
+      </div>
+
+      <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-600 text-3xl shadow-lg mb-3 mt-2">
         ⚡
       </div>
       <h1 class="font-game text-3xl sm:text-4xl text-yellow-400 tracking-wide mb-1">QUIZ OBBY 3D</h1>
@@ -1379,7 +1392,19 @@
     }
 
     function handleResize() {
-      renderer.setSize(window.innerWidth, window.innerHeight);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      renderer.setSize(w, h);
+      if (gameMode === "2P") {
+        const halfW = Math.floor(w / 2);
+        cam1.aspect = halfW / h;
+        cam2.aspect = (w - halfW) / h;
+        cam1.updateProjectionMatrix();
+        cam2.updateProjectionMatrix();
+      } else {
+        cam1.aspect = w / h;
+        cam1.updateProjectionMatrix();
+      }
     }
     window.addEventListener("resize", handleResize);
 
@@ -1416,10 +1441,74 @@
       updateTouchControlsVisibility();
     });
 
-    document.getElementById("btn-toggle-sound").addEventListener("click", () => {
-      isMuted = !isMuted;
+    function updateSoundButtons() {
       document.getElementById("btn-toggle-sound").textContent = isMuted ? "🔇 Suara: OFF" : "🔊 Suara: ON";
-    });
+      document.getElementById("menu-btn-sound").textContent = isMuted ? "🔇" : "🔊";
+    }
+
+    function toggleSound() {
+      isMuted = !isMuted;
+      updateSoundButtons();
+    }
+
+    document.getElementById("btn-toggle-sound").addEventListener("click", toggleSound);
+    document.getElementById("menu-btn-sound").addEventListener("click", toggleSound);
+
+    // Logika Mode Layar Penuh (Fullscreen API + dukungan WebKit/Safari)
+    function isFullscreenActive() {
+      return Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+    }
+
+    function updateFullscreenButtons() {
+      const active = isFullscreenActive();
+      const label = active ? "🗗 Keluar" : "⛶ Fullscreen";
+      const hudBtn = document.getElementById("btn-toggle-fullscreen");
+      const menuBtn = document.getElementById("menu-btn-fullscreen");
+      if (hudBtn) hudBtn.textContent = label;
+      if (menuBtn) menuBtn.textContent = label;
+    }
+
+    async function toggleFullscreen() {
+      try {
+        const docEl = document.documentElement;
+        if (!isFullscreenActive()) {
+          const req = docEl.requestFullscreen || docEl.webkitRequestFullscreen;
+          if (!req) {
+            showToast("Mode Fullscreen tidak didukung di browser ini.", "bg-amber-600 border-amber-300");
+            return;
+          }
+          const res = req.call(docEl);
+          if (res && typeof res.then === "function") {
+            await res;
+          }
+        } else {
+          const exit = document.exitFullscreen || document.webkitExitFullscreen;
+          if (exit) {
+            const res = exit.call(document);
+            if (res && typeof res.then === "function") {
+              await res;
+            }
+          }
+        }
+      } catch (err) {
+        showToast("Fullscreen dibatasi oleh browser atau mode pratinjau saat ini.", "bg-amber-600 border-amber-300");
+      } finally {
+        updateFullscreenButtons();
+        handleResize();
+        setTimeout(handleResize, 120);
+      }
+    }
+
+    document.getElementById("btn-toggle-fullscreen").addEventListener("click", toggleFullscreen);
+    document.getElementById("menu-btn-fullscreen").addEventListener("click", toggleFullscreen);
+
+    function onFullscreenChange() {
+      updateFullscreenButtons();
+      handleResize();
+      setTimeout(handleResize, 120);
+    }
+    document.addEventListener("fullscreenchange", onFullscreenChange);
+    document.addEventListener("webkitfullscreenchange", onFullscreenChange);
 
     document.getElementById("menu-btn-reload-soal").addEventListener("click", async () => {
       const ok = await loadOnlineQuestions(null, true);
