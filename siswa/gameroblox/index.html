@@ -1,0 +1,3861 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Quiz Obby 3D - Jalan Raya Tanpa Jatuh (Multiplayer 5 Pemain)</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Three.js r128 CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- PeerJS 1.5.4 CDN untuk Multiplayer Online WebRTC (Room Link hingga 5 Pemain) -->
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #7dd3fc;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .font-game {
+      font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+    #game-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+    }
+
+    /* Tombol bergaya game dengan efek tekan 3D */
+    .btn-game {
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+      box-shadow: 0 4px 0 rgba(0,0,0,0.3);
+      cursor: pointer;
+    }
+    .btn-game:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-game:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0,0,0,0.3); }
+
+    /* Garis pembatas split screen 2P */
+    #split-divider {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 4px;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 0 12px rgba(0,0,0,0.45);
+      z-index: 15;
+      pointer-events: none;
+      display: none;
+    }
+
+    /* Gaya Tombol Kontrol Transparan (Glassmorphism) */
+    .ctrl-btn {
+      background: rgba(15, 23, 42, 0.32);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 2px solid rgba(255, 255, 255, 0.38);
+      color: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25), inset 0 1px 2px rgba(255, 255, 255, 0.3);
+      transition: transform 0.08s ease, background-color 0.1s ease, border-color 0.1s ease, box-shadow 0.1s ease;
+      touch-action: none;
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .ctrl-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.65);
+    }
+    .ctrl-btn.is-pressed {
+      transform: scale(0.91);
+      background: rgba(56, 189, 248, 0.55);
+      border-color: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.65), inset 0 0 8px rgba(255, 255, 255, 0.45);
+    }
+    .ctrl-btn-jump.is-pressed {
+      background: rgba(52, 211, 153, 0.6);
+      box-shadow: 0 0 20px rgba(52, 211, 153, 0.7), inset 0 0 8px rgba(255, 255, 255, 0.45);
+    }
+    .ctrl-btn-p2.is-pressed {
+      background: rgba(251, 113, 133, 0.6);
+      box-shadow: 0 0 18px rgba(251, 113, 133, 0.7), inset 0 0 8px rgba(255, 255, 255, 0.45);
+    }
+
+    /* Virtual Analog Joystick Bulat 360° (Glassmorphism) */
+    .joystick-base {
+      position: relative;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 35% 35%, rgba(255,255,255,0.22), rgba(15, 23, 42, 0.38));
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 2px solid rgba(255, 255, 255, 0.42);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28), inset 0 0 18px rgba(255, 255, 255, 0.16);
+      touch-action: none;
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .joystick-base.is-active {
+      border-color: rgba(56, 189, 248, 0.9);
+      box-shadow: 0 0 22px rgba(56, 189, 248, 0.45), inset 0 0 18px rgba(56, 189, 248, 0.22);
+    }
+    .joystick-base-p2.is-active {
+      border-color: rgba(251, 113, 133, 0.95);
+      box-shadow: 0 0 22px rgba(251, 113, 133, 0.45), inset 0 0 18px rgba(251, 113, 133, 0.22);
+    }
+    .joystick-knob {
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.92), rgba(148, 163, 184, 0.65));
+      border: 2px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), inset 0 2px 4px rgba(255, 255, 255, 0.7);
+      pointer-events: none;
+      will-change: transform;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .joystick-base.is-active .joystick-knob {
+      background: radial-gradient(circle at 30% 30%, #ffffff, #38bdf8);
+    }
+    .joystick-base-p2.is-active .joystick-knob {
+      background: radial-gradient(circle at 30% 30%, #ffffff, #fb7185);
+    }
+    .joy-dir {
+      position: absolute;
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.48);
+      pointer-events: none;
+      font-weight: 800;
+    }
+
+    /* Animasi getar layar saat terkena sabotase */
+    @keyframes screenShake {
+      0%, 100% { transform: translate(0, 0); }
+      20% { transform: translate(-5px, 3px); }
+      40% { transform: translate(5px, -3px); }
+      60% { transform: translate(-4px, -2px); }
+      80% { transform: translate(4px, 2px); }
+    }
+    .sabotage-shake {
+      animation: screenShake 0.35s ease-in-out 2;
+    }
+
+    textarea, input[type="text"], input[type="url"] {
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    /* Scrollbar rapi untuk modal */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.4); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 99px; }
+  </style>
+</head>
+<body>
+  <!-- Canvas 3D Utama -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- Garis Pembatas Mode 2 Player Split-Screen -->
+  <div id="split-divider"></div>
+
+  <!-- ======================================================================= -->
+  <!-- HUD ATAS RINGKAS (TIMER, PROGRESS, KOIN, COIL & NAVIGASI)               -->
+  <!-- ======================================================================= -->
+  <header class="fixed top-2 left-2 right-2 z-20 flex flex-wrap items-center justify-between gap-1.5 pointer-events-none">
+    <div class="flex flex-wrap items-center gap-1.5 pointer-events-auto bg-slate-900/75 backdrop-blur-md px-2.5 py-1.5 rounded-2xl border border-white/15 shadow-lg">
+      <span class="font-game text-xs sm:text-sm text-yellow-400">⚡ OBBY</span>
+      <span id="timer-display" class="px-2 py-0.5 rounded-xl bg-slate-800 text-white font-mono text-xs font-bold border border-white/10">00:00</span>
+      <span id="progress-display" class="px-2 py-0.5 rounded-xl bg-sky-500/25 text-sky-200 font-game text-xs border border-sky-400/40">0/6</span>
+      <span id="coin-display" class="px-2 py-0.5 rounded-xl bg-amber-500/25 text-amber-200 font-game text-xs border border-amber-400/40" title="Kumpulkan 3 koin untuk Speed & Jump Coil!">🪙 0/3</span>
+      <!-- Indikator Panic Timer -->
+      <span id="panic-timer-badge" class="hidden px-2 py-0.5 rounded-xl bg-rose-600/85 text-white font-game text-xs border border-rose-300 animate-pulse">🌋 12s</span>
+      <!-- Indikator Sabotase -->
+      <span id="sabotage-badge" class="hidden px-2 py-0.5 rounded-xl bg-fuchsia-600/90 text-white font-game text-xs border border-fuchsia-300 animate-bounce">⚡ DISABOTASE!</span>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-1.5 pointer-events-auto">
+      <button id="btn-open-menu" class="btn-game bg-indigo-600/90 text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-indigo-400" title="Buka Menu Utama">
+        🏠
+      </button>
+      <button id="btn-toggle-controls" class="btn-game bg-slate-900/65 backdrop-blur-md text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-white/30" title="Tampilkan atau sembunyikan kontrol layar">
+        🎮 ON
+      </button>
+      <button id="btn-toggle-sound" class="btn-game bg-slate-900/65 backdrop-blur-md text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-white/30" title="Aktifkan atau matikan efek suara">
+        🔊
+      </button>
+      <button id="btn-toggle-fullscreen" class="btn-game bg-slate-900/65 backdrop-blur-md text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-white/30" title="Layar Penuh">
+        ⛶
+      </button>
+      <button id="btn-reset" class="btn-game bg-emerald-500/90 text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-emerald-300" title="Ulangi Permainan">
+        🔄
+      </button>
+    </div>
+  </header>
+
+  <!-- Bar Indikator Speed & Jump Coil Aktif -->
+  <div id="coil-hud-bar" class="fixed top-24 sm:top-24 left-1/2 -translate-x-1/2 z-20 pointer-events-none hidden">
+    <div class="bg-slate-900/80 backdrop-blur-md px-3 py-1 rounded-full border border-cyan-400/70 shadow-lg flex items-center gap-2">
+      <span class="font-game text-[11px] text-cyan-300">⚡ SPEED & JUMP COIL</span>
+      <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+        <div id="coil-progress-fill" class="h-full bg-gradient-to-r from-cyan-400 to-emerald-400 w-full transition-all duration-100"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Papan Soal Standby (Mode 1P & Online) -->
+  <div id="hud-question-1p" class="fixed top-12 sm:top-13 left-1/2 -translate-x-1/2 z-20 pointer-events-none w-[94%] max-w-lg flex justify-center">
+    <div class="bg-slate-900/80 backdrop-blur-md text-white px-3.5 py-1.5 rounded-xl border border-sky-400/45 shadow-lg text-center w-full">
+      <span id="q1-badge" class="inline-block bg-sky-500/30 text-yellow-300 font-game text-[10px] sm:text-xs px-1.5 py-0.5 rounded-md mr-1.5 align-middle">SOAL 1/6</span>
+      <span id="q1-text" class="text-xs sm:text-sm font-semibold align-middle leading-snug">Memuat soal...</span>
+    </div>
+  </div>
+
+  <!-- Papan Soal Standby (Mode 2 Player Split-Screen) -->
+  <div id="hud-question-2p" class="fixed top-12 sm:top-13 left-0 right-0 z-20 pointer-events-none hidden grid-cols-2 gap-2 px-2">
+    <div class="flex justify-center">
+      <div class="bg-slate-900/80 backdrop-blur-md text-white px-2.5 py-1 rounded-xl border border-sky-400/50 shadow-lg text-center max-w-xs w-full">
+        <span id="q2-p1-badge" class="inline-block bg-sky-500/30 text-sky-200 font-game text-[10px] px-1.5 py-0.5 rounded mr-1 align-middle">🔵 1/6</span>
+        <span id="q2-p1-text" class="text-[11px] sm:text-xs font-semibold align-middle leading-snug">Memuat soal...</span>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <div class="bg-slate-900/80 backdrop-blur-md text-white px-2.5 py-1 rounded-xl border border-rose-400/50 shadow-lg text-center max-w-xs w-full">
+        <span id="q2-p2-badge" class="inline-block bg-rose-500/30 text-rose-200 font-game text-[10px] px-1.5 py-0.5 rounded mr-1 align-middle">🔴 1/6</span>
+        <span id="q2-p2-text" class="text-[11px] sm:text-xs font-semibold align-middle leading-snug">Memuat soal...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HUD Leaderboard Langsung (Khusus Mode Online Multiplayer) -->
+  <aside id="online-leaderboard" class="fixed top-24 right-2 z-20 pointer-events-none hidden w-44 sm:w-52">
+    <div class="bg-slate-900/75 backdrop-blur-md rounded-2xl border border-white/15 p-2.5 shadow-xl text-white">
+      <div class="flex items-center justify-between mb-1.5 pb-1 border-b border-white/10">
+        <span class="font-game text-[11px] text-yellow-300">🏆 KLASEMEN LIVE</span>
+        <span id="lb-room-code" class="text-[10px] font-mono text-sky-300 bg-sky-500/20 px-1.5 py-0.5 rounded">ROOM</span>
+      </div>
+      <div id="lb-list" class="space-y-1 text-xs"></div>
+    </div>
+  </aside>
+
+  <!-- Petunjuk Kontrol Keyboard (Desktop) -->
+  <div id="controls-hint" class="fixed bottom-3 left-1/2 -translate-x-1/2 z-10 pointer-events-none hidden md:block">
+    <div id="controls-text" class="bg-slate-900/65 backdrop-blur-md text-white/95 text-xs px-4 py-1.5 rounded-full border border-white/15 shadow-lg whitespace-nowrap">
+      <b>WASD / Panah:</b> Lari &nbsp;|&nbsp; <b>Spasi:</b> Lompat &nbsp;|&nbsp; <b>Geser Mouse:</b> Putar Kamera &nbsp;|&nbsp; <b>Scroll:</b> Zoom
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- VIRTUAL ANALOG JOYSTICK 360° & TOMBOL KONTROL (1P & ONLINE)             -->
+  <!-- ======================================================================= -->
+  <div id="touch-controls-1p" class="fixed inset-0 z-20 pointer-events-none">
+    <!-- Virtual Analog Joystick Bulat 360° (Kiri Bawah) -->
+    <div class="absolute bottom-6 left-6 sm:bottom-8 sm:left-8">
+      <div id="joy-1p-base" class="joystick-base w-32 h-32 sm:w-36 sm:h-36" aria-label="Analog Joystick 360">
+        <span class="joy-dir top-1.5">▲</span>
+        <span class="joy-dir bottom-1.5">▼</span>
+        <span class="joy-dir left-2">◀</span>
+        <span class="joy-dir right-2">▶</span>
+        <div id="joy-1p-knob" class="joystick-knob w-14 h-14 sm:w-16 sm:h-16">
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-700/40"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tombol Kamera (↺ / ↻) & Tombol Lompat Bulat Glassmorphism (Kanan Bawah) -->
+    <div class="absolute bottom-6 right-6 sm:bottom-8 sm:right-8 flex flex-col items-end gap-3">
+      <div class="flex items-center gap-2.5">
+        <button class="ctrl-btn w-12 h-12 sm:w-14 sm:h-14 rounded-2xl text-xl font-bold" data-control="cam_left" aria-label="Putar Kamera Kiri">↺</button>
+        <button class="ctrl-btn w-12 h-12 sm:w-14 sm:h-14 rounded-2xl text-xl font-bold" data-control="cam_right" aria-label="Putar Kamera Kanan">↻</button>
+      </div>
+      <button class="ctrl-btn ctrl-btn-jump w-24 h-24 sm:w-28 sm:h-28 rounded-full flex-col gap-0.5 font-game" data-control="p1_jump" aria-label="Lompat">
+        <span class="text-2xl sm:text-3xl leading-none">⤊</span>
+        <span class="text-xs sm:text-sm tracking-wider">LOMPAT</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- VIRTUAL ANALOG JOYSTICK 360° & TOMBOL KONTROL (2P SPLIT-SCREEN)         -->
+  <!-- ======================================================================= -->
+  <div id="touch-controls-2p" class="fixed inset-0 z-20 pointer-events-none hidden">
+    <!-- Kontrol P1 (Sisi Kiri) -->
+    <div class="absolute bottom-4 left-0 w-1/2 px-3 sm:px-6 flex items-end justify-between">
+      <div id="joy-p1-base" class="joystick-base w-28 h-28 sm:w-32 sm:h-32" aria-label="Joystick P1">
+        <span class="joy-dir top-1">▲</span>
+        <span class="joy-dir bottom-1">▼</span>
+        <span class="joy-dir left-1.5">◀</span>
+        <span class="joy-dir right-1.5">▶</span>
+        <div id="joy-p1-knob" class="joystick-knob w-12 h-12 sm:w-14 sm:h-14">
+          <span class="text-[10px] font-game text-sky-900">P1</span>
+        </div>
+      </div>
+      <button class="ctrl-btn ctrl-btn-jump w-20 h-20 sm:w-24 sm:h-24 rounded-full flex-col font-game border-sky-300/60" data-control="p1_jump" aria-label="Lompat P1">
+        <span class="text-xl sm:text-2xl leading-none">⤊</span>
+        <span class="text-[11px] sm:text-xs">LOMPAT</span>
+      </button>
+    </div>
+
+    <!-- Kontrol P2 (Sisi Kanan) -->
+    <div class="absolute bottom-4 right-0 w-1/2 px-3 sm:px-6 flex items-end justify-between">
+      <div id="joy-p2-base" class="joystick-base joystick-base-p2 w-28 h-28 sm:w-32 sm:h-32" aria-label="Joystick P2">
+        <span class="joy-dir top-1">▲</span>
+        <span class="joy-dir bottom-1">▼</span>
+        <span class="joy-dir left-1.5">◀</span>
+        <span class="joy-dir right-1.5">▶</span>
+        <div id="joy-p2-knob" class="joystick-knob w-12 h-12 sm:w-14 sm:h-14">
+          <span class="text-[10px] font-game text-rose-900">P2</span>
+        </div>
+      </div>
+      <button class="ctrl-btn ctrl-btn-jump ctrl-btn-p2 w-20 h-20 sm:w-24 sm:h-24 rounded-full flex-col font-game border-rose-300/60" data-control="p2_jump" aria-label="Lompat P2">
+        <span class="text-xl sm:text-2xl leading-none">⤊</span>
+        <span class="text-[11px] sm:text-xs">LOMPAT</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 max-w-[92vw]">
+    <div id="toast-inner" class="px-5 py-2 rounded-2xl font-game text-sm sm:text-base text-white shadow-xl border-2 text-center"></div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- MENU UTAMA (OVERLAY DENGAN PENGATURAN TEMA, MODE PANIK & MULTIPLAYER)   -->
+  <!-- ======================================================================= -->
+  <div id="main-menu-overlay" class="fixed inset-0 z-30 flex items-center justify-center bg-slate-950/70 backdrop-blur-sm p-3 sm:p-4 overflow-y-auto">
+    <div class="relative bg-gradient-to-b from-slate-800/95 to-slate-900/95 text-white w-full max-w-xl rounded-3xl border-2 border-sky-400/50 shadow-2xl p-5 sm:p-6 text-center my-auto max-h-[95vh] overflow-y-auto">
+      <!-- Utilitas Pojok Kanan Atas -->
+      <div class="absolute top-3.5 right-3.5 flex items-center gap-1.5">
+        <button id="menu-btn-sound" class="btn-game bg-slate-700/80 hover:bg-slate-600 text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-white/25" title="Suara">
+          🔊
+        </button>
+        <button id="menu-btn-fullscreen" class="btn-game bg-slate-700/80 hover:bg-slate-600 text-white font-game text-xs px-2.5 py-1.5 rounded-xl border border-white/25" title="Fullscreen">
+          ⛶ Fullscreen
+        </button>
+      </div>
+
+      <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-600 text-3xl shadow-lg mb-2 mt-1">
+        ⚡
+      </div>
+      <h1 class="font-game text-2xl sm:text-4xl text-yellow-400 tracking-wide mb-1">QUIZ OBBY 3D</h1>
+      <p class="text-slate-300 text-xs sm:text-sm mb-3">Taklukkan 6 rintangan jalan raya tanpa jatuh, buka gerbang kuis, dan capai garis FINISH!</p>
+
+      <!-- Lencana Status Pemuatan soal.txt -->
+      <div id="source-badge" class="inline-block text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-2xl border mb-4 bg-slate-800/90 border-slate-600 text-slate-200">
+        ⏳ Memeriksa soal.txt...
+      </div>
+
+      <!-- Opsi Lingkungan & Tantangan -->
+      <div class="grid grid-cols-2 gap-2.5 mb-4 text-left bg-slate-950/50 p-3 rounded-2xl border border-white/10">
+        <div>
+          <span class="block text-[11px] font-bold text-slate-400 mb-1">🎨 TEMA LINGKUNGAN</span>
+          <div class="flex gap-1.5">
+            <button id="opt-theme-day" class="flex-1 py-1.5 px-2 rounded-xl text-xs font-game border transition bg-sky-500/30 border-sky-400 text-sky-100 cursor-pointer">☀️ Siang</button>
+            <button id="opt-theme-neon" class="flex-1 py-1.5 px-2 rounded-xl text-xs font-game border transition bg-slate-800 border-slate-600 text-slate-300 cursor-pointer">🌃 Neon</button>
+          </div>
+        </div>
+        <div>
+          <span class="block text-[11px] font-bold text-slate-400 mb-1">🌋 MODE PANIK (LAVA 12s)</span>
+          <button id="opt-panic-toggle" class="w-full py-1.5 px-2 rounded-xl text-xs font-game border transition bg-slate-800 border-slate-600 text-slate-300 cursor-pointer">
+            🌋 Mode Panik: OFF
+          </button>
+        </div>
+      </div>
+
+      <!-- Pilihan Mode Bermain -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-2.5">
+        <button id="menu-btn-1p" class="btn-game bg-gradient-to-r from-sky-500 to-blue-600 text-white font-game text-base sm:text-lg py-3 px-4 rounded-2xl border-2 border-sky-300 flex flex-col items-center">
+          <span>🏃 Main 1 Player</span>
+          <span class="text-[11px] font-normal text-sky-100 mt-0.5">Solo Obby + Kamera Bebas 360°</span>
+        </button>
+        <button id="menu-btn-2p" class="btn-game bg-gradient-to-r from-orange-500 to-rose-500 text-white font-game text-base sm:text-lg py-3 px-4 rounded-2xl border-2 border-orange-300 flex flex-col items-center">
+          <span>⚔️ 2 Player (Split-Screen)</span>
+          <span class="text-[11px] font-normal text-orange-100 mt-0.5">1 Perangkat + Sabotase</span>
+        </button>
+      </div>
+
+      <!-- Tombol Multiplayer Online (Hingga 5 Pemain via Room Link) -->
+      <button id="menu-btn-online" class="btn-game w-full bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-game text-base sm:text-lg py-3 px-4 rounded-2xl border-2 border-emerald-300 flex flex-col items-center mb-4">
+        <span>🌐 Multiplayer Online (Maks 5 Pemain)</span>
+        <span class="text-[11px] font-normal text-emerald-50 mt-0.5">Buat Room Link atau Gabung via HP Lain (PeerJS)</span>
+      </button>
+
+      <!-- Tombol Pengelolaan Soal Guru -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-3 border-t border-white/10">
+        <button id="menu-btn-reload-soal" class="btn-game bg-slate-700 hover:bg-slate-600 text-white font-game text-xs sm:text-sm py-2 px-3 rounded-xl border border-slate-500">
+          🔄 Muat Ulang soal.txt
+        </button>
+        <button id="menu-btn-import" class="btn-game bg-purple-600 hover:bg-purple-500 text-white font-game text-xs sm:text-sm py-2 px-3 rounded-xl border border-purple-400">
+          📝 Import Soal / URL
+        </button>
+      </div>
+
+      <button id="menu-btn-resume" class="hidden mt-3 w-full text-xs sm:text-sm text-slate-300 hover:text-white underline cursor-pointer">
+        Lanjutkan permainan yang sedang berjalan
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- MODAL LOBBY MULTIPLAYER ONLINE (HOST & GABUNG, MAKS 5 PEMAIN)           -->
+  <!-- ======================================================================= -->
+  <div id="online-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-slate-900 text-white w-full max-w-lg rounded-3xl border-2 border-emerald-400/60 shadow-2xl p-5 sm:p-6 my-auto max-h-[94vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-game text-xl sm:text-2xl text-emerald-300">🌐 Room Online (Maks 5)</h2>
+        <button id="btn-close-online" class="text-slate-400 hover:text-white text-2xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+
+      <!-- Langkah 1: Pilih Buat Room atau Gabung Room -->
+      <div id="online-setup-view">
+        <div class="mb-3">
+          <label class="block text-xs font-bold text-slate-300 mb-1">👤 Nama Pemain Kamu</label>
+          <input id="online-player-name" type="text" maxlength="14" placeholder="Contoh: Budi / Ani" class="w-full rounded-xl bg-slate-950 border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-400" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+          <!-- Buat Room (Host) -->
+          <div class="bg-slate-800/80 p-3.5 rounded-2xl border border-emerald-500/35 flex flex-col justify-between">
+            <div>
+              <h3 class="font-game text-sm text-emerald-300 mb-1">👑 Buat Room (Host)</h3>
+              <p class="text-[11px] text-slate-300 mb-3">Bagikan kode/link ke maksimal 4 teman. Soal & tema ikut pengaturan kamu.</p>
+            </div>
+            <button id="btn-create-room" class="btn-game w-full bg-emerald-500 text-white font-game text-sm py-2.5 rounded-xl border border-emerald-300">
+              ➕ Buat Room Baru
+            </button>
+          </div>
+
+          <!-- Gabung Room (Tamu) -->
+          <div class="bg-slate-800/80 p-3.5 rounded-2xl border border-sky-500/35 flex flex-col justify-between">
+            <div>
+              <h3 class="font-game text-sm text-sky-300 mb-1">🚪 Gabung Room</h3>
+              <input id="online-join-code" type="text" maxlength="12" placeholder="Kode: OBBY-1234" class="w-full rounded-xl bg-slate-950 border border-slate-600 px-3 py-2 text-xs sm:text-sm font-mono uppercase text-yellow-300 mb-2 focus:outline-none focus:border-sky-400" />
+            </div>
+            <button id="btn-join-room" class="btn-game w-full bg-sky-500 text-white font-game text-sm py-2.5 rounded-xl border border-sky-300">
+              🚀 Gabung Room
+            </button>
+          </div>
+        </div>
+        <div id="online-status-msg" class="text-center text-xs text-amber-300 min-h-[18px]"></div>
+      </div>
+
+      <!-- Langkah 2: Ruang Tunggu Lobby -->
+      <div id="online-lobby-view" class="hidden">
+        <div class="bg-slate-800/90 rounded-2xl p-3.5 border border-emerald-400/40 mb-3 text-center">
+          <div class="text-xs text-slate-300">KODE ROOM UNDANGAN</div>
+          <div id="lobby-room-code" class="font-mono font-extrabold text-2xl sm:text-3xl text-yellow-300 tracking-widest my-1">OBBY-0000</div>
+          <div class="flex flex-wrap justify-center gap-2 mt-2">
+            <button id="btn-copy-link" class="btn-game bg-sky-500 text-white font-game text-xs px-3.5 py-1.5 rounded-xl border border-sky-300">
+              📋 Salin Link Undangan
+            </button>
+            <button id="btn-leave-room" class="btn-game bg-rose-600 text-white font-game text-xs px-3.5 py-1.5 rounded-xl border border-rose-400">
+              🚪 Keluar Room
+            </button>
+          </div>
+          <p class="text-[11px] text-slate-400 mt-2">Kirim link lewat WhatsApp agar siswa bisa langsung gabung dari HP mereka.</p>
+        </div>
+
+        <!-- Daftar Pemain Terhubung (1/5 - 5/5) -->
+        <div class="bg-slate-950/70 rounded-2xl p-3 border border-slate-700 mb-3">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-game text-xs text-slate-300">👥 PEMAIN DI ROOM</span>
+            <span id="lobby-player-count" class="font-game text-xs text-emerald-300">1/5 Pemain</span>
+          </div>
+          <div id="lobby-player-list" class="space-y-1.5"></div>
+        </div>
+
+        <!-- Kontrol Host (Tema, Panik & Mulai) -->
+        <div id="lobby-host-controls" class="hidden space-y-2.5">
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <button id="lobby-toggle-theme" class="btn-game bg-slate-700 text-white font-game py-2 px-2 rounded-xl border border-slate-500">
+              🎨 Tema: Siang
+            </button>
+            <button id="lobby-toggle-panic" class="btn-game bg-slate-700 text-white font-game py-2 px-2 rounded-xl border border-slate-500">
+              🌋 Panik: OFF
+            </button>
+          </div>
+          <button id="btn-host-start" class="btn-game w-full bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-game text-base py-3 rounded-2xl border-2 border-emerald-300">
+            🏁 Mulai Balapan!
+          </button>
+        </div>
+
+        <div id="lobby-guest-wait" class="hidden text-center py-2.5 bg-slate-800/60 rounded-xl border border-slate-700 text-xs sm:text-sm text-sky-300">
+          ⏳ Menunggu Host memulai balapan...
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- MODAL IMPORT SOAL (PASTE TEKS & LINK ONLINE GITHUB RAW / SHEETS CSV)    -->
+  <!-- ======================================================================= -->
+  <div id="import-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 text-white w-full max-w-2xl rounded-3xl border-2 border-purple-400/60 shadow-2xl p-5 sm:p-6 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-game text-xl sm:text-2xl text-purple-300">📝 Import Soal (Teks & Online)</h2>
+        <button id="btn-close-import" class="text-slate-400 hover:text-white text-2xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="bg-slate-800/80 rounded-2xl p-3.5 border border-slate-700 mb-4">
+        <label class="block text-xs sm:text-sm font-bold text-sky-300 mb-1.5">🌐 Ambil dari Link Online (GitHub Raw / Google Sheets CSV)</label>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input id="import-url-input" type="url" placeholder="https://raw.githubusercontent.com/.../soal.txt atau link CSV" class="flex-1 rounded-xl bg-slate-950 border border-slate-700 px-3 py-2 text-xs sm:text-sm text-white focus:outline-none focus:border-sky-400" />
+          <button id="btn-fetch-url" class="btn-game bg-sky-500 text-white font-game text-xs sm:text-sm px-4 py-2 rounded-xl border border-sky-300 whitespace-nowrap">
+            📥 Ambil Link
+          </button>
+        </div>
+      </div>
+
+      <p class="text-xs sm:text-sm text-slate-300 mb-2">
+        Atau ketik / <i>paste</i> soal di bawah (1 soal per baris, pemisah <code class="text-yellow-300 bg-slate-800 px-1.5 py-0.5 rounded">|</code> atau koma CSV):<br>
+        <code class="text-emerald-300 bg-slate-800 px-2 py-0.5 rounded inline-block mt-1">Pertanyaan|Opsi A|Opsi B|Opsi C|Opsi D|Kunci</code>
+      </p>
+      <textarea id="import-textarea" rows="7" class="w-full rounded-2xl bg-slate-950 border border-slate-700 p-3 text-xs sm:text-sm font-mono text-emerald-300 focus:outline-none focus:border-purple-400"></textarea>
+
+      <div id="import-error" class="text-rose-400 text-xs sm:text-sm mt-2 min-h-[20px]"></div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2.5 mt-3">
+        <button id="btn-example-import" class="btn-game bg-indigo-600 text-white font-game text-xs sm:text-sm px-4 py-2 rounded-xl border border-indigo-400">
+          📋 Muat Contoh
+        </button>
+        <div class="flex flex-wrap gap-2.5">
+          <button id="btn-cancel-import" class="btn-game bg-slate-700 text-white font-game text-xs sm:text-sm px-4 py-2 rounded-xl">Batal</button>
+          <button id="btn-save-import" class="btn-game bg-emerald-500 text-white font-game text-xs sm:text-sm px-5 py-2 rounded-xl border-2 border-emerald-300">
+            Simpan & Mainkan
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- OVERLAY PEMENANG & PODIUM MULTIPLAYER                                   -->
+  <!-- ======================================================================= -->
+  <div id="winner-overlay" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="bg-gradient-to-b from-slate-800 to-slate-900 text-white w-full max-w-md rounded-3xl border-4 border-yellow-400 shadow-2xl p-6 text-center">
+      <div class="text-5xl mb-2">🏆</div>
+      <h2 id="winner-title" class="font-game text-2xl sm:text-3xl text-yellow-400 mb-1">PLAYER 1 MENANG!</h2>
+      <p id="winner-time" class="text-slate-300 text-sm sm:text-base mb-4">Waktu tempuh: 00:24</p>
+
+      <!-- Podium Peringkat (Tampil di Mode Online) -->
+      <div id="winner-podium" class="hidden bg-slate-950/70 rounded-2xl p-3 border border-white/10 mb-5 text-left space-y-1.5 text-xs sm:text-sm"></div>
+
+      <div class="flex flex-wrap justify-center gap-2.5">
+        <button id="btn-play-again" class="btn-game bg-emerald-500 text-white font-game text-sm sm:text-base px-5 py-2.5 rounded-2xl border-2 border-emerald-300">
+          🔄 Main Lagi
+        </button>
+        <button id="btn-switch-mode" class="btn-game bg-sky-500 text-white font-game text-sm sm:text-base px-5 py-2.5 rounded-2xl border-2 border-sky-300">
+          ⚔️ Ganti Mode
+        </button>
+        <button id="btn-winner-menu" class="btn-game bg-slate-700 text-white font-game text-sm sm:text-base px-5 py-2.5 rounded-2xl border-2 border-slate-500">
+          🏠 Menu
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DATA SOAL BAWAAN, PARSER PIPE & CSV, DAN AUTO-LOADER SOAL.TXT
+    // =========================================================================
+    const DEFAULT_QUESTIONS_TEXT = [
+      "# Format: Pertanyaan|Opsi A|Opsi B|Opsi C|Opsi D|Kunci (A/B/C/D)",
+      "Ibu kota Indonesia adalah?|Bandung|Jakarta|Surabaya|Medan|B",
+      "Hasil dari 8 x 7 adalah?|54|56|64|48|B",
+      "Planet terdekat dari Matahari?|Merkurius|Venus|Mars|Bumi|A",
+      "Hewan pemakan tumbuhan disebut?|Karnivora|Omnivora|Herbivora|Insektivora|C",
+      "Lambang negara Indonesia adalah?|Harimau|Garuda Pancasila|Komodo|Elang Jawa|B",
+      "Proses tumbuhan membuat makanan dengan cahaya matahari?|Respirasi|Fotosintesis|Adaptasi|Reproduksi|B"
+    ].join("\n");
+
+    let questions = [];
+    let hasStartedOnce = false;
+
+    function splitCSVLine(line) {
+      const result = [];
+      let current = "";
+      let inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+          if (inQuotes && line[i + 1] === '"') {
+            current += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+        } else if (ch === "," && !inQuotes) {
+          result.push(current.trim());
+          current = "";
+        } else {
+          current += ch;
+        }
+      }
+      result.push(current.trim());
+      return result;
+    }
+
+    function parseQuestions(rawText) {
+      if (!rawText || typeof rawText !== "string") return [];
+      const lines = rawText.split(/\r?\n/);
+      const parsed = [];
+
+      for (const rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line || line.startsWith("#")) continue;
+
+        const parts = line.includes("|")
+          ? line.split("|").map(s => s.trim())
+          : splitCSVLine(line);
+
+        if (parts.length >= 6) {
+          let offset = 0;
+          const col5 = (parts[5] || "").toUpperCase();
+          const col6 = (parts[6] || "").toUpperCase();
+          if (!["A", "B", "C", "D"].includes(col5) && ["A", "B", "C", "D"].includes(col6)) {
+            offset = 1;
+          }
+          const ans = (parts[offset + 5] || "").toUpperCase();
+          if (["A", "B", "C", "D"].includes(ans) && parts[offset]) {
+            parsed.push({
+              q: parts[offset],
+              options: {
+                A: parts[offset + 1] || "-",
+                B: parts[offset + 2] || "-",
+                C: parts[offset + 3] || "-",
+                D: parts[offset + 4] || "-"
+              },
+              ans
+            });
+          }
+        }
+      }
+      return parsed;
+    }
+
+    function setSourceBadge(type, message) {
+      const badge = document.getElementById("source-badge");
+      badge.textContent = message;
+      if (type === "success") {
+        badge.className = "inline-block text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-2xl border mb-4 bg-emerald-500/20 border-emerald-400/60 text-emerald-200";
+      } else if (type === "info") {
+        badge.className = "inline-block text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-2xl border mb-4 bg-sky-500/20 border-sky-400/50 text-sky-200";
+      } else {
+        badge.className = "inline-block text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-2xl border mb-4 bg-amber-500/20 border-amber-400/50 text-amber-200";
+      }
+    }
+
+    async function loadOnlineQuestions(customUrl = null, showFeedbackToast = false) {
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramUrl = urlParams.get("soal");
+      const targetUrl = customUrl || paramUrl || "./soal.txt";
+      const isDefaultLocalFile = !customUrl && !paramUrl;
+      const sep = targetUrl.includes("?") ? "&" : "?";
+      const fetchUrl = `${targetUrl}${sep}t=${Date.now()}`;
+
+      setSourceBadge("loading", "⏳ Memuat soal.txt...");
+
+      try {
+        const res = await fetch(fetchUrl, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        const parsed = parseQuestions(text);
+
+        if (parsed.length > 0) {
+          questions = parsed;
+          document.getElementById("import-textarea").value = text.trim();
+          const label = isDefaultLocalFile
+            ? `✓ ${questions.length} soal dimuat dari soal.txt`
+            : `✓ ${questions.length} soal dimuat dari link online`;
+          setSourceBadge("success", label);
+          if (showFeedbackToast) showToast(label, "bg-emerald-500 border-emerald-300");
+          return true;
+        } else {
+          throw new Error("Format soal tidak valid");
+        }
+      } catch (err) {
+        if (questions.length === 0) {
+          questions = parseQuestions(DEFAULT_QUESTIONS_TEXT);
+          document.getElementById("import-textarea").value = DEFAULT_QUESTIONS_TEXT;
+        }
+        if (isDefaultLocalFile) {
+          setSourceBadge("info", "ℹ Menggunakan 6 soal bawaan (upload soal.txt untuk soal kustom)");
+          if (showFeedbackToast) showToast("soal.txt tidak ditemukan, memakai soal bawaan", "bg-sky-600 border-sky-300");
+        } else {
+          setSourceBadge("info", "ℹ Gagal memuat link online, memakai soal yang tersedia");
+          if (showFeedbackToast) showToast("Gagal memuat link! Periksa URL publiknya.", "bg-rose-500 border-rose-300");
+        }
+        return false;
+      }
+    }
+
+    // =========================================================================
+    // 2. EFEK SUARA PROSEDURAL (WEB AUDIO API) + MUTE TOGGLE
+    // =========================================================================
+    let audioCtx = null;
+    let isMuted = false;
+
+    function ensureAudio() {
+      if (isMuted) return;
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+    }
+
+    function playNoiseBurst(duration = 0.25, filterFreq = 800, filterType = "bandpass", gainPeak = 0.16) {
+      if (!audioCtx) return;
+      const sampleRate = audioCtx.sampleRate;
+      const frameCount = Math.floor(sampleRate * duration);
+      const buffer = audioCtx.createBuffer(1, frameCount, sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < frameCount; i++) {
+        data[i] = Math.random() * 2 - 1;
+      }
+      const noise = audioCtx.createBufferSource();
+      noise.buffer = buffer;
+
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = filterType;
+      filter.frequency.setValueAtTime(filterFreq, audioCtx.currentTime);
+      filter.frequency.exponentialRampToValueAtTime(Math.max(120, filterFreq * 0.35), audioCtx.currentTime + duration);
+
+      const gain = audioCtx.createGain();
+      gain.gain.setValueAtTime(gainPeak, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+
+      noise.connect(filter);
+      filter.connect(gain);
+      gain.connect(audioCtx.destination);
+      noise.start();
+      noise.stop(audioCtx.currentTime + duration);
+    }
+
+    function playSound(type) {
+      if (isMuted) return;
+      try {
+        ensureAudio();
+        if (!audioCtx) return;
+        const now = audioCtx.currentTime;
+
+        if (type === "jump") {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(260, now);
+          osc.frequency.exponentialRampToValueAtTime(540, now + 0.14);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.16);
+        } else if (type === "trampoline") {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(220, now);
+          osc.frequency.exponentialRampToValueAtTime(880, now + 0.25);
+          gain.gain.setValueAtTime(0.18, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.3);
+        } else if (type === "coin") {
+          [987.77, 1318.51].forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.06);
+            gain.gain.setValueAtTime(0.14, now + idx * 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.06 + 0.18);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.06); osc.stop(now + idx * 0.06 + 0.2);
+          });
+        } else if (type === "coil") {
+          [440, 554.37, 659.25, 880].forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "square";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.055);
+            gain.gain.setValueAtTime(0.08, now + idx * 0.055);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.055 + 0.18);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.055); osc.stop(now + idx * 0.055 + 0.2);
+          });
+        } else if (type === "correct") {
+          [523.25, 659.25, 783.99].forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.07);
+            gain.gain.setValueAtTime(0.15, now + idx * 0.07);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.07 + 0.22);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.07); osc.stop(now + idx * 0.07 + 0.24);
+          });
+        } else if (type === "wrong") {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(210, now);
+          osc.frequency.linearRampToValueAtTime(100, now + 0.28);
+          gain.gain.setValueAtTime(0.13, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.32);
+        } else if (type === "splash") {
+          // Efek suara cipratan air sungai
+          playNoiseBurst(0.32, 1100, "bandpass", 0.2);
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(340, now);
+          osc.frequency.exponentialRampToValueAtTime(110, now + 0.18);
+          gain.gain.setValueAtTime(0.11, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.22);
+        } else if (type === "lava") {
+          // Efek suara mendesis & gelembung lava panas
+          playNoiseBurst(0.38, 1900, "highpass", 0.14);
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(180, now);
+          osc.frequency.exponentialRampToValueAtTime(65, now + 0.3);
+          gain.gain.setValueAtTime(0.14, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.34);
+        } else if (type === "boing") {
+          // Efek suara pantulan bumper pinball
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(180, now);
+          osc.frequency.exponentialRampToValueAtTime(620, now + 0.09);
+          osc.frequency.exponentialRampToValueAtTime(340, now + 0.22);
+          gain.gain.setValueAtTime(0.2, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.25);
+        } else if (type === "boost") {
+          // Efek suara turbo boost melesat
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(320, now);
+          osc.frequency.exponentialRampToValueAtTime(1180, now + 0.22);
+          gain.gain.setValueAtTime(0.15, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.26);
+        } else if (type === "mud") {
+          // Efek suara lengket saat menginjak lumpur/slime
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(150, now);
+          osc.frequency.exponentialRampToValueAtTime(75, now + 0.14);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.17);
+        } else if (type === "bonk") {
+          // Efek suara tabrakan bola raksasa atau dinding geser
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "square";
+          osc.frequency.setValueAtTime(160, now);
+          osc.frequency.exponentialRampToValueAtTime(52, now + 0.18);
+          gain.gain.setValueAtTime(0.16, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          osc.start(now); osc.stop(now + 0.21);
+        } else if (type === "gate") {
+          // Efek suara gerbang energi kuis terbuka
+          [440, 659.25, 880, 1174.66].forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.05);
+            gain.gain.setValueAtTime(0.14, now + idx * 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.05 + 0.22);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.05); osc.stop(now + idx * 0.05 + 0.24);
+          });
+        } else if (type === "sabotage") {
+          [320, 480, 300, 520].forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "sawtooth";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.06);
+            gain.gain.setValueAtTime(0.11, now + idx * 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.06 + 0.12);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.06); osc.stop(now + idx * 0.06 + 0.14);
+          });
+        } else if (type === "win") {
+          [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.09);
+            gain.gain.setValueAtTime(0.18, now + idx * 0.09);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.09 + 0.45);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.09); osc.stop(now + idx * 0.09 + 0.48);
+          });
+        }
+      } catch (_) {}
+    }
+
+    // =========================================================================
+    // 3. SETUP THREE.JS SCENE, PETA JALAN RAYA TANPA JATUH (SIANG & NEON)
+    // =========================================================================
+    const canvas = document.getElementById("game-canvas");
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+    const scene = new THREE.Scene();
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0x60a5fa, 0.9);
+    hemiLight.position.set(0, 80, 0);
+    scene.add(hemiLight);
+
+    const dirLight = new THREE.DirectionalLight(0xffffff, 0.92);
+    dirLight.position.set(45, 95, 35);
+    dirLight.castShadow = true;
+    dirLight.shadow.mapSize.width = 2048;
+    dirLight.shadow.mapSize.height = 2048;
+    dirLight.shadow.camera.near = 10;
+    dirLight.shadow.camera.far = 420;
+    const shadowExt = 170;
+    dirLight.shadow.camera.left = -shadowExt;
+    dirLight.shadow.camera.right = shadowExt;
+    dirLight.shadow.camera.top = shadowExt;
+    dirLight.shadow.camera.bottom = -shadowExt;
+    scene.add(dirLight);
+
+    const cam1 = new THREE.PerspectiveCamera(60, 1, 0.1, 520);
+    const cam2 = new THREE.PerspectiveCamera(60, 1, 0.1, 520);
+
+    let currentTheme = "day"; // "day" | "neon"
+    let panicMode = false;
+
+    const envGroup = new THREE.Group();
+    scene.add(envGroup);
+    const cloudGroup = new THREE.Group();
+    scene.add(cloudGroup);
+
+    let lavaMeshes = [];
+    let lavaTex = null;
+    let neonGridTex = null;
+    let boostTextures = [];
+
+    // Generator Tekstur Jalan Raya (Aspal Siang / Tol Cyber Neon)
+    function createRoadTexture(isNeon, repeatZ = 24) {
+      const c = document.createElement("canvas");
+      c.width = 512; c.height = 512;
+      const ctx = c.getContext("2d");
+
+      if (!isNeon) {
+        // Aspal abu-abu gelap
+        ctx.fillStyle = "#334155";
+        ctx.fillRect(0, 0, 512, 512);
+        // Tekstur butiran aspal halus
+        for (let i = 0; i < 900; i++) {
+          ctx.fillStyle = i % 2 === 0 ? "rgba(255,255,255,0.04)" : "rgba(15,23,42,0.12)";
+          ctx.fillRect((i * 73) % 512, (i * 41) % 512, 3, 3);
+        }
+        // Garis pinggir putih kokoh
+        ctx.fillStyle = "#f8fafc";
+        ctx.fillRect(14, 0, 10, 512);
+        ctx.fillRect(488, 0, 10, 512);
+        // Marka garis putus-putus putih di tengah & pembagi 3 lajur
+        ctx.fillStyle = "rgba(248, 250, 252, 0.9)";
+        for (let y = 20; y < 512; y += 128) {
+          ctx.fillRect(250, y, 12, 72);
+        }
+        ctx.fillStyle = "rgba(248, 250, 252, 0.32)";
+        for (let y = 20; y < 512; y += 128) {
+          ctx.fillRect(130, y, 6, 54);
+          ctx.fillRect(376, y, 6, 54);
+        }
+      } else {
+        // Jalan Tol Cyber Neon Gelap + Grid Cyan Bercahaya
+        ctx.fillStyle = "#090f24";
+        ctx.fillRect(0, 0, 512, 512);
+        ctx.strokeStyle = "rgba(34, 211, 238, 0.25)";
+        ctx.lineWidth = 3;
+        for (let i = 0; i <= 512; i += 64) {
+          ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, 512); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(512, i); ctx.stroke();
+        }
+        // Garis pinggir neon magenta & cyan
+        ctx.fillStyle = "#22d3ee";
+        ctx.fillRect(10, 0, 12, 512);
+        ctx.fillRect(490, 0, 12, 512);
+        // Marka tengah neon bercahaya
+        ctx.fillStyle = "#e879f9";
+        for (let y = 18; y < 512; y += 128) {
+          ctx.fillRect(249, y, 14, 76);
+        }
+      }
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(1, repeatZ);
+      tex.anisotropy = 4;
+      return tex;
+    }
+
+    // Generator Tekstur Trotoar / Guardrail (Merah-Putih Siang / Cyan-Magenta Neon)
+    function createCurbTexture(isNeon, repeatZ = 40) {
+      const c = document.createElement("canvas");
+      c.width = 128; c.height = 256;
+      const ctx = c.getContext("2d");
+      const colA = isNeon ? "#22d3ee" : "#ef4444";
+      const colB = isNeon ? "#d946ef" : "#f8fafc";
+      ctx.fillStyle = colA;
+      ctx.fillRect(0, 0, 128, 128);
+      ctx.fillStyle = colB;
+      ctx.fillRect(0, 128, 128, 128);
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(1, repeatZ);
+      return tex;
+    }
+
+    // Generator Tekstur Palang Rintangan (Kuning-Hitam / Neon)
+    function createHazardStripeTexture(isNeon) {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 64;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = isNeon ? "#0f172a" : "#1e293b";
+      ctx.fillRect(0, 0, 256, 64);
+      ctx.fillStyle = isNeon ? "#f43f5e" : "#facc15";
+      for (let x = -64; x < 320; x += 44) {
+        ctx.beginPath();
+        ctx.moveTo(x, 64);
+        ctx.lineTo(x + 22, 64);
+        ctx.lineTo(x + 42, 0);
+        ctx.lineTo(x + 20, 0);
+        ctx.closePath();
+        ctx.fill();
+      }
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      return tex;
+    }
+
+    // Generator Tekstur Pad Turbo Boost Hijau Bercahaya
+    function createBoostTexture() {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#064e3b";
+      ctx.fillRect(0, 0, 256, 256);
+      ctx.strokeStyle = "#34d399";
+      ctx.lineWidth = 10;
+      ctx.strokeRect(5, 5, 246, 246);
+      ctx.fillStyle = "#4ade80";
+      ctx.font = "bold 74px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("▲▲", 128, 78);
+      ctx.fillText("▲▲", 128, 178);
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      boostTextures.push(tex);
+      return tex;
+    }
+
+    // Generator Tekstur Lumpur / Slime Lengket
+    function createMudTexture(isNeon) {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = isNeon ? "#4d7c0f" : "#6b4423";
+      ctx.fillRect(0, 0, 256, 256);
+      for (let i = 0; i < 32; i++) {
+        ctx.fillStyle = isNeon
+          ? (i % 2 === 0 ? "rgba(163, 230, 53, 0.55)" : "rgba(101, 163, 13, 0.65)")
+          : (i % 2 === 0 ? "rgba(120, 74, 38, 0.7)" : "rgba(69, 41, 20, 0.65)");
+        ctx.beginPath();
+        ctx.arc((i * 53) % 256, (i * 37) % 256, 12 + (i % 4) * 7, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.strokeStyle = isNeon ? "#bef264" : "#92400e";
+      ctx.lineWidth = 8;
+      ctx.strokeRect(4, 4, 248, 248);
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      return tex;
+    }
+
+    // Generator Tekstur Bola Raksasa Bergaris
+    function createBoulderTexture(isNeon) {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 128;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = isNeon ? "#db2777" : "#ea580c";
+      ctx.fillRect(0, 0, 256, 128);
+      ctx.fillStyle = isNeon ? "#22d3ee" : "#fef08a";
+      for (let x = 0; x < 256; x += 64) {
+        ctx.fillRect(x, 0, 26, 128);
+      }
+      ctx.fillStyle = "rgba(15,23,42,0.35)";
+      ctx.fillRect(0, 56, 256, 16);
+      return new THREE.CanvasTexture(c);
+    }
+
+    // Generator Tekstur Lava Menyala (Mode Panik)
+    function createLavaTexture() {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#b91c1c";
+      ctx.fillRect(0, 0, 256, 256);
+
+      for (let i = 0; i < 45; i++) {
+        ctx.fillStyle = i % 3 === 0 ? "#f97316" : (i % 3 === 1 ? "#facc15" : "#dc2626");
+        const lx = (i * 61) % 256;
+        const ly = (i * 47) % 256;
+        ctx.beginPath();
+        ctx.ellipse(lx, ly, 16 + (i % 5) * 6, 10 + (i % 4) * 5, 0.4 * i, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(8, 32);
+      return tex;
+    }
+
+    // Generator Tekstur Lantai Grid Cyber Neon Prosedural
+    function createNeonGridTexture() {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#060918";
+      ctx.fillRect(0, 0, 256, 256);
+
+      ctx.strokeStyle = "rgba(168, 85, 247, 0.35)";
+      ctx.lineWidth = 2;
+      for (let i = 0; i <= 256; i += 64) {
+        ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, 256); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(256, i); ctx.stroke();
+      }
+      ctx.strokeStyle = "#22d3ee";
+      ctx.lineWidth = 5;
+      ctx.strokeRect(2, 2, 252, 252);
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(36, 68);
+      return tex;
+    }
+
+    // Generator Tekstur Lava Menyala Prosedural
+    function createLavaTexture() {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#b91c1c";
+      ctx.fillRect(0, 0, 256, 256);
+
+      for (let i = 0; i < 45; i++) {
+        ctx.fillStyle = i % 3 === 0 ? "#f97316" : (i % 3 === 1 ? "#facc15" : "#dc2626");
+        const lx = (i * 61) % 256;
+        const ly = (i * 47) % 256;
+        ctx.beginPath();
+        ctx.ellipse(lx, ly, 16 + (i % 5) * 6, 10 + (i % 4) * 5, 0.4 * i, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(16, 28);
+      return tex;
+    }
+
+    // Generator Tekstur Lantai Grid Cyber Neon Prosedural
+    function createNeonGridTexture() {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#060918";
+      ctx.fillRect(0, 0, 256, 256);
+
+      // Sub-grid ungu lembut
+      ctx.strokeStyle = "rgba(168, 85, 247, 0.35)";
+      ctx.lineWidth = 2;
+      for (let i = 0; i <= 256; i += 64) {
+        ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, 256); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(256, i); ctx.stroke();
+      }
+      // Garis grid utama neon cyan bercahaya
+      ctx.strokeStyle = "#22d3ee";
+      ctx.lineWidth = 5;
+      ctx.strokeRect(2, 2, 252, 252);
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(36, 68);
+      return tex;
+    }
+
+    // Generator Tekstur Jendela Gedung Cyber Neon
+    function createBuildingWindowTexture(neonHex = "#22d3ee") {
+      const c = document.createElement("canvas");
+      c.width = 128; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#0f172a";
+      ctx.fillRect(0, 0, 128, 256);
+
+      // Bingkai neon pinggir gedung
+      ctx.strokeStyle = neonHex;
+      ctx.lineWidth = 6;
+      ctx.strokeRect(3, 3, 122, 250);
+
+      // Jendela menyala
+      for (let y = 16; y < 240; y += 22) {
+        for (let x = 16; x < 112; x += 24) {
+          const lit = ((x * 7 + y * 13) % 5) !== 0;
+          ctx.fillStyle = lit ? neonHex : "#1e293b";
+          ctx.fillRect(x, y, 14, 12);
+        }
+      }
+      const tex = new THREE.CanvasTexture(c);
+      return tex;
+    }
+
+    // Helper membuat pohon blocky gaya Roblox
+    function createBlockyTree(trunkMat, leafMat, leafDarkMat, scale = 1.0) {
+      const tree = new THREE.Group();
+      const trunk = new THREE.Mesh(new THREE.BoxGeometry(1.1 * scale, 3.8 * scale, 1.1 * scale), trunkMat);
+      trunk.position.y = 1.9 * scale;
+      trunk.castShadow = true;
+
+      const l1 = new THREE.Mesh(new THREE.BoxGeometry(4.0 * scale, 2.3 * scale, 4.0 * scale), leafMat);
+      l1.position.y = 4.4 * scale;
+      l1.castShadow = true;
+
+      const l2 = new THREE.Mesh(new THREE.BoxGeometry(2.9 * scale, 1.9 * scale, 2.9 * scale), leafDarkMat);
+      l2.position.y = 6.2 * scale;
+      l2.castShadow = true;
+
+      const l3 = new THREE.Mesh(new THREE.BoxGeometry(1.6 * scale, 1.2 * scale, 1.6 * scale), leafMat);
+      l3.position.y = 7.4 * scale;
+
+      tree.add(trunk, l1, l2, l3);
+      return tree;
+    }
+
+    function buildEnvironment() {
+      while (envGroup.children.length > 0) envGroup.remove(envGroup.children[0]);
+      while (cloudGroup.children.length > 0) cloudGroup.remove(cloudGroup.children[0]);
+      lavaMeshes = [];
+      lavaTex = null;
+      neonGridTex = null;
+
+      // Lebar setengah koridor lintasan jalan menyesuaikan 1P/Online vs 2P Split-Screen
+      const corridorHalfW = gameMode === "2P" ? 26 : 10;
+      const arenaLength = Math.max(420, questions.length * 46 + 140);
+      const centerZ = -arenaLength / 2 + 45;
+
+      if (currentTheme === "day") {
+        // ===================================================================
+        // TEMA SIANG: Padang Rumput Hijau Luas, Pohon Blocky, Bukit Berundak,
+        // Tiang Lampu/Bendera di Pinggir Jalan, Langit Biru & Awan 3D
+        // ===================================================================
+        const skyHex = panicMode ? 0x7f1d1d : 0x7dd3fc;
+        scene.background = new THREE.Color(skyHex);
+        scene.fog = new THREE.Fog(skyHex, 95, 340);
+        hemiLight.color.setHex(panicMode ? 0xfca5a5 : 0xffffff);
+        hemiLight.groundColor.setHex(panicMode ? 0xb91c1c : 0x4ade80);
+        hemiLight.intensity = 0.92;
+        dirLight.intensity = 0.96;
+
+        // 1. Awan 3D melayang
+        const cloudMat = new THREE.MeshLambertMaterial({
+          color: panicMode ? 0xfecaca : 0xffffff,
+          transparent: true,
+          opacity: 0.92
+        });
+        for (let i = 0; i < 30; i++) {
+          const c = new THREE.Group();
+          const b1 = new THREE.Mesh(new THREE.BoxGeometry(10, 2.6, 5.2), cloudMat);
+          const b2 = new THREE.Mesh(new THREE.BoxGeometry(6, 2.4, 4.2), cloudMat);
+          b2.position.set(2.4, 1.5, 0);
+          c.add(b1, b2);
+          c.position.set((Math.random() - 0.5) * 240, 32 + Math.random() * 28, 40 - Math.random() * (arenaLength + 40));
+          cloudGroup.add(c);
+        }
+
+        // 2. Hamparan Padang Rumput Hijau Luas di bawah & sisi kiri-kanan jalan
+        const grassMat = new THREE.MeshLambertMaterial({ color: panicMode ? 0x7c2d12 : 0x4ade80 });
+        const grassDarkMat = new THREE.MeshLambertMaterial({ color: panicMode ? 0x9a3412 : 0x22c55e });
+        const ground = new THREE.Mesh(new THREE.PlaneGeometry(380, arenaLength + 160), grassMat);
+        ground.rotation.x = -Math.PI / 2;
+        ground.position.set(0, -0.55, centerZ);
+        ground.receiveShadow = true;
+        envGroup.add(ground);
+
+        // 3. Tiang Lampu & Bendera di pinggir jalan
+        const poleMat = new THREE.MeshLambertMaterial({ color: 0x475569 });
+        const lampMat = new THREE.MeshBasicMaterial({ color: panicMode ? 0xf97316 : 0xfef08a });
+        const flagColors = [0xef4444, 0x3b82f6, 0xfacc15, 0x10b981];
+
+        let lampIdx = 0;
+        for (let z = 6; z >= -arenaLength + 60; z -= 22) {
+          [-1, 1].forEach((side) => {
+            const px = side * (corridorHalfW + 1.8);
+            const pole = new THREE.Mesh(new THREE.BoxGeometry(0.32, 6.2, 0.32), poleMat);
+            pole.position.set(px, 2.6, z);
+            pole.castShadow = true;
+            const arm = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.24, 0.24), poleMat);
+            arm.position.set(px - side * 0.75, 5.5, z);
+            const bulb = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.28, 0.45), lampMat);
+            bulb.position.set(px - side * 1.2, 5.3, z);
+
+            const flag = new THREE.Mesh(
+              new THREE.BoxGeometry(0.12, 1.1, 1.8),
+              new THREE.MeshLambertMaterial({ color: flagColors[lampIdx % flagColors.length] })
+            );
+            flag.position.set(px + side * 0.15, 4.3, z + 0.9);
+            envGroup.add(pole, arm, bulb, flag);
+          });
+          lampIdx++;
+        }
+
+        // 4. Bukit-Bukit Berundak & Pohon Blocky ala Roblox di kiri-kanan jalan
+        const trunkMat = new THREE.MeshLambertMaterial({ color: 0x78350f });
+        const leafMat = new THREE.MeshLambertMaterial({ color: 0x16a34a });
+        const leafDarkMat = new THREE.MeshLambertMaterial({ color: 0x15803d });
+
+        let hillIdx = 0;
+        for (let z = 18; z >= -arenaLength + 50; z -= 26) {
+          [-1, 1].forEach((side) => {
+            const baseX = side * (corridorHalfW + 20 + (hillIdx % 3) * 8);
+            const hillW = 16 + (hillIdx % 4) * 5;
+            const hillD = 16 + ((hillIdx + 1) % 3) * 5;
+            const hillH = 5 + (hillIdx % 4) * 3.5;
+
+            const hBase = new THREE.Mesh(new THREE.BoxGeometry(hillW, hillH, hillD), grassDarkMat);
+            hBase.position.set(baseX, -0.5 + hillH / 2, z);
+            hBase.receiveShadow = true;
+            hBase.castShadow = true;
+            envGroup.add(hBase);
+
+            const topH = 3.0 + (hillIdx % 3) * 1.8;
+            const hTop = new THREE.Mesh(new THREE.BoxGeometry(hillW * 0.62, topH, hillD * 0.62), grassMat);
+            hTop.position.set(baseX, -0.5 + hillH + topH / 2, z);
+            hTop.receiveShadow = true;
+            envGroup.add(hTop);
+
+            const hillTree = createBlockyTree(trunkMat, leafMat, leafDarkMat, 1.05 + (hillIdx % 2) * 0.25);
+            hillTree.position.set(baseX + side * 1.2, -0.5 + hillH + topH, z - 1.0);
+            envGroup.add(hillTree);
+
+            const shoreTree = createBlockyTree(trunkMat, leafMat, leafDarkMat, 0.9 + ((hillIdx + 1) % 2) * 0.2);
+            shoreTree.position.set(side * (corridorHalfW + 6.5 + (hillIdx % 3) * 2.4), -0.55, z + 10);
+            envGroup.add(shoreTree);
+          });
+          hillIdx++;
+        }
+      } else {
+        // ===================================================================
+        // TEMA NEON: Kota Cyber Malam, Langit Bintang 3D, Lantai Grid
+        // Bercahaya, dan Gedung-Gedung Pencakar Langit Neon
+        // ===================================================================
+        const nightHex = panicMode ? 0x3b0712 : 0x070b1e;
+        scene.background = new THREE.Color(nightHex);
+        scene.fog = new THREE.Fog(nightHex, 90, 320);
+        hemiLight.color.setHex(panicMode ? 0xfb7185 : 0x818cf8);
+        hemiLight.groundColor.setHex(panicMode ? 0x7f1d1d : 0x1e1b4b);
+        hemiLight.intensity = 0.8;
+        dirLight.intensity = 0.72;
+
+        // 1. Taburan Bintang 3D
+        const starGeo = new THREE.BufferGeometry();
+        const starVerts = [];
+        for (let i = 0; i < 1000; i++) {
+          starVerts.push(
+            (Math.random() - 0.5) * 380,
+            16 + Math.random() * 140,
+            60 - Math.random() * (arenaLength + 120)
+          );
+        }
+        starGeo.setAttribute("position", new THREE.Float32BufferAttribute(starVerts, 3));
+        const starMat = new THREE.PointsMaterial({ color: panicMode ? 0xfecaca : 0xe0f2fe, size: 1.2 });
+        envGroup.add(new THREE.Points(starGeo, starMat));
+
+        // 2. Lantai Grid Cyber Bercahaya
+        neonGridTex = createNeonGridTexture();
+        const gridGeo = new THREE.PlaneGeometry(380, arenaLength + 160);
+        const gridMat = new THREE.MeshBasicMaterial({ map: neonGridTex });
+        const gridFloor = new THREE.Mesh(gridGeo, gridMat);
+        gridFloor.rotation.x = -Math.PI / 2;
+        gridFloor.position.set(0, -0.55, centerZ);
+        envGroup.add(gridFloor);
+
+        // 3. Gedung-Gedung Pencakar Langit Neon di kiri-kanan jalan
+        const neonPalette = [
+          { hex: "#22d3ee", num: 0x22d3ee },
+          { hex: "#e879f9", num: 0xe879f9 },
+          { hex: "#38bdf8", num: 0x38bdf8 },
+          { hex: "#a855f7", num: 0xa855f7 },
+          { hex: "#facc15", num: 0xfacc15 }
+        ];
+        const winMats = neonPalette.map(p => new THREE.MeshLambertMaterial({
+          map: createBuildingWindowTexture(p.hex),
+          emissive: p.num,
+          emissiveIntensity: 0.25
+        }));
+        const roofMat = new THREE.MeshLambertMaterial({ color: 0x0f172a });
+
+        let bIdx = 0;
+        for (let z = 30; z >= -arenaLength + 40; z -= 18) {
+          [-1, 1].forEach((side) => {
+            const pal = neonPalette[bIdx % neonPalette.length];
+            const wMat = winMats[bIdx % winMats.length];
+            const bw = 9 + (bIdx % 3) * 4;
+            const bd = 9 + ((bIdx + 1) % 3) * 3.5;
+            const bh = 22 + (bIdx % 5) * 11;
+            const bx = side * (corridorHalfW + 10 + (bIdx % 3) * 7);
+
+            const bldg = new THREE.Mesh(
+              new THREE.BoxGeometry(bw, bh, bd),
+              [wMat, wMat, roofMat, roofMat, wMat, wMat]
+            );
+            bldg.position.set(bx, -0.55 + bh / 2, z);
+            envGroup.add(bldg);
+
+            const crown = new THREE.Mesh(
+              new THREE.BoxGeometry(bw + 0.4, 0.7, bd + 0.4),
+              new THREE.MeshBasicMaterial({ color: pal.num })
+            );
+            crown.position.set(bx, -0.55 + bh + 0.35, z);
+            envGroup.add(crown);
+
+            bIdx++;
+          });
+        }
+      }
+
+      // 4. Efek Gelombang Panas Lava di pinggiran luar jalan saat Mode Panik ON
+      if (panicMode) {
+        lavaTex = createLavaTexture();
+        const lavaMat = new THREE.MeshLambertMaterial({
+          map: lavaTex,
+          color: 0xff4500,
+          emissive: 0xea580c,
+          emissiveIntensity: 0.95
+        });
+        [-1, 1].forEach((side) => {
+          const strip = new THREE.Mesh(new THREE.PlaneGeometry(24, arenaLength + 120), lavaMat);
+          strip.rotation.x = -Math.PI / 2;
+          strip.position.set(side * (corridorHalfW + 12.2), -0.42, centerZ);
+          envGroup.add(strip);
+          lavaMeshes.push(strip);
+        });
+      }
+    }
+
+    // Sistem Partikel 3D Ringan (Konfeti, Pantulan Bumper, Gerbang, Koin & Lava)
+    const particleGroup = new THREE.Group();
+    scene.add(particleGroup);
+    let particles = [];
+    const particleGeo = new THREE.BoxGeometry(0.32, 0.32, 0.32);
+
+    function spawnParticles(pos, colors, count = 18, speed = 8) {
+      const colorList = Array.isArray(colors) ? colors : [colors];
+      for (let i = 0; i < count; i++) {
+        const col = colorList[i % colorList.length];
+        const mat = new THREE.MeshBasicMaterial({ color: col });
+        const mesh = new THREE.Mesh(particleGeo, mat);
+        mesh.position.set(
+          pos.x + (Math.random() - 0.5) * 1.4,
+          pos.y + 0.5 + Math.random() * 0.8,
+          pos.z + (Math.random() - 0.5) * 1.4
+        );
+        particleGroup.add(mesh);
+        particles.push({
+          mesh,
+          vel: new THREE.Vector3(
+            (Math.random() - 0.5) * speed * 1.6,
+            (Math.random() * 0.7 + 0.5) * speed,
+            (Math.random() - 0.5) * speed * 1.6
+          ),
+          life: 0.7 + Math.random() * 0.55,
+          maxLife: 1.25
+        });
+      }
+    }
+
+    function updateParticles(dt) {
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const pt = particles[i];
+        pt.life -= dt;
+        if (pt.life <= 0) {
+          particleGroup.remove(pt.mesh);
+          particles.splice(i, 1);
+          continue;
+        }
+        pt.vel.y -= 24 * dt;
+        pt.mesh.position.addScaledVector(pt.vel, dt);
+        pt.mesh.rotation.x += dt * 7;
+        pt.mesh.rotation.y += dt * 5;
+        const s = Math.max(0.05, pt.life / pt.maxLife);
+        pt.mesh.scale.set(s, s, s);
+      }
+    }
+
+    // =========================================================================
+    // 4. HELPER CANVAS TEXTURE (TEKS, SEMEN, CONVEYOR, JUMP PAD, NAMEPLATE)
+    // =========================================================================
+    function createTextTexture(lines, bgColor, textColor = "#ffffff", width = 512, height = 512, fontSize = 50, borderCol = "rgba(255,255,255,0.5)") {
+      const c = document.createElement("canvas");
+      c.width = width; c.height = height;
+      const ctx = c.getContext("2d");
+
+      ctx.fillStyle = bgColor;
+      ctx.fillRect(0, 0, width, height);
+      ctx.strokeStyle = borderCol;
+      ctx.lineWidth = 14;
+      ctx.strokeRect(7, 7, width - 14, height - 14);
+
+      ctx.fillStyle = textColor;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.font = `bold ${fontSize}px 'Trebuchet MS', 'Segoe UI', sans-serif`;
+
+      const wrapped = [];
+      const maxWidth = width - 54;
+      for (const rawLine of lines) {
+        const words = String(rawLine).split(" ");
+        let current = "";
+        for (const w of words) {
+          const test = current ? current + " " + w : w;
+          if (ctx.measureText(test).width > maxWidth && current) {
+            wrapped.push(current);
+            current = w;
+          } else {
+            current = test;
+          }
+        }
+        if (current) wrapped.push(current);
+      }
+
+      const lineHeight = fontSize * 1.2;
+      const startY = (height - (wrapped.length - 1) * lineHeight) / 2;
+      wrapped.forEach((l, idx) => ctx.fillText(l, width / 2, startY + idx * lineHeight));
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.anisotropy = 4;
+      return tex;
+    }
+
+    function createFaceTexture(skinHex = "#facc15") {
+      const c = document.createElement("canvas");
+      c.width = 128; c.height = 128;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = skinHex;
+      ctx.fillRect(0, 0, 128, 128);
+      ctx.fillStyle = "#1e293b";
+      ctx.beginPath(); ctx.arc(44, 52, 8, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(84, 52, 8, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = "#1e293b";
+      ctx.lineWidth = 7;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.arc(64, 66, 22, 0.2 * Math.PI, 0.8 * Math.PI);
+      ctx.stroke();
+      return new THREE.CanvasTexture(c);
+    }
+
+    function createNameSprite(name, badgeHex = "#38bdf8") {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 64;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "rgba(15, 23, 42, 0.82)";
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(10, 8, 236, 48, 16);
+      else ctx.rect(10, 8, 236, 48);
+      ctx.fill();
+      ctx.strokeStyle = badgeHex;
+      ctx.lineWidth = 4;
+      ctx.stroke();
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 26px 'Trebuchet MS', sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(name.slice(0, 14), 128, 33);
+      const tex = new THREE.CanvasTexture(c);
+      const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false });
+      const sprite = new THREE.Sprite(mat);
+      sprite.scale.set(3.4, 0.85, 1);
+      sprite.position.y = 3.55;
+      return sprite;
+    }
+
+    let cachedCementMat = null;
+    function getCementMaterial() {
+      if (cachedCementMat) return cachedCementMat;
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#8a929a";
+      ctx.fillRect(0, 0, 256, 256);
+      for (let i = 0; i < 1200; i++) {
+        ctx.fillStyle = Math.random() > 0.5 ? "rgba(255,255,255,0.16)" : "rgba(30,41,59,0.2)";
+        ctx.fillRect(Math.random() * 256, Math.random() * 256, 2.2, 2.2);
+      }
+      ctx.strokeStyle = "rgba(226, 232, 240, 0.35)";
+      ctx.lineWidth = 8;
+      ctx.strokeRect(4, 4, 248, 248);
+      const tex = new THREE.CanvasTexture(c);
+      cachedCementMat = new THREE.MeshLambertMaterial({ map: tex });
+      return cachedCementMat;
+    }
+
+    function createConveyorTexture(dirLabel = "▲") {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 256;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#1e293b";
+      ctx.fillRect(0, 0, 256, 256);
+      ctx.strokeStyle = "#38bdf8";
+      ctx.lineWidth = 10;
+      ctx.strokeRect(5, 5, 246, 246);
+      ctx.fillStyle = "#38bdf8";
+      ctx.font = "bold 76px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(dirLabel, 128, 76);
+      ctx.fillText(dirLabel, 128, 180);
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      return tex;
+    }
+
+    // =========================================================================
+    // 5. KARAKTER 3D BERGAYA ROBLOX (5 PALET WARNA UNTUK MULTIPLAYER)
+    // =========================================================================
+    const PLAYER_PALETTES = [
+      { name: "Biru", shirt: 0x2563eb, pants: 0x1e3a8a, head: "#facc15", arm: 0xfacc15, badge: "#38bdf8", emoji: "🔵" },
+      { name: "Merah", shirt: 0xdc2626, pants: 0x7f1d1d, head: "#fde68a", arm: 0xfef2f2, badge: "#fb7185", emoji: "🔴" },
+      { name: "Hijau", shirt: 0x16a34a, pants: 0x14532d, head: "#fef08a", arm: 0x86efac, badge: "#4ade80", emoji: "🟢" },
+      { name: "Ungu", shirt: 0x9333ea, pants: 0x4c1d95, head: "#f5d0fe", arm: 0xd8b4fe, badge: "#c084fc", emoji: "🟣" },
+      { name: "Oranye", shirt: 0xea580c, pants: 0x7c2d12, head: "#fed7aa", arm: 0xfdba74, badge: "#fb923c", emoji: "🟠" }
+    ];
+
+    function createBlockyCharacter(paletteIdx = 0, labelName = null) {
+      const pal = PLAYER_PALETTES[paletteIdx % PLAYER_PALETTES.length];
+      const root = new THREE.Group();
+
+      const headColorNum = parseInt(pal.head.replace("#", ""), 16);
+      const headMat = new THREE.MeshLambertMaterial({ color: headColorNum });
+      const faceMat = new THREE.MeshLambertMaterial({ map: createFaceTexture(pal.head) });
+      const shirtMat = new THREE.MeshLambertMaterial({ color: pal.shirt });
+      const pantsMat = new THREE.MeshLambertMaterial({ color: pal.pants });
+      const armMat = new THREE.MeshLambertMaterial({ color: pal.arm });
+
+      const legGeo = new THREE.BoxGeometry(0.45, 1.0, 0.45);
+      const leftLegPivot = new THREE.Group();
+      leftLegPivot.position.set(-0.25, 1.0, 0);
+      const leftLeg = new THREE.Mesh(legGeo, pantsMat);
+      leftLeg.position.y = -0.5;
+      leftLeg.castShadow = true;
+      leftLegPivot.add(leftLeg);
+
+      const rightLegPivot = new THREE.Group();
+      rightLegPivot.position.set(0.25, 1.0, 0);
+      const rightLeg = new THREE.Mesh(legGeo, pantsMat);
+      rightLeg.position.y = -0.5;
+      rightLeg.castShadow = true;
+      rightLegPivot.add(rightLeg);
+
+      const torso = new THREE.Mesh(new THREE.BoxGeometry(1.0, 1.1, 0.55), shirtMat);
+      torso.position.y = 1.55;
+      torso.castShadow = true;
+
+      const armGeo = new THREE.BoxGeometry(0.4, 1.0, 0.45);
+      const leftArmPivot = new THREE.Group();
+      leftArmPivot.position.set(-0.72, 2.0, 0);
+      const leftArm = new THREE.Mesh(armGeo, armMat);
+      leftArm.position.y = -0.45;
+      leftArm.castShadow = true;
+      leftArmPivot.add(leftArm);
+
+      const rightArmPivot = new THREE.Group();
+      rightArmPivot.position.set(0.72, 2.0, 0);
+      const rightArm = new THREE.Mesh(armGeo, armMat);
+      rightArm.position.y = -0.45;
+      rightArm.castShadow = true;
+      rightArmPivot.add(rightArm);
+
+      const headMaterials = [headMat, headMat, headMat, headMat, headMat, faceMat];
+      const head = new THREE.Mesh(new THREE.BoxGeometry(0.78, 0.78, 0.78), headMaterials);
+      head.position.y = 2.52;
+      head.castShadow = true;
+
+      // Gelang/Aura cahaya Speed & Jump Coil
+      const auraGeo = new THREE.TorusGeometry(0.95, 0.08, 8, 24);
+      const auraMat = new THREE.MeshBasicMaterial({ color: 0x22d3ee, transparent: true, opacity: 0.85 });
+      const coilAura = new THREE.Mesh(auraGeo, auraMat);
+      coilAura.rotation.x = Math.PI / 2;
+      coilAura.position.y = 1.3;
+      coilAura.visible = false;
+
+      root.add(leftLegPivot, rightLegPivot, torso, leftArmPivot, rightArmPivot, head, coilAura);
+
+      if (labelName) {
+        root.add(createNameSprite(labelName, pal.badge));
+      }
+
+      return {
+        mesh: root,
+        leftLeg: leftLegPivot,
+        rightLeg: rightLegPivot,
+        leftArm: leftArmPivot,
+        rightArm: rightArmPivot,
+        coilAura,
+        animTime: 0
+      };
+    }
+
+    // =========================================================================
+    // 6. STATE GAME, INPUT KEYBOARD, VIRTUAL ANALOG JOYSTICK 360° & KAMERA
+    // =========================================================================
+    let gameMode = "1P"; // "1P" | "2P" | "ONLINE"
+    let gameActive = false;
+    let startTime = 0;
+    let elapsedTime = 0;
+    let arenaGroup = new THREE.Group();
+    scene.add(arenaGroup);
+
+    let platforms = [];
+    let quizGates = [];
+    let roadObstacles = [];
+    let coins = [];
+    let players = [];
+    let remotePlayers = new Map();
+
+    const cam1State = { yaw: 0, pitch: 0.34, distance: 12.2, isDragging: false, lastX: 0, lastY: 0 };
+    const keys = {};
+
+    window.addEventListener("keydown", (e) => {
+      if (document.activeElement && (document.activeElement.tagName === "TEXTAREA" || document.activeElement.tagName === "INPUT")) return;
+      keys[e.code] = true;
+      if (["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.code)) e.preventDefault();
+      ensureAudio();
+    });
+    window.addEventListener("keyup", (e) => { keys[e.code] = false; });
+
+    // State tombol virtual & vektor analog joystick 360°
+    const virtualControls = {
+      p1_jump: false,
+      p2_jump: false,
+      cam_left: false,
+      cam_right: false
+    };
+    const joyVec1P = { x: 0, z: 0 };
+    const joyVecP1 = { x: 0, z: 0 };
+    const joyVecP2 = { x: 0, z: 0 };
+    let showOnScreenControls = true;
+
+    function updateTouchControlsVisibility() {
+      const ctrl1p = document.getElementById("touch-controls-1p");
+      const ctrl2p = document.getElementById("touch-controls-2p");
+      const toggleBtn = document.getElementById("btn-toggle-controls");
+      const menuOpen = !document.getElementById("main-menu-overlay").classList.contains("hidden");
+      const onlineOpen = !document.getElementById("online-modal").classList.contains("hidden");
+
+      if (!showOnScreenControls || menuOpen || onlineOpen) {
+        ctrl1p.classList.add("hidden");
+        ctrl2p.classList.add("hidden");
+      } else {
+        if (gameMode === "2P") {
+          ctrl1p.classList.add("hidden");
+          ctrl2p.classList.remove("hidden");
+        } else {
+          ctrl1p.classList.remove("hidden");
+          ctrl2p.classList.add("hidden");
+        }
+      }
+      toggleBtn.textContent = showOnScreenControls ? "🎮 ON" : "🎮 OFF";
+    }
+
+    // Bind Virtual Analog Joystick 360° dengan Multi-Touch Pointer Events
+    function bindVirtualJoystick(baseId, knobId, targetVec) {
+      const base = document.getElementById(baseId);
+      const knob = document.getElementById(knobId);
+      if (!base || !knob) return;
+
+      let activePointerId = null;
+
+      const updateKnob = (clientX, clientY) => {
+        const rect = base.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        const maxRadius = rect.width * 0.34;
+
+        let dx = clientX - cx;
+        let dy = clientY - cy;
+        const dist = Math.hypot(dx, dy);
+
+        if (dist > maxRadius) {
+          dx = (dx / dist) * maxRadius;
+          dy = (dy / dist) * maxRadius;
+        }
+
+        knob.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
+
+        const nx = dx / maxRadius;
+        const nz = dy / maxRadius;
+        const mag = Math.hypot(nx, nz);
+        if (mag < 0.08) {
+          targetVec.x = 0;
+          targetVec.z = 0;
+        } else {
+          targetVec.x = nx;
+          targetVec.z = nz;
+        }
+      };
+
+      const resetKnob = () => {
+        activePointerId = null;
+        targetVec.x = 0;
+        targetVec.z = 0;
+        knob.style.transform = "translate3d(0px, 0px, 0)";
+        base.classList.remove("is-active");
+      };
+
+      base.addEventListener("pointerdown", (e) => {
+        if (activePointerId !== null) return;
+        e.preventDefault();
+        e.stopPropagation();
+        ensureAudio();
+        activePointerId = e.pointerId;
+        base.classList.add("is-active");
+        try { base.setPointerCapture(e.pointerId); } catch (_) {}
+        updateKnob(e.clientX, e.clientY);
+      });
+
+      base.addEventListener("pointermove", (e) => {
+        if (e.pointerId !== activePointerId) return;
+        e.preventDefault();
+        updateKnob(e.clientX, e.clientY);
+      });
+
+      const handleUp = (e) => {
+        if (e.pointerId === activePointerId) resetKnob();
+      };
+      base.addEventListener("pointerup", handleUp);
+      base.addEventListener("pointercancel", handleUp);
+      base.addEventListener("lostpointercapture", handleUp);
+      base.addEventListener("contextmenu", (e) => e.preventDefault());
+
+      window.addEventListener("blur", resetKnob);
+    }
+
+    function initTransparentControls() {
+      // Inisialisasi 3 Joystick (1P/Online, P1 2P, P2 2P)
+      bindVirtualJoystick("joy-1p-base", "joy-1p-knob", joyVec1P);
+      bindVirtualJoystick("joy-p1-base", "joy-p1-knob", joyVecP1);
+      bindVirtualJoystick("joy-p2-base", "joy-p2-knob", joyVecP2);
+
+      // Inisialisasi Tombol Lompat & Kamera
+      const ctrlButtons = document.querySelectorAll("[data-control]");
+      ctrlButtons.forEach((btn) => {
+        const keyName = btn.getAttribute("data-control");
+        const activePointers = new Set();
+        const setActive = (isActive) => {
+          virtualControls[keyName] = isActive;
+          btn.classList.toggle("is-pressed", isActive);
+        };
+        btn.addEventListener("pointerdown", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          ensureAudio();
+          activePointers.add(e.pointerId);
+          try { btn.setPointerCapture(e.pointerId); } catch (_) {}
+          setActive(true);
+        });
+        const releasePointer = (e) => {
+          if (activePointers.has(e.pointerId)) {
+            activePointers.delete(e.pointerId);
+            if (activePointers.size === 0) setActive(false);
+          }
+        };
+        btn.addEventListener("pointerup", releasePointer);
+        btn.addEventListener("pointercancel", releasePointer);
+        btn.addEventListener("lostpointercapture", releasePointer);
+        btn.addEventListener("contextmenu", (e) => e.preventDefault());
+      });
+      window.addEventListener("blur", () => {
+        Object.keys(virtualControls).forEach(k => virtualControls[k] = false);
+        ctrlButtons.forEach(b => b.classList.remove("is-pressed"));
+      });
+    }
+
+    // Drag Kamera 3D 360° (Mode 1P & ONLINE)
+    canvas.addEventListener("mousedown", (e) => {
+      if (gameMode === "2P") return;
+      cam1State.isDragging = true;
+      cam1State.lastX = e.clientX;
+      cam1State.lastY = e.clientY;
+      ensureAudio();
+    });
+    window.addEventListener("mouseup", () => { cam1State.isDragging = false; });
+    window.addEventListener("mousemove", (e) => {
+      if (!cam1State.isDragging || gameMode === "2P") return;
+      const dx = e.clientX - cam1State.lastX;
+      const dy = e.clientY - cam1State.lastY;
+      cam1State.lastX = e.clientX;
+      cam1State.lastY = e.clientY;
+      cam1State.yaw -= dx * 0.006;
+      cam1State.pitch = Math.max(0.1, Math.min(1.15, cam1State.pitch + dy * 0.005));
+    });
+    canvas.addEventListener("wheel", (e) => {
+      if (gameMode === "2P") return;
+      cam1State.distance = Math.max(6, Math.min(24, cam1State.distance + e.deltaY * 0.01));
+    }, { passive: true });
+
+    let camTouchId = null;
+    canvas.addEventListener("touchstart", (e) => {
+      if (gameMode === "2P") return;
+      if (camTouchId === null && e.changedTouches.length > 0) {
+        const t = e.changedTouches[0];
+        camTouchId = t.identifier;
+        cam1State.isDragging = true;
+        cam1State.lastX = t.clientX;
+        cam1State.lastY = t.clientY;
+      }
+    }, { passive: true });
+    canvas.addEventListener("touchend", (e) => {
+      for (const t of e.changedTouches) {
+        if (t.identifier === camTouchId) {
+          camTouchId = null;
+          cam1State.isDragging = false;
+        }
+      }
+    }, { passive: true });
+    canvas.addEventListener("touchmove", (e) => {
+      if (!cam1State.isDragging || gameMode === "2P" || camTouchId === null) return;
+      for (const t of e.touches) {
+        if (t.identifier === camTouchId) {
+          const dx = t.clientX - cam1State.lastX;
+          const dy = t.clientY - cam1State.lastY;
+          cam1State.lastX = t.clientX;
+          cam1State.lastY = t.clientY;
+          cam1State.yaw -= dx * 0.006;
+          cam1State.pitch = Math.max(0.1, Math.min(1.15, cam1State.pitch + dy * 0.005));
+          break;
+        }
+      }
+    }, { passive: true });
+
+    let toastTimeout = null;
+    function showToast(msg, bgClass = "bg-emerald-500 border-emerald-300", duration = 1700) {
+      const toast = document.getElementById("toast");
+      const inner = document.getElementById("toast-inner");
+      inner.textContent = msg;
+      inner.className = `px-5 py-2 rounded-2xl font-game text-sm sm:text-base text-white shadow-xl border-2 text-center ${bgClass}`;
+      toast.style.opacity = "1";
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => { toast.style.opacity = "0"; }, duration);
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function updateHUDForPlayer() {
+      const progressEl = document.getElementById("progress-display");
+      const coinEl = document.getElementById("coin-display");
+      const hud1p = document.getElementById("hud-question-1p");
+      const hud2p = document.getElementById("hud-question-2p");
+      const total = questions.length;
+
+      const getQuestionDisplay = (prog) => {
+        if (total === 0) return { badge: "SOAL 0/0", text: "Belum ada soal." };
+        if (prog >= total) return { badge: "FINISH", text: "🏆 Semua benar! Taklukkan rintangan akhir & capai FINISH!" };
+        return { badge: `SOAL ${prog + 1}/${total}`, text: questions[prog].q };
+      };
+
+      if (gameMode !== "2P") {
+        const p1 = players[0];
+        const p1Prog = p1 ? Math.min(p1.progress, total) : 0;
+        if (progressEl) progressEl.textContent = p1Prog >= total ? `🏆 ${total}/${total}` : `${p1Prog}/${total}`;
+        if (coinEl && p1) coinEl.textContent = `🪙 ${p1.coins}/3`;
+
+        hud1p.classList.remove("hidden"); hud1p.classList.add("flex");
+        hud2p.classList.add("hidden"); hud2p.classList.remove("grid");
+        const info = getQuestionDisplay(p1Prog);
+        document.getElementById("q1-badge").textContent = info.badge;
+        document.getElementById("q1-text").textContent = info.text;
+      } else {
+        const p1Prog = players[0] ? Math.min(players[0].progress, total) : 0;
+        const p2Prog = players[1] ? Math.min(players[1].progress, total) : 0;
+        if (progressEl) progressEl.textContent = `🔵 ${p1Prog}/${total} • 🔴 ${p2Prog}/${total}`;
+        if (coinEl && players[0] && players[1]) coinEl.textContent = `🪙 ${players[0].coins}|${players[1].coins}`;
+
+        hud1p.classList.add("hidden"); hud1p.classList.remove("flex");
+        hud2p.classList.remove("hidden"); hud2p.classList.add("grid");
+
+        const info1 = getQuestionDisplay(p1Prog);
+        document.getElementById("q2-p1-badge").textContent = `🔵 ${p1Prog >= total ? "FINISH" : `${p1Prog + 1}/${total}`}`;
+        document.getElementById("q2-p1-text").textContent = info1.text;
+
+        const info2 = getQuestionDisplay(p2Prog);
+        document.getElementById("q2-p2-badge").textContent = `🔴 ${p2Prog >= total ? "FINISH" : `${p2Prog + 1}/${total}`}`;
+        document.getElementById("q2-p2-text").textContent = info2.text;
+      }
+    }
+
+    // =========================================================================
+    // 7. PEMBANGUNAN JALAN RAYA TANPA JATUH + 6 RINTANGAN JALANAN BARU
+    // =========================================================================
+    const ROAD_HALF_WIDTH = 8.0; // Total lebar jalan = 16 unit
+
+    function buildTrack(trackId, xOffset) {
+      const isNeon = currentTheme === "neon";
+      const optionColors = isNeon ? {
+        A: { hex: "#0284c7", num: 0x0ea5e9, em: 0x0369a1 },
+        B: { hex: "#ea580c", num: 0xf97316, em: 0x9a3412 },
+        C: { hex: "#9333ea", num: 0xa855f7, em: 0x6b21a8 },
+        D: { hex: "#ca8a04", num: 0xeab308, em: 0x854d0e }
+      } : {
+        A: { hex: "#2563eb", num: 0x3b82f6, em: 0x000000 },
+        B: { hex: "#ea580c", num: 0xf97316, em: 0x000000 },
+        C: { hex: "#7c3aed", num: 0x8b5cf6, em: 0x000000 },
+        D: { hex: "#ca8a04", num: 0xeab308, em: 0x000000 }
+      };
+      const optKeys = ["A", "B", "C", "D"];
+
+      function addPlatform(w, h, d, x, y, z, mat, meta = {}) {
+        const mesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+        mesh.position.set(x, y, z);
+        mesh.receiveShadow = true;
+        mesh.castShadow = meta.castShadow !== false;
+        arenaGroup.add(mesh);
+        const plat = {
+          mesh, trackId, x, y, z, baseX: x, baseY: y, baseZ: z,
+          w, h, d, solid: true, ...meta
+        };
+        platforms.push(plat);
+        return plat;
+      }
+
+      function addCoin(x, y, z) {
+        const geo = new THREE.CylinderGeometry(0.55, 0.55, 0.18, 16);
+        const mat = new THREE.MeshLambertMaterial({ color: 0xfacc15, emissive: 0xb45309, emissiveIntensity: 0.55 });
+        const mesh = new THREE.Mesh(geo, mat);
+        mesh.rotation.z = Math.PI / 2;
+        mesh.position.set(x, y, z);
+        arenaGroup.add(mesh);
+        coins.push({ mesh, trackId, x, y, z, collected: false, respawnTimer: 0 });
+      }
+
+      function addQuizGate(qIndex, z) {
+        const group = new THREE.Group();
+        group.position.set(xOffset, 0, z);
+
+        // Pilar gerbang kiri & kanan
+        const postMat = new THREE.MeshLambertMaterial({
+          color: isNeon ? 0x1e293b : 0x334155,
+          emissive: isNeon ? 0x0ea5e9 : 0x0284c7,
+          emissiveIntensity: 0.4
+        });
+        const pL = new THREE.Mesh(new THREE.BoxGeometry(0.9, 6.2, 0.9), postMat);
+        pL.position.set(-ROAD_HALF_WIDTH + 0.35, 3.1, 0);
+        const pR = new THREE.Mesh(new THREE.BoxGeometry(0.9, 6.2, 0.9), postMat);
+        pR.position.set(ROAD_HALF_WIDTH - 0.35, 3.1, 0);
+        const header = new THREE.Mesh(new THREE.BoxGeometry(ROAD_HALF_WIDTH * 2, 0.9, 1.0), postMat);
+        header.position.set(0, 6.0, 0);
+
+        // Dinding energi transparan penghalang maju
+        const gateTex = createTextTexture([`GERBANG SOAL ${qIndex + 1}`, "INJAK JAWABAN BENAR!"], "rgba(14,165,233,0.42)", "#fef08a", 512, 256, 40, "#38bdf8");
+        const barrierMat = new THREE.MeshBasicMaterial({
+          map: gateTex,
+          transparent: true,
+          opacity: 0.78,
+          side: THREE.DoubleSide
+        });
+        const barrier = new THREE.Mesh(new THREE.BoxGeometry(ROAD_HALF_WIDTH * 2 - 1.4, 5.2, 0.5), barrierMat);
+        barrier.position.set(0, 2.7, 0);
+
+        group.add(pL, pR, header, barrier);
+        arenaGroup.add(group);
+        quizGates.push({
+          trackId, qIndex, x: xOffset, z,
+          group, barrier, open: false
+        });
+      }
+
+      const hazardTex = createHazardStripeTexture(isNeon);
+      const hurdleMat = new THREE.MeshLambertMaterial({
+        map: hazardTex,
+        emissive: isNeon ? 0xf43f5e : 0x000000,
+        emissiveIntensity: isNeon ? 0.3 : 0
+      });
+      const boostSideMat = new THREE.MeshLambertMaterial({ color: 0x065f46 });
+      const mudMat = new THREE.MeshLambertMaterial({
+        map: createMudTexture(isNeon),
+        emissive: isNeon ? 0x65a30d : 0x000000,
+        emissiveIntensity: isNeon ? 0.35 : 0
+      });
+      const slideGateMat = new THREE.MeshLambertMaterial({
+        color: isNeon ? 0xbe123c : 0xe11d48,
+        emissive: isNeon ? 0xf43f5e : 0x9f1239,
+        emissiveIntensity: isNeon ? 0.45 : 0.2
+      });
+      const boulderTex = createBoulderTexture(isNeon);
+
+      // 1. Posisi START & Garis START di atas Jalan
+      let curZ = 0;
+      const startTex = createTextTexture(["🏁 START 🏁", trackId === 1 ? "JALAN RAYA OBBY" : "LINTASAN 2"], "#16a34a", "#ffffff", 512, 256, 52);
+      const startMat = new THREE.MeshLambertMaterial({ map: startTex });
+      const startPad = new THREE.Mesh(new THREE.BoxGeometry(15.6, 0.08, 6.2), startMat);
+      startPad.position.set(xOffset, 0.04, 0);
+      startPad.receiveShadow = true;
+      arenaGroup.add(startPad);
+
+      // 2. Bangun Setiap Tahap Soal + 6 Variasi Rintangan Jalanan Baru (Tanpa Jurang)
+      questions.forEach((qData, i) => {
+        curZ -= 9.5;
+
+        // Baris 4 Petak Jawaban (A, B, C, D) terhampar penuh di permukaan jalan
+        optKeys.forEach((k, idx) => {
+          const tileX = xOffset - 6.0 + idx * 4.0;
+          const col = optionColors[k];
+          const tex = createTextTexture([`${k}.`, qData.options[k]], col.hex, "#ffffff", 384, 384, 46);
+          const sideMat = new THREE.MeshLambertMaterial({ color: col.num, emissive: col.em, emissiveIntensity: isNeon ? 0.35 : 0 });
+          const topMat = new THREE.MeshLambertMaterial({ map: tex, emissive: col.em, emissiveIntensity: isNeon ? 0.2 : 0 });
+
+          addPlatform(3.8, 0.16, 5.6, tileX, 0.08, curZ, [sideMat, sideMat, topMat, sideMat, sideMat, sideMat], {
+            type: "answer",
+            qIndex: i,
+            optionKey: k,
+            isCorrect: k === qData.ans,
+            spawnPos: new THREE.Vector3(tileX, 0.2, curZ),
+            origColor: col.num,
+            origEmissive: col.em,
+            origTex: tex,
+            triggered: false,
+            wrongCooldown: false,
+            shakeTimer: 0,
+            castShadow: false
+          });
+        });
+
+        // Gerbang Energi Kuis tepat di depan petak jawaban
+        addQuizGate(i, curZ - 3.3);
+
+        // 6 Jenis Halang Rintang Jalanan Baru (Tanpa Jurang & Tanpa Laser)
+        const obstacleType = i % 6;
+
+        if (obstacleType === 0) {
+          // RINTANGAN 1: PALANG LOMPAT & TURBO (Hurdles & Boost)
+          const segStartZ = curZ - 7.5;
+          for (let h = 0; h < 3; h++) {
+            const hz = segStartZ - h * 7.2;
+            const bar = new THREE.Mesh(new THREE.BoxGeometry(15.4, 1.35, 0.65), hurdleMat);
+            bar.position.set(xOffset, 0.68, hz);
+            bar.castShadow = true;
+            arenaGroup.add(bar);
+            roadObstacles.push({
+              type: "hurdle", trackId, mesh: bar,
+              x: xOffset, y: 0.68, z: hz, w: 15.4, h: 1.35, d: 0.65
+            });
+            addCoin(xOffset + (h % 2 === 0 ? -3.5 : 3.5), 2.35, hz);
+          }
+
+          // 2 Pad Turbo Boost hijau bercahaya di antara palang
+          [segStartZ - 3.6, segStartZ - 10.8].forEach((bz, idx) => {
+            const bx = xOffset + (idx === 0 ? 3.5 : -3.5);
+            const bTex = createBoostTexture();
+            const bTop = new THREE.MeshLambertMaterial({ map: bTex, emissive: 0x10b981, emissiveIntensity: 0.45 });
+            addPlatform(4.4, 0.12, 4.2, bx, 0.06, bz, [boostSideMat, boostSideMat, bTop, boostSideMat, boostSideMat, boostSideMat], {
+              type: "boost", castShadow: false
+            });
+          });
+          curZ -= 27.5;
+        } else if (obstacleType === 1) {
+          // RINTANGAN 2: DINDING GESER BOLAK-BALIK (Sliding Gates)
+          const segStartZ = curZ - 8.0;
+          for (let g = 0; g < 3; g++) {
+            const gz = segStartZ - g * 6.8;
+            const gateW = 9.2;
+            const mesh = new THREE.Mesh(new THREE.BoxGeometry(gateW, 4.2, 1.15), slideGateMat);
+            mesh.position.set(xOffset, 2.1, gz);
+            mesh.castShadow = true;
+            arenaGroup.add(mesh);
+            roadObstacles.push({
+              type: "slidingGate", trackId, mesh,
+              baseX: xOffset, x: xOffset, y: 2.1, z: gz,
+              w: gateW, h: 4.2, d: 1.15,
+              range: 3.2, speed: 1.9 + g * 0.25, phase: g * 2.1
+            });
+            addCoin(xOffset + (g === 1 ? 0 : (g === 0 ? -4.5 : 4.5)), 1.6, gz - 3.2);
+          }
+          curZ -= 26.5;
+        } else if (obstacleType === 2) {
+          // RINTANGAN 3: TAMAN BUMPER PINBALL (Bouncy Bumpers)
+          const segStartZ = curZ - 8.5;
+          const bumperColors = [0xf43f5e, 0x22d3ee, 0xfacc15, 0xa855f7, 0x34d399];
+          const positions = [
+            [-4.2, 0], [4.2, 0],
+            [0, -5.2],
+            [-4.6, -10.4], [4.6, -10.4],
+            [-1.8, -15.4], [2.4, -15.4]
+          ];
+          positions.forEach(([ox, oz], idx) => {
+            const bx = xOffset + ox;
+            const bz = segStartZ + oz;
+            const col = bumperColors[idx % bumperColors.length];
+            const group = new THREE.Group();
+            group.position.set(bx, 0, bz);
+
+            const body = new THREE.Mesh(
+              new THREE.CylinderGeometry(1.55, 1.7, 2.4, 18),
+              new THREE.MeshLambertMaterial({ color: col, emissive: col, emissiveIntensity: isNeon ? 0.5 : 0.25 })
+            );
+            body.position.y = 1.2;
+            body.castShadow = true;
+
+            const ring = new THREE.Mesh(
+              new THREE.TorusGeometry(1.62, 0.16, 8, 20),
+              new THREE.MeshBasicMaterial({ color: 0xffffff })
+            );
+            ring.rotation.x = Math.PI / 2;
+            ring.position.y = 1.5;
+
+            group.add(body, ring);
+            arenaGroup.add(group);
+            roadObstacles.push({
+              type: "bumper", trackId, mesh: group,
+              x: bx, z: bz, radius: 1.72, pulse: 0
+            });
+          });
+          addCoin(xOffset, 1.6, segStartZ);
+          addCoin(xOffset - 4.2, 1.6, segStartZ - 5.2);
+          addCoin(xOffset + 4.2, 1.6, segStartZ - 15.4);
+          curZ -= 27.5;
+        } else if (obstacleType === 3) {
+          // RINTANGAN 4: ZONA LUMPUR LENGKET & JALUR TURBO (Slime/Mud Slow & Boost)
+          const segStartZ = curZ - 10.5;
+          // 2 Genangan Lumpur lebar yang memperlambat kecepatan hingga 40%
+          addPlatform(11.6, 0.12, 8.8, xOffset - 2.0, 0.06, segStartZ, mudMat, { type: "mud", castShadow: false });
+          addPlatform(11.6, 0.12, 8.8, xOffset + 2.0, 0.06, segStartZ - 9.8, mudMat, { type: "mud", castShadow: false });
+
+          // Jalur sempit Turbo Boost di sisi kanan lalu kiri
+          const bTex1 = createBoostTexture();
+          const bTop1 = new THREE.MeshLambertMaterial({ map: bTex1, emissive: 0x10b981, emissiveIntensity: 0.45 });
+          addPlatform(3.2, 0.14, 8.8, xOffset + 5.9, 0.07, segStartZ, [boostSideMat, boostSideMat, bTop1, boostSideMat, boostSideMat, boostSideMat], {
+            type: "boost", castShadow: false
+          });
+          const bTex2 = createBoostTexture();
+          const bTop2 = new THREE.MeshLambertMaterial({ map: bTex2, emissive: 0x10b981, emissiveIntensity: 0.45 });
+          addPlatform(3.2, 0.14, 8.8, xOffset - 5.9, 0.07, segStartZ - 9.8, [boostSideMat, boostSideMat, bTop2, boostSideMat, boostSideMat, boostSideMat], {
+            type: "boost", castShadow: false
+          });
+
+          addCoin(xOffset + 5.9, 1.6, segStartZ);
+          addCoin(xOffset - 5.9, 1.6, segStartZ - 9.8);
+          curZ -= 27.0;
+        } else if (obstacleType === 4) {
+          // RINTANGAN 5: KINCIR PENDORONG GANDA (Double Turnstiles)
+          const segCenterZ = curZ - 14.0;
+          [
+            { ox: -3.7, oz: 4.5, speed: 2.05 },
+            { ox: 3.7, oz: -4.5, speed: -2.05 }
+          ].forEach((cfg) => {
+            const tx = xOffset + cfg.ox;
+            const tz = segCenterZ + cfg.oz;
+            const pivot = new THREE.Group();
+            pivot.position.set(tx, 1.15, tz);
+
+            const hub = new THREE.Mesh(
+              new THREE.CylinderGeometry(0.8, 0.8, 2.3, 14),
+              new THREE.MeshLambertMaterial({ color: 0xfacc15, emissive: 0x854d0e, emissiveIntensity: 0.35 })
+            );
+            const arm1 = new THREE.Mesh(
+              new THREE.BoxGeometry(8.2, 0.78, 0.78),
+              new THREE.MeshLambertMaterial({ color: 0xf43f5e, emissive: 0x9f1239, emissiveIntensity: 0.45 })
+            );
+            const arm2 = new THREE.Mesh(
+              new THREE.BoxGeometry(0.78, 0.78, 8.2),
+              new THREE.MeshLambertMaterial({ color: 0x38bdf8, emissive: 0x0369a1, emissiveIntensity: 0.45 })
+            );
+            pivot.add(hub, arm1, arm2);
+            arenaGroup.add(pivot);
+
+            roadObstacles.push({
+              type: "turnstile", trackId, pivot,
+              x: tx, y: 1.15, z: tz,
+              halfLen: 4.1, speed: cfg.speed, angle: 0
+            });
+          });
+          addCoin(xOffset + 3.8, 1.7, segCenterZ + 4.5);
+          addCoin(xOffset - 3.8, 1.7, segCenterZ - 4.5);
+          curZ -= 27.5;
+        } else {
+          // RINTANGAN 6: BOLA RINTANGAN MENGGELINDING (Rolling Boulders)
+          const segStartZ = curZ - 5.5;
+          const segEndZ = curZ - 24.5;
+          const lanes = [-4.8, 0, 4.8];
+          const bMat = new THREE.MeshLambertMaterial({ map: boulderTex });
+
+          lanes.forEach((lx, idx) => {
+            const radius = 1.35;
+            const mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, 18, 14), bMat);
+            const initZ = segEndZ + (idx * 6.2);
+            mesh.position.set(xOffset + lx, radius, initZ);
+            mesh.castShadow = true;
+            arenaGroup.add(mesh);
+            roadObstacles.push({
+              type: "boulder", trackId, mesh,
+              x: xOffset + lx, z: initZ, radius,
+              minZ: segEndZ, maxZ: segStartZ,
+              speed: 9.2 + idx * 1.4
+            });
+          });
+          addCoin(xOffset - 2.4, 1.6, curZ - 11.5);
+          addCoin(xOffset + 2.4, 1.6, curZ - 18.5);
+          curZ -= 27.5;
+        }
+      });
+
+      // 3. Area FINISH (Garis Finish & Gerbang Emas di Ujung Jalan)
+      curZ -= 9.5;
+      const finTex = createTextTexture(["🏆 FINISH! 🏆", "JUARA JALAN RAYA"], "#f59e0b", "#ffffff", 512, 256, 50);
+      const finSide = new THREE.MeshLambertMaterial({ color: 0xfbbf24, emissive: 0xb45309, emissiveIntensity: 0.45 });
+      const finTop = new THREE.MeshLambertMaterial({ map: finTex, emissive: 0x92400e, emissiveIntensity: 0.3 });
+      addPlatform(15.8, 0.2, 8.5, xOffset, 0.1, curZ, [finSide, finSide, finTop, finSide, finSide, finSide], { type: "finish", castShadow: false });
+
+      // Pilar Gerbang Finish
+      const pillarMat = new THREE.MeshLambertMaterial({ color: 0xfde047, emissive: 0xca8a04, emissiveIntensity: 0.45 });
+      const pL = new THREE.Mesh(new THREE.BoxGeometry(1.1, 8, 1.1), pillarMat);
+      pL.position.set(xOffset - 7.4, 4.0, curZ);
+      const pR = new THREE.Mesh(new THREE.BoxGeometry(1.1, 8, 1.1), pillarMat);
+      pR.position.set(xOffset + 7.4, 4.0, curZ);
+      const topBar = new THREE.Mesh(new THREE.BoxGeometry(16.0, 1.2, 1.2), pillarMat);
+      topBar.position.set(xOffset, 8.0, curZ);
+      arenaGroup.add(pL, pR, topBar);
+
+      // 4. PERMUKAAN JALAN RAYA UTUH TANPA CELAH (START -> FINISH) + GUARDRAIL KOKOH
+      const roadStartZ = 6.0;
+      const roadEndZ = curZ - 5.5;
+      const roadLength = roadStartZ - roadEndZ;
+      const roadCenterZ = (roadStartZ + roadEndZ) / 2;
+
+      const roadTex = createRoadTexture(isNeon, Math.max(8, Math.round(roadLength / 14)));
+      const roadTopMat = new THREE.MeshLambertMaterial({ map: roadTex });
+      const roadSideMat = new THREE.MeshLambertMaterial({ color: isNeon ? 0x0f172a : 0x1e293b });
+      const roadMesh = new THREE.Mesh(
+        new THREE.BoxGeometry(ROAD_HALF_WIDTH * 2, 0.6, roadLength),
+        [roadSideMat, roadSideMat, roadTopMat, roadSideMat, roadSideMat, roadSideMat]
+      );
+      roadMesh.position.set(xOffset, -0.3, roadCenterZ);
+      roadMesh.receiveShadow = true;
+      arenaGroup.add(roadMesh);
+
+      // Trotoar / Guardrail Pembatas Kiri & Kanan (Merah-Putih Siang / Cyan-Magenta Neon)
+      const curbTex = createCurbTexture(isNeon, Math.max(12, Math.round(roadLength / 5)));
+      const curbMat = new THREE.MeshLambertMaterial({
+        map: curbTex,
+        emissive: isNeon ? 0x0ea5e9 : 0x000000,
+        emissiveIntensity: isNeon ? 0.35 : 0
+      });
+      const railMat = new THREE.MeshLambertMaterial({
+        color: isNeon ? 0xe879f9 : 0xe2e8f0,
+        emissive: isNeon ? 0xd946ef : 0x000000,
+        emissiveIntensity: isNeon ? 0.5 : 0
+      });
+
+      [-1, 1].forEach((side) => {
+        const gx = xOffset + side * (ROAD_HALF_WIDTH + 0.45);
+        // Trotoar kokoh bawah
+        const curb = new THREE.Mesh(new THREE.BoxGeometry(0.9, 1.15, roadLength), curbMat);
+        curb.position.set(gx, 0.55, roadCenterZ);
+        curb.castShadow = true;
+        curb.receiveShadow = true;
+        arenaGroup.add(curb);
+
+        // Rel guardrail atas
+        const rail = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.34, roadLength), railMat);
+        rail.position.set(gx, 1.75, roadCenterZ);
+        arenaGroup.add(rail);
+      });
+
+      // Pembatas belakang di area START agar pemain tidak mundur keluar jalan
+      const backWall = new THREE.Mesh(new THREE.BoxGeometry(ROAD_HALF_WIDTH * 2 + 1.8, 1.5, 0.8), curbMat);
+      backWall.position.set(xOffset, 0.75, roadStartZ + 0.3);
+      arenaGroup.add(backWall);
+
+      return {
+        spawn: new THREE.Vector3(xOffset, 0.2, 0),
+        xOffset,
+        minZ: roadEndZ + 1.2,
+        maxZ: roadStartZ - 1.0
+      };
+    }
+
+    // =========================================================================
+    // 8. MULAI PERMAINAN, LOGIKA FISIKA, RINTANGAN, PANIC & SABOTASE
+    // =========================================================================
+    function createLocalPlayerObj(id, name, trackId, paletteIdx, trackMeta, showLabel = false) {
+      const char = createBlockyCharacter(paletteIdx, showLabel ? name : null);
+      scene.add(char.mesh);
+      return {
+        id, name, trackId, paletteIdx, char,
+        pos: trackMeta.spawn.clone(),
+        vel: new THREE.Vector3(),
+        knockbackVel: new THREE.Vector3(),
+        checkpoint: trackMeta.spawn.clone(),
+        trackXOffset: trackMeta.xOffset,
+        minTrackZ: trackMeta.minZ,
+        maxTrackZ: trackMeta.maxZ,
+        onGround: false,
+        progress: 0,
+        facingYaw: 0,
+        coins: 0,
+        coilTimer: 0,
+        boostTimer: 0,
+        sabotageTimer: 0,
+        mudSoundCooldown: 0,
+        gateToastCooldown: 0,
+        questionStartTime: performance.now(),
+        panicTimer: 12.0,
+        finished: false,
+        finishTime: null
+      };
+    }
+
+    function clearRemoteMeshes() {
+      remotePlayers.forEach(rp => {
+        if (rp.char && rp.char.mesh) scene.remove(rp.char.mesh);
+      });
+      remotePlayers.clear();
+    }
+
+    function startGame(mode = gameMode, keepMenuClosed = true) {
+      gameMode = mode;
+      gameActive = keepMenuClosed;
+      hasStartedOnce = hasStartedOnce || keepMenuClosed;
+      startTime = performance.now();
+      elapsedTime = 0;
+      document.getElementById("timer-display").textContent = "00:00";
+
+      buildEnvironment();
+
+      while (arenaGroup.children.length > 0) arenaGroup.remove(arenaGroup.children[0]);
+      platforms = [];
+      quizGates = [];
+      roadObstacles = [];
+      boostTextures = [];
+      coins = [];
+      players.forEach(p => scene.remove(p.char.mesh));
+      players = [];
+
+      if (gameMode !== "ONLINE") clearRemoteMeshes();
+
+      document.getElementById("winner-overlay").classList.add("hidden");
+      document.getElementById("winner-overlay").classList.remove("flex");
+      if (keepMenuClosed) {
+        document.getElementById("main-menu-overlay").classList.add("hidden");
+        document.getElementById("main-menu-overlay").classList.remove("flex");
+        document.getElementById("online-modal").classList.add("hidden");
+        document.getElementById("online-modal").classList.remove("flex");
+      }
+
+      const is2P = gameMode === "2P";
+      const isOnline = gameMode === "ONLINE";
+      document.getElementById("split-divider").style.display = is2P ? "block" : "none";
+      document.getElementById("online-leaderboard").classList.toggle("hidden", !isOnline);
+      document.getElementById("panic-timer-badge").classList.toggle("hidden", !panicMode);
+      updateTouchControlsVisibility();
+
+      document.getElementById("controls-text").innerHTML = is2P
+        ? "<b>P1 (Kiri):</b> WASD + Spasi / Shift Kiri &nbsp;|&nbsp; <b>P2 (Kanan):</b> Panah + Enter / Shift Kanan"
+        : "<b>WASD / Panah:</b> Lari &nbsp;|&nbsp; <b>Spasi:</b> Lompat &nbsp;|&nbsp; <b>Geser Mouse:</b> Putar Kamera &nbsp;|&nbsp; <b>Scroll:</b> Zoom";
+
+      cam1State.yaw = 0;
+      cam1State.pitch = 0.34;
+
+      if (gameMode === "1P") {
+        const track1 = buildTrack(1, 0);
+        players.push(createLocalPlayerObj(1, "PLAYER 1", 1, 0, track1, false));
+      } else if (gameMode === "2P") {
+        const track1 = buildTrack(1, -15);
+        const track2 = buildTrack(2, 15);
+        players.push(createLocalPlayerObj(1, "PLAYER 1 (BIRU)", 1, 0, track1, false));
+        players.push(createLocalPlayerObj(2, "PLAYER 2 (MERAH)", 2, 1, track2, false));
+      } else if (gameMode === "ONLINE") {
+        const trackBase = buildTrack(1, 0);
+        const myInfo = onlineState.roster.find(r => r.id === onlineState.myId) || { name: onlineState.myName, colorIdx: 0 };
+        const mySlot = Math.max(0, onlineState.roster.findIndex(r => r.id === onlineState.myId));
+        const myMeta = { ...trackBase, spawn: trackBase.spawn.clone() };
+        myMeta.spawn.x += (mySlot - 2) * 2.2;
+        players.push(createLocalPlayerObj(onlineState.myId, myInfo.name, 1, myInfo.colorIdx, myMeta, true));
+
+        clearRemoteMeshes();
+        onlineState.roster.forEach((member, idx) => {
+          if (member.id === onlineState.myId) return;
+          const char = createBlockyCharacter(member.colorIdx, member.name);
+          const initPos = trackBase.spawn.clone();
+          initPos.x += (idx - 2) * 2.2;
+          char.mesh.position.copy(initPos);
+          scene.add(char.mesh);
+          remotePlayers.set(member.id, {
+            id: member.id,
+            name: member.name,
+            colorIdx: member.colorIdx,
+            char,
+            targetPos: initPos.clone(),
+            targetYaw: 0,
+            progress: 0,
+            finishTime: null,
+            onGround: true,
+            isMoving: false
+          });
+        });
+        updateOnlineLeaderboardUI();
+      }
+
+      updateHUDForPlayer();
+    }
+
+    function triggerSabotageOnOpponent(attacker) {
+      playSound("sabotage");
+      if (gameMode === "2P") {
+        const target = players.find(p => p.id !== attacker.id);
+        if (target) {
+          target.sabotageTimer = 5.0;
+          showToast(`⚡ ${attacker.name} SABOTASE LAWAN! (Rintangan 1.6x)`, "bg-fuchsia-600 border-fuchsia-300", 2000);
+          canvas.classList.remove("sabotage-shake");
+          void canvas.offsetWidth;
+          canvas.classList.add("sabotage-shake");
+        }
+      } else if (gameMode === "ONLINE") {
+        showToast("⚡ JAWAB CEPAT! SABOTASE DIKIRIM KE LAWAN!", "bg-fuchsia-600 border-fuchsia-300", 2000);
+        sendOnlineSabotage(attacker.name);
+      }
+    }
+
+    function receiveOnlineSabotage(fromName) {
+      const me = players[0];
+      if (!me || me.finished) return;
+      me.sabotageTimer = 5.0;
+      playSound("sabotage");
+      showToast(`⚡ ${fromName} MENYABOTASEMU! Rintangan 1.6x!`, "bg-fuchsia-700 border-fuchsia-300", 2200);
+      canvas.classList.remove("sabotage-shake");
+      void canvas.offsetWidth;
+      canvas.classList.add("sabotage-shake");
+    }
+
+    function respawnPlayer(p, reasonSound = "wrong", particleCol = null) {
+      if (particleCol) spawnParticles(p.pos, particleCol, 22, 9.5);
+      p.pos.copy(p.checkpoint);
+      p.vel.set(0, 0, 0);
+      p.knockbackVel.set(0, 0, 0);
+      p.panicTimer = 12.0;
+      playSound(reasonSound);
+    }
+
+    function handlePlatformStep(player, plat) {
+      if (plat.type === "boost") {
+        if (player.boostTimer < 0.8) {
+          playSound("boost");
+          spawnParticles(player.pos, [0x4ade80, 0x22d3ee, 0xfef08a], 10, 6);
+        }
+        player.boostTimer = 1.65;
+        return;
+      }
+
+      if (plat.type === "answer") {
+        if (plat.isCement) {
+          if (plat.spawnPos) player.checkpoint.copy(plat.spawnPos);
+          return;
+        }
+
+        if (plat.isCorrect) {
+          if (plat.spawnPos) player.checkpoint.copy(plat.spawnPos);
+          if (!plat.triggered) {
+            playSound("gate");
+            spawnParticles(player.pos, [0xfacc15, 0x34d399, 0x38bdf8, 0xf472b6], 26, 9.5);
+
+            const cementMat = getCementMaterial();
+            for (const rowPlat of platforms) {
+              if (rowPlat.trackId === plat.trackId && rowPlat.type === "answer" && rowPlat.qIndex === plat.qIndex) {
+                rowPlat.isCement = true;
+                rowPlat.triggered = true;
+                rowPlat.solid = true;
+                rowPlat.wrongCooldown = false;
+                rowPlat.shakeTimer = 0;
+                rowPlat.mesh.position.set(rowPlat.x, rowPlat.y, rowPlat.z);
+                rowPlat.mesh.material = cementMat;
+              }
+            }
+
+            // Buka Gerbang Energi Kuis untuk soal ini
+            for (const gate of quizGates) {
+              if (gate.trackId === plat.trackId && gate.qIndex === plat.qIndex && !gate.open) {
+                gate.open = true;
+                gate.barrier.visible = false;
+                spawnParticles(new THREE.Vector3(gate.x, 2.2, gate.z), [0x38bdf8, 0x4ade80, 0xfacc15], 28, 10);
+              }
+            }
+
+            if (player.progress <= plat.qIndex) {
+              const answerDuration = (performance.now() - player.questionStartTime) / 1000;
+              player.progress = plat.qIndex + 1;
+              player.questionStartTime = performance.now();
+              player.panicTimer = 12.0;
+              updateHUDForPlayer();
+
+              // Sabotase jika menjawab benar < 4 detik pada mode 2P / Online
+              if ((gameMode === "2P" || gameMode === "ONLINE") && answerDuration < 4.0) {
+                triggerSabotageOnOpponent(player);
+              } else {
+                const prefix = gameMode === "2P" ? (player.id === 1 ? "🔵 P1: " : "🔴 P2: ") : "";
+                showToast(`${prefix}✓ BENAR! Gerbang kuis terbuka!`, "bg-emerald-500 border-emerald-300", 1500);
+              }
+            }
+          }
+        } else {
+          // JAWABAN SALAH DI JALAN TANPA JATUH: Tidak runtuh, melainkan petak merah bergetar + pantulan mundur ringan
+          if (!plat.wrongCooldown) {
+            plat.wrongCooldown = true;
+            plat.shakeTimer = 0.4;
+            playSound("wrong");
+            spawnParticles(new THREE.Vector3(plat.x, 0.5, plat.z), [0xef4444, 0xf97316, 0xfca5a5], 18, 7.5);
+
+            // Efek knockback ringan ke belakang (+Z)
+            player.knockbackVel.z = 16.5;
+            player.vel.y = 6.2;
+            player.onGround = false;
+
+            plat.mesh.material = new THREE.MeshLambertMaterial({ color: 0xef4444, emissive: 0x991b1b, emissiveIntensity: 0.45 });
+            const prefix = gameMode === "2P" ? (player.id === 1 ? "🔵 P1: " : "🔴 P2: ") : "";
+            showToast(`${prefix}✗ SALAH! Terpantul mundur!`, "bg-rose-500 border-rose-300", 1400);
+
+            setTimeout(() => {
+              if (!plat.mesh.parent || plat.isCement) return;
+              const isNeon = currentTheme === "neon";
+              const sideMat = new THREE.MeshLambertMaterial({ color: plat.origColor, emissive: plat.origEmissive, emissiveIntensity: isNeon ? 0.35 : 0 });
+              const topMat = new THREE.MeshLambertMaterial({ map: plat.origTex, emissive: plat.origEmissive, emissiveIntensity: isNeon ? 0.2 : 0 });
+              plat.mesh.material = [sideMat, sideMat, topMat, sideMat, sideMat, sideMat];
+              plat.mesh.position.set(plat.x, plat.y, plat.z);
+              plat.wrongCooldown = false;
+            }, 950);
+          }
+        }
+      } else if (plat.type === "finish" && gameActive && !player.finished) {
+        player.finished = true;
+        player.finishTime = elapsedTime;
+        playSound("win");
+        spawnParticles(player.pos, [0xfacc15, 0x34d399, 0x38bdf8, 0xf43f5e, 0xc084fc], 45, 13);
+
+        if (gameMode === "ONLINE") {
+          broadcastMyState(true);
+          showOnlinePodium();
+        } else {
+          gameActive = false;
+          document.getElementById("winner-title").textContent = `${player.name} MENANG!`;
+          document.getElementById("winner-time").textContent = `Waktu tempuh: ${formatTime(elapsedTime)}`;
+          document.getElementById("winner-podium").classList.add("hidden");
+          document.getElementById("btn-switch-mode").classList.remove("hidden");
+          const overlay = document.getElementById("winner-overlay");
+          overlay.classList.remove("hidden");
+          overlay.classList.add("flex");
+        }
+      }
+    }
+
+    function updateObstacles(dt, nowSec) {
+      const getSpeedMult = (trackId) => {
+        const target = players.find(p => p.trackId === trackId);
+        return (target && target.sabotageTimer > 0) ? 1.6 : 1.0;
+      };
+
+      // Animasi getaran petak jawaban salah
+      for (const plat of platforms) {
+        if (plat.shakeTimer && plat.shakeTimer > 0) {
+          plat.shakeTimer = Math.max(0, plat.shakeTimer - dt);
+          plat.mesh.position.x = plat.x + (Math.random() - 0.5) * 0.25;
+          plat.mesh.position.z = plat.z + (Math.random() - 0.5) * 0.25;
+          if (plat.shakeTimer === 0) {
+            plat.mesh.position.set(plat.x, plat.y, plat.z);
+          }
+        }
+      }
+
+      // Animasi tekstur pad Turbo Boost mengalir maju
+      for (const bTex of boostTextures) {
+        bTex.offset.y -= dt * 1.8;
+      }
+
+      // Animasi 6 Rintangan Jalanan Baru
+      for (const obs of roadObstacles) {
+        const mult = getSpeedMult(obs.trackId);
+
+        if (obs.type === "slidingGate") {
+          obs.phase += dt * obs.speed * mult;
+          obs.x = obs.baseX + Math.sin(obs.phase) * obs.range;
+          obs.mesh.position.x = obs.x;
+        } else if (obs.type === "bumper") {
+          if (obs.pulse > 0) {
+            obs.pulse = Math.max(0, obs.pulse - dt * 5);
+            const s = 1 + Math.sin(obs.pulse * Math.PI) * 0.22;
+            obs.mesh.scale.set(s, 1 / Math.sqrt(s), s);
+          } else {
+            obs.mesh.scale.set(1, 1, 1);
+          }
+        } else if (obs.type === "turnstile") {
+          obs.angle += dt * obs.speed * mult;
+          obs.pivot.rotation.y = obs.angle;
+        } else if (obs.type === "boulder") {
+          obs.z += dt * obs.speed * mult;
+          obs.mesh.rotation.x += dt * (obs.speed * mult) / obs.radius;
+          if (obs.z > obs.maxZ) {
+            obs.z = obs.minZ;
+          }
+          obs.mesh.position.z = obs.z;
+        }
+      }
+
+      // Update Koin Berputar
+      for (const c of coins) {
+        if (c.collected) {
+          c.respawnTimer -= dt;
+          if (c.respawnTimer <= 0) {
+            c.collected = false;
+            c.mesh.visible = true;
+          }
+        } else {
+          c.mesh.rotation.y += dt * 3.2;
+          c.mesh.position.y = c.y + Math.sin(nowSec * 3.5 + c.x) * 0.22;
+        }
+      }
+    }
+
+    function updatePlayer(p, dt) {
+      // Timer Speed & Jump Coil, Turbo Boost, Sabotase, Cooldown
+      if (p.coilTimer > 0) {
+        p.coilTimer = Math.max(0, p.coilTimer - dt);
+        p.char.coilAura.visible = true;
+        p.char.coilAura.rotation.z += dt * 5;
+      } else {
+        p.char.coilAura.visible = false;
+      }
+
+      if (p.boostTimer > 0) p.boostTimer = Math.max(0, p.boostTimer - dt);
+      if (p.sabotageTimer > 0) p.sabotageTimer = Math.max(0, p.sabotageTimer - dt);
+      if (p.mudSoundCooldown > 0) p.mudSoundCooldown = Math.max(0, p.mudSoundCooldown - dt);
+      if (p.gateToastCooldown > 0) p.gateToastCooldown = Math.max(0, p.gateToastCooldown - dt);
+
+      if (p === players[0]) {
+        const coilBar = document.getElementById("coil-hud-bar");
+        const coilFill = document.getElementById("coil-progress-fill");
+        if (p.coilTimer > 0) {
+          coilBar.classList.remove("hidden");
+          coilFill.style.width = `${(p.coilTimer / 7.0) * 100}%`;
+        } else {
+          coilBar.classList.add("hidden");
+        }
+        document.getElementById("sabotage-badge").classList.toggle("hidden", p.sabotageTimer <= 0);
+      }
+
+      // Mode Panik (Lava 12 Detik per soal)
+      if (panicMode && gameActive && !p.finished && p.progress < questions.length) {
+        p.panicTimer -= dt;
+        if (p === players[0]) {
+          const pb = document.getElementById("panic-timer-badge");
+          pb.classList.remove("hidden");
+          pb.textContent = `🌋 ${Math.max(0, Math.ceil(p.panicTimer))}s`;
+        }
+        if (p.panicTimer <= 0) {
+          showToast("🌋 WAKTU HABIS! Terkena ledakan panas lava!", "bg-rose-600 border-amber-300", 1600);
+          respawnPlayer(p, "lava", [0xef4444, 0xf97316, 0xfacc15]);
+        }
+      }
+
+      // Cek apakah pemain sedang menginjak Zona Lumpur Lengket (slow 40%)
+      let inMud = false;
+      if (p.pos.y <= 0.38) {
+        for (const plat of platforms) {
+          if (plat.type === "mud" && plat.trackId === p.trackId) {
+            if (Math.abs(p.pos.x - plat.x) <= plat.w / 2 && Math.abs(p.pos.z - plat.z) <= plat.d / 2) {
+              inMud = true;
+              break;
+            }
+          }
+        }
+      }
+
+      const coilSpeedMult = p.coilTimer > 0 ? 1.42 : 1.0;
+      const coilJumpMult = p.coilTimer > 0 ? 1.26 : 1.0;
+      const boostSpeedMult = p.boostTimer > 0 ? 1.55 : 1.0;
+      const mudMult = inMud ? 0.4 : 1.0;
+
+      const moveSpeed = 12.6 * coilSpeedMult * boostSpeedMult * mudMult;
+      const gravity = -34;
+      const jumpForce = 14.5 * coilJumpMult;
+
+      let inputX = 0, inputZ = 0, jumpPressed = false;
+      if (gameMode !== "2P") {
+        if (keys["KeyW"] || keys["ArrowUp"]) inputZ -= 1;
+        if (keys["KeyS"] || keys["ArrowDown"]) inputZ += 1;
+        if (keys["KeyA"] || keys["ArrowLeft"]) inputX -= 1;
+        if (keys["KeyD"] || keys["ArrowRight"]) inputX += 1;
+        if (keys["Space"] || virtualControls.p1_jump) jumpPressed = true;
+        inputX += joyVec1P.x;
+        inputZ += joyVec1P.z;
+      } else {
+        if (p.id === 1) {
+          if (keys["KeyW"]) inputZ -= 1;
+          if (keys["KeyS"]) inputZ += 1;
+          if (keys["KeyA"]) inputX -= 1;
+          if (keys["KeyD"]) inputX += 1;
+          if (keys["Space"] || keys["ShiftLeft"] || virtualControls.p1_jump) jumpPressed = true;
+          inputX += joyVecP1.x;
+          inputZ += joyVecP1.z;
+        } else {
+          if (keys["ArrowUp"]) inputZ -= 1;
+          if (keys["ArrowDown"]) inputZ += 1;
+          if (keys["ArrowLeft"]) inputX -= 1;
+          if (keys["ArrowRight"]) inputX += 1;
+          if (keys["Enter"] || keys["ShiftRight"] || virtualControls.p2_jump) jumpPressed = true;
+          inputX += joyVecP2.x;
+          inputZ += joyVecP2.z;
+        }
+      }
+
+      let moveX = 0, moveZ = 0;
+      const inputMag = Math.hypot(inputX, inputZ);
+      const isMoving = inputMag > 0.05;
+      if (isMoving && gameActive && !p.finished) {
+        const clampedMag = Math.min(1, inputMag);
+        const nx = (inputX / inputMag) * clampedMag;
+        const nz = (inputZ / inputMag) * clampedMag;
+        const yaw = (gameMode !== "2P") ? cam1State.yaw : 0;
+        moveX = (nx * Math.cos(yaw) + nz * Math.sin(yaw)) * moveSpeed;
+        moveZ = (-nx * Math.sin(yaw) + nz * Math.cos(yaw)) * moveSpeed;
+        p.facingYaw = Math.atan2(-moveX, -moveZ);
+
+        if (inMud && p.mudSoundCooldown <= 0) {
+          playSound("mud");
+          p.mudSoundCooldown = 0.55;
+        }
+      }
+
+      // Redam knockback perlahan
+      p.knockbackVel.multiplyScalar(Math.pow(0.06, dt));
+      if (p.knockbackVel.lengthSq() < 0.04) p.knockbackVel.set(0, 0, 0);
+
+      p.vel.x = moveX + p.knockbackVel.x;
+      p.vel.z = moveZ + p.knockbackVel.z;
+
+      if (jumpPressed && p.onGround && gameActive && !p.finished) {
+        p.vel.y = jumpForce;
+        p.onGround = false;
+        playSound("jump");
+      }
+
+      p.vel.y += gravity * dt;
+      const prevY = p.pos.y;
+      const prevZ = p.pos.z;
+      p.pos.x += p.vel.x * dt;
+      p.pos.y += p.vel.y * dt;
+      p.pos.z += p.vel.z * dt;
+
+      // 1. Pijakan Jalan Raya Utuh (y = 0) -> PEMAIN TIDAK BISA JATUH
+      p.onGround = false;
+      if (p.pos.y <= 0) {
+        p.pos.y = 0;
+        p.vel.y = 0;
+        p.onGround = true;
+      }
+
+      // 2. Cek Petak Khusus di Permukaan Jalan (Jawaban, Turbo Boost, Finish)
+      const radius = 0.45;
+      for (const plat of platforms) {
+        if (!plat.solid || plat.trackId !== p.trackId || plat.type === "mud") continue;
+        const halfW = plat.w / 2 + radius;
+        const halfD = plat.d / 2 + radius;
+        const topY = plat.y + plat.h / 2;
+
+        if (
+          p.pos.x >= plat.x - halfW && p.pos.x <= plat.x + halfW &&
+          p.pos.z >= plat.z - halfD && p.pos.z <= plat.z + halfD
+        ) {
+          if (p.vel.y <= 0 && prevY >= topY - 0.55 && p.pos.y <= topY + 0.12) {
+            p.pos.y = topY;
+            p.vel.y = 0;
+            p.onGround = true;
+            handlePlatformStep(p, plat);
+          }
+        }
+      }
+
+      // 3. Pembatas Guardrail Kiri, Kanan, Belakang & Ujung Finish (Tidak bisa keluar jalan)
+      const minX = p.trackXOffset - (ROAD_HALF_WIDTH - 0.65);
+      const maxX = p.trackXOffset + (ROAD_HALF_WIDTH - 0.65);
+      if (p.pos.x < minX) p.pos.x = minX;
+      if (p.pos.x > maxX) p.pos.x = maxX;
+      if (p.pos.z > p.maxTrackZ) p.pos.z = p.maxTrackZ;
+      if (p.pos.z < p.minTrackZ) p.pos.z = p.minTrackZ;
+
+      // 4. Kolisi Gerbang Energi Kuis (Memblokir maju sebelum soal dijawab benar)
+      for (const gate of quizGates) {
+        if (gate.trackId !== p.trackId || gate.open) continue;
+        const gateBlockZ = gate.z + 0.85;
+        if (p.pos.z < gateBlockZ && prevZ >= gateBlockZ - 1.2) {
+          p.pos.z = gateBlockZ;
+          p.knockbackVel.z = Math.max(p.knockbackVel.z, 6.5);
+          if (p.gateToastCooldown <= 0) {
+            playSound("bonk");
+            showToast("🔒 Jawab soal dengan benar untuk membuka gerbang!", "bg-sky-600 border-sky-300", 1400);
+            p.gateToastCooldown = 1.2;
+          }
+        }
+      }
+
+      // 5. Kolisi 6 Halang Rintang Jalanan Baru
+      if (gameActive && !p.finished) {
+        for (const obs of roadObstacles) {
+          if (obs.trackId !== p.trackId) continue;
+
+          if (obs.type === "hurdle") {
+            // Palang Lompat: bisa dilompati jika p.pos.y > obs.h - 0.15
+            if (Math.abs(p.pos.z - obs.z) < obs.d / 2 + 0.48 && Math.abs(p.pos.x - obs.x) < obs.w / 2 + 0.3) {
+              if (p.pos.y < obs.h - 0.15) {
+                const pushSign = p.pos.z >= obs.z ? 1 : -1;
+                p.pos.z = obs.z + pushSign * (obs.d / 2 + 0.5);
+                p.knockbackVel.z = pushSign * 7.5;
+                playSound("bonk");
+              } else if (p.vel.y <= 0 && prevY >= obs.h - 0.3 && p.pos.y <= obs.h + 0.12) {
+                // Bisa mendarat sebentar di atas palang
+                p.pos.y = obs.h;
+                p.vel.y = 0;
+                p.onGround = true;
+              }
+            }
+          } else if (obs.type === "slidingGate") {
+            // Dinding Geser Bolak-Balik
+            if (
+              Math.abs(p.pos.x - obs.x) < obs.w / 2 + 0.45 &&
+              Math.abs(p.pos.z - obs.z) < obs.d / 2 + 0.5 &&
+              p.pos.y < obs.h
+            ) {
+              const pushSign = p.pos.z >= obs.z ? 1 : -1;
+              p.pos.z = obs.z + pushSign * (obs.d / 2 + 0.55);
+              p.knockbackVel.z = pushSign * 11.5;
+              playSound("bonk");
+              spawnParticles(p.pos, [0xf43f5e, 0xfef08a], 8, 5);
+            }
+          } else if (obs.type === "bumper") {
+            // Taman Bumper Pinball: pantulan radial + efek boing!
+            const dx = p.pos.x - obs.x;
+            const dz = p.pos.z - obs.z;
+            const dist = Math.hypot(dx, dz);
+            const minDist = obs.radius + 0.55;
+            if (dist < minDist && p.pos.y < 2.5) {
+              const nx = dist > 0.01 ? dx / dist : 0;
+              const nz = dist > 0.01 ? dz / dist : 1;
+              p.pos.x = obs.x + nx * (minDist + 0.15);
+              p.pos.z = obs.z + nz * (minDist + 0.15);
+              p.knockbackVel.x = nx * 19;
+              p.knockbackVel.z = nz * 19;
+              p.vel.y = Math.max(p.vel.y, 7.5);
+              p.onGround = false;
+              obs.pulse = 1.0;
+              playSound("boing");
+              spawnParticles(new THREE.Vector3(obs.x, 1.5, obs.z), [0xfacc15, 0x22d3ee, 0xf43f5e, 0xffffff], 14, 8);
+            }
+          } else if (obs.type === "turnstile") {
+            // Kincir Pendorong Ganda (2 palang silang berputar)
+            if (p.pos.y < obs.y + 0.6 && p.pos.y + 1.8 > obs.y - 0.5) {
+              const dx = p.pos.x - obs.x;
+              const dz = p.pos.z - obs.z;
+              const cosA = Math.cos(-obs.angle);
+              const sinA = Math.sin(-obs.angle);
+              const localX = dx * cosA - dz * sinA;
+              const localZ = dx * sinA + dz * cosA;
+              const hitArm1 = Math.abs(localX) < obs.halfLen + 0.35 && Math.abs(localZ) < 0.72;
+              const hitArm2 = Math.abs(localZ) < obs.halfLen + 0.35 && Math.abs(localX) < 0.72;
+              if (hitArm1 || hitArm2) {
+                const dist = Math.hypot(dx, dz) || 1;
+                p.knockbackVel.x = (dx / dist) * 16;
+                p.knockbackVel.z = (dz / dist) * 16 + 6;
+                p.vel.y = Math.max(p.vel.y, 6.8);
+                p.onGround = false;
+                playSound("boing");
+              }
+            }
+          } else if (obs.type === "boulder") {
+            // Bola Rintangan Menggelinding: hindari kiri-kanan atau lompati
+            const dist3D = Math.hypot(p.pos.x - obs.x, (p.pos.y + 0.9) - obs.radius, p.pos.z - obs.z);
+            if (dist3D < obs.radius + 0.65) {
+              const dx = p.pos.x - obs.x;
+              p.knockbackVel.x = (dx >= 0 ? 1 : -1) * 9.5;
+              p.knockbackVel.z = 21.0;
+              p.vel.y = 8.0;
+              p.onGround = false;
+              playSound("bonk");
+              spawnParticles(p.pos, [0xf97316, 0xfacc15, 0xffffff], 18, 9);
+            }
+          }
+        }
+      }
+
+      // 6. Cek Pengambilan Koin 3D
+      for (const c of coins) {
+        if (c.collected || c.trackId !== p.trackId) continue;
+        const dist = Math.hypot(p.pos.x - c.x, (p.pos.y + 1.2) - c.y, p.pos.z - c.z);
+        if (dist < 1.35) {
+          c.collected = true;
+          c.respawnTimer = 14;
+          c.mesh.visible = false;
+          p.coins += 1;
+          spawnParticles(new THREE.Vector3(c.x, c.y, c.z), [0xfacc15, 0xfef08a], 12, 6.5);
+          if (p.coins >= 3) {
+            p.coins = 0;
+            p.coilTimer = 7.0;
+            playSound("coil");
+            showToast("⚡ SPEED & JUMP COIL AKTIF (7 DETIK)!", "bg-cyan-500 border-cyan-200", 1800);
+          } else {
+            playSound("coin");
+          }
+          updateHUDForPlayer();
+        }
+      }
+
+      p.char.mesh.position.copy(p.pos);
+      p.char.mesh.rotation.y = p.facingYaw;
+
+      if (!p.onGround) {
+        p.char.leftArm.rotation.x = -2.4;
+        p.char.rightArm.rotation.x = -2.4;
+        p.char.leftLeg.rotation.x = 0.4;
+        p.char.rightLeg.rotation.x = -0.4;
+      } else if (isMoving && gameActive && !p.finished) {
+        p.char.animTime += dt * (p.coilTimer > 0 || p.boostTimer > 0 ? 18 : (inMud ? 7 : 13));
+        const swing = Math.sin(p.char.animTime) * 0.75;
+        p.char.leftLeg.rotation.x = swing;
+        p.char.rightLeg.rotation.x = -swing;
+        p.char.leftArm.rotation.x = -swing * 0.85;
+        p.char.rightArm.rotation.x = swing * 0.85;
+      } else {
+        p.char.leftLeg.rotation.x *= 0.8;
+        p.char.rightLeg.rotation.x *= 0.8;
+        p.char.leftArm.rotation.x *= 0.8;
+        p.char.rightArm.rotation.x *= 0.8;
+      }
+    }
+
+    function updateRemotePlayers(dt) {
+      remotePlayers.forEach(rp => {
+        rp.char.mesh.position.lerp(rp.targetPos, Math.min(1, dt * 12));
+        let diff = rp.targetYaw - rp.char.mesh.rotation.y;
+        while (diff > Math.PI) diff -= Math.PI * 2;
+        while (diff < -Math.PI) diff += Math.PI * 2;
+        rp.char.mesh.rotation.y += diff * Math.min(1, dt * 12);
+
+        if (!rp.onGround) {
+          rp.char.leftArm.rotation.x = -2.4;
+          rp.char.rightArm.rotation.x = -2.4;
+        } else if (rp.isMoving) {
+          rp.char.animTime += dt * 13;
+          const swing = Math.sin(rp.char.animTime) * 0.75;
+          rp.char.leftLeg.rotation.x = swing;
+          rp.char.rightLeg.rotation.x = -swing;
+          rp.char.leftArm.rotation.x = -swing * 0.85;
+          rp.char.rightArm.rotation.x = swing * 0.85;
+        } else {
+          rp.char.leftLeg.rotation.x *= 0.8;
+          rp.char.rightLeg.rotation.x *= 0.8;
+          rp.char.leftArm.rotation.x *= 0.8;
+          rp.char.rightArm.rotation.x *= 0.8;
+        }
+      });
+    }
+
+    // =========================================================================
+    // 9. MULTIPLAYER ONLINE (PEERJS WEBRTC - TOPOLOGI STAR MAKS 5 PEMAIN)
+    // =========================================================================
+    const MAX_ONLINE_PLAYERS = 5;
+    const PEER_PREFIX = "quizobby5p-v2-";
+
+    const onlineState = {
+      peer: null,
+      isHost: false,
+      roomCode: "",
+      myId: "",
+      myName: "Pemain",
+      hostConn: null,
+      guestConns: new Map(),
+      roster: [],
+      lastSyncSent: 0
+    };
+
+    function generateRoomCode() {
+      return "OBBY-" + Math.floor(1000 + Math.random() * 9000);
+    }
+
+    function setOnlineStatus(msg, isError = false) {
+      const el = document.getElementById("online-status-msg");
+      el.textContent = msg;
+      el.className = `text-center text-xs min-h-[18px] ${isError ? "text-rose-400" : "text-amber-300"}`;
+    }
+
+    function renderLobbyUI() {
+      document.getElementById("lobby-room-code").textContent = onlineState.roomCode;
+      document.getElementById("lb-room-code").textContent = onlineState.roomCode;
+      document.getElementById("lobby-player-count").textContent = `${onlineState.roster.length}/${MAX_ONLINE_PLAYERS} Pemain`;
+
+      const listEl = document.getElementById("lobby-player-list");
+      listEl.innerHTML = "";
+      onlineState.roster.forEach((m) => {
+        const pal = PLAYER_PALETTES[m.colorIdx % PLAYER_PALETTES.length];
+        const row = document.createElement("div");
+        row.className = "flex items-center justify-between bg-slate-800/80 px-3 py-1.5 rounded-xl border border-white/10 text-xs sm:text-sm";
+        row.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span>${pal.emoji}</span>
+            <span class="font-bold text-white">${m.name}</span>
+            ${m.id === onlineState.myId ? '<span class="text-[10px] bg-sky-500/30 text-sky-200 px-1.5 py-0.5 rounded">KAMU</span>' : ""}
+          </div>
+          <span class="text-[11px] font-game ${m.isHost ? "text-yellow-300" : "text-slate-400"}">${m.isHost ? "👑 HOST" : "SIAP"}</span>
+        `;
+        listEl.appendChild(row);
+      });
+
+      document.getElementById("lobby-host-controls").classList.toggle("hidden", !onlineState.isHost);
+      document.getElementById("lobby-guest-wait").classList.toggle("hidden", onlineState.isHost);
+      syncLobbySettingsButtons();
+    }
+
+    function syncLobbySettingsButtons() {
+      document.getElementById("lobby-toggle-theme").textContent = currentTheme === "day" ? "🎨 Tema: Siang" : "🎨 Tema: Neon";
+      document.getElementById("lobby-toggle-panic").textContent = panicMode ? "🌋 Panik: ON" : "🌋 Panik: OFF";
+    }
+
+    function hostBroadcast(payload, excludePeerId = null) {
+      if (!onlineState.isHost) return;
+      onlineState.guestConns.forEach((conn, pid) => {
+        if (pid !== excludePeerId && conn.open) {
+          try { conn.send(payload); } catch (_) {}
+        }
+      });
+    }
+
+    function createOnlineRoom() {
+      const nameInput = document.getElementById("online-player-name").value.trim();
+      onlineState.myName = nameInput || "Host";
+      onlineState.roomCode = generateRoomCode();
+      onlineState.isHost = true;
+
+      cleanupOnlineSession(false);
+      setOnlineStatus("⏳ Membuat room online...");
+
+      const peerId = PEER_PREFIX + onlineState.roomCode;
+      const peer = new Peer(peerId);
+      onlineState.peer = peer;
+
+      peer.on("open", (id) => {
+        onlineState.myId = id;
+        onlineState.roster = [{ id, name: onlineState.myName, colorIdx: 0, isHost: true }];
+        setOnlineStatus("");
+        document.getElementById("online-setup-view").classList.add("hidden");
+        document.getElementById("online-lobby-view").classList.remove("hidden");
+        renderLobbyUI();
+      });
+
+      peer.on("connection", (conn) => {
+        conn.on("data", (data) => handleHostIncomingData(conn, data));
+        conn.on("close", () => {
+          onlineState.guestConns.delete(conn.peer);
+          onlineState.roster = onlineState.roster.filter(r => r.id !== conn.peer);
+          const rp = remotePlayers.get(conn.peer);
+          if (rp && rp.char) scene.remove(rp.char.mesh);
+          remotePlayers.delete(conn.peer);
+          renderLobbyUI();
+          hostBroadcast({ type: "roster", roster: onlineState.roster });
+          updateOnlineLeaderboardUI();
+        });
+      });
+
+      peer.on("error", (err) => {
+        setOnlineStatus("Gagal membuat room (" + err.type + "). Coba lagi.", true);
+      });
+    }
+
+    function handleHostIncomingData(conn, data) {
+      if (!data || !data.type) return;
+
+      if (data.type === "join") {
+        if (onlineState.roster.length >= MAX_ONLINE_PLAYERS) {
+          conn.send({ type: "error", message: "Room sudah penuh (maksimal 5 pemain)!" });
+          setTimeout(() => conn.close(), 300);
+          return;
+        }
+        onlineState.guestConns.set(conn.peer, conn);
+        const usedColors = new Set(onlineState.roster.map(r => r.colorIdx));
+        let colorIdx = 0;
+        for (let i = 0; i < MAX_ONLINE_PLAYERS; i++) {
+          if (!usedColors.has(i)) { colorIdx = i; break; }
+        }
+        onlineState.roster.push({ id: conn.peer, name: (data.name || "Pemain").slice(0, 14), colorIdx, isHost: false });
+        renderLobbyUI();
+        hostBroadcast({ type: "roster", roster: onlineState.roster });
+      } else if (data.type === "state") {
+        applyRemotePlayerState(conn.peer, data);
+        hostBroadcast({ ...data, id: conn.peer }, conn.peer);
+      } else if (data.type === "sabotage") {
+        receiveOnlineSabotage(data.fromName);
+        hostBroadcast({ type: "sabotage", fromName: data.fromName }, conn.peer);
+      }
+    }
+
+    function joinOnlineRoom() {
+      const nameInput = document.getElementById("online-player-name").value.trim();
+      const rawCode = document.getElementById("online-join-code").value.trim().toUpperCase();
+      if (!rawCode) {
+        setOnlineStatus("Masukkan Kode Room terlebih dahulu!", true);
+        return;
+      }
+      onlineState.myName = nameInput || ("Siswa" + Math.floor(10 + Math.random() * 89));
+      onlineState.roomCode = rawCode.startsWith("OBBY-") ? rawCode : "OBBY-" + rawCode;
+      onlineState.isHost = false;
+
+      cleanupOnlineSession(false);
+      setOnlineStatus("⏳ Menghubungkan ke Room " + onlineState.roomCode + "...");
+
+      const peer = new Peer();
+      onlineState.peer = peer;
+
+      peer.on("open", (id) => {
+        onlineState.myId = id;
+        const conn = peer.connect(PEER_PREFIX + onlineState.roomCode, { reliable: true });
+        onlineState.hostConn = conn;
+
+        conn.on("open", () => {
+          conn.send({ type: "join", name: onlineState.myName });
+          setOnlineStatus("");
+          document.getElementById("online-setup-view").classList.add("hidden");
+          document.getElementById("online-lobby-view").classList.remove("hidden");
+        });
+
+        conn.on("data", (data) => handleGuestIncomingData(data));
+
+        conn.on("close", () => {
+          showToast("Koneksi ke Host terputus.", "bg-rose-600 border-rose-300", 2200);
+          cleanupOnlineSession(true);
+        });
+      });
+
+      peer.on("error", (err) => {
+        setOnlineStatus("Tidak dapat terhubung ke room (" + err.type + "). Pastikan kode benar.", true);
+      });
+    }
+
+    function handleGuestIncomingData(data) {
+      if (!data || !data.type) return;
+
+      if (data.type === "error") {
+        setOnlineStatus(data.message, true);
+        cleanupOnlineSession(true);
+      } else if (data.type === "roster") {
+        onlineState.roster = data.roster;
+        renderLobbyUI();
+      } else if (data.type === "start") {
+        questions = data.questions;
+        currentTheme = data.theme;
+        panicMode = data.panicMode;
+        onlineState.roster = data.roster;
+        updateThemeAndPanicButtonsUI();
+        startGame("ONLINE", true);
+        showToast("🏁 Balapan Online Dimulai!", "bg-emerald-500 border-emerald-300", 1800);
+      } else if (data.type === "state") {
+        if (data.id !== onlineState.myId) applyRemotePlayerState(data.id, data);
+      } else if (data.type === "sabotage") {
+        receiveOnlineSabotage(data.fromName);
+      }
+    }
+
+    function applyRemotePlayerState(peerId, data) {
+      const rp = remotePlayers.get(peerId);
+      if (!rp) return;
+      rp.targetPos.set(data.x, data.y, data.z);
+      rp.targetYaw = data.yaw || 0;
+      rp.progress = data.progress || 0;
+      rp.onGround = data.onGround;
+      rp.isMoving = data.isMoving;
+      if (data.finishTime != null && rp.finishTime == null) {
+        rp.finishTime = data.finishTime;
+        showToast(`🏆 ${rp.name} mencapai garis FINISH!`, "bg-amber-500 border-yellow-200", 2000);
+        if (players[0] && players[0].finished) showOnlinePodium();
+      }
+      updateOnlineLeaderboardUI();
+    }
+
+    function broadcastMyState(force = false) {
+      if (gameMode !== "ONLINE" || !players[0]) return;
+      const now = performance.now();
+      if (!force && now - onlineState.lastSyncSent < 65) return;
+      onlineState.lastSyncSent = now;
+
+      const p = players[0];
+      const payload = {
+        type: "state",
+        id: onlineState.myId,
+        x: Number(p.pos.x.toFixed(2)),
+        y: Number(p.pos.y.toFixed(2)),
+        z: Number(p.pos.z.toFixed(2)),
+        yaw: Number(p.facingYaw.toFixed(2)),
+        progress: p.progress,
+        onGround: p.onGround,
+        isMoving: (Math.abs(p.vel.x) > 0.2 || Math.abs(p.vel.z) > 0.2),
+        finishTime: p.finishTime
+      };
+
+      if (onlineState.isHost) {
+        hostBroadcast(payload);
+      } else if (onlineState.hostConn && onlineState.hostConn.open) {
+        try { onlineState.hostConn.send(payload); } catch (_) {}
+      }
+    }
+
+    function sendOnlineSabotage(fromName) {
+      const payload = { type: "sabotage", fromName };
+      if (onlineState.isHost) {
+        hostBroadcast(payload);
+      } else if (onlineState.hostConn && onlineState.hostConn.open) {
+        try { onlineState.hostConn.send(payload); } catch (_) {}
+      }
+    }
+
+    function getSortedOnlineStandings() {
+      const list = [];
+      if (players[0]) {
+        const me = players[0];
+        list.push({
+          id: onlineState.myId,
+          name: me.name,
+          colorIdx: me.paletteIdx,
+          progress: me.progress,
+          z: me.pos.z,
+          finishTime: me.finishTime,
+          isMe: true
+        });
+      }
+      remotePlayers.forEach(rp => {
+        list.push({
+          id: rp.id,
+          name: rp.name,
+          colorIdx: rp.colorIdx,
+          progress: rp.progress,
+          z: rp.targetPos.z,
+          finishTime: rp.finishTime,
+          isMe: false
+        });
+      });
+
+      list.sort((a, b) => {
+        if (a.finishTime != null && b.finishTime != null) return a.finishTime - b.finishTime;
+        if (a.finishTime != null) return -1;
+        if (b.finishTime != null) return 1;
+        if (b.progress !== a.progress) return b.progress - a.progress;
+        return a.z - b.z;
+      });
+      return list;
+    }
+
+    function updateOnlineLeaderboardUI() {
+      if (gameMode !== "ONLINE") return;
+      const listEl = document.getElementById("lb-list");
+      const standings = getSortedOnlineStandings();
+      const total = questions.length;
+      listEl.innerHTML = "";
+      standings.forEach((item, idx) => {
+        const pal = PLAYER_PALETTES[item.colorIdx % PLAYER_PALETTES.length];
+        const statusTxt = item.finishTime != null ? `🏁 ${formatTime(item.finishTime)}` : `${item.progress}/${total}`;
+        const row = document.createElement("div");
+        row.className = `flex items-center justify-between px-2 py-1 rounded-lg ${item.isMe ? "bg-sky-500/25 border border-sky-400/50" : "bg-slate-800/60"}`;
+        row.innerHTML = `
+          <span class="truncate pr-1 font-semibold">${idx + 1}. ${pal.emoji} ${item.name}</span>
+          <span class="font-mono text-[11px] ${item.finishTime != null ? "text-yellow-300 font-bold" : "text-slate-300"}">${statusTxt}</span>
+        `;
+        listEl.appendChild(row);
+      });
+    }
+
+    function showOnlinePodium() {
+      const standings = getSortedOnlineStandings();
+      const myRank = standings.findIndex(s => s.isMe) + 1;
+      const me = players[0];
+
+      document.getElementById("winner-title").textContent = myRank === 1 ? "🥇 JUARA 1! LUAR BIASA!" : `🏁 FINIS PERINGKAT #${myRank}`;
+      document.getElementById("winner-time").textContent = `Waktu tempuh kamu: ${formatTime(me ? me.finishTime : elapsedTime)}`;
+
+      const podiumEl = document.getElementById("winner-podium");
+      podiumEl.classList.remove("hidden");
+      const medals = ["🥇", "🥈", "🥉", "4️⃣", "5️⃣"];
+      podiumEl.innerHTML = standings.map((s, idx) => {
+        const pal = PLAYER_PALETTES[s.colorIdx % PLAYER_PALETTES.length];
+        const timeStr = s.finishTime != null ? formatTime(s.finishTime) : `Soal ${s.progress}/${questions.length}`;
+        return `<div class="flex items-center justify-between px-2.5 py-1.5 rounded-xl ${s.isMe ? "bg-emerald-500/25 border border-emerald-400/50" : "bg-slate-800/70"}">
+          <span class="font-bold">${medals[idx] || (idx + 1) + "."} ${pal.emoji} ${s.name}</span>
+          <span class="font-mono text-yellow-300">${timeStr}</span>
+        </div>`;
+      }).join("");
+
+      document.getElementById("btn-switch-mode").classList.add("hidden");
+      document.getElementById("btn-play-again").textContent = onlineState.isHost ? "🔄 Mulai Ulang Room" : "⏳ Tunggu Host";
+
+      const overlay = document.getElementById("winner-overlay");
+      overlay.classList.remove("hidden");
+      overlay.classList.add("flex");
+    }
+
+    function cleanupOnlineSession(resetUI = true) {
+      if (onlineState.hostConn) { try { onlineState.hostConn.close(); } catch (_) {} onlineState.hostConn = null; }
+      onlineState.guestConns.forEach(c => { try { c.close(); } catch (_) {} });
+      onlineState.guestConns.clear();
+      if (onlineState.peer) { try { onlineState.peer.destroy(); } catch (_) {} onlineState.peer = null; }
+      onlineState.roster = [];
+      clearRemoteMeshes();
+      if (resetUI) {
+        document.getElementById("online-setup-view").classList.remove("hidden");
+        document.getElementById("online-lobby-view").classList.add("hidden");
+      }
+    }
+
+    // =========================================================================
+    // 10. LOOP ANIMASI & RENDER (1P, 2P SPLIT-SCREEN & ONLINE)
+    // =========================================================================
+    let lastFrameTime = performance.now();
+
+    function animate() {
+      requestAnimationFrame(animate);
+
+      const now = performance.now();
+      const dt = Math.min((now - lastFrameTime) / 1000, 0.05);
+      lastFrameTime = now;
+      const nowSec = now / 1000;
+
+      if (gameActive) {
+        elapsedTime = (now - startTime) / 1000;
+        document.getElementById("timer-display").textContent = formatTime(elapsedTime);
+      }
+
+      // Animasi Lingkungan: Awan, Grid Neon, dan Gelombang Panas Lava
+      cloudGroup.children.forEach((c, idx) => {
+        c.position.x += dt * (0.45 + (idx % 3) * 0.16);
+        if (c.position.x > 125) c.position.x = -125;
+      });
+      if (neonGridTex) {
+        neonGridTex.offset.y -= dt * 0.18;
+      }
+      if (lavaMeshes.length > 0) {
+        const pulse = 0.78 + Math.sin(nowSec * 3.8) * 0.24;
+        lavaMeshes.forEach(m => { m.material.emissiveIntensity = pulse; });
+        if (lavaTex) {
+          lavaTex.offset.y -= dt * 0.16;
+          lavaTex.offset.x += dt * 0.04;
+        }
+      }
+
+      updateObstacles(dt, nowSec);
+      updateParticles(dt);
+
+      if (gameMode !== "2P" && gameActive) {
+        if (virtualControls.cam_left) cam1State.yaw += dt * 2.1;
+        if (virtualControls.cam_right) cam1State.yaw -= dt * 2.1;
+      }
+
+      players.forEach(p => updatePlayer(p, dt));
+      if (gameMode === "ONLINE") {
+        updateRemotePlayers(dt);
+        if (gameActive) {
+          broadcastMyState(false);
+          updateOnlineLeaderboardUI();
+        }
+      }
+
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+
+      if (gameMode !== "2P" && players[0]) {
+        const p = players[0];
+        const target = new THREE.Vector3(p.pos.x, p.pos.y + 2.0, p.pos.z);
+        const dist = cam1State.distance;
+        const cx = target.x + Math.sin(cam1State.yaw) * Math.cos(cam1State.pitch) * dist;
+        const cy = target.y + Math.sin(cam1State.pitch) * dist;
+        const cz = target.z + Math.cos(cam1State.yaw) * Math.cos(cam1State.pitch) * dist;
+
+        cam1.position.lerp(new THREE.Vector3(cx, cy, cz), 0.18);
+        cam1.lookAt(target);
+        cam1.aspect = w / h;
+        cam1.updateProjectionMatrix();
+
+        renderer.setScissorTest(false);
+        renderer.setViewport(0, 0, w, h);
+        renderer.render(scene, cam1);
+      } else if (gameMode === "2P" && players.length === 2) {
+        const halfW = Math.floor(w / 2);
+        renderer.setScissorTest(true);
+
+        const p1 = players[0];
+        const t1 = new THREE.Vector3(p1.pos.x, p1.pos.y + 2.0, p1.pos.z - 2);
+        cam1.position.lerp(new THREE.Vector3(p1.pos.x, p1.pos.y + 6.8, p1.pos.z + 11.5), 0.15);
+        cam1.lookAt(t1);
+        cam1.aspect = halfW / h;
+        cam1.updateProjectionMatrix();
+        renderer.setViewport(0, 0, halfW, h);
+        renderer.setScissor(0, 0, halfW, h);
+        renderer.render(scene, cam1);
+
+        const p2 = players[1];
+        const t2 = new THREE.Vector3(p2.pos.x, p2.pos.y + 2.0, p2.pos.z - 2);
+        cam2.position.lerp(new THREE.Vector3(p2.pos.x, p2.pos.y + 6.8, p2.pos.z + 11.5), 0.15);
+        cam2.lookAt(t2);
+        cam2.aspect = (w - halfW) / h;
+        cam2.updateProjectionMatrix();
+        renderer.setViewport(halfW, 0, w - halfW, h);
+        renderer.setScissor(halfW, 0, w - halfW, h);
+        renderer.render(scene, cam2);
+      }
+    }
+
+    function handleResize() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      renderer.setSize(w, h);
+      if (gameMode === "2P") {
+        const halfW = Math.floor(w / 2);
+        cam1.aspect = halfW / h;
+        cam2.aspect = (w - halfW) / h;
+        cam1.updateProjectionMatrix();
+        cam2.updateProjectionMatrix();
+      } else {
+        cam1.aspect = w / h;
+        cam1.updateProjectionMatrix();
+      }
+    }
+    window.addEventListener("resize", handleResize);
+
+    // =========================================================================
+    // 11. EVENT HANDLER MENU, TEMA, MODE PANIK, ONLINE, FULLSCREEN & IMPORT
+    // =========================================================================
+    const mainMenuOverlay = document.getElementById("main-menu-overlay");
+    const onlineModal = document.getElementById("online-modal");
+    const menuResumeBtn = document.getElementById("menu-btn-resume");
+
+    function updateThemeAndPanicButtonsUI() {
+      const btnDay = document.getElementById("opt-theme-day");
+      const btnNeon = document.getElementById("opt-theme-neon");
+      const btnPanic = document.getElementById("opt-panic-toggle");
+
+      if (currentTheme === "day") {
+        btnDay.className = "flex-1 py-1.5 px-2 rounded-xl text-xs font-game border transition bg-sky-500/35 border-sky-300 text-white cursor-pointer";
+        btnNeon.className = "flex-1 py-1.5 px-2 rounded-xl text-xs font-game border transition bg-slate-800 border-slate-600 text-slate-400 cursor-pointer";
+      } else {
+        btnNeon.className = "flex-1 py-1.5 px-2 rounded-xl text-xs font-game border transition bg-fuchsia-600/40 border-fuchsia-300 text-white cursor-pointer";
+        btnDay.className = "flex-1 py-1.5 px-2 rounded-xl text-xs font-game border transition bg-slate-800 border-slate-600 text-slate-400 cursor-pointer";
+      }
+
+      if (panicMode) {
+        btnPanic.textContent = "🌋 Mode Panik: ON";
+        btnPanic.className = "w-full py-1.5 px-2 rounded-xl text-xs font-game border transition bg-rose-600/50 border-rose-300 text-white cursor-pointer";
+      } else {
+        btnPanic.textContent = "🌋 Mode Panik: OFF";
+        btnPanic.className = "w-full py-1.5 px-2 rounded-xl text-xs font-game border transition bg-slate-800 border-slate-600 text-slate-300 cursor-pointer";
+      }
+      syncLobbySettingsButtons();
+    }
+
+    document.getElementById("opt-theme-day").addEventListener("click", () => {
+      currentTheme = "day";
+      updateThemeAndPanicButtonsUI();
+      if (!gameActive) startGame(gameMode, false);
+    });
+    document.getElementById("opt-theme-neon").addEventListener("click", () => {
+      currentTheme = "neon";
+      updateThemeAndPanicButtonsUI();
+      if (!gameActive) startGame(gameMode, false);
+    });
+    document.getElementById("opt-panic-toggle").addEventListener("click", () => {
+      panicMode = !panicMode;
+      updateThemeAndPanicButtonsUI();
+      if (!gameActive) startGame(gameMode, false);
+    });
+
+    function openMainMenu() {
+      gameActive = false;
+      mainMenuOverlay.classList.remove("hidden");
+      mainMenuOverlay.classList.add("flex");
+      menuResumeBtn.classList.toggle("hidden", !hasStartedOnce);
+      updateTouchControlsVisibility();
+    }
+
+    function closeMainMenu() {
+      mainMenuOverlay.classList.add("hidden");
+      mainMenuOverlay.classList.remove("flex");
+      gameActive = true;
+      updateTouchControlsVisibility();
+    }
+
+    document.getElementById("btn-open-menu").addEventListener("click", openMainMenu);
+    menuResumeBtn.addEventListener("click", closeMainMenu);
+
+    document.getElementById("menu-btn-1p").addEventListener("click", () => {
+      cleanupOnlineSession(true);
+      startGame("1P", true);
+    });
+    document.getElementById("menu-btn-2p").addEventListener("click", () => {
+      cleanupOnlineSession(true);
+      startGame("2P", true);
+    });
+    document.getElementById("btn-reset").addEventListener("click", () => {
+      if (gameMode === "ONLINE") {
+        if (onlineState.isHost) {
+          hostBroadcast({ type: "start", questions, theme: currentTheme, panicMode, roster: onlineState.roster });
+          startGame("ONLINE", true);
+        } else {
+          showToast("Hanya Host yang bisa mengulang balapan room.", "bg-amber-600 border-amber-300");
+        }
+      } else {
+        startGame(gameMode, true);
+      }
+    });
+
+    // Modal Online
+    document.getElementById("menu-btn-online").addEventListener("click", () => {
+      onlineModal.classList.remove("hidden");
+      onlineModal.classList.add("flex");
+      updateTouchControlsVisibility();
+    });
+    document.getElementById("btn-close-online").addEventListener("click", () => {
+      onlineModal.classList.add("hidden");
+      onlineModal.classList.remove("flex");
+      updateTouchControlsVisibility();
+    });
+    document.getElementById("btn-create-room").addEventListener("click", createOnlineRoom);
+    document.getElementById("btn-join-room").addEventListener("click", joinOnlineRoom);
+    document.getElementById("btn-leave-room").addEventListener("click", () => cleanupOnlineSession(true));
+
+    document.getElementById("lobby-toggle-theme").addEventListener("click", () => {
+      currentTheme = currentTheme === "day" ? "neon" : "day";
+      updateThemeAndPanicButtonsUI();
+    });
+    document.getElementById("lobby-toggle-panic").addEventListener("click", () => {
+      panicMode = !panicMode;
+      updateThemeAndPanicButtonsUI();
+    });
+
+    document.getElementById("btn-host-start").addEventListener("click", () => {
+      if (!onlineState.isHost) return;
+      hostBroadcast({
+        type: "start",
+        questions,
+        theme: currentTheme,
+        panicMode,
+        roster: onlineState.roster
+      });
+      startGame("ONLINE", true);
+      showToast("🏁 Balapan Online Dimulai!", "bg-emerald-500 border-emerald-300", 1800);
+    });
+
+    // Salin Link Undangan Room (aman di iframe menggunakan execCommand)
+    document.getElementById("btn-copy-link").addEventListener("click", () => {
+      const baseUrl = window.location.origin + window.location.pathname;
+      const inviteUrl = `${baseUrl}?room=${encodeURIComponent(onlineState.roomCode)}`;
+      const tempInput = document.createElement("input");
+      tempInput.value = inviteUrl;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand("copy");
+        showToast("📋 Link Room disalin! Kirim ke WhatsApp teman.", "bg-sky-500 border-sky-300", 2200);
+      } catch (_) {
+        showToast("Kode Room: " + onlineState.roomCode, "bg-sky-600 border-sky-300", 2400);
+      }
+      document.body.removeChild(tempInput);
+    });
+
+    document.getElementById("btn-toggle-controls").addEventListener("click", () => {
+      showOnScreenControls = !showOnScreenControls;
+      updateTouchControlsVisibility();
+    });
+
+    function toggleSound() {
+      isMuted = !isMuted;
+      document.getElementById("btn-toggle-sound").textContent = isMuted ? "🔇" : "🔊";
+      document.getElementById("menu-btn-sound").textContent = isMuted ? "🔇" : "🔊";
+    }
+    document.getElementById("btn-toggle-sound").addEventListener("click", toggleSound);
+    document.getElementById("menu-btn-sound").addEventListener("click", toggleSound);
+
+    function isFullscreenActive() {
+      return Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+    }
+    function updateFullscreenButtons() {
+      const active = isFullscreenActive();
+      document.getElementById("btn-toggle-fullscreen").textContent = active ? "🗗" : "⛶";
+      document.getElementById("menu-btn-fullscreen").textContent = active ? "🗗 Keluar" : "⛶ Fullscreen";
+    }
+    async function toggleFullscreen() {
+      try {
+        const docEl = document.documentElement;
+        if (!isFullscreenActive()) {
+          const req = docEl.requestFullscreen || docEl.webkitRequestFullscreen;
+          if (req) await req.call(docEl);
+        } else {
+          const exit = document.exitFullscreen || document.webkitExitFullscreen;
+          if (exit) await exit.call(document);
+        }
+      } catch (_) {
+        showToast("Fullscreen dibatasi oleh browser saat ini.", "bg-amber-600 border-amber-300");
+      } finally {
+        updateFullscreenButtons();
+        handleResize();
+      }
+    }
+    document.getElementById("btn-toggle-fullscreen").addEventListener("click", toggleFullscreen);
+    document.getElementById("menu-btn-fullscreen").addEventListener("click", toggleFullscreen);
+    document.addEventListener("fullscreenchange", () => { updateFullscreenButtons(); handleResize(); });
+    document.addEventListener("webkitfullscreenchange", () => { updateFullscreenButtons(); handleResize(); });
+
+    document.getElementById("menu-btn-reload-soal").addEventListener("click", async () => {
+      const ok = await loadOnlineQuestions(null, true);
+      if (ok) startGame(gameMode, false);
+    });
+
+    // Overlay Pemenang
+    document.getElementById("btn-play-again").addEventListener("click", () => {
+      if (gameMode === "ONLINE") {
+        if (onlineState.isHost) {
+          hostBroadcast({ type: "start", questions, theme: currentTheme, panicMode, roster: onlineState.roster });
+          startGame("ONLINE", true);
+        } else {
+          showToast("Menunggu Host memulai ulang balapan...", "bg-sky-600 border-sky-300");
+        }
+      } else {
+        startGame(gameMode, true);
+      }
+    });
+    document.getElementById("btn-switch-mode").addEventListener("click", () => {
+      startGame(gameMode === "1P" ? "2P" : "1P", true);
+    });
+    document.getElementById("btn-winner-menu").addEventListener("click", () => {
+      document.getElementById("winner-overlay").classList.add("hidden");
+      document.getElementById("winner-overlay").classList.remove("flex");
+      openMainMenu();
+    });
+
+    // Modal Import Soal
+    const importModal = document.getElementById("import-modal");
+    const importTextarea = document.getElementById("import-textarea");
+    const importUrlInput = document.getElementById("import-url-input");
+    const importError = document.getElementById("import-error");
+
+    document.getElementById("menu-btn-import").addEventListener("click", () => {
+      importError.textContent = "";
+      importModal.classList.remove("hidden");
+      importModal.classList.add("flex");
+    });
+    const closeImportModal = () => {
+      importModal.classList.add("hidden");
+      importModal.classList.remove("flex");
+    };
+    document.getElementById("btn-close-import").addEventListener("click", closeImportModal);
+    document.getElementById("btn-cancel-import").addEventListener("click", closeImportModal);
+
+    document.getElementById("btn-example-import").addEventListener("click", () => {
+      importTextarea.value = DEFAULT_QUESTIONS_TEXT;
+      importError.textContent = "";
+    });
+    document.getElementById("btn-fetch-url").addEventListener("click", async () => {
+      const url = importUrlInput.value.trim();
+      if (!url) {
+        importError.textContent = "Masukkan link GitHub Raw atau Google Sheets CSV terlebih dahulu.";
+        return;
+      }
+      importError.textContent = "⏳ Mengambil soal dari link...";
+      const ok = await loadOnlineQuestions(url, true);
+      if (ok) {
+        importError.textContent = "";
+        closeImportModal();
+        startGame(gameMode, true);
+      } else {
+        importError.textContent = "Gagal mengambil soal dari link tersebut. Pastikan link publik.";
+      }
+    });
+    document.getElementById("btn-save-import").addEventListener("click", () => {
+      const parsed = parseQuestions(importTextarea.value);
+      if (parsed.length === 0) {
+        importError.textContent = "Format tidak valid! Gunakan: Pertanyaan|A|B|C|D|Kunci (atau CSV koma).";
+        return;
+      }
+      questions = parsed;
+      setSourceBadge("success", `✓ ${questions.length} soal dimuat secara manual`);
+      closeImportModal();
+      startGame(gameMode, true);
+      showToast(`Berhasil memuat ${questions.length} soal!`, "bg-purple-600 border-purple-300");
+    });
+
+    // =========================================================================
+    // 12. INISIALISASI HALAMAN & DETEKSI OTOMATIS LINK ?room=XXXX
+    // =========================================================================
+    window.onload = async function () {
+      handleResize();
+      initTransparentControls();
+      updateThemeAndPanicButtonsUI();
+      await loadOnlineQuestions(null, false);
+      startGame("1P", false);
+      animate();
+
+      // Jika dibuka lewat link undangan ?room=OBBY-XXXX, langsung buka form Gabung Room
+      const urlParams = new URLSearchParams(window.location.search);
+      const roomParam = urlParams.get("room");
+      if (roomParam) {
+        document.getElementById("online-join-code").value = roomParam.toUpperCase();
+        onlineModal.classList.remove("hidden");
+        onlineModal.classList.add("flex");
+        setOnlineStatus("Link undangan terdeteksi! Masukkan namamu lalu klik Gabung Room.");
+        updateTouchControlsVisibility();
+      }
+    };
+  </script>
+</body>
+</html>
