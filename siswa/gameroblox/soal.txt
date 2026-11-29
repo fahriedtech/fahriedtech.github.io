@@ -1,20 +1,92 @@
-Dasar negara Indonesia adalah?|Undang-Undang Dasar|Pancasila|Bhineka Tunggal Ika|Garuda|B
-Lambang negara Indonesia adalah?|Burung Elang|Burung Garuda|Burung Merpati|Burung Cenderawasih|B
-Sila pertama Pancasila berbunyi?|Persatuan Indonesia|Kemanusiaan yang adil dan beradab|Ketuhanan Yang Maha Esa|Keadilan sosial|C
-Simbol sila pertama Pancasila adalah?|Rantai|Bintang|Pohon Beringin|Kepala Banteng|B
-Warna bendera negara Indonesia adalah?|Merah Putih|Putih Merah|Merah Biru|Merah Kuning|A
-Lagu kebangsaan negara Indonesia adalah?|Garuda Pancasila|Halo-Halo Bandung|Indonesia Raya|Bagimu Negeri|C
-Simbol sila kedua Pancasila adalah?|Bintang|Rantai|Padi dan Kapas|Pohon Beringin|B
-Berdoa sebelum dan sesudah makan adalah pengamalan sila ke?|Satu|Dua|Tiga|Empat|A
-Simbol sila ketiga Pancasila adalah?|Kepala Banteng|Bintang|Pohon Beringin|Rantai|C
-Jika teman terjatuh dari sepeda sebaiknya kita?|Menertawakan|Membiarkan|Menolongnya|Meninggalkan|C
-Sebelum berangkat ke sekolah sebaiknya kita ... kepada orang tua.|Marah|Berpamitan|Bersembunyi|Menangis|B
-Aturan di rumah harus dipatuhi oleh?|Ibu saja|Ayah saja|Anak saja|Semua anggota keluarga|D
-Contoh kegiatan menjaga kebersihan di rumah adalah?|Membuang sampah sembarangan|Merapikan tempat tidur|Mencoret dinding|Membiarkan mainan berantakan|B
-Sila keempat Pancasila dilambangkan dengan gambar?|Pohon Beringin|Padi dan Kapas|Kepala Banteng|Bintang|C
-Jika kita berbuat salah kepada teman sebaiknya segera?|Meminta maaf|Menyalahkan teman|Lari menjauh|Berbohong|A
-Simbol sila kelima Pancasila adalah?|Rantai|Padi dan Kapas|Bintang|Pohon Beringin|B
-Meskipun berbeda suku dan agama dengan teman kita harus tetap?|Bertengkar|Bermusuhan|Rukun|Mengejek|C
-Saat guru sedang menjelaskan pelajaran di kelas sikap kita sebaiknya?|Berbicara sendiri|Tidur di meja|Mendengarkan dengan baik|Bermain mainan|C
-Sila ketiga Pancasila berbunyi?|Ketuhanan Yang Maha Esa|Persatuan Indonesia|Keadilan sosial|Kerakyatan yang dipimpin|B
-Menjaga kerukunan di rumah dapat membuat suasana keluarga menjadi?|Kacau|Damai dan bahagia|Sedih|Ramai bertengkar|B
+Saat berkenalan dengan teman baru, sebaiknya kita menyebutkan nama sambil?|Cemberut|Tersenyum|Menangis|Berteriak|B
+Warna seragam sekolah dasar yang dipakai oleh Panca, Bina, dan Ika adalah?|Biru dan putih|Hijau dan putih|Putih dan merah|Hitam dan putih|C
+Menjaga dan merawat anggota tubuh merupakan wujud rasa syukur kita kepada?|Teman|Guru|Tuhan|Tetangga|C
+Lagu "Anggota Tubuhku" diciptakan oleh?|Pak Kasur|Ibu Sud|Rafika Trisha Ananda|W.R. Supratman|C
+Salah satu sikap positif dalam berteman adalah?|Saling menghormati|Suka bertengkar|Memilih-milih teman|Bermain curang|A
+Tokoh dalam buku Pendidikan Pancasila kelas 1 yang berasal dari Papua adalah?|Sakti|Panca|Bina|Sila|B
+Tokoh dalam buku Pendidikan Pancasila kelas 1 yang berasal dari Jakarta adalah?|Sakti|Panca|Ika|Sila|A
+Tokoh dalam buku Pendidikan Pancasila kelas 1 yang berasal dari Sulawesi adalah?|Sila|Ika|Bina|Panca|C
+Tokoh dalam buku Pendidikan Pancasila kelas 1 yang berasal dari Bali adalah?|Bina|Sila|Ika|Sakti|B
+Tokoh dalam buku Pendidikan Pancasila kelas 1 yang berasal dari Kalimantan adalah?|Ika|Sila|Bina|Panca|A
+Jika bertemu dengan teman baru di sekolah, sikap yang sebaiknya kamu lakukan adalah?|Diam saja|Memusuhinya|Mengajak berkenalan|Menjauhinya|C
+Meskipun teman-teman di sekolah memiliki warna kulit dan rambut yang berbeda, kita harus tetap?|Saling mengejek|Saling menyayangi|Saling bermusuhan|Saling menjauhi|B
+Aturan saat bermain lompat tali adalah anggota tubuh tidak boleh?|Bergerak|Melompat|Menyentuh tali|Tertawa|C
+Aturan saat bermain engklek adalah kaki tidak boleh?|Melompat|Menginjak garis|Berdiri|Bergerak|B
+Dalam permainan gobak sodor, pemain harus bergerak cepat agar tidak?|Jatuh|Lelah|Tertangkap lawan|Kehausan|C
+Aturan dalam permainan petak umpet di sekolah adalah tidak boleh bersembunyi di?|Balik pohon|Dalam kelas|Belakang tiang|Halaman sekolah|B
+Jika ada teman yang bermain curang saat bermain bersama, maka permainan menjadi?|Menyenangkan|Tidak seru|Lebih cepat|Lebih ramai|B
+Sebelum memulai pelajaran di kelas, sesuai tata tertib sekolah kita harus?|Bermain dulu|Makan bekal|Berdoa|Tidur|C
+Jika ingin keluar kelas menuju toilet, sesuai tata tertib sekolah kita harus?|Langsung pergi|Meminta izin|Berlari kencang|Mengajak semua teman|B
+Tugas piket membersihkan kelas wajib dilaksanakan oleh?|Ketua kelas saja|Anak perempuan saja|Semua siswa|Guru saja|C
+Aturan di dalam keluarga dibuat untuk?|Menyusahkan anak|Kebaikan bersama|Dipuji tetangga|Menakuti adik|B
+Semua anggota keluarga terhadap aturan di rumah harus?|Mematuhinya|Melanggarnya|Melupakannya|Mengabaikannya|A
+Untuk menjaga kesehatan tubuh, sebaiknya kita mandi sebanyak?|Satu kali sehari|Dua kali sehari|Satu kali seminggu|Dua kali seminggu|B
+Waktu yang tepat untuk menggosok gigi agar gigi tetap sehat adalah sebelum?|Bermain|Belajar|Tidur|Berangkat jalan-jalan|C
+Setelah selesai bermain, mainan sebaiknya?|Dibiarkan berserakan|Dirapikan kembali|Dibuang ke sampah|Disembunyikan|B
+Sepatu yang sudah selesai digunakan sebaiknya disimpan di?|Atas kasur|Ruang tamu|Rak sepatu|Meja makan|C
+Lagu "Sebelum Kita Makan" diciptakan oleh?|Ibu Sud|Pak Kasur|Canny Ilmiati|W.R. Supratman|B
+Hal yang harus kita lakukan sebelum dan sesudah makan adalah?|Mencuci tangan|Berlari-lari|Menonton televisi|Tidur siang|A
+Saat sedang makan, sebaiknya kita menggunakan tangan?|Kiri|Kanan|Keduanya|Mana saja|B
+Aturan yang benar saat sedang makan adalah?|Makan sambil berdiri|Berbicara sambil makan|Tidak menyisakan makanan|Makan sambil berjalan|C
+Sebaiknya kita tidur tidak terlalu malam agar?|Bangun kesiangan|Badan tetap sehat|Malas belajar|Terlambat sekolah|B
+Setiap kali akan keluar rumah untuk bermain, kita harus meminta ... kepada orang tua?|Uang jajan|Mainan baru|Izin|Bekal makanan|C
+Lagu "Ayo, Bangun Pagi" diciptakan oleh?|Canny Ilmiati|Pak Kasur|Ibu Sud|Prohar Sudharnoto|A
+Manfaat mematuhi peraturan di rumah adalah membuat hidup menjadi?|Kacau dan ribut|Tertib dan nyaman|Membosankan|Susah dan sulit|B
+Melakukan setiap kegiatan dengan sikap hati-hati akan memberikan kita?|Keselamatan|Kesulitan|Kelelahan|Kerugian|A
+Arti dari kata bersih adalah bebas dari?|Mainan|Kotoran|Pakaian|Makanan|B
+Berikut ini yang merupakan ciri rumah bersih dan sehat adalah?|Banyak sampah berserakan|Banyak debu di meja|Peralatan tersusun rapi|Jendela selalu tertutup rapat|C
+Jika melihat sampah berserakan di rumah, sikap kita sebaiknya?|Membiarkannya saja|Membuangnya ke tempat sampah|Menyembunyikannya di bawah meja|Menunggu ibu membersihkannya|B
+Saat Ayah sedang memberikan nasihat, sikap kita sebaiknya?|Mendengarkan dengan baik|Pergi bermain|Berbicara sendiri|Menutup telinga|A
+Jika Ibu sedang sakit, sikap kepedulian yang dapat kita lakukan adalah?|Membuat keributan|Merapikan tempat tidur Ibu|Bermain di luar seharian|Meminta dimasakkan makanan|B
+Upacara bendera di sekolah biasanya dilaksanakan setiap hari?|Minggu|Senin|Rabu|Sabtu|B
+Warna bendera negara Indonesia adalah?|Merah dan kuning|Putih dan biru|Merah dan putih|Merah dan hijau|C
+Warna merah pada bendera negara Indonesia memiliki arti?|Kesucian|Keberanian|Kedamaian|Kemakmuran|B
+Warna putih pada bendera negara Indonesia memiliki arti?|Keberanian|Kekuatan|Kesucian|Keindahan|C
+Tokoh yang menjahit bendera Merah Putih saat proklamasi kemerdekaan adalah?|R.A. Kartini|Cut Nyak Dien|Ibu Fatmawati|Ibu Sud|C
+Lagu "Bendera Merah Putih" diciptakan oleh?|Ibu Sud|Pak Kasur|W.R. Supratman|Prohar Sudharnoto|A
+Dalam bahasa Jawa, warna merah disebut?|Petak|Abang|Macella|Pute|B
+Dalam bahasa Bali, warna putih disebut?|Abang|Petak|Macella|Pute|B
+Dalam bahasa Bugis, Merah Putih disebut?|Abang petak|Macella pute|Merah petak|Abang pute|B
+Saat bendera Merah Putih dikibarkan dalam upacara, sikap kita adalah?|Berbicara dengan teman|Hormat dengan sikap tegak|Duduk di lapangan|Bermain sendiri|B
+Judul lagu kebangsaan negara Indonesia adalah?|Garuda Pancasila|Maju Tak Gentar|Indonesia Raya|Bagimu Negeri|C
+Lagu kebangsaan Indonesia Raya diciptakan oleh?|W.R. Supratman|Ir. Sukarno|Sultan Hamid II|Ibu Sud|A
+Lirik lagu kebangsaan Indonesia Raya terdiri atas ... bait?|Satu|Dua|Tiga|Empat|C
+W.R. Supratman pertama kali melagukan lagu Indonesia Raya menggunakan alat musik?|Gitar|Piano|Biola|Angklung|C
+Menyanyikan lagu kebangsaan Indonesia Raya menunjukkan sikap?|Malas belajar|Cinta tanah air|Sombong|Tidak peduli|B
+Lambang negara Indonesia adalah?|Harimau Sumatera|Garuda Pancasila|Komodo|Elang Jawa|B
+Warna dasar pada lambang Burung Garuda Pancasila adalah?|Merah|Putih|Keemasan|Hitam|C
+Semboyan negara Indonesia yang tertulis pada pita yang dicengkeram Burung Garuda adalah?|Tut Wuri Handayani|Bhinneka Tunggal Ika|Indonesia Raya|Pancasila|B
+Lagu "Garuda Pancasila" diciptakan oleh?|W.R. Supratman|Ibu Sud|Prohar Sudharnoto|Pak Kasur|C
+Simbol sila pertama Pancasila adalah?|Rantai|Bintang|Pohon beringin|Kepala banteng|B
+Bunyi sila pertama Pancasila adalah?|Persatuan Indonesia|Kemanusiaan yang adil dan beradab|Ketuhanan Yang Maha Esa|Keadilan sosial bagi seluruh rakyat Indonesia|C
+Simbol sila kedua Pancasila adalah?|Bintang|Rantai|Pohon beringin|Padi dan kapas|B
+Simbol sila ketiga Pancasila yang berbunyi "Persatuan Indonesia" adalah?|Pohon beringin|Kepala banteng|Rantai|Bintang|A
+Simbol sila keempat Pancasila adalah?|Bintang|Pohon beringin|Kepala banteng|Padi dan kapas|C
+Simbol sila kelima Pancasila adalah?|Rantai|Kepala banteng|Pohon beringin|Padi dan kapas|D
+Warna latar belakang pada simbol sila kelima Pancasila (padi dan kapas) adalah?|Merah|Putih|Hitam|Kuning|B
+Sila kedua Pancasila mengajarkan kita tentang?|Persatuan|Kemanusiaan|Musyawarah|Ketuhanan|B
+Sikap suka berbagi dan bersikap adil merupakan pengamalan Pancasila sila ke?|Satu|Dua|Tiga|Lima|D
+Bagian rumah yang digunakan untuk menerima tamu adalah?|Dapur|Kamar mandi|Ruang tamu|Kamar tidur|C
+Bagian rumah yang digunakan untuk memasak adalah?|Ruang keluarga|Dapur|Halaman|Ruang tamu|B
+Bagian rumah yang digunakan untuk berkumpul bersama keluarga adalah?|Ruang keluarga|Kamar mandi|Dapur|Gudang|A
+Permainan tradisional Rangku Alu berasal dari daerah?|Jawa Tengah|Bali|Nusa Tenggara Timur|Sumatera Barat|C
+Peta yang menggambarkan lokasi suatu tempat disebut?|Gambar|Denah|Foto|Lukisan|B
+Rumah adat Tongkonan berasal dari daerah?|Sumatera Barat|Jawa Tengah|Sulawesi Selatan|Kalimantan Barat|C
+Rumah adat Gadang berasal dari daerah?|Sumatera Barat|Papua Pegunungan|Sulawesi Selatan|Jawa Tengah|A
+Rumah adat Joglo berasal dari daerah?|Kalimantan Barat|Jawa Tengah|Sumatera Barat|Sulawesi Selatan|B
+Rumah adat Honai berasal dari daerah?|Papua Pegunungan|Jawa Tengah|Sumatera Barat|Kalimantan Barat|A
+Rumah adat Panjang berasal dari daerah?|Sulawesi Selatan|Kalimantan Barat|Papua Pegunungan|Jawa Tengah|B
+Lagu "Rumahku Indonesiaku" diciptakan oleh?|Canny Ilmiati|Etika Indah Febriani|Pak Kasur|Ibu Sud|B
+Dengan bergotong royong, pekerjaan yang berat akan terasa lebih?|Sulit|Lama|Ringan|Melelahkan|C
+Kebersihan lingkungan rumah menjadi tanggung jawab?|Ayah saja|Ibu saja|Adik dan kakak saja|Seluruh anggota keluarga|D
+Tradisi gotong royong yang berasal dari Bali disebut?|Ronda|Ngayah|Piket|Arisan|B
+Arti dari sikap tulus ikhlas dalam bergotong royong adalah bekerja tanpa mengharap?|Teman|Imbalan|Selesai|Kebersihan|B
+Wilayah pulau-pulau di Indonesia terbentang dari Sabang sampai?|Jakarta|Surabaya|Merauke|Makassar|C
+Berikut ini yang bukan termasuk nama pulau besar di Indonesia adalah?|Sumatera|Kalimantan|Sulawesi|Malaysia|D
+Jika desa tetangga tertimpa musibah gempa bumi, sikap kita sebaiknya?|Membiarkan saja|Tidak peduli|Membantu dengan berbagi makanan|Menertawakannya|C
+Kebersihan lingkungan sekolah merupakan tanggung jawab?|Penjaga sekolah saja|Kepala sekolah saja|Guru saja|Semua warga sekolah|D
+Alat kebersihan yang digunakan untuk membersihkan debu adalah?|Penghapus|Kemoceng|Sapu lidi|Ember|B
+Susunan gambar-gambar yang digunting dan ditempel sehingga membentuk gambar baru disebut?|Denah|Peta|Montase|Poster|C
+Jika melihat teman sedang bertengkar di sekolah, sikap kepedulian kita adalah?|Membiarkannya|Ikut bertengkar|Memisahkan dan melapor guru|Menonton sambil tertawa|C
+Dengan adanya kebersamaan di sekolah, semua murid akan menjadi?|Bermalas-malasan|Semangat belajar|Tidak nyaman|Sering bertengkar|B
+Kepedulian di lingkungan sekolah dapat diciptakan dengan cara?|Saling bermusuhan|Saling mengejek|Saling menyayangi|Saling membeda-bedakan|C
