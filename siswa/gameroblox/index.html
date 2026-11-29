@@ -6,7 +6,6 @@
   <title>Quiz Obby 3D - Gaya Roblox</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
     html, body {
@@ -15,25 +14,31 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
-      background: #87CEEB;
-      font-family: 'Inter', sans-serif;
+      background: #7dd3fc;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
     }
-    .font-game { font-family: 'Fredoka', sans-serif; }
+    .font-game {
+      font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
     #game-canvas {
       display: block;
       width: 100%;
       height: 100%;
       touch-action: none;
     }
+
     /* Tombol bergaya game */
     .btn-game {
       transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
       box-shadow: 0 4px 0 rgba(0,0,0,0.28);
+      cursor: pointer;
     }
     .btn-game:hover { filter: brightness(1.08); transform: translateY(-1px); }
     .btn-game:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0,0,0,0.28); }
 
-    /* Garis pembatas split screen */
+    /* Garis pembatas split screen 2P */
     #split-divider {
       position: fixed;
       top: 0;
@@ -41,8 +46,8 @@
       left: 50%;
       width: 4px;
       transform: translateX(-50%);
-      background: rgba(255, 255, 255, 0.85);
-      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 0 12px rgba(0,0,0,0.45);
       z-index: 15;
       pointer-events: none;
       display: none;
@@ -53,9 +58,9 @@
       background: rgba(15, 23, 42, 0.28);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
-      border: 2px solid rgba(255, 255, 255, 0.35);
-      color: rgba(255, 255, 255, 0.92);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.25);
+      border: 2px solid rgba(255, 255, 255, 0.36);
+      color: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.28);
       transition: transform 0.08s ease, background-color 0.1s ease, border-color 0.1s ease, box-shadow 0.1s ease;
       touch-action: none;
       pointer-events: auto;
@@ -66,24 +71,27 @@
     }
     .ctrl-btn:hover {
       background: rgba(255, 255, 255, 0.22);
-      border-color: rgba(255, 255, 255, 0.6);
+      border-color: rgba(255, 255, 255, 0.65);
     }
     .ctrl-btn.is-pressed {
       transform: scale(0.91);
-      background: rgba(56, 189, 248, 0.45);
+      background: rgba(56, 189, 248, 0.5);
       border-color: rgba(255, 255, 255, 0.95);
-      box-shadow: 0 0 18px rgba(56, 189, 248, 0.55), inset 0 0 8px rgba(255, 255, 255, 0.4);
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.6), inset 0 0 8px rgba(255, 255, 255, 0.45);
     }
     .ctrl-btn-jump.is-pressed {
-      background: rgba(52, 211, 153, 0.52);
-      box-shadow: 0 0 20px rgba(52, 211, 153, 0.6), inset 0 0 8px rgba(255, 255, 255, 0.45);
+      background: rgba(52, 211, 153, 0.55);
+      box-shadow: 0 0 20px rgba(52, 211, 153, 0.65), inset 0 0 8px rgba(255, 255, 255, 0.45);
     }
     .ctrl-btn-p2.is-pressed {
-      background: rgba(251, 113, 133, 0.5);
-      box-shadow: 0 0 18px rgba(251, 113, 133, 0.6), inset 0 0 8px rgba(255, 255, 255, 0.4);
+      background: rgba(251, 113, 133, 0.55);
+      box-shadow: 0 0 18px rgba(251, 113, 133, 0.65), inset 0 0 8px rgba(255, 255, 255, 0.45);
     }
 
-    textarea { user-select: text; -webkit-user-select: text; }
+    textarea, input[type="text"], input[type="url"] {
+      user-select: text;
+      -webkit-user-select: text;
+    }
   </style>
 </head>
 <body>
@@ -93,63 +101,63 @@
   <!-- Garis Pembatas Mode 2 Player -->
   <div id="split-divider"></div>
 
-  <!-- Bar Menu Atas -->
+  <!-- ======================================================================= -->
+  <!-- HUD ATAS (TIMER, MENU, KONTROL, SUARA, RESET)                           -->
+  <!-- ======================================================================= -->
   <header class="fixed top-2 left-2 right-2 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
     <div class="flex items-center gap-2 pointer-events-auto bg-slate-900/80 backdrop-blur-md px-3 py-1.5 rounded-2xl border border-white/15 shadow-lg">
-      <span class="font-game text-lg sm:text-xl text-yellow-400 tracking-wide">⚡ QUIZ OBBY 3D</span>
-      <span id="timer-display" class="ml-2 px-2.5 py-0.5 rounded-xl bg-slate-800 text-white font-mono text-sm font-bold border border-white/10">00:00</span>
+      <span class="font-game text-base sm:text-lg text-yellow-400">⚡ QUIZ OBBY 3D</span>
+      <span id="timer-display" class="ml-1 px-2.5 py-0.5 rounded-xl bg-slate-800 text-white font-mono text-xs sm:text-sm font-bold border border-white/10">00:00</span>
     </div>
 
-    <div class="flex flex-wrap items-center gap-2 pointer-events-auto">
-      <button id="btn-mode-1p" class="btn-game bg-sky-500 text-white font-game text-sm px-3.5 py-1.5 rounded-xl border-2 border-sky-300">
-        1 Player
+    <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 pointer-events-auto">
+      <button id="btn-open-menu" class="btn-game bg-indigo-600 text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-indigo-400">
+        🏠 Menu
       </button>
-      <button id="btn-mode-2p" class="btn-game bg-orange-500 text-white font-game text-sm px-3.5 py-1.5 rounded-xl border-2 border-orange-300">
-        2 Player (1v1)
-      </button>
-      <button id="btn-import" class="btn-game bg-purple-600 text-white font-game text-sm px-3.5 py-1.5 rounded-xl border-2 border-purple-400">
-        📝 Import Soal
-      </button>
-      <button id="btn-toggle-controls" class="btn-game bg-slate-900/45 backdrop-blur-md text-white font-game text-sm px-3.5 py-1.5 rounded-xl border-2 border-white/35" title="Tampilkan atau sembunyikan tombol kontrol layar">
+      <button id="btn-toggle-controls" class="btn-game bg-slate-900/55 backdrop-blur-md text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-white/35" title="Tampilkan atau sembunyikan tombol kontrol layar">
         🎮 Kontrol: ON
       </button>
-      <button id="btn-reset" class="btn-game bg-emerald-500 text-white font-game text-sm px-3.5 py-1.5 rounded-xl border-2 border-emerald-300">
+      <button id="btn-toggle-sound" class="btn-game bg-slate-900/55 backdrop-blur-md text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-white/35" title="Aktifkan atau matikan efek suara">
+        🔊 Suara: ON
+      </button>
+      <button id="btn-reset" class="btn-game bg-emerald-500 text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-emerald-300">
         🔄 Reset
       </button>
     </div>
   </header>
 
-  <!-- HUD Pertanyaan Mode 1 Player -->
+  <!-- ======================================================================= -->
+  <!-- HUD PERTANYAAN (MODE 1 PLAYER & MODE 2 PLAYER)                          -->
+  <!-- ======================================================================= -->
   <div id="hud-1p" class="fixed top-16 left-1/2 -translate-x-1/2 z-10 w-[92%] max-w-2xl pointer-events-none">
-    <div class="bg-slate-900/80 backdrop-blur-md text-white px-5 py-3 rounded-2xl border-2 border-sky-400/60 shadow-xl text-center">
+    <div class="bg-slate-900/80 backdrop-blur-md text-white px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl border-2 border-sky-400/70 shadow-xl text-center">
       <div id="hud-1p-status" class="text-xs sm:text-sm font-bold text-yellow-300 uppercase tracking-wider mb-0.5">Soal 1 / 5</div>
-      <div id="hud-1p-question" class="font-game text-base sm:text-xl leading-snug">Memuat soal...</div>
+      <div id="hud-1p-question" class="font-game text-sm sm:text-xl leading-snug">Memuat soal...</div>
     </div>
   </div>
 
-  <!-- HUD Pertanyaan Mode 2 Player (Kiri & Kanan) -->
   <div id="hud-2p" class="fixed top-16 left-0 right-0 z-10 hidden pointer-events-none px-2 sm:px-4">
-    <div class="grid grid-cols-2 gap-3 sm:gap-6">
+    <div class="grid grid-cols-2 gap-2.5 sm:gap-6">
       <!-- HUD Player 1 (Kiri) -->
-      <div class="bg-slate-900/80 backdrop-blur-md text-white px-3 sm:px-4 py-2.5 rounded-2xl border-2 border-sky-400 shadow-xl text-center">
-        <div class="flex items-center justify-between text-xs font-bold mb-0.5">
+      <div class="bg-slate-900/80 backdrop-blur-md text-white px-3 sm:px-4 py-2 rounded-2xl border-2 border-sky-400 shadow-xl text-center">
+        <div class="flex items-center justify-between text-[11px] sm:text-xs font-bold mb-0.5">
           <span class="text-sky-400">🔵 PLAYER 1</span>
           <span id="hud-p1-status" class="text-yellow-300">Soal 1 / 5</span>
         </div>
-        <div id="hud-p1-question" class="font-game text-sm sm:text-base leading-snug">Memuat soal...</div>
+        <div id="hud-p1-question" class="font-game text-xs sm:text-base leading-snug">Memuat soal...</div>
       </div>
       <!-- HUD Player 2 (Kanan) -->
-      <div class="bg-slate-900/80 backdrop-blur-md text-white px-3 sm:px-4 py-2.5 rounded-2xl border-2 border-rose-400 shadow-xl text-center">
-        <div class="flex items-center justify-between text-xs font-bold mb-0.5">
+      <div class="bg-slate-900/80 backdrop-blur-md text-white px-3 sm:px-4 py-2 rounded-2xl border-2 border-rose-400 shadow-xl text-center">
+        <div class="flex items-center justify-between text-[11px] sm:text-xs font-bold mb-0.5">
           <span class="text-rose-400">🔴 PLAYER 2</span>
           <span id="hud-p2-status" class="text-yellow-300">Soal 1 / 5</span>
         </div>
-        <div id="hud-p2-question" class="font-game text-sm sm:text-base leading-snug">Memuat soal...</div>
+        <div id="hud-p2-question" class="font-game text-xs sm:text-base leading-snug">Memuat soal...</div>
       </div>
     </div>
   </div>
 
-  <!-- Petunjuk Kontrol Bawah -->
+  <!-- Petunjuk Kontrol Keyboard (Desktop) -->
   <div id="controls-hint" class="fixed bottom-3 left-1/2 -translate-x-1/2 z-10 pointer-events-none hidden md:block">
     <div id="controls-text" class="bg-slate-900/65 backdrop-blur-md text-white/95 text-xs px-4 py-1.5 rounded-full border border-white/15 shadow-lg whitespace-nowrap">
       <b>WASD / Panah:</b> Lari &nbsp;|&nbsp; <b>Spasi:</b> Lompat &nbsp;|&nbsp; <b>Geser Mouse:</b> Putar Kamera &nbsp;|&nbsp; <b>Scroll:</b> Zoom
@@ -173,14 +181,12 @@
       <div></div>
     </div>
 
-    <!-- Tombol Putar Kamera & Lompat Kanan Bawah -->
+    <!-- Putar Kamera & Lompat Kanan Bawah -->
     <div class="absolute bottom-5 right-5 sm:bottom-7 sm:right-7 flex flex-col items-end gap-3">
-      <!-- Putar Kamera Kiri / Kanan -->
       <div class="flex items-center gap-2.5">
         <button class="ctrl-btn w-12 h-12 sm:w-14 sm:h-14 rounded-2xl text-xl font-bold" data-control="cam_left" aria-label="Putar Kamera Kiri" title="Putar Kamera Kiri">↺</button>
         <button class="ctrl-btn w-12 h-12 sm:w-14 sm:h-14 rounded-2xl text-xl font-bold" data-control="cam_right" aria-label="Putar Kamera Kanan" title="Putar Kamera Kanan">↻</button>
       </div>
-      <!-- Tombol Lompat Bulat Besar -->
       <button class="ctrl-btn ctrl-btn-jump w-24 h-24 sm:w-28 sm:h-28 rounded-full flex-col gap-0.5 font-game" data-control="p1_jump" aria-label="Lompat">
         <span class="text-2xl sm:text-3xl leading-none">⤊</span>
         <span class="text-xs sm:text-sm tracking-wider">LOMPAT</span>
@@ -192,90 +198,155 @@
   <!-- TOMBOL KONTROL TRANSPARAN DI LAYAR (2 PLAYER SPLIT-SCREEN)              -->
   <!-- ======================================================================= -->
   <div id="touch-controls-2p" class="fixed inset-0 z-20 pointer-events-none hidden">
-    <!-- Area Kontrol Player 1 (Sisi Kiri Layar) -->
-    <div class="absolute bottom-3 left-0 w-1/2 px-3 sm:px-5 flex items-end justify-between">
-      <!-- D-Pad Kompak P1 -->
+    <!-- Area Kontrol Player 1 (Kiri Bawah) -->
+    <div class="absolute bottom-3 left-0 w-1/2 px-2.5 sm:px-5 flex items-end justify-between">
       <div class="grid grid-cols-3 grid-rows-3 gap-1.5 w-32 h-32 sm:w-36 sm:h-36">
         <div></div>
         <button class="ctrl-btn rounded-xl text-base sm:text-lg font-bold" data-control="p1_up" aria-label="P1 Maju">▲</button>
         <div></div>
         <button class="ctrl-btn rounded-xl text-base sm:text-lg font-bold" data-control="p1_left" aria-label="P1 Kiri">◀</button>
-        <div class="flex items-center justify-center text-[10px] font-game text-sky-300/90 bg-slate-900/25 rounded-full border border-sky-300/30 m-1">P1</div>
+        <div class="flex items-center justify-center text-[10px] font-game text-sky-300 bg-slate-900/30 rounded-full border border-sky-300/35 m-1">P1</div>
         <button class="ctrl-btn rounded-xl text-base sm:text-lg font-bold" data-control="p1_right" aria-label="P1 Kanan">▶</button>
         <div></div>
         <button class="ctrl-btn rounded-xl text-base sm:text-lg font-bold" data-control="p1_down" aria-label="P1 Mundur">▼</button>
         <div></div>
       </div>
-      <!-- Tombol Lompat P1 -->
-      <button class="ctrl-btn ctrl-btn-jump w-20 h-20 sm:w-24 sm:h-24 rounded-full flex-col font-game border-sky-300/50" data-control="p1_jump" aria-label="P1 Lompat">
+      <button class="ctrl-btn ctrl-btn-jump w-20 h-20 sm:w-24 sm:h-24 rounded-full flex-col font-game border-sky-300/60" data-control="p1_jump" aria-label="P1 Lompat">
         <span class="text-xl sm:text-2xl leading-none">⤊</span>
         <span class="text-[11px] sm:text-xs">LOMPAT</span>
       </button>
     </div>
 
-    <!-- Area Kontrol Player 2 (Sisi Kanan Layar) -->
-    <div class="absolute bottom-3 right-0 w-1/2 px-3 sm:px-5 flex items-end justify-between">
-      <!-- D-Pad Kompak P2 -->
+    <!-- Area Kontrol Player 2 (Kanan Bawah) -->
+    <div class="absolute bottom-3 right-0 w-1/2 px-2.5 sm:px-5 flex items-end justify-between">
       <div class="grid grid-cols-3 grid-rows-3 gap-1.5 w-32 h-32 sm:w-36 sm:h-36">
         <div></div>
         <button class="ctrl-btn ctrl-btn-p2 rounded-xl text-base sm:text-lg font-bold" data-control="p2_up" aria-label="P2 Maju">▲</button>
         <div></div>
         <button class="ctrl-btn ctrl-btn-p2 rounded-xl text-base sm:text-lg font-bold" data-control="p2_left" aria-label="P2 Kiri">◀</button>
-        <div class="flex items-center justify-center text-[10px] font-game text-rose-300/90 bg-slate-900/25 rounded-full border border-rose-300/30 m-1">P2</div>
+        <div class="flex items-center justify-center text-[10px] font-game text-rose-300 bg-slate-900/30 rounded-full border border-rose-300/35 m-1">P2</div>
         <button class="ctrl-btn ctrl-btn-p2 rounded-xl text-base sm:text-lg font-bold" data-control="p2_right" aria-label="P2 Kanan">▶</button>
         <div></div>
         <button class="ctrl-btn ctrl-btn-p2 rounded-xl text-base sm:text-lg font-bold" data-control="p2_down" aria-label="P2 Mundur">▼</button>
         <div></div>
       </div>
-      <!-- Tombol Lompat P2 -->
-      <button class="ctrl-btn ctrl-btn-jump ctrl-btn-p2 w-20 h-20 sm:w-24 sm:h-24 rounded-full flex-col font-game border-rose-300/50" data-control="p2_jump" aria-label="P2 Lompat">
+      <button class="ctrl-btn ctrl-btn-jump ctrl-btn-p2 w-20 h-20 sm:w-24 sm:h-24 rounded-full flex-col font-game border-rose-300/60" data-control="p2_jump" aria-label="P2 Lompat">
         <span class="text-xl sm:text-2xl leading-none">⤊</span>
         <span class="text-[11px] sm:text-xs">LOMPAT</span>
       </button>
     </div>
   </div>
 
-  <!-- Toast Notifikasi Singkat -->
-  <div id="toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-30 pointer-events-none opacity-0 transition-opacity duration-200">
-    <div id="toast-inner" class="px-5 py-2 rounded-2xl font-game text-base text-white shadow-xl border-2"></div>
+  <!-- Toast Notifikasi -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200">
+    <div id="toast-inner" class="px-5 py-2 rounded-2xl font-game text-sm sm:text-base text-white shadow-xl border-2 text-center"></div>
   </div>
 
-  <!-- Modal Import Soal -->
-  <div id="import-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
-    <div class="bg-slate-900 text-white w-full max-w-2xl rounded-3xl border-2 border-purple-400/50 shadow-2xl p-5 sm:p-6">
-      <div class="flex items-center justify-between mb-3">
-        <h2 class="font-game text-2xl text-purple-300">📝 Import Soal dari Teks</h2>
-        <button id="btn-close-import" class="text-slate-400 hover:text-white text-2xl font-bold px-2">&times;</button>
+  <!-- ======================================================================= -->
+  <!-- MENU UTAMA (OVERLAY DENGAN STATUS BADGE SOAL.TXT)                       -->
+  <!-- ======================================================================= -->
+  <div id="main-menu-overlay" class="fixed inset-0 z-30 flex items-center justify-center bg-slate-950/65 backdrop-blur-sm p-4">
+    <div class="bg-gradient-to-b from-slate-800/95 to-slate-900/95 text-white w-full max-w-lg rounded-3xl border-2 border-sky-400/50 shadow-2xl p-6 text-center">
+      <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-600 text-3xl shadow-lg mb-3">
+        ⚡
       </div>
-      <p class="text-xs sm:text-sm text-slate-300 mb-3">
-        Masukkan 1 soal per baris dengan format:<br>
-        <code class="text-yellow-300 bg-slate-800 px-2 py-0.5 rounded">Pertanyaan|Opsi A|Opsi B|Opsi C|Opsi D|Kunci</code>
-        (Kunci: <b>A</b>, <b>B</b>, <b>C</b>, atau <b>D</b>)
+      <h1 class="font-game text-3xl sm:text-4xl text-yellow-400 tracking-wide mb-1">QUIZ OBBY 3D</h1>
+      <p class="text-slate-300 text-xs sm:text-sm mb-4">Lari, lompat ke pijakan jawaban yang benar, dan capai garis FINISH!</p>
+
+      <!-- Lencana Status Pemuatan soal.txt -->
+      <div id="source-badge" class="inline-block text-xs sm:text-sm font-semibold px-4 py-2 rounded-2xl border mb-5 bg-slate-800/90 border-slate-600 text-slate-200">
+        ⏳ Memeriksa soal.txt...
+      </div>
+
+      <!-- Pilihan Mode Bermain -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+        <button id="menu-btn-1p" class="btn-game bg-gradient-to-r from-sky-500 to-blue-600 text-white font-game text-lg py-3.5 px-4 rounded-2xl border-2 border-sky-300 flex flex-col items-center">
+          <span>🏃 Main 1 Player</span>
+          <span class="text-[11px] font-normal text-sky-100 mt-0.5">Kamera 3D Bebas Putar</span>
+        </button>
+        <button id="menu-btn-2p" class="btn-game bg-gradient-to-r from-orange-500 to-rose-500 text-white font-game text-lg py-3.5 px-4 rounded-2xl border-2 border-orange-300 flex flex-col items-center">
+          <span>⚔️ Main 2 Player (1v1)</span>
+          <span class="text-[11px] font-normal text-orange-100 mt-0.5">Layar Terbagi (Split-Screen)</span>
+        </button>
+      </div>
+
+      <!-- Tombol Pengelolaan Soal -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-3 border-t border-white/10">
+        <button id="menu-btn-reload-soal" class="btn-game bg-slate-700 hover:bg-slate-600 text-white font-game text-sm py-2.5 px-4 rounded-xl border border-slate-500">
+          🔄 Muat Ulang soal.txt
+        </button>
+        <button id="menu-btn-import" class="btn-game bg-purple-600 hover:bg-purple-500 text-white font-game text-sm py-2.5 px-4 rounded-xl border border-purple-400">
+          📝 Import Soal / URL
+        </button>
+      </div>
+
+      <button id="menu-btn-resume" class="hidden mt-3 w-full text-xs sm:text-sm text-slate-300 hover:text-white underline cursor-pointer">
+        Lanjutkan permainan yang sedang berjalan
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- MODAL IMPORT SOAL (PASTE TEKS & LINK ONLINE GITHUB RAW / SHEETS CSV)    -->
+  <!-- ======================================================================= -->
+  <div id="import-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 text-white w-full max-w-2xl rounded-3xl border-2 border-purple-400/60 shadow-2xl p-5 sm:p-6 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-game text-xl sm:text-2xl text-purple-300">📝 Import Soal (Teks & Online)</h2>
+        <button id="btn-close-import" class="text-slate-400 hover:text-white text-2xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+
+      <!-- Bagian 1: Ambil dari URL (GitHub Raw / Google Sheets CSV) -->
+      <div class="bg-slate-800/80 rounded-2xl p-3.5 border border-slate-700 mb-4">
+        <label class="block text-xs sm:text-sm font-bold text-sky-300 mb-1.5">🌐 Ambil dari Link Online (GitHub Raw / Google Sheets CSV)</label>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input id="import-url-input" type="url" placeholder="https://raw.githubusercontent.com/.../soal.txt atau link CSV" class="flex-1 rounded-xl bg-slate-950 border border-slate-700 px-3 py-2 text-xs sm:text-sm text-white focus:outline-none focus:border-sky-400" />
+          <button id="btn-fetch-url" class="btn-game bg-sky-500 text-white font-game text-xs sm:text-sm px-4 py-2 rounded-xl border border-sky-300 whitespace-nowrap">
+            📥 Ambil Link
+          </button>
+        </div>
+      </div>
+
+      <!-- Bagian 2: Paste Manual -->
+      <p class="text-xs sm:text-sm text-slate-300 mb-2">
+        Atau ketik / <i>paste</i> soal di bawah (1 soal per baris, pemisah <code class="text-yellow-300 bg-slate-800 px-1.5 py-0.5 rounded">|</code> atau koma CSV):<br>
+        <code class="text-emerald-300 bg-slate-800 px-2 py-0.5 rounded inline-block mt-1">Pertanyaan|Opsi A|Opsi B|Opsi C|Opsi D|Kunci</code>
       </p>
-      <textarea id="import-textarea" rows="8" class="w-full rounded-2xl bg-slate-950 border border-slate-700 p-3 text-xs sm:text-sm font-mono text-emerald-300 focus:outline-none focus:border-purple-400"></textarea>
+      <textarea id="import-textarea" rows="7" class="w-full rounded-2xl bg-slate-950 border border-slate-700 p-3 text-xs sm:text-sm font-mono text-emerald-300 focus:outline-none focus:border-purple-400"></textarea>
+
       <div id="import-error" class="text-rose-400 text-xs sm:text-sm mt-2 min-h-[20px]"></div>
-      <div class="flex flex-wrap items-center justify-between gap-3 mt-3">
-        <button id="btn-example-import" class="btn-game bg-sky-600 text-white font-game text-sm px-4 py-2 rounded-xl border-2 border-sky-400">📋 Muat Contoh Soal</button>
-        <div class="flex flex-wrap gap-3">
-          <button id="btn-cancel-import" class="btn-game bg-slate-700 text-white font-game px-5 py-2 rounded-xl">Batal</button>
-          <button id="btn-save-import" class="btn-game bg-emerald-500 text-white font-game px-5 py-2 rounded-xl border-2 border-emerald-300">Simpan & Mulai Ulang</button>
+
+      <div class="flex flex-wrap items-center justify-between gap-2.5 mt-3">
+        <button id="btn-example-import" class="btn-game bg-indigo-600 text-white font-game text-xs sm:text-sm px-4 py-2 rounded-xl border border-indigo-400">
+          📋 Muat Contoh
+        </button>
+        <div class="flex flex-wrap gap-2.5">
+          <button id="btn-cancel-import" class="btn-game bg-slate-700 text-white font-game text-xs sm:text-sm px-4 py-2 rounded-xl">Batal</button>
+          <button id="btn-save-import" class="btn-game bg-emerald-500 text-white font-game text-xs sm:text-sm px-5 py-2 rounded-xl border-2 border-emerald-300">
+            Simpan & Mainkan
+          </button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Overlay Pemenang -->
+  <!-- ======================================================================= -->
+  <!-- OVERLAY PEMENANG                                                        -->
+  <!-- ======================================================================= -->
   <div id="winner-overlay" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
     <div class="bg-gradient-to-b from-slate-800 to-slate-900 text-white w-full max-w-md rounded-3xl border-4 border-yellow-400 shadow-2xl p-6 text-center">
       <div class="text-5xl mb-2">🏆</div>
       <h2 id="winner-title" class="font-game text-3xl text-yellow-400 mb-1">PLAYER 1 MENANG!</h2>
       <p id="winner-time" class="text-slate-300 text-base mb-5">Waktu tempuh: 00:24</p>
-      <div class="flex justify-center gap-3">
-        <button id="btn-play-again" class="btn-game bg-emerald-500 text-white font-game text-lg px-6 py-2.5 rounded-2xl border-2 border-emerald-300">
-          Main Lagi
+      <div class="flex flex-wrap justify-center gap-3">
+        <button id="btn-play-again" class="btn-game bg-emerald-500 text-white font-game text-base px-5 py-2.5 rounded-2xl border-2 border-emerald-300">
+          🔄 Main Lagi
         </button>
-        <button id="btn-switch-mode" class="btn-game bg-sky-500 text-white font-game text-lg px-6 py-2.5 rounded-2xl border-2 border-sky-300">
-          Ganti Mode
+        <button id="btn-switch-mode" class="btn-game bg-sky-500 text-white font-game text-base px-5 py-2.5 rounded-2xl border-2 border-sky-300">
+          ⚔️ Ganti Mode
+        </button>
+        <button id="btn-winner-menu" class="btn-game bg-slate-700 text-white font-game text-base px-5 py-2.5 rounded-2xl border-2 border-slate-500">
+          🏠 Menu
         </button>
       </div>
     </div>
@@ -283,9 +354,10 @@
 
   <script>
     // =========================================================================
-    // 1. DATA SOAL DEFAULT & PARSER
+    // 1. DATA SOAL BAWAAN, PARSER PIPE & CSV, DAN AUTO-LOADER SOAL.TXT
     // =========================================================================
     const DEFAULT_QUESTIONS_TEXT = [
+      "# Format: Pertanyaan|Opsi A|Opsi B|Opsi C|Opsi D|Kunci (A/B/C/D)",
       "Ibu kota Indonesia adalah?|Bandung|Jakarta|Surabaya|Medan|B",
       "Hasil dari 8 x 7 adalah?|54|56|64|48|B",
       "Planet terdekat dari Matahari?|Merkurius|Venus|Mars|Bumi|A",
@@ -294,20 +366,75 @@
     ].join("\n");
 
     let questions = [];
+    let hasStartedOnce = false;
 
+    /**
+     * Memecah 1 baris CSV dengan dukungan tanda kutip ganda (contoh: "A, B", C)
+     */
+    function splitCSVLine(line) {
+      const result = [];
+      let current = "";
+      let inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+          if (inQuotes && line[i + 1] === '"') {
+            current += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+        } else if (ch === "," && !inQuotes) {
+          result.push(current.trim());
+          current = "";
+        } else {
+          current += ch;
+        }
+      }
+      result.push(current.trim());
+      return result;
+    }
+
+    /**
+     * Mem-parsing teks mentah menjadi daftar objek soal.
+     * Mendukung format Pipe (|) dan fallback CSV (,) serta mengabaikan komentar (#).
+     */
     function parseQuestions(rawText) {
+      if (!rawText || typeof rawText !== "string") return [];
       const lines = rawText.split(/\r?\n/);
       const parsed = [];
-      for (const line of lines) {
-        const trimmed = line.trim();
-        if (!trimmed) continue;
-        const parts = trimmed.split("|").map(s => s.trim());
+
+      for (const rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line || line.startsWith("#")) continue;
+
+        let parts;
+        if (line.includes("|")) {
+          parts = line.split("|").map(s => s.trim());
+        } else {
+          parts = splitCSVLine(line);
+        }
+
+        // Ambil 6 kolom terakhir/pertama yang valid (mendukung format Google Forms yang punya Timestamp di kolom 0)
         if (parts.length >= 6) {
-          const ans = parts[5].toUpperCase();
-          if (["A", "B", "C", "D"].includes(ans)) {
+          let offset = 0;
+          // Jika kolom 6 bukan A/B/C/D tetapi kolom 7 adalah A/B/C/D (misal ada Timestamp di kolom 0)
+          const col5 = (parts[5] || "").toUpperCase();
+          const col6 = (parts[6] || "").toUpperCase();
+          if (!["A", "B", "C", "D"].includes(col5) && ["A", "B", "C", "D"].includes(col6)) {
+            offset = 1;
+          }
+
+          const ans = (parts[offset + 5] || "").toUpperCase();
+          if (["A", "B", "C", "D"].includes(ans) && parts[offset]) {
             parsed.push({
-              q: parts[0],
-              options: { A: parts[1], B: parts[2], C: parts[3], D: parts[4] },
+              q: parts[offset],
+              options: {
+                A: parts[offset + 1] || "-",
+                B: parts[offset + 2] || "-",
+                C: parts[offset + 3] || "-",
+                D: parts[offset + 4] || "-"
+              },
               ans: ans
             });
           }
@@ -316,11 +443,85 @@
       return parsed;
     }
 
+    /**
+     * Memperbarui lencana status sumber soal pada Menu Utama
+     */
+    function setSourceBadge(type, message) {
+      const badge = document.getElementById("source-badge");
+      badge.textContent = message;
+      if (type === "success") {
+        badge.className = "inline-block text-xs sm:text-sm font-semibold px-4 py-2 rounded-2xl border mb-5 bg-emerald-500/20 border-emerald-400/60 text-emerald-200";
+      } else if (type === "info") {
+        badge.className = "inline-block text-xs sm:text-sm font-semibold px-4 py-2 rounded-2xl border mb-5 bg-sky-500/20 border-sky-400/50 text-sky-200";
+      } else {
+        badge.className = "inline-block text-xs sm:text-sm font-semibold px-4 py-2 rounded-2xl border mb-5 bg-amber-500/20 border-amber-400/50 text-amber-200";
+      }
+    }
+
+    /**
+     * Memuat soal dari URL (default: ./soal.txt atau dari parameter ?soal=<url>)
+     */
+    async function loadOnlineQuestions(customUrl = null, showFeedbackToast = false) {
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramUrl = urlParams.get("soal");
+      const targetUrl = customUrl || paramUrl || "./soal.txt";
+      const isDefaultLocalFile = !customUrl && !paramUrl;
+
+      // Tambahkan parameter cache-busting agar perubahan di GitHub langsung terbaca
+      const sep = targetUrl.includes("?") ? "&" : "?";
+      const fetchUrl = `${targetUrl}${sep}t=${Date.now()}`;
+
+      setSourceBadge("loading", "⏳ Memuat soal online...");
+
+      try {
+        const res = await fetch(fetchUrl, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        const parsed = parseQuestions(text);
+
+        if (parsed.length > 0) {
+          questions = parsed;
+          document.getElementById("import-textarea").value = text.trim();
+          const label = isDefaultLocalFile
+            ? `✓ ${questions.length} soal dimuat dari soal.txt`
+            : `✓ ${questions.length} soal dimuat dari link online`;
+          setSourceBadge("success", label);
+          if (showFeedbackToast) {
+            showToast(label, "bg-emerald-500 border-emerald-300");
+          }
+          return true;
+        } else {
+          throw new Error("Format soal kosong atau tidak valid");
+        }
+      } catch (err) {
+        // Fallback halus ke soal bawaan
+        if (questions.length === 0) {
+          questions = parseQuestions(DEFAULT_QUESTIONS_TEXT);
+          document.getElementById("import-textarea").value = DEFAULT_QUESTIONS_TEXT;
+        }
+        if (isDefaultLocalFile) {
+          setSourceBadge("info", "ℹ Menggunakan soal bawaan (upload soal.txt di GitHub untuk soal kustom)");
+          if (showFeedbackToast) {
+            showToast("soal.txt tidak ditemukan, memakai soal bawaan", "bg-sky-600 border-sky-300");
+          }
+        } else {
+          setSourceBadge("info", "ℹ Gagal memuat link online, memakai soal yang tersedia");
+          if (showFeedbackToast) {
+            showToast("Gagal memuat link! Periksa URL / akses publiknya.", "bg-rose-500 border-rose-300");
+          }
+        }
+        return false;
+      }
+    }
+
     // =========================================================================
-    // 2. EFEK SUARA (WEB AUDIO API)
+    // 2. EFEK SUARA PROSEDURAL (WEB AUDIO API) + MUTE TOGGLE
     // =========================================================================
     let audioCtx = null;
+    let isMuted = false;
+
     function ensureAudio() {
+      if (isMuted) return;
       if (!audioCtx) {
         const AudioContext = window.AudioContext || window.webkitAudioContext;
         if (AudioContext) audioCtx = new AudioContext();
@@ -331,6 +532,7 @@
     }
 
     function playSound(type) {
+      if (isMuted) return;
       try {
         ensureAudio();
         if (!audioCtx) return;
@@ -341,7 +543,7 @@
           const gain = audioCtx.createGain();
           osc.type = "sine";
           osc.frequency.setValueAtTime(260, now);
-          osc.frequency.exponentialRampToValueAtTime(520, now + 0.14);
+          osc.frequency.exponentialRampToValueAtTime(540, now + 0.14);
           gain.gain.setValueAtTime(0.12, now);
           gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
           osc.connect(gain); gain.connect(audioCtx.destination);
@@ -361,9 +563,9 @@
           const osc = audioCtx.createOscillator();
           const gain = audioCtx.createGain();
           osc.type = "sawtooth";
-          osc.frequency.setValueAtTime(220, now);
-          osc.frequency.linearRampToValueAtTime(110, now + 0.28);
-          gain.gain.setValueAtTime(0.14, now);
+          osc.frequency.setValueAtTime(210, now);
+          osc.frequency.linearRampToValueAtTime(105, now + 0.28);
+          gain.gain.setValueAtTime(0.13, now);
           gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
           osc.connect(gain); gain.connect(audioCtx.destination);
           osc.start(now); osc.stop(now + 0.32);
@@ -392,52 +594,51 @@
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x87CEEB);
-    scene.fog = new THREE.Fog(0x87CEEB, 65, 220);
+    scene.background = new THREE.Color(0x7dd3fc);
+    scene.fog = new THREE.Fog(0x7dd3fc, 65, 220);
 
     // Pencahayaan cerah bergaya Roblox
-    const hemiLight = new THREE.HemisphereLight(0xffffff, 0x6ba3d6, 0.85);
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0x60a5fa, 0.88);
     hemiLight.position.set(0, 60, 0);
     scene.add(hemiLight);
 
-    const dirLight = new THREE.DirectionalLight(0xffffff, 0.9);
+    const dirLight = new THREE.DirectionalLight(0xffffff, 0.92);
     dirLight.position.set(40, 80, 30);
     dirLight.castShadow = true;
     dirLight.shadow.mapSize.width = 2048;
     dirLight.shadow.mapSize.height = 2048;
     dirLight.shadow.camera.near = 10;
-    dirLight.shadow.camera.far = 250;
-    const d = 120;
-    dirLight.shadow.camera.left = -d;
-    dirLight.shadow.camera.right = d;
-    dirLight.shadow.camera.top = d;
-    dirLight.shadow.camera.bottom = -d;
+    dirLight.shadow.camera.far = 260;
+    const shadowExtent = 120;
+    dirLight.shadow.camera.left = -shadowExtent;
+    dirLight.shadow.camera.right = shadowExtent;
+    dirLight.shadow.camera.top = shadowExtent;
+    dirLight.shadow.camera.bottom = -shadowExtent;
     scene.add(dirLight);
 
-    // Dekorasi Awan 3D
+    // Dekorasi Awan 3D Mengambang
     const cloudGroup = new THREE.Group();
-    const cloudMat = new THREE.MeshLambertMaterial({ color: 0xffffff, transparent: true, opacity: 0.9 });
-    for (let i = 0; i < 24; i++) {
+    const cloudMat = new THREE.MeshLambertMaterial({ color: 0xffffff, transparent: true, opacity: 0.92 });
+    for (let i = 0; i < 26; i++) {
       const c = new THREE.Group();
-      const b1 = new THREE.Mesh(new THREE.BoxGeometry(8, 2.5, 5), cloudMat);
-      const b2 = new THREE.Mesh(new THREE.BoxGeometry(5, 2.5, 4), cloudMat);
-      b2.position.set(2.5, 1.5, 0);
+      const b1 = new THREE.Mesh(new THREE.BoxGeometry(8.5, 2.5, 5), cloudMat);
+      const b2 = new THREE.Mesh(new THREE.BoxGeometry(5.2, 2.4, 4), cloudMat);
+      b2.position.set(2.4, 1.4, 0);
       c.add(b1, b2);
       c.position.set(
-        (Math.random() - 0.5) * 180,
+        (Math.random() - 0.5) * 185,
         24 + Math.random() * 18,
-        20 - Math.random() * 260
+        20 - Math.random() * 280
       );
       cloudGroup.add(c);
     }
     scene.add(cloudGroup);
 
-    // Dua kamera (cam1 untuk 1P & sisi kiri 2P, cam2 untuk sisi kanan 2P)
-    const cam1 = new THREE.PerspectiveCamera(60, 1, 0.1, 350);
-    const cam2 = new THREE.PerspectiveCamera(60, 1, 0.1, 350);
+    const cam1 = new THREE.PerspectiveCamera(60, 1, 0.1, 360);
+    const cam2 = new THREE.PerspectiveCamera(60, 1, 0.1, 360);
 
     // =========================================================================
-    // 4. HELPER CANVAS TEXTURE (TEKS JELAS DI PLATFORM & PAPAN SOAL)
+    // 4. HELPER CANVAS TEXTURE (TEKS TAJAM DI PLATFORM & PAPAN SOAL)
     // =========================================================================
     function createTextTexture(lines, bgColor, textColor = "#ffffff", width = 512, height = 512, fontSize = 52) {
       const c = document.createElement("canvas");
@@ -445,23 +646,21 @@
       c.height = height;
       const ctx = c.getContext("2d");
 
-      // Latar + bingkai
       ctx.fillStyle = bgColor;
       ctx.fillRect(0, 0, width, height);
-      ctx.strokeStyle = "rgba(255,255,255,0.45)";
+      ctx.strokeStyle = "rgba(255,255,255,0.48)";
       ctx.lineWidth = 14;
       ctx.strokeRect(7, 7, width - 14, height - 14);
 
-      // Teks dengan word wrap
       ctx.fillStyle = textColor;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.font = `bold ${fontSize}px Fredoka, Inter, sans-serif`;
+      ctx.font = `bold ${fontSize}px 'Trebuchet MS', 'Segoe UI', sans-serif`;
 
       const wrapped = [];
       const maxWidth = width - 56;
       for (const rawLine of lines) {
-        const words = rawLine.split(" ");
+        const words = String(rawLine).split(" ");
         let current = "";
         for (const w of words) {
           const test = current ? current + " " + w : w;
@@ -486,17 +685,15 @@
       return tex;
     }
 
-    function createFaceTexture() {
+    function createFaceTexture(skinHex = "#facc15") {
       const c = document.createElement("canvas");
       c.width = 128; c.height = 128;
       const ctx = c.getContext("2d");
-      ctx.fillStyle = "#facc15";
+      ctx.fillStyle = skinHex;
       ctx.fillRect(0, 0, 128, 128);
       ctx.fillStyle = "#1e293b";
-      // Mata
       ctx.beginPath(); ctx.arc(44, 52, 8, 0, Math.PI * 2); ctx.fill();
       ctx.beginPath(); ctx.arc(84, 52, 8, 0, Math.PI * 2); ctx.fill();
-      // Senyum
       ctx.strokeStyle = "#1e293b";
       ctx.lineWidth = 7;
       ctx.lineCap = "round";
@@ -505,20 +702,21 @@
       ctx.stroke();
       return new THREE.CanvasTexture(c);
     }
-    const faceTexture = createFaceTexture();
 
     // =========================================================================
     // 5. KARAKTER 3D BERGAYA ROBLOX (BLOCKY)
     // =========================================================================
-    function createBlockyCharacter(shirtColor, pantsColor) {
+    function createBlockyCharacter(shirtColor, pantsColor, headHex, armColor) {
       const root = new THREE.Group();
 
-      const headMat = new THREE.MeshLambertMaterial({ color: 0xfacc15 });
-      const faceMat = new THREE.MeshLambertMaterial({ map: faceTexture });
+      const headColorNum = parseInt(headHex.replace("#", ""), 16);
+      const headMat = new THREE.MeshLambertMaterial({ color: headColorNum });
+      const faceMat = new THREE.MeshLambertMaterial({ map: createFaceTexture(headHex) });
       const shirtMat = new THREE.MeshLambertMaterial({ color: shirtColor });
       const pantsMat = new THREE.MeshLambertMaterial({ color: pantsColor });
+      const armMat = new THREE.MeshLambertMaterial({ color: armColor });
 
-      // Kaki Kiri & Kanan (pivot di pinggul y=1.0)
+      // Kaki Kiri & Kanan
       const legGeo = new THREE.BoxGeometry(0.45, 1.0, 0.45);
       const leftLegPivot = new THREE.Group();
       leftLegPivot.position.set(-0.25, 1.0, 0);
@@ -539,23 +737,23 @@
       torso.position.y = 1.55;
       torso.castShadow = true;
 
-      // Lengan Kiri & Kanan (pivot di bahu y=2.0)
+      // Lengan Kiri & Kanan
       const armGeo = new THREE.BoxGeometry(0.4, 1.0, 0.45);
       const leftArmPivot = new THREE.Group();
       leftArmPivot.position.set(-0.72, 2.0, 0);
-      const leftArm = new THREE.Mesh(armGeo, headMat);
+      const leftArm = new THREE.Mesh(armGeo, armMat);
       leftArm.position.y = -0.45;
       leftArm.castShadow = true;
       leftArmPivot.add(leftArm);
 
       const rightArmPivot = new THREE.Group();
       rightArmPivot.position.set(0.72, 2.0, 0);
-      const rightArm = new THREE.Mesh(armGeo, headMat);
+      const rightArm = new THREE.Mesh(armGeo, armMat);
       rightArm.position.y = -0.45;
       rightArm.castShadow = true;
       rightArmPivot.add(rightArm);
 
-      // Kepala (wajah menghadap -Z agar depan karakter sesuai arah lari)
+      // Kepala (wajah menghadap -Z)
       const headMaterials = [headMat, headMat, headMat, headMat, headMat, faceMat];
       const head = new THREE.Mesh(new THREE.BoxGeometry(0.78, 0.78, 0.78), headMaterials);
       head.position.y = 2.52;
@@ -574,19 +772,18 @@
     }
 
     // =========================================================================
-    // 6. STATE GAME, PEMBANGUNAN LINTASAN & FISIKA
+    // 6. STATE GAME, INPUT KEYBOARD, KONTROL VIRTUAL & KAMERA
     // =========================================================================
-    let gameMode = "1P"; // "1P" atau "2P"
+    let gameMode = "1P";
     let gameActive = false;
     let startTime = 0;
     let elapsedTime = 0;
     let arenaGroup = new THREE.Group();
     scene.add(arenaGroup);
 
-    let platforms = []; // Daftar semua platform aktif untuk deteksi tumbukan
+    let platforms = [];
     let players = [];
 
-    // Kamera 1P orbit state
     const cam1State = {
       yaw: 0,
       pitch: 0.35,
@@ -596,10 +793,9 @@
       lastY: 0
     };
 
-    // Input keyboard
     const keys = {};
     window.addEventListener("keydown", (e) => {
-      if (document.activeElement && document.activeElement.tagName === "TEXTAREA") return;
+      if (document.activeElement && (document.activeElement.tagName === "TEXTAREA" || document.activeElement.tagName === "INPUT")) return;
       keys[e.code] = true;
       if (["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.code)) {
         e.preventDefault();
@@ -610,9 +806,7 @@
       keys[e.code] = false;
     });
 
-    // =========================================================================
-    // KONTROL VIRTUAL TRANSPARAN (MULTI-TOUCH & MOUSE)
-    // =========================================================================
+    // Kontrol Virtual Transparan (Multi-Touch & Mouse)
     const virtualControls = {
       p1_up: false, p1_down: false, p1_left: false, p1_right: false, p1_jump: false,
       p2_up: false, p2_down: false, p2_left: false, p2_right: false, p2_jump: false,
@@ -624,11 +818,11 @@
       const ctrl1p = document.getElementById("touch-controls-1p");
       const ctrl2p = document.getElementById("touch-controls-2p");
       const toggleBtn = document.getElementById("btn-toggle-controls");
+      const menuOpen = !document.getElementById("main-menu-overlay").classList.contains("hidden");
 
-      if (!showOnScreenControls) {
+      if (!showOnScreenControls || menuOpen) {
         ctrl1p.classList.add("hidden");
         ctrl2p.classList.add("hidden");
-        toggleBtn.textContent = "🎮 Kontrol: OFF";
       } else {
         if (gameMode === "1P") {
           ctrl1p.classList.remove("hidden");
@@ -637,11 +831,10 @@
           ctrl1p.classList.add("hidden");
           ctrl2p.classList.remove("hidden");
         }
-        toggleBtn.textContent = "🎮 Kontrol: ON";
       }
+      toggleBtn.textContent = showOnScreenControls ? "🎮 Kontrol: ON" : "🎮 Kontrol: OFF";
     }
 
-    // Bind semua tombol kontrol transparan dengan Pointer Events untuk multi-touch & mouse
     function initTransparentControls() {
       const ctrlButtons = document.querySelectorAll("[data-control]");
       ctrlButtons.forEach((btn) => {
@@ -665,9 +858,7 @@
         const releasePointer = (e) => {
           if (activePointers.has(e.pointerId)) {
             activePointers.delete(e.pointerId);
-            if (activePointers.size === 0) {
-              setActive(false);
-            }
+            if (activePointers.size === 0) setActive(false);
           }
         };
 
@@ -677,15 +868,15 @@
         btn.addEventListener("contextmenu", (e) => e.preventDefault());
       });
 
-      // Reset semua input virtual jika jendela kehilangan fokus
       window.addEventListener("blur", () => {
         Object.keys(virtualControls).forEach(k => virtualControls[k] = false);
         ctrlButtons.forEach(b => b.classList.remove("is-pressed"));
       });
     }
 
-    // Kontrol Mouse / Touch untuk Kamera 3D
+    // Drag Kamera 3D (Mouse & Touch di Canvas untuk Mode 1P)
     canvas.addEventListener("mousedown", (e) => {
+      if (gameMode !== "1P") return;
       cam1State.isDragging = true;
       cam1State.lastX = e.clientX;
       cam1State.lastY = e.clientY;
@@ -706,7 +897,6 @@
       cam1State.distance = Math.max(6, Math.min(22, cam1State.distance + e.deltaY * 0.01));
     }, { passive: true });
 
-    // Touch drag untuk layar sentuh
     canvas.addEventListener("touchstart", (e) => {
       if (e.touches.length === 1 && gameMode === "1P") {
         cam1State.isDragging = true;
@@ -725,16 +915,16 @@
       cam1State.pitch = Math.max(0.1, Math.min(1.15, cam1State.pitch + dy * 0.005));
     }, { passive: true });
 
-    // Helper Toast
+    // Helper Toast & Format Waktu
     let toastTimeout = null;
     function showToast(msg, bgClass = "bg-emerald-500 border-emerald-300") {
       const toast = document.getElementById("toast");
       const inner = document.getElementById("toast-inner");
       inner.textContent = msg;
-      inner.className = `px-5 py-2 rounded-2xl font-game text-base text-white shadow-xl border-2 ${bgClass}`;
+      inner.className = `px-5 py-2 rounded-2xl font-game text-sm sm:text-base text-white shadow-xl border-2 text-center ${bgClass}`;
       toast.style.opacity = "1";
       clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => { toast.style.opacity = "0"; }, 1800);
+      toastTimeout = setTimeout(() => { toast.style.opacity = "0"; }, 2000);
     }
 
     function formatTime(sec) {
@@ -764,46 +954,41 @@
       }
     }
 
-    // Membangun 1 Lintasan 3D
+    // =========================================================================
+    // 7. PEMBANGUNAN LINTASAN 3D & LOGIKA GAMEPLAY
+    // =========================================================================
     function buildTrack(trackId, xOffset) {
       const stepZ = 20;
       const optionColors = {
-        A: { hex: "#2980b9", num: 0x3498db },
-        B: { hex: "#d35400", num: 0xe67e22 },
-        C: { hex: "#8e44ad", num: 0x9b59b6 },
-        D: { hex: "#d4ac0d", num: 0xf1c40f }
+        A: { hex: "#2563eb", num: 0x3b82f6 }, // Biru
+        B: { hex: "#ea580c", num: 0xf97316 }, // Oranye
+        C: { hex: "#7c3aed", num: 0x8b5cf6 }, // Ungu
+        D: { hex: "#ca8a04", num: 0xeab308 }  // Kuning
       };
       const optKeys = ["A", "B", "C", "D"];
 
-      // Helper membuat platform + data kolisi
       function addPlatform(w, h, d, x, y, z, mat, meta = {}) {
         const mesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
         mesh.position.set(x, y, z);
         mesh.receiveShadow = true;
         arenaGroup.add(mesh);
-        const plat = {
-          mesh,
-          trackId,
-          x, y, z, w, h, d,
-          solid: true,
-          ...meta
-        };
+        const plat = { mesh, trackId, x, y, z, w, h, d, solid: true, ...meta };
         platforms.push(plat);
         return plat;
       }
 
-      // 1. Platform START
-      const startTex = createTextTexture(["START", trackId === 1 ? "LINTASAN 1" : "LINTASAN 2"], "#27ae60", "#ffffff", 512, 256, 56);
-      const startSide = new THREE.MeshLambertMaterial({ color: 0x2ecc71 });
-      const startTop = new THREE.MeshLambertMaterial({ map: startTex });
+      // 1. Platform START (Hijau Neon)
+      const startTex = createTextTexture(["START", trackId === 1 ? "LINTASAN 1" : "LINTASAN 2"], "#16a34a", "#ffffff", 512, 256, 56);
+      const startSide = new THREE.MeshLambertMaterial({ color: 0x22c55e, emissive: 0x14532d, emissiveIntensity: 0.35 });
+      const startTop = new THREE.MeshLambertMaterial({ map: startTex, emissive: 0x14532d, emissiveIntensity: 0.2 });
       addPlatform(18, 1.4, 8, xOffset, 0, 0, [startSide, startSide, startTop, startSide, startSide, startSide], { type: "start" });
 
-      // 2. Loop setiap soal
+      // 2. Setiap Tahap Soal
       questions.forEach((qData, i) => {
         const safeZ = -(i * stepZ) - 9.5;
         const tileZ = safeZ - 9.5;
 
-        // Platform Aman (Checkpoint)
+        // Checkpoint Pad
         const safeTex = createTextTexture([`CHECKPOINT ${i + 1}`, `SOAL ${i + 1}`], "#334155", "#f8fafc", 512, 256, 50);
         const safeSide = new THREE.MeshLambertMaterial({ color: 0x475569 });
         const safeTop = new THREE.MeshLambertMaterial({ map: safeTex });
@@ -813,11 +998,11 @@
           spawnPos: new THREE.Vector3(xOffset, 1.2, safeZ)
         });
 
-        // Papan Soal Melayang di atas pijakan
-        const boardTex = createTextTexture([`Soal ${i + 1}: ${qData.q}`], "#1e293b", "#fde047", 1024, 256, 46);
+        // Papan Pertanyaan 3D Melayang
+        const boardTex = createTextTexture([`Soal ${i + 1}: ${qData.q}`], "#0f172a", "#fde047", 1024, 256, 46);
         const boardMat = new THREE.MeshBasicMaterial({ map: boardTex });
         const boardMesh = new THREE.Mesh(new THREE.BoxGeometry(17.5, 3.6, 0.4), boardMat);
-        boardMesh.position.set(xOffset, 6.5, tileZ - 2.5);
+        boardMesh.position.set(xOffset, 6.6, tileZ - 2.5);
         arenaGroup.add(boardMesh);
 
         // 4 Pijakan Jawaban (A, B, C, D)
@@ -845,8 +1030,8 @@
       // 3. Platform FINISH (Emas Bercahaya)
       const finishZ = -(questions.length * stepZ) - 9.5;
       const finTex = createTextTexture(["🏆 FINISH! 🏆", "GARIS AKHIR"], "#f59e0b", "#ffffff", 512, 256, 56);
-      const finSide = new THREE.MeshLambertMaterial({ color: 0xfbbf24, emissive: 0x92400e, emissiveIntensity: 0.4 });
-      const finTop = new THREE.MeshLambertMaterial({ map: finTex, emissive: 0x78350f, emissiveIntensity: 0.25 });
+      const finSide = new THREE.MeshLambertMaterial({ color: 0xfbbf24, emissive: 0xb45309, emissiveIntensity: 0.45 });
+      const finTop = new THREE.MeshLambertMaterial({ map: finTex, emissive: 0x92400e, emissiveIntensity: 0.3 });
       addPlatform(18, 1.6, 9, xOffset, 0, finishZ, [finSide, finSide, finTop, finSide, finSide, finSide], {
         type: "finish"
       });
@@ -854,14 +1039,14 @@
       return new THREE.Vector3(xOffset, 1.2, 0);
     }
 
-    // Mulai / Reset Game
-    function startGame(mode = gameMode) {
+    function startGame(mode = gameMode, keepMenuClosed = true) {
       gameMode = mode;
-      gameActive = true;
+      gameActive = keepMenuClosed;
+      hasStartedOnce = hasStartedOnce || keepMenuClosed;
       startTime = performance.now();
       elapsedTime = 0;
+      document.getElementById("timer-display").textContent = "00:00";
 
-      // Bersihkan arena & pemain lama
       while (arenaGroup.children.length > 0) {
         arenaGroup.remove(arenaGroup.children[0]);
       }
@@ -869,45 +1054,36 @@
       players.forEach(p => scene.remove(p.char.mesh));
       players = [];
 
-      // Sembunyikan overlay pemenang
+      // Tutup overlay pemenang & menu (jika mulai bermain)
       document.getElementById("winner-overlay").classList.add("hidden");
       document.getElementById("winner-overlay").classList.remove("flex");
+      if (keepMenuClosed) {
+        document.getElementById("main-menu-overlay").classList.add("hidden");
+        document.getElementById("main-menu-overlay").classList.remove("flex");
+      }
 
-      // Atur UI 1P vs 2P
       const is2P = gameMode === "2P";
       document.getElementById("split-divider").style.display = is2P ? "block" : "none";
       document.getElementById("hud-1p").style.display = is2P ? "none" : "block";
       document.getElementById("hud-2p").style.display = is2P ? "block" : "none";
       updateTouchControlsVisibility();
+
       document.getElementById("controls-text").innerHTML = is2P
-        ? "<b>P1 (Kiri):</b> WASD + Spasi &nbsp;|&nbsp; <b>P2 (Kanan):</b> Panah + Enter / Shift Kanan"
+        ? "<b>P1 (Kiri):</b> WASD + Spasi / Shift Kiri &nbsp;|&nbsp; <b>P2 (Kanan):</b> Panah + Enter / Shift Kanan"
         : "<b>WASD / Panah:</b> Lari &nbsp;|&nbsp; <b>Spasi:</b> Lompat &nbsp;|&nbsp; <b>Geser Mouse:</b> Putar Kamera &nbsp;|&nbsp; <b>Scroll:</b> Zoom";
 
-      // Highlight tombol mode aktif
-      document.getElementById("btn-mode-1p").classList.toggle("ring-4", !is2P);
-      document.getElementById("btn-mode-1p").classList.toggle("ring-white", !is2P);
-      document.getElementById("btn-mode-2p").classList.toggle("ring-4", is2P);
-      document.getElementById("btn-mode-2p").classList.toggle("ring-white", is2P);
-
-      // Reset sudut kamera 1P
       cam1State.yaw = 0;
       cam1State.pitch = 0.35;
 
       if (!is2P) {
         const spawn1 = buildTrack(1, 0);
-        const char1 = createBlockyCharacter(0x3b82f6, 0x1d4ed8);
+        // Player 1: Biru / Kuning
+        const char1 = createBlockyCharacter(0x2563eb, 0x1e3a8a, "#facc15", 0xfacc15);
         scene.add(char1.mesh);
         const p1 = {
-          id: 1,
-          name: "PLAYER 1",
-          trackId: 1,
-          char: char1,
-          pos: spawn1.clone(),
-          vel: new THREE.Vector3(),
-          checkpoint: spawn1.clone(),
-          onGround: false,
-          progress: 0,
-          facingYaw: 0
+          id: 1, name: "PLAYER 1", trackId: 1, char: char1,
+          pos: spawn1.clone(), vel: new THREE.Vector3(), checkpoint: spawn1.clone(),
+          onGround: false, progress: 0, facingYaw: 0
         };
         players.push(p1);
         updateHUDForPlayer(p1);
@@ -915,8 +1091,9 @@
         const spawn1 = buildTrack(1, -15);
         const spawn2 = buildTrack(2, 15);
 
-        const char1 = createBlockyCharacter(0x3b82f6, 0x1d4ed8); // Biru
-        const char2 = createBlockyCharacter(0xef4444, 0x991b1b); // Merah
+        // Player 1: Biru / Kuning, Player 2: Merah / Putih
+        const char1 = createBlockyCharacter(0x2563eb, 0x1e3a8a, "#facc15", 0xfacc15);
+        const char2 = createBlockyCharacter(0xdc2626, 0xf8fafc, "#ffffff", 0xfef2f2);
         scene.add(char1.mesh);
         scene.add(char2.mesh);
 
@@ -936,7 +1113,6 @@
       }
     }
 
-    // Event saat pemain menginjak platform
     function handlePlatformStep(player, plat) {
       if (plat.type === "checkpoint") {
         player.checkpoint.copy(plat.spawnPos);
@@ -945,10 +1121,9 @@
           if (!plat.triggered) {
             plat.triggered = true;
             playSound("correct");
-            // Ubah jadi hijau menyala
-            const greenMat = new THREE.MeshLambertMaterial({ color: 0x2ecc71, emissive: 0x14532d, emissiveIntensity: 0.4 });
-            const greenTex = createTextTexture(["✓ BENAR!", plat.optionKey], "#27ae60", "#ffffff", 384, 384, 56);
-            const greenTop = new THREE.MeshLambertMaterial({ map: greenTex, emissive: 0x14532d, emissiveIntensity: 0.3 });
+            const greenMat = new THREE.MeshLambertMaterial({ color: 0x22c55e, emissive: 0x15803d, emissiveIntensity: 0.5 });
+            const greenTex = createTextTexture(["✓ BENAR!", plat.optionKey], "#16a34a", "#ffffff", 384, 384, 56);
+            const greenTop = new THREE.MeshLambertMaterial({ map: greenTex, emissive: 0x15803d, emissiveIntensity: 0.35 });
             plat.mesh.material = [greenMat, greenMat, greenTop, greenMat, greenMat, greenMat];
 
             if (player.progress <= plat.qIndex) {
@@ -956,29 +1131,27 @@
               updateHUDForPlayer(player);
             }
             if (gameMode === "1P") {
-              showToast("BENAR! Lanjut ke depan!", "bg-emerald-500 border-emerald-300");
+              showToast("✓ BENAR! Lanjut ke tahap berikutnya!", "bg-emerald-500 border-emerald-300");
             }
           }
         } else {
-          // Jawaban salah -> memerah, bergetar, lalu tembus/jatuh sementara
           if (!plat.fallingCooldown) {
             plat.fallingCooldown = true;
             plat.shakeTimer = 0.28;
             playSound("wrong");
 
-            const redMat = new THREE.MeshLambertMaterial({ color: 0xe74c3c, transparent: true, opacity: 0.75 });
+            const redMat = new THREE.MeshLambertMaterial({ color: 0xef4444, transparent: true, opacity: 0.8 });
             plat.mesh.material = redMat;
 
             if (gameMode === "1P") {
-              showToast("SALAH! Coba pijakan lain!", "bg-rose-500 border-rose-300");
+              showToast("✗ SALAH! Hati-hati jatuh!", "bg-rose-500 border-rose-300");
             }
 
-            // Setelah bergetar singkat, pijakan tembus/hilang sementara
             setTimeout(() => {
               if (!plat.mesh.parent) return;
               plat.solid = false;
-              plat.mesh.material = new THREE.MeshLambertMaterial({ color: 0xe74c3c, transparent: true, opacity: 0.35 });
-              plat.mesh.position.set(plat.x, plat.y - 0.6, plat.z);
+              plat.mesh.material = new THREE.MeshLambertMaterial({ color: 0xef4444, transparent: true, opacity: 0.3 });
+              plat.mesh.position.set(plat.x, plat.y - 0.65, plat.z);
             }, 220);
 
             setTimeout(() => {
@@ -1003,7 +1176,6 @@
       }
     }
 
-    // Update Fisika & Gerakan Pemain
     function updatePlayer(p, dt) {
       const moveSpeed = 11.5;
       const gravity = -34;
@@ -1025,7 +1197,7 @@
           if (keys["KeyS"] || virtualControls.p1_down) inputZ += 1;
           if (keys["KeyA"] || virtualControls.p1_left) inputX -= 1;
           if (keys["KeyD"] || virtualControls.p1_right) inputX += 1;
-          if (keys["Space"] || virtualControls.p1_jump) jumpPressed = true;
+          if (keys["Space"] || keys["ShiftLeft"] || virtualControls.p1_jump) jumpPressed = true;
         } else {
           if (keys["ArrowUp"] || virtualControls.p2_up) inputZ -= 1;
           if (keys["ArrowDown"] || virtualControls.p2_down) inputZ += 1;
@@ -1035,7 +1207,6 @@
         }
       }
 
-      // Hitung arah gerak (mengikuti arah kamera di 1P, lurus ke -Z di 2P)
       let moveX = 0, moveZ = 0;
       const isMoving = (inputX !== 0 || inputZ !== 0);
       if (isMoving && gameActive) {
@@ -1046,8 +1217,6 @@
 
         moveX = (nx * Math.cos(yaw) + nz * Math.sin(yaw)) * moveSpeed;
         moveZ = (-nx * Math.sin(yaw) + nz * Math.cos(yaw)) * moveSpeed;
-
-        // Putar karakter menghadap arah lari
         p.facingYaw = Math.atan2(-moveX, -moveZ);
       }
 
@@ -1060,7 +1229,6 @@
         playSound("jump");
       }
 
-      // Gravitasi
       p.vel.y += gravity * dt;
 
       const prevY = p.pos.y;
@@ -1068,7 +1236,6 @@
       p.pos.y += p.vel.y * dt;
       p.pos.z += p.vel.z * dt;
 
-      // Cek tumbukan platform (Landing dari atas)
       p.onGround = false;
       const radius = 0.45;
       for (const plat of platforms) {
@@ -1091,25 +1258,22 @@
         }
       }
 
-      // Jatuh ke jurang -> Respawn di checkpoint terakhir
+      // Respawn di checkpoint terakhir jika jatuh
       if (p.pos.y < -10) {
         p.pos.copy(p.checkpoint);
         p.vel.set(0, 0, 0);
         playSound("wrong");
       }
 
-      // Terapkan posisi & animasi karakter
       p.char.mesh.position.copy(p.pos);
       p.char.mesh.rotation.y = p.facingYaw;
 
       if (!p.onGround) {
-        // Pose lompat
         p.char.leftArm.rotation.x = -2.4;
         p.char.rightArm.rotation.x = -2.4;
         p.char.leftLeg.rotation.x = 0.4;
         p.char.rightLeg.rotation.x = -0.4;
       } else if (isMoving && gameActive) {
-        // Animasi lari
         p.char.animTime += dt * 13;
         const swing = Math.sin(p.char.animTime) * 0.75;
         p.char.leftLeg.rotation.x = swing;
@@ -1117,7 +1281,6 @@
         p.char.leftArm.rotation.x = -swing * 0.85;
         p.char.rightArm.rotation.x = swing * 0.85;
       } else {
-        // Pose diam
         p.char.leftLeg.rotation.x *= 0.8;
         p.char.rightLeg.rotation.x *= 0.8;
         p.char.leftArm.rotation.x *= 0.8;
@@ -1126,7 +1289,7 @@
     }
 
     // =========================================================================
-    // 7. LOOP ANIMASI & RENDER (1P & 2P SPLIT-SCREEN)
+    // 8. LOOP ANIMASI & RENDER (1P & 2P SPLIT-SCREEN)
     // =========================================================================
     let lastFrameTime = performance.now();
 
@@ -1142,7 +1305,6 @@
         document.getElementById("timer-display").textContent = formatTime(elapsedTime);
       }
 
-      // Gerakkan awan pelan
       cloudGroup.children.forEach((c, idx) => {
         c.position.x += dt * (0.4 + (idx % 3) * 0.15);
         if (c.position.x > 95) c.position.x = -95;
@@ -1152,7 +1314,7 @@
       for (const plat of platforms) {
         if (plat.shakeTimer && plat.shakeTimer > 0) {
           plat.shakeTimer = Math.max(0, plat.shakeTimer - dt);
-          const mag = 0.22;
+          const mag = 0.25;
           plat.mesh.position.x = plat.x + (Math.random() - 0.5) * mag;
           plat.mesh.position.z = plat.z + (Math.random() - 0.5) * mag;
           if (plat.shakeTimer === 0 && plat.solid) {
@@ -1162,13 +1324,12 @@
         }
       }
 
-      // Putar kamera 1P menggunakan tombol virtual transparan
-      if (gameMode === "1P") {
+      // Putar kamera 1P via tombol virtual transparan
+      if (gameMode === "1P" && gameActive) {
         if (virtualControls.cam_left) cam1State.yaw += dt * 2.1;
         if (virtualControls.cam_right) cam1State.yaw -= dt * 2.1;
       }
 
-      // Update semua pemain
       players.forEach(p => updatePlayer(p, dt));
 
       const w = window.innerWidth;
@@ -1195,7 +1356,6 @@
         const halfW = Math.floor(w / 2);
         renderer.setScissorTest(true);
 
-        // Sisi Kiri: Player 1
         const p1 = players[0];
         const t1 = new THREE.Vector3(p1.pos.x, p1.pos.y + 2.0, p1.pos.z - 2);
         cam1.position.lerp(new THREE.Vector3(p1.pos.x, p1.pos.y + 6.5, p1.pos.z + 11), 0.15);
@@ -1206,7 +1366,6 @@
         renderer.setScissor(0, 0, halfW, h);
         renderer.render(scene, cam1);
 
-        // Sisi Kanan: Player 2
         const p2 = players[1];
         const t2 = new THREE.Vector3(p2.pos.x, p2.pos.y + 2.0, p2.pos.z - 2);
         cam2.position.lerp(new THREE.Vector3(p2.pos.x, p2.pos.y + 6.5, p2.pos.z + 11), 0.15);
@@ -1225,22 +1384,65 @@
     window.addEventListener("resize", handleResize);
 
     // =========================================================================
-    // 8. EVENT HANDLER TOMBOL UI & MODAL IMPORT SOAL
+    // 9. EVENT HANDLER MENU, HUD, SUARA & MODAL IMPORT
     // =========================================================================
-    document.getElementById("btn-mode-1p").addEventListener("click", () => startGame("1P"));
-    document.getElementById("btn-mode-2p").addEventListener("click", () => startGame("2P"));
-    document.getElementById("btn-reset").addEventListener("click", () => startGame(gameMode));
+    const mainMenuOverlay = document.getElementById("main-menu-overlay");
+    const menuResumeBtn = document.getElementById("menu-btn-resume");
+
+    function openMainMenu() {
+      gameActive = false;
+      mainMenuOverlay.classList.remove("hidden");
+      mainMenuOverlay.classList.add("flex");
+      menuResumeBtn.classList.toggle("hidden", !hasStartedOnce);
+      updateTouchControlsVisibility();
+    }
+
+    function closeMainMenu() {
+      mainMenuOverlay.classList.add("hidden");
+      mainMenuOverlay.classList.remove("flex");
+      gameActive = true;
+      updateTouchControlsVisibility();
+    }
+
+    document.getElementById("btn-open-menu").addEventListener("click", openMainMenu);
+    menuResumeBtn.addEventListener("click", closeMainMenu);
+
+    document.getElementById("menu-btn-1p").addEventListener("click", () => startGame("1P", true));
+    document.getElementById("menu-btn-2p").addEventListener("click", () => startGame("2P", true));
+    document.getElementById("btn-reset").addEventListener("click", () => startGame(gameMode, true));
+
     document.getElementById("btn-toggle-controls").addEventListener("click", () => {
       showOnScreenControls = !showOnScreenControls;
       updateTouchControlsVisibility();
     });
-    document.getElementById("btn-play-again").addEventListener("click", () => startGame(gameMode));
-    document.getElementById("btn-switch-mode").addEventListener("click", () => {
-      startGame(gameMode === "1P" ? "2P" : "1P");
+
+    document.getElementById("btn-toggle-sound").addEventListener("click", () => {
+      isMuted = !isMuted;
+      document.getElementById("btn-toggle-sound").textContent = isMuted ? "🔇 Suara: OFF" : "🔊 Suara: ON";
     });
 
+    document.getElementById("menu-btn-reload-soal").addEventListener("click", async () => {
+      const ok = await loadOnlineQuestions(null, true);
+      if (ok) {
+        startGame(gameMode, false);
+      }
+    });
+
+    // Overlay Pemenang
+    document.getElementById("btn-play-again").addEventListener("click", () => startGame(gameMode, true));
+    document.getElementById("btn-switch-mode").addEventListener("click", () => {
+      startGame(gameMode === "1P" ? "2P" : "1P", true);
+    });
+    document.getElementById("btn-winner-menu").addEventListener("click", () => {
+      document.getElementById("winner-overlay").classList.add("hidden");
+      document.getElementById("winner-overlay").classList.remove("flex");
+      openMainMenu();
+    });
+
+    // Modal Import Soal
     const importModal = document.getElementById("import-modal");
     const importTextarea = document.getElementById("import-textarea");
+    const importUrlInput = document.getElementById("import-url-input");
     const importError = document.getElementById("import-error");
 
     function openImportModal() {
@@ -1253,35 +1455,54 @@
       importModal.classList.remove("flex");
     }
 
-    document.getElementById("btn-import").addEventListener("click", openImportModal);
+    document.getElementById("menu-btn-import").addEventListener("click", openImportModal);
     document.getElementById("btn-close-import").addEventListener("click", closeImportModal);
     document.getElementById("btn-cancel-import").addEventListener("click", closeImportModal);
+
     document.getElementById("btn-example-import").addEventListener("click", () => {
       importTextarea.value = DEFAULT_QUESTIONS_TEXT;
       importError.textContent = "";
     });
 
+    document.getElementById("btn-fetch-url").addEventListener("click", async () => {
+      const url = importUrlInput.value.trim();
+      if (!url) {
+        importError.textContent = "Masukkan link GitHub Raw atau Google Sheets CSV terlebih dahulu.";
+        return;
+      }
+      importError.textContent = "⏳ Mengambil soal dari link...";
+      const ok = await loadOnlineQuestions(url, true);
+      if (ok) {
+        importError.textContent = "";
+        closeImportModal();
+        startGame(gameMode, true);
+      } else {
+        importError.textContent = "Gagal mengambil soal dari link tersebut. Pastikan link bersifat publik dan formatnya benar.";
+      }
+    });
+
     document.getElementById("btn-save-import").addEventListener("click", () => {
       const parsed = parseQuestions(importTextarea.value);
       if (parsed.length === 0) {
-        importError.textContent = "Format tidak valid! Pastikan minimal ada 1 soal dengan format: Soal|A|B|C|D|Kunci";
+        importError.textContent = "Format tidak valid! Gunakan: Pertanyaan|A|B|C|D|Kunci (atau format CSV koma).";
         return;
       }
       questions = parsed;
+      setSourceBadge("success", `✓ ${questions.length} soal dimuat secara manual`);
       closeImportModal();
-      startGame(gameMode);
+      startGame(gameMode, true);
       showToast(`Berhasil memuat ${questions.length} soal!`, "bg-purple-600 border-purple-300");
     });
 
     // =========================================================================
-    // 9. INISIALISASI SAAT HALAMAN SELESAI DIMUAT
+    // 10. INISIALISASI SAAT HALAMAN SELESAI DIMUAT
     // =========================================================================
-    window.onload = function () {
+    window.onload = async function () {
       handleResize();
       initTransparentControls();
-      importTextarea.value = DEFAULT_QUESTIONS_TEXT;
-      questions = parseQuestions(DEFAULT_QUESTIONS_TEXT);
-      startGame("1P");
+      await loadOnlineQuestions(null, false);
+      // Bangun latar 3D di belakang Menu Utama
+      startGame("1P", false);
       animate();
     };
   </script>
