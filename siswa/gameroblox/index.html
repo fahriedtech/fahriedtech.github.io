@@ -102,60 +102,54 @@
   <div id="split-divider"></div>
 
   <!-- ======================================================================= -->
-  <!-- HUD ATAS (TIMER, MENU, KONTROL, SUARA, RESET)                           -->
+  <!-- HUD ATAS RINGKAS (TIMER, PROGRESS & TOMBOL NAVIGASI DI POJOK)           -->
   <!-- ======================================================================= -->
   <header class="fixed top-2 left-2 right-2 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
-    <div class="flex items-center gap-2 pointer-events-auto bg-slate-900/80 backdrop-blur-md px-3 py-1.5 rounded-2xl border border-white/15 shadow-lg">
-      <span class="font-game text-base sm:text-lg text-yellow-400">⚡ QUIZ OBBY 3D</span>
-      <span id="timer-display" class="ml-1 px-2.5 py-0.5 rounded-xl bg-slate-800 text-white font-mono text-xs sm:text-sm font-bold border border-white/10">00:00</span>
+    <div class="flex items-center gap-2 pointer-events-auto bg-slate-900/75 backdrop-blur-md px-3 py-1.5 rounded-2xl border border-white/15 shadow-lg">
+      <span class="font-game text-sm sm:text-base text-yellow-400">⚡ OBBY</span>
+      <span id="timer-display" class="px-2 py-0.5 rounded-xl bg-slate-800 text-white font-mono text-xs sm:text-sm font-bold border border-white/10">00:00</span>
+      <span id="progress-display" class="px-2 py-0.5 rounded-xl bg-sky-500/25 text-sky-200 font-game text-xs sm:text-sm border border-sky-400/40">0/5</span>
     </div>
 
-    <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 pointer-events-auto">
-      <button id="btn-open-menu" class="btn-game bg-indigo-600 text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-indigo-400">
-        🏠 Menu
+    <div class="flex flex-wrap items-center gap-1.5 pointer-events-auto">
+      <button id="btn-open-menu" class="btn-game bg-indigo-600/90 text-white font-game text-xs sm:text-sm px-2.5 py-1.5 rounded-xl border border-indigo-400" title="Buka Menu Utama">
+        🏠
       </button>
-      <button id="btn-toggle-controls" class="btn-game bg-slate-900/55 backdrop-blur-md text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-white/35" title="Tampilkan atau sembunyikan tombol kontrol layar">
-        🎮 Kontrol: ON
+      <button id="btn-toggle-controls" class="btn-game bg-slate-900/60 backdrop-blur-md text-white font-game text-xs sm:text-sm px-2.5 py-1.5 rounded-xl border border-white/30" title="Tampilkan atau sembunyikan tombol kontrol layar">
+        🎮 ON
       </button>
-      <button id="btn-toggle-sound" class="btn-game bg-slate-900/55 backdrop-blur-md text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-white/35" title="Aktifkan atau matikan efek suara">
-        🔊 Suara: ON
+      <button id="btn-toggle-sound" class="btn-game bg-slate-900/60 backdrop-blur-md text-white font-game text-xs sm:text-sm px-2.5 py-1.5 rounded-xl border border-white/30" title="Aktifkan atau matikan efek suara">
+        🔊
       </button>
-      <button id="btn-toggle-fullscreen" class="btn-game bg-slate-900/55 backdrop-blur-md text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-white/35" title="Masuk atau keluar mode layar penuh">
-        ⛶ Fullscreen
+      <button id="btn-toggle-fullscreen" class="btn-game bg-slate-900/60 backdrop-blur-md text-white font-game text-xs sm:text-sm px-2.5 py-1.5 rounded-xl border border-white/30" title="Masuk atau keluar mode layar penuh">
+        ⛶
       </button>
-      <button id="btn-reset" class="btn-game bg-emerald-500 text-white font-game text-xs sm:text-sm px-3 py-1.5 rounded-xl border-2 border-emerald-300">
-        🔄 Reset
+      <button id="btn-reset" class="btn-game bg-emerald-500/90 text-white font-game text-xs sm:text-sm px-2.5 py-1.5 rounded-xl border border-emerald-300" title="Ulangi Permainan">
+        🔄
       </button>
     </div>
   </header>
 
-  <!-- ======================================================================= -->
-  <!-- HUD PERTANYAAN (MODE 1 PLAYER & MODE 2 PLAYER)                          -->
-  <!-- ======================================================================= -->
-  <div id="hud-1p" class="fixed top-16 left-1/2 -translate-x-1/2 z-10 w-[92%] max-w-2xl pointer-events-none">
-    <div class="bg-slate-900/80 backdrop-blur-md text-white px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl border-2 border-sky-400/70 shadow-xl text-center">
-      <div id="hud-1p-status" class="text-xs sm:text-sm font-bold text-yellow-300 uppercase tracking-wider mb-0.5">Soal 1 / 5</div>
-      <div id="hud-1p-question" class="font-game text-sm sm:text-xl leading-snug">Memuat soal...</div>
+  <!-- Papan Soal Standby Berukuran Kecil (Mode 1 Player) -->
+  <div id="hud-question-1p" class="fixed top-12 sm:top-13 left-1/2 -translate-x-1/2 z-20 pointer-events-none w-[92%] max-w-md flex justify-center">
+    <div class="bg-slate-900/75 backdrop-blur-md text-white px-3 py-1.5 rounded-xl border border-sky-400/45 shadow-lg text-center w-full">
+      <span id="q1-badge" class="inline-block bg-sky-500/30 text-yellow-300 font-game text-[10px] sm:text-xs px-1.5 py-0.5 rounded-md mr-1.5 align-middle">SOAL 1/5</span>
+      <span id="q1-text" class="text-xs sm:text-sm font-semibold align-middle leading-snug">Memuat soal...</span>
     </div>
   </div>
 
-  <div id="hud-2p" class="fixed top-16 left-0 right-0 z-10 hidden pointer-events-none px-2 sm:px-4">
-    <div class="grid grid-cols-2 gap-2.5 sm:gap-6">
-      <!-- HUD Player 1 (Kiri) -->
-      <div class="bg-slate-900/80 backdrop-blur-md text-white px-3 sm:px-4 py-2 rounded-2xl border-2 border-sky-400 shadow-xl text-center">
-        <div class="flex items-center justify-between text-[11px] sm:text-xs font-bold mb-0.5">
-          <span class="text-sky-400">🔵 PLAYER 1</span>
-          <span id="hud-p1-status" class="text-yellow-300">Soal 1 / 5</span>
-        </div>
-        <div id="hud-p1-question" class="font-game text-xs sm:text-base leading-snug">Memuat soal...</div>
+  <!-- Papan Soal Standby Berukuran Kecil (Mode 2 Player Split-Screen) -->
+  <div id="hud-question-2p" class="fixed top-12 sm:top-13 left-0 right-0 z-20 pointer-events-none hidden grid-cols-2 gap-2 px-2">
+    <div class="flex justify-center">
+      <div class="bg-slate-900/75 backdrop-blur-md text-white px-2.5 py-1 rounded-xl border border-sky-400/50 shadow-lg text-center max-w-xs w-full">
+        <span id="q2-p1-badge" class="inline-block bg-sky-500/30 text-sky-200 font-game text-[10px] px-1.5 py-0.5 rounded mr-1 align-middle">🔵 1/5</span>
+        <span id="q2-p1-text" class="text-[11px] sm:text-xs font-semibold align-middle leading-snug">Memuat soal...</span>
       </div>
-      <!-- HUD Player 2 (Kanan) -->
-      <div class="bg-slate-900/80 backdrop-blur-md text-white px-3 sm:px-4 py-2 rounded-2xl border-2 border-rose-400 shadow-xl text-center">
-        <div class="flex items-center justify-between text-[11px] sm:text-xs font-bold mb-0.5">
-          <span class="text-rose-400">🔴 PLAYER 2</span>
-          <span id="hud-p2-status" class="text-yellow-300">Soal 1 / 5</span>
-        </div>
-        <div id="hud-p2-question" class="font-game text-xs sm:text-base leading-snug">Memuat soal...</div>
+    </div>
+    <div class="flex justify-center">
+      <div class="bg-slate-900/75 backdrop-blur-md text-white px-2.5 py-1 rounded-xl border border-rose-400/50 shadow-lg text-center max-w-xs w-full">
+        <span id="q2-p2-badge" class="inline-block bg-rose-500/30 text-rose-200 font-game text-[10px] px-1.5 py-0.5 rounded mr-1 align-middle">🔴 1/5</span>
+        <span id="q2-p2-text" class="text-[11px] sm:text-xs font-semibold align-middle leading-snug">Memuat soal...</span>
       </div>
     </div>
   </div>
@@ -716,6 +710,51 @@
       return new THREE.CanvasTexture(c);
     }
 
+    // Tekstur & Material Batu Semen (Concrete) yang di-cache untuk baris jawaban yang sudah benar
+    let cachedCementMat = null;
+    function getCementMaterial() {
+      if (cachedCementMat) return cachedCementMat;
+      const c = document.createElement("canvas");
+      c.width = 256;
+      c.height = 256;
+      const ctx = c.getContext("2d");
+
+      // Warna dasar abu-abu semen
+      ctx.fillStyle = "#8a929a";
+      ctx.fillRect(0, 0, 256, 256);
+
+      // Bintik agregat/pasir semen
+      for (let i = 0; i < 1400; i++) {
+        const x = Math.random() * 256;
+        const y = Math.random() * 256;
+        const size = Math.random() * 2.5 + 0.8;
+        const shade = Math.random() > 0.5 ? "rgba(255,255,255,0.16)" : "rgba(30,41,59,0.2)";
+        ctx.fillStyle = shade;
+        ctx.fillRect(x, y, size, size);
+      }
+
+      // Garis retak halus alami pada batu semen
+      ctx.strokeStyle = "rgba(51, 65, 85, 0.35)";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(32, 48); ctx.lineTo(74, 72); ctx.lineTo(96, 110);
+      ctx.moveTo(190, 150); ctx.lineTo(158, 178); ctx.lineTo(175, 215);
+      ctx.stroke();
+
+      // Bingkai bevel pinggiran blok semen
+      ctx.strokeStyle = "rgba(226, 232, 240, 0.35)";
+      ctx.lineWidth = 8;
+      ctx.strokeRect(4, 4, 248, 248);
+      ctx.strokeStyle = "rgba(30, 41, 59, 0.38)";
+      ctx.lineWidth = 4;
+      ctx.strokeRect(10, 10, 236, 236);
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.anisotropy = 4;
+      cachedCementMat = new THREE.MeshLambertMaterial({ map: tex });
+      return cachedCementMat;
+    }
+
     // =========================================================================
     // 5. KARAKTER 3D BERGAYA ROBLOX (BLOCKY)
     // =========================================================================
@@ -845,7 +884,7 @@
           ctrl2p.classList.remove("hidden");
         }
       }
-      toggleBtn.textContent = showOnScreenControls ? "🎮 Kontrol: ON" : "🎮 Kontrol: OFF";
+      toggleBtn.textContent = showOnScreenControls ? "🎮 ON" : "🎮 OFF";
     }
 
     function initTransparentControls() {
@@ -930,14 +969,14 @@
 
     // Helper Toast & Format Waktu
     let toastTimeout = null;
-    function showToast(msg, bgClass = "bg-emerald-500 border-emerald-300") {
+    function showToast(msg, bgClass = "bg-emerald-500 border-emerald-300", duration = 1500) {
       const toast = document.getElementById("toast");
       const inner = document.getElementById("toast-inner");
       inner.textContent = msg;
       inner.className = `px-5 py-2 rounded-2xl font-game text-sm sm:text-base text-white shadow-xl border-2 text-center ${bgClass}`;
       toast.style.opacity = "1";
       clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => { toast.style.opacity = "0"; }, 2000);
+      toastTimeout = setTimeout(() => { toast.style.opacity = "0"; }, duration);
     }
 
     function formatTime(sec) {
@@ -946,23 +985,57 @@
       return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
     }
 
-    function updateHUDForPlayer(p) {
+    /**
+     * Memperbarui indikator progress dan papan soal kecil yang standby di atas layar
+     */
+    function updateHUDForPlayer() {
+      const progressEl = document.getElementById("progress-display");
+      const hud1p = document.getElementById("hud-question-1p");
+      const hud2p = document.getElementById("hud-question-2p");
       const total = questions.length;
-      const qIdx = Math.min(p.progress, total - 1);
-      const isLastDone = p.progress >= total;
-      const statusText = isLastDone ? "LOMPAT KE FINISH! 🏆" : `Soal ${qIdx + 1} / ${total}`;
-      const qText = isLastDone ? "Lari ke platform emas bercahaya di depan!" : questions[qIdx].q;
+
+      const getQuestionDisplay = (prog) => {
+        if (total === 0) return { badge: "SOAL 0/0", text: "Belum ada soal." };
+        if (prog >= total) return { badge: "FINISH", text: "🏆 Semua benar! Lompat ke garis FINISH!" };
+        return {
+          badge: `SOAL ${prog + 1}/${total}`,
+          text: questions[prog].q
+        };
+      };
 
       if (gameMode === "1P") {
-        document.getElementById("hud-1p-status").textContent = statusText;
-        document.getElementById("hud-1p-question").textContent = qText;
+        const p1Prog = players[0] ? Math.min(players[0].progress, total) : 0;
+        if (progressEl) {
+          progressEl.textContent = p1Prog >= total ? `🏆 ${total}/${total}` : `${p1Prog}/${total}`;
+        }
+        if (hud1p && hud2p) {
+          hud1p.classList.remove("hidden");
+          hud1p.classList.add("flex");
+          hud2p.classList.add("hidden");
+          hud2p.classList.remove("grid");
+          const info = getQuestionDisplay(p1Prog);
+          document.getElementById("q1-badge").textContent = info.badge;
+          document.getElementById("q1-text").textContent = info.text;
+        }
       } else {
-        if (p.id === 1) {
-          document.getElementById("hud-p1-status").textContent = statusText;
-          document.getElementById("hud-p1-question").textContent = qText;
-        } else {
-          document.getElementById("hud-p2-status").textContent = statusText;
-          document.getElementById("hud-p2-question").textContent = qText;
+        const p1Prog = players[0] ? Math.min(players[0].progress, total) : 0;
+        const p2Prog = players[1] ? Math.min(players[1].progress, total) : 0;
+        if (progressEl) {
+          progressEl.textContent = `🔵 ${p1Prog}/${total} • 🔴 ${p2Prog}/${total}`;
+        }
+        if (hud1p && hud2p) {
+          hud1p.classList.add("hidden");
+          hud1p.classList.remove("flex");
+          hud2p.classList.remove("hidden");
+          hud2p.classList.add("grid");
+
+          const info1 = getQuestionDisplay(p1Prog);
+          document.getElementById("q2-p1-badge").textContent = `🔵 ${p1Prog >= total ? "FINISH" : `${p1Prog + 1}/${total}`}`;
+          document.getElementById("q2-p1-text").textContent = info1.text;
+
+          const info2 = getQuestionDisplay(p2Prog);
+          document.getElementById("q2-p2-badge").textContent = `🔴 ${p2Prog >= total ? "FINISH" : `${p2Prog + 1}/${total}`}`;
+          document.getElementById("q2-p2-text").textContent = info2.text;
         }
       }
     }
@@ -971,7 +1044,7 @@
     // 7. PEMBANGUNAN LINTASAN 3D & LOGIKA GAMEPLAY
     // =========================================================================
     function buildTrack(trackId, xOffset) {
-      const stepZ = 20;
+      const stepZ = 8.0; // Jarak antar baris pilihan ganda (tanpa checkpoint, langsung lompat)
       const optionColors = {
         A: { hex: "#2563eb", num: 0x3b82f6 }, // Biru
         B: { hex: "#ea580c", num: 0xf97316 }, // Oranye
@@ -994,43 +1067,26 @@
       const startTex = createTextTexture(["START", trackId === 1 ? "LINTASAN 1" : "LINTASAN 2"], "#16a34a", "#ffffff", 512, 256, 56);
       const startSide = new THREE.MeshLambertMaterial({ color: 0x22c55e, emissive: 0x14532d, emissiveIntensity: 0.35 });
       const startTop = new THREE.MeshLambertMaterial({ map: startTex, emissive: 0x14532d, emissiveIntensity: 0.2 });
-      addPlatform(18, 1.4, 8, xOffset, 0, 0, [startSide, startSide, startTop, startSide, startSide, startSide], { type: "start" });
+      addPlatform(17, 1.4, 8, xOffset, 0, 0, [startSide, startSide, startTop, startSide, startSide, startSide], { type: "start" });
 
-      // 2. Setiap Tahap Soal
+      // 2. Setiap Tahap Soal (Langsung deretan pijakan A, B, C, D tanpa papan 3D & tanpa checkpoint)
       questions.forEach((qData, i) => {
-        const safeZ = -(i * stepZ) - 9.5;
-        const tileZ = safeZ - 9.5;
-
-        // Checkpoint Pad
-        const safeTex = createTextTexture([`CHECKPOINT ${i + 1}`, `SOAL ${i + 1}`], "#334155", "#f8fafc", 512, 256, 50);
-        const safeSide = new THREE.MeshLambertMaterial({ color: 0x475569 });
-        const safeTop = new THREE.MeshLambertMaterial({ map: safeTex });
-        addPlatform(18, 1.4, 6.5, xOffset, 0, safeZ, [safeSide, safeSide, safeTop, safeSide, safeSide, safeSide], {
-          type: "checkpoint",
-          qIndex: i,
-          spawnPos: new THREE.Vector3(xOffset, 1.2, safeZ)
-        });
-
-        // Papan Pertanyaan 3D Melayang
-        const boardTex = createTextTexture([`Soal ${i + 1}: ${qData.q}`], "#0f172a", "#fde047", 1024, 256, 46);
-        const boardMat = new THREE.MeshBasicMaterial({ map: boardTex });
-        const boardMesh = new THREE.Mesh(new THREE.BoxGeometry(17.5, 3.6, 0.4), boardMat);
-        boardMesh.position.set(xOffset, 6.6, tileZ - 2.5);
-        arenaGroup.add(boardMesh);
+        const tileZ = -9.0 - (i * stepZ);
 
         // 4 Pijakan Jawaban (A, B, C, D)
         optKeys.forEach((k, idx) => {
-          const tileX = xOffset - 6.75 + idx * 4.5;
+          const tileX = xOffset - 6.0 + idx * 4.0;
           const col = optionColors[k];
           const tex = createTextTexture([`${k}.`, qData.options[k]], col.hex, "#ffffff", 384, 384, 48);
           const sideMat = new THREE.MeshLambertMaterial({ color: col.num });
           const topMat = new THREE.MeshLambertMaterial({ map: tex });
 
-          addPlatform(4.0, 1.2, 6.0, tileX, 0, tileZ, [sideMat, sideMat, topMat, sideMat, sideMat, sideMat], {
+          addPlatform(3.8, 1.2, 6.0, tileX, 0, tileZ, [sideMat, sideMat, topMat, sideMat, sideMat, sideMat], {
             type: "answer",
             qIndex: i,
             optionKey: k,
             isCorrect: k === qData.ans,
+            spawnPos: new THREE.Vector3(tileX, 1.2, tileZ),
             origColor: col.num,
             origTex: tex,
             triggered: false,
@@ -1041,11 +1097,11 @@
       });
 
       // 3. Platform FINISH (Emas Bercahaya)
-      const finishZ = -(questions.length * stepZ) - 9.5;
+      const finishZ = -(questions.length * stepZ) - 10.5;
       const finTex = createTextTexture(["🏆 FINISH! 🏆", "GARIS AKHIR"], "#f59e0b", "#ffffff", 512, 256, 56);
       const finSide = new THREE.MeshLambertMaterial({ color: 0xfbbf24, emissive: 0xb45309, emissiveIntensity: 0.45 });
       const finTop = new THREE.MeshLambertMaterial({ map: finTex, emissive: 0x92400e, emissiveIntensity: 0.3 });
-      addPlatform(18, 1.6, 9, xOffset, 0, finishZ, [finSide, finSide, finTop, finSide, finSide, finSide], {
+      addPlatform(17, 1.6, 9, xOffset, 0, finishZ, [finSide, finSide, finTop, finSide, finSide, finSide], {
         type: "finish"
       });
 
@@ -1077,8 +1133,6 @@
 
       const is2P = gameMode === "2P";
       document.getElementById("split-divider").style.display = is2P ? "block" : "none";
-      document.getElementById("hud-1p").style.display = is2P ? "none" : "block";
-      document.getElementById("hud-2p").style.display = is2P ? "block" : "none";
       updateTouchControlsVisibility();
 
       document.getElementById("controls-text").innerHTML = is2P
@@ -1127,25 +1181,43 @@
     }
 
     function handlePlatformStep(player, plat) {
-      if (plat.type === "checkpoint") {
-        player.checkpoint.copy(plat.spawnPos);
-      } else if (plat.type === "answer") {
+      if (plat.type === "answer") {
+        // Jika baris soal ini sudah berubah menjadi batu semen, aman diinjak semua
+        if (plat.isCement) {
+          if (plat.spawnPos) {
+            player.checkpoint.copy(plat.spawnPos);
+          }
+          return;
+        }
+
         if (plat.isCorrect) {
+          // Simpan pijakan jawaban benar sebagai titik respawn terakhir
+          if (plat.spawnPos) {
+            player.checkpoint.copy(plat.spawnPos);
+          }
           if (!plat.triggered) {
-            plat.triggered = true;
             playSound("correct");
-            const greenMat = new THREE.MeshLambertMaterial({ color: 0x22c55e, emissive: 0x15803d, emissiveIntensity: 0.5 });
-            const greenTex = createTextTexture(["✓ BENAR!", plat.optionKey], "#16a34a", "#ffffff", 384, 384, 56);
-            const greenTop = new THREE.MeshLambertMaterial({ map: greenTex, emissive: 0x15803d, emissiveIntensity: 0.35 });
-            plat.mesh.material = [greenMat, greenMat, greenTop, greenMat, greenMat, greenMat];
+
+            // Ubah semua kotak di baris soal ini (kiri, kanan, dan yang benar) menjadi batu semen yang solid
+            const cementMat = getCementMaterial();
+            for (const rowPlat of platforms) {
+              if (rowPlat.trackId === plat.trackId && rowPlat.type === "answer" && rowPlat.qIndex === plat.qIndex) {
+                rowPlat.isCement = true;
+                rowPlat.triggered = true;
+                rowPlat.solid = true;
+                rowPlat.fallingCooldown = false;
+                rowPlat.shakeTimer = 0;
+                rowPlat.mesh.position.set(rowPlat.x, rowPlat.y, rowPlat.z);
+                rowPlat.mesh.material = cementMat;
+              }
+            }
 
             if (player.progress <= plat.qIndex) {
               player.progress = plat.qIndex + 1;
-              updateHUDForPlayer(player);
+              updateHUDForPlayer();
             }
-            if (gameMode === "1P") {
-              showToast("✓ BENAR! Lanjut ke tahap berikutnya!", "bg-emerald-500 border-emerald-300");
-            }
+            const prefix = gameMode === "2P" ? (player.id === 1 ? "🔵 P1: " : "🔴 P2: ") : "";
+            showToast(`${prefix}✓ BENAR! Lanjut!`, "bg-emerald-500 border-emerald-300", 1500);
           }
         } else {
           if (!plat.fallingCooldown) {
@@ -1156,19 +1228,18 @@
             const redMat = new THREE.MeshLambertMaterial({ color: 0xef4444, transparent: true, opacity: 0.8 });
             plat.mesh.material = redMat;
 
-            if (gameMode === "1P") {
-              showToast("✗ SALAH! Hati-hati jatuh!", "bg-rose-500 border-rose-300");
-            }
+            const prefix = gameMode === "2P" ? (player.id === 1 ? "🔵 P1: " : "🔴 P2: ") : "";
+            showToast(`${prefix}✗ SALAH! Hati-hati jatuh!`, "bg-rose-500 border-rose-300", 1500);
 
             setTimeout(() => {
-              if (!plat.mesh.parent) return;
+              if (!plat.mesh.parent || plat.isCement) return;
               plat.solid = false;
               plat.mesh.material = new THREE.MeshLambertMaterial({ color: 0xef4444, transparent: true, opacity: 0.3 });
               plat.mesh.position.set(plat.x, plat.y - 0.65, plat.z);
             }, 220);
 
             setTimeout(() => {
-              if (!plat.mesh.parent) return;
+              if (!plat.mesh.parent || plat.isCement) return;
               const sideMat = new THREE.MeshLambertMaterial({ color: plat.origColor });
               const topMat = new THREE.MeshLambertMaterial({ map: plat.origTex });
               plat.mesh.material = [sideMat, sideMat, topMat, sideMat, sideMat, sideMat];
@@ -1190,9 +1261,9 @@
     }
 
     function updatePlayer(p, dt) {
-      const moveSpeed = 11.5;
+      const moveSpeed = 12.2;
       const gravity = -34;
-      const jumpForce = 13.8;
+      const jumpForce = 14.2;
 
       let inputX = 0;
       let inputZ = 0;
@@ -1442,7 +1513,7 @@
     });
 
     function updateSoundButtons() {
-      document.getElementById("btn-toggle-sound").textContent = isMuted ? "🔇 Suara: OFF" : "🔊 Suara: ON";
+      document.getElementById("btn-toggle-sound").textContent = isMuted ? "🔇" : "🔊";
       document.getElementById("menu-btn-sound").textContent = isMuted ? "🔇" : "🔊";
     }
 
@@ -1461,11 +1532,10 @@
 
     function updateFullscreenButtons() {
       const active = isFullscreenActive();
-      const label = active ? "🗗 Keluar" : "⛶ Fullscreen";
       const hudBtn = document.getElementById("btn-toggle-fullscreen");
       const menuBtn = document.getElementById("menu-btn-fullscreen");
-      if (hudBtn) hudBtn.textContent = label;
-      if (menuBtn) menuBtn.textContent = label;
+      if (hudBtn) hudBtn.textContent = active ? "🗗" : "⛶";
+      if (menuBtn) menuBtn.textContent = active ? "🗗 Keluar" : "⛶ Fullscreen";
     }
 
     async function toggleFullscreen() {
