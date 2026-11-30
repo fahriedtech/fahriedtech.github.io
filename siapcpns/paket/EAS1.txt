@@ -1,3 +1,6 @@
+JUDUL: Try Out SKD CPNS Paket Uji Coba
+DURASI: 100
+IZINKAN_REVIEW: TRUE
 ===
 KATEGORI: TWK
 SOAL: Rina selalu menyisihkan sebagian uang jajannya untuk membeli produk kerajinan tangan buatan perajin lokal di daerahnya daripada membeli produk impor sejenis yang harganya mirip. Sikap Rina tersebut merupakan wujud pengamalan nilai....
