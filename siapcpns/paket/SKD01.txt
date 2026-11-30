@@ -350,89 +350,109 @@ E: Sebagian ASN di instansi X tidak wajib menjaga netralitas
 KUNCI: B
 PEMBAHASAN: Karena sebagian pegawai instansi X termasuk himpunan ASN, dan seluruh anggota himpunan ASN wajib menjaga netralitas, maka secara sah disimpulkan bahwa sebagian pegawai di instansi X wajib menjaga netralitas dalam pemilihan umum.
 ===
+===
 KATEGORI: TIU
 SOAL: Jika sistem e-kinerja mengalami pemeliharaan server, maka pengunggahan laporan bulanan ditunda. Pada hari ini, pengunggahan laporan bulanan tidak ditunda.
-Simpulan yang sah dari pernyataan tersebut adalah...
+
+Simpulan yang **sah** dari pernyataan tersebut adalah...
 A: Sistem e-kinerja sedang mengalami pemeliharaan server
 B: Sistem e-kinerja tidak mengalami pemeliharaan server
 C: Laporan bulanan diunggah secara manual oleh seluruh pegawai
 D: Pemeliharaan server akan dilakukan pada hari berikutnya
 E: Tidak dapat ditarik simpulan mengenai kondisi server
 KUNCI: B
-PEMBAHASAN: Menggunakan kaidah Modus Tollens: Premis 1 (p -> q) dan Premis 2 (~q), maka simpulan yang sah adalah ~p ("Sistem e-kinerja tidak mengalami pemeliharaan server").
+PEMBAHASAN: Gunakan kaidah **Modus Tollens**:
+- Premis 1: $p \to q$
+- Premis 2: $\sim q$
+- Simpulan: $\sim p$
+
+Dengan demikian, simpulan yang sah adalah **sistem e-kinerja tidak mengalami pemeliharaan server**.
 ===
 KATEGORI: TIU
 SOAL: Semua peserta yang lolos nilai ambang batas SKD berhak masuk ke tahap pemeringkatan SKB. Rina tidak berhak masuk ke tahap pemeringkatan SKB.
-Simpulan yang paling tepat adalah...
+
+Simpulan yang **paling tepat** adalah...
 A: Rina lolos nilai ambang batas SKD tetapi mengundurkan diri
 B: Rina tidak lolos nilai ambang batas SKD
 C: Sebagian peserta yang tidak lolos SKD tetap mengikuti SKB
 D: Rina adalah peserta yang tidak hadir pada saat ujian SKD
 E: Nilai Rina berada tepat pada batas ambang SKD
 KUNCI: B
-PEMBAHASAN: Premis 1: Lolos SKD (p) -> Berhak masuk pemeringkatan SKB (q). Premis 2: Rina tidak berhak masuk pemeringkatan SKB (~q). Dengan Modus Tollens, disimpulkan ~p: Rina tidak lolos nilai ambang batas SKD.
+PEMBAHASAN: Misalkan:
+- $p$: Lolos nilai ambang batas SKD
+- $q$: Berhak masuk tahap pemeringkatan SKB
+
+Berdasarkan kaidah **Modus Tollens** ($p \to q$ dan $\sim q$), maka simpulan yang sah adalah $\sim p$, yaitu **Rina tidak lolos nilai ambang batas SKD**.
 ===
 KATEGORI: TIU
 SOAL: Sebuah studi mengamati tiga kabupaten yang menerapkan layanan perizinan satu pintu berbasis daring:
-- Kabupaten A: waktu rata-rata penerbitan izin turun 42% setelah jumlah meja verifikasi dipangkas dari 6 menjadi 2.
-- Kabupaten B: waktu rata-rata penerbitan izin turun 38% setelah alur verifikasi dipangkas dari 5 menjadi 2.
-- Kabupaten C: waktu rata-rata penerbitan izin turun 45% setelah alur verifikasi dipangkas dari 7 menjadi 2.
+- **Kabupaten A:** waktu rata-rata penerbitan izin turun $42\%$ setelah jumlah meja verifikasi dipangkas dari $6$ menjadi $2$.
+- **Kabupaten B:** waktu rata-rata penerbitan izin turun $38\%$ setelah alur verifikasi dipangkas dari $5$ menjadi $2$.
+- **Kabupaten C:** waktu rata-rata penerbitan izin turun $45\%$ setelah alur verifikasi dipangkas dari $7$ menjadi $2$.
 
-Prinsip umum (generalisasi induktif) yang paling tepat berdasarkan pola data tersebut adalah...
+Prinsip umum (generalisasi induktif) yang **paling tepat** berdasarkan pola data tersebut adalah...
 A: Penambahan jumlah pegawai loket adalah satu-satunya cara mempercepat penerbitan izin
 B: Penyederhanaan jumlah tahapan verifikasi pada layanan daring berkorelasi kuat dengan penurunan waktu penerbitan izin
 C: Kabupaten C memiliki anggaran teknologi informasi terbesar dibandingkan Kabupaten A dan B
 D: Seluruh daerah di Indonesia telah berhasil memangkas waktu layanan di atas 40%
 E: Pengurangan meja verifikasi selalu menurunkan kualitas keakuratan dokumen izin
 KUNCI: B
-PEMBAHASAN: Penalaran induktif menarik pola umum yang didukung langsung oleh seluruh observasi spesifik. Ketiga kasus menunjukkan pola konsisten bahwa pemangkasan tahapan verifikasi pada layanan daring diikuti penurunan signifikan waktu tunggu.
+PEMBAHASAN: Penalaran induktif menarik pola umum yang didukung langsung oleh seluruh observasi spesifik. Ketiga kasus menunjukkan pola konsisten bahwa **pemangkasan tahapan verifikasi pada layanan daring diikuti penurunan signifikan waktu penerbitan izin**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan catatan pemeriksaan kelayakan berkas pengajuan hibah berikut:
-- Berkas 1 (12 halaman, bermeterai, ditandatangani kepala unit, diajukan Senin) -> DISETUJUI
-- Berkas 2 (5 halaman, bermeterai, tidak ditandatangani kepala unit, diajukan Selasa) -> DITOLAK
-- Berkas 3 (8 halaman, tidak bermeterai, ditandatangani kepala unit, diajukan Senin) -> DITOLAK
-- Berkas 4 (20 halaman, bermeterai, ditandatangani kepala unit, diajukan Kamis) -> DISETUJUI
 
-Berdasarkan pola induktif data tersebut, syarat penentu agar sebuah berkas DISETUJUI adalah...
+| Berkas | Jumlah Halaman | Meterai | Tanda Tangan Kepala Unit | Hari Pengajuan | Status |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Berkas 1 | $12$ | Bermeterai | Ya | Senin | **DISETUJUI** |
+| Berkas 2 | $5$ | Bermeterai | Tidak | Selasa | **DITOLAK** |
+| Berkas 3 | $8$ | Tidak bermeterai | Ya | Senin | **DITOLAK** |
+| Berkas 4 | $20$ | Bermeterai | Ya | Kamis | **DISETUJUI** |
+
+Berdasarkan pola induktif data tersebut, syarat penentu agar sebuah berkas **DISETUJUI** adalah...
 A: Jumlah halaman minimal 10 dan diajukan pada hari Senin
 B: Bermeterai dan jumlah halaman maksimal 15 halaman
 C: Bermeterai serta ditandatangani kepala unit, tanpa dipengaruhi jumlah halaman maupun hari pengajuan
 D: Ditandatangani kepala unit dan diajukan pada awal pekan
 E: Memiliki jumlah halaman genap dan bermeterai
 KUNCI: C
-PEMBAHASAN: Bandingkan berkas yang disetujui (1 dan 4): keduanya berbeda jumlah halaman (12 vs 20) dan hari (Senin vs Kamis), tetapi sama-sama bermeterai dan ditandatangani kepala unit. Jika salah satu dari dua syarat ini tidak ada (Berkas 2 dan 3), berkas ditolak.
+PEMBAHASAN: Bandingkan berkas yang disetujui (**Berkas 1** dan **Berkas 4**): keduanya berbeda jumlah halaman ($12$ vs $20$) dan hari pengajuan (Senin vs Kamis), tetapi sama-sama **bermeterai** dan **ditandatangani kepala unit**.
+
+Jika salah satu dari kedua syarat tersebut tidak terpenuhi (**Berkas 2** dan **Berkas 3**), berkas ditolak. Jadi, syarat penentunya adalah **bermeterai serta ditandatangani kepala unit**.
 ===
 KATEGORI: TIU
 SOAL: Tim TI mencatat empat kali gangguan akses jaringan kantor selama sebulan:
-1. Selasa pukul 10.00: gangguan terjadi saat pencadangan server otomatis berjalan bersamaan dengan rapat daring seluruh pegawai.
-2. Kamis pukul 14.00: jaringan normal saat rapat daring seluruh pegawai berlangsung tanpa pencadangan server.
-3. Jumat pukul 10.00: gangguan terjadi saat pencadangan server otomatis berjalan bersamaan dengan pelatihan daring nasional.
-4. Senin pukul 16.00: jaringan normal saat pencadangan server otomatis berjalan di luar jam rapat daring.
+1. **Selasa pukul 10.00:** gangguan terjadi saat pencadangan server otomatis berjalan bersamaan dengan rapat daring seluruh pegawai.
+2. **Kamis pukul 14.00:** jaringan normal saat rapat daring seluruh pegawai berlangsung tanpa pencadangan server.
+3. **Jumat pukul 10.00:** gangguan terjadi saat pencadangan server otomatis berjalan bersamaan dengan pelatihan daring nasional.
+4. **Senin pukul 16.00:** jaringan normal saat pencadangan server otomatis berjalan di luar jam rapat daring.
 
-Berdasarkan pola kejadian tersebut, hipotesis penyebab gangguan jaringan yang paling logis adalah...
+Berdasarkan pola kejadian tersebut, hipotesis penyebab gangguan jaringan yang **paling logis** adalah...
 A: Jaringan kantor selalu mengalami gangguan setiap pukul 10.00 pagi
 B: Pencadangan server otomatis selalu menyebabkan jaringan terputus kapan pun dijalankan
 C: Gangguan terjadi karena beban bandwidth berlebih saat pencadangan server berlangsung bersamaan dengan konferensi daring massal
 D: Rapat daring seluruh pegawai tidak layak dilakukan di jaringan kantor
 E: Server kantor rusak pada hari Selasa dan Jumat saja
 KUNCI: C
-PEMBAHASAN: Secara induktif (metode persamaan dan perbedaan), pencadangan server saja (kejadian 4) atau rapat daring saja (kejadian 2) tidak memicu gangguan. Gangguan hanya muncul saat keduanya berjalan bersamaan (kejadian 1 dan 3).
+PEMBAHASAN: Secara induktif (metode persamaan dan perbedaan), pencadangan server saja (kejadian 4) atau rapat daring saja (kejadian 2) tidak memicu gangguan. Gangguan hanya muncul saat keduanya berjalan bersamaan (kejadian 1 dan 3), sehingga penyebab yang paling logis adalah **beban bandwidth berlebih saat pencadangan server bersamaan dengan konferensi daring massal**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan pola kode arsip digital berikut:
-- KEU-25-R1 : Arsip Keuangan tahun 2025, klasifikasi Rahasia, lemari 1
-- SDM-26-T3 : Arsip SDM tahun 2026, klasifikasi Terbatas, lemari 3
-- HUM-24-U2 : Arsip Humas tahun 2024, klasifikasi Umum, lemari 2
+- `KEU-25-R1` : Arsip Keuangan tahun 2025, klasifikasi Rahasia, lemari 1
+- `SDM-26-T3` : Arsip SDM tahun 2026, klasifikasi Terbatas, lemari 3
+- `HUM-24-U2` : Arsip Humas tahun 2024, klasifikasi Umum, lemari 2
 
-Jika pola pengkodean tersebut diterapkan secara konsisten, maka kode yang tepat untuk Arsip Hukum tahun 2026, klasifikasi Rahasia, lemari 4 adalah...
+Jika pola pengkodean tersebut diterapkan secara konsisten, maka kode yang **tepat** untuk Arsip Hukum tahun 2026, klasifikasi Rahasia, lemari 4 adalah...
 A: HUK-26-R4
 B: HKM-2026-R4
 C: HUK-26-T4
 D: HUK-24-R4
 E: R4-HUK-26
 KUNCI: A
-PEMBAHASAN: Aturan induktif dari tiga contoh: [3 huruf pertama nama unit]-[2 digit terakhir tahun]-[huruf awal klasifikasi][nomor lemari]. Maka Hukum (HUK), 2026 (26), Rahasia (R), lemari 4 (4) menjadi HUK-26-R4.
+PEMBAHASAN: Pola induktif dari ketiga contoh adalah:
+`[3 huruf pertama nama unit]-[2 digit terakhir tahun]-[huruf awal klasifikasi][nomor lemari]`
+
+Maka untuk Hukum (`HUK`), tahun 2026 (`26`), Rahasia (`R`), dan lemari 4 (`4`), kodenya adalah **`HUK-26-R4`**.
 ===
 KATEGORI: TIU
 SOAL: Enam orang pegawai—A, B, C, D, E, dan F—duduk mengelilingi sebuah meja bundar menghadap ke pusat meja dengan ketentuan berikut:
@@ -441,28 +461,40 @@ SOAL: Enam orang pegawai—A, B, C, D, E, dan F—duduk mengelilingi sebuah meja
 - C duduk di antara B dan D.
 - F duduk tepat di sebelah kiri A.
 
-Siapakah yang duduk tepat berhadapan dengan E?
+Siapakah yang duduk **tepat berhadapan** dengan E?
 A: A
 B: B
 C: C
 D: D
 E: F
 KUNCI: B
-PEMBAHASAN: Jika posisi 1 sampai 6 melingkar berurutan (1 berhadapan 4, 2 berhadapan 5, 3 berhadapan 6): tempatkan A di 1, maka D di 4. B di sebelah kanan A (posisi 6), sehingga C yang berada di antara B dan D menempati posisi 5. F di sebelah kiri A (posisi 2), maka sisa posisi 3 ditempati E. Dengan demikian, E (posisi 3) berhadapan tepat dengan B (posisi 6).
+PEMBAHASAN: Misalkan kursi bernomor $1$ sampai $6$ melingkar berurutan (pasangan berhadapan: $1\text{–}4$, $2\text{–}5$, dan $3\text{–}6$):
+- Tempatkan **A** di posisi $1$, maka **D** di posisi $4$.
+- **B** di sebelah kanan A (posisi $6$), sehingga **C** yang berada di antara B dan D menempati posisi $5$.
+- **F** di sebelah kiri A (posisi $2$), maka sisa posisi $3$ ditempati **E**.
+
+Dengan demikian, **E** (posisi $3$) berhadapan tepat dengan **B** (posisi $6$).
 ===
 KATEGORI: TIU
-SOAL: Lima peserta seleksi—P, Q, R, S, dan T—memperoleh skor try out yang berbeda-beda dengan keterangan:
-- Skor P lebih tinggi daripada Q, tetapi lebih rendah daripada R.
-- Skor S lebih tinggi daripada T, tetapi lebih rendah daripada Q.
+SOAL: Lima peserta seleksi—$P$, $Q$, $R$, $S$, dan $T$—memperoleh skor *try out* yang berbeda-beda dengan keterangan:
+- Skor $P$ lebih tinggi daripada $Q$, tetapi lebih rendah daripada $R$.
+- Skor $S$ lebih tinggi daripada $T$, tetapi lebih rendah daripada $Q$.
 
-Peserta manakah yang menempati peringkat ketiga dari skor tertinggi?
-A: P
-B: Q
-C: R
-D: S
-E: T
+Peserta manakah yang menempati **peringkat ketiga** dari skor tertinggi?
+A: $P$
+B: $Q$
+C: $R$
+D: $S$
+E: $T$
 KUNCI: B
-PEMBAHASAN: Dari pernyataan pertama diperoleh urutan R > P > Q. Dari pernyataan kedua diperoleh Q > S > T. Gabungan urutan lengkap dari tertinggi ke terendah adalah R > P > Q > S > T. Peringkat ketiga adalah Q.
+PEMBAHASAN: Susun urutan berdasarkan kedua pernyataan:
+- Pernyataan 1: $R > P > Q$
+- Pernyataan 2: $Q > S > T$
+
+Gabungan urutan lengkap dari tertinggi ke terendah adalah:
+$$ R > P > Q > S > T $$
+
+Jadi, peserta pada peringkat ketiga adalah **$Q$**.
 ===
 KATEGORI: TIU
 SOAL: Jadwal rapat evaluasi lima bidang (Keuangan, SDM, Humas, Hukum, dan TI) disusun dari hari Senin hingga Jumat dengan satu bidang per hari:
@@ -471,220 +503,326 @@ SOAL: Jadwal rapat evaluasi lima bidang (Keuangan, SDM, Humas, Hukum, dan TI) di
 - Rapat Keuangan dilaksanakan pada hari Kamis.
 - Rapat SDM dilaksanakan pada hari paling awal atau paling akhir, namun tidak berdekatan dengan rapat Humas.
 
-Bidang manakah yang dijadwalkan rapat pada hari Selasa?
+Bidang manakah yang dijadwalkan rapat pada hari **Selasa**?
 A: TI
 B: SDM
 C: Humas
 D: Keuangan
 E: Hukum
 KUNCI: C
-PEMBAHASAN: Rabu = Hukum dan Kamis = Keuangan. Sisa hari kosong adalah Senin, Selasa, dan Jumat. Karena TI tepat sebelum Humas (2 hari berurutan), maka Senin = TI dan Selasa = Humas. Hari Jumat otomatis untuk SDM (memenuhi syarat paling akhir dan tidak berdekatan dengan Selasa/Humas).
+PEMBAHASAN: Susun jadwal berdasarkan informasi tetap terlebih dahulu:
+- **Rabu:** Hukum
+- **Kamis:** Keuangan
+
+Sisa hari kosong adalah Senin, Selasa, dan Jumat. Karena **TI** tepat sebelum **Humas** (butuh dua hari berurutan), maka:
+- **Senin:** TI
+- **Selasa:** Humas
+- **Jumat:** SDM (memenuhi syarat hari paling akhir dan tidak berdekatan dengan Humas)
+
+Jadi, bidang yang dijadwalkan pada hari Selasa adalah **Humas**.
 ===
 KATEGORI: TIU
-SOAL: Sebuah instansi akan mengirim delegasi beranggotakan 3 orang dari lima calon: A, B, C, D, dan E, dengan aturan:
+SOAL: Sebuah instansi akan mengirim delegasi beranggotakan $3$ orang dari lima calon: A, B, C, D, dan E, dengan aturan:
 - Jika A dipilih, maka B wajib dipilih.
 - C dan D tidak boleh dipilih bersamaan.
 - Jika B dipilih, maka E tidak boleh dipilih.
 
-Jika A dipastikan terpilih sebagai anggota delegasi, manakah susunan tim yang memenuhi seluruh aturan?
+Jika A dipastikan terpilih sebagai anggota delegasi, manakah susunan tim yang **memenuhi seluruh aturan**?
 A: A, B, dan E
 B: A, C, dan D
 C: A, B, dan D
 D: A, D, dan E
 E: B, C, dan D
 KUNCI: C
-PEMBAHASAN: Karena A dipilih, B wajib dipilih (anggota sementara: A, B). Karena B dipilih, E tidak boleh dipilih. Satu kursi tersisa harus diisi oleh C atau D saja (tidak keduanya). Opsi yang sesuai adalah A, B, dan D.
+PEMBAHASAN: Evaluasi syarat satu per satu:
+- Karena **A** dipilih, maka **B** wajib dipilih (anggota sementara: A, B).
+- Karena **B** dipilih, maka **E** tidak boleh dipilih.
+- Satu kursi tersisa hanya dapat diisi oleh **C** atau **D** saja (tidak keduanya).
+
+Susunan yang memenuhi adalah `{A, B, C}` atau `{A, B, D}`. Berdasarkan pilihan yang tersedia, jawaban yang tepat adalah **A, B, dan D**.
 ===
 KATEGORI: TIU
-SOAL: Hasil dari 37,5% × 480 + (5/6) × 144 - 0,25 × 200 adalah...
-A: 210
-B: 230
-C: 250
-D: 270
-E: 300
+SOAL: Hasil dari $37{,}5\% \times 480 + \dfrac{5}{6} \times 144 - 0{,}25 \times 200$ adalah...
+A: $210$
+B: $230$
+C: $250$
+D: $270$
+E: $300$
 KUNCI: C
-PEMBAHASAN: Ubah ke pecahan istimewa: 37,5% = 3/8 dan 0,25 = 1/4.
-(3/8 × 480) + (5/6 × 144) - (1/4 × 200) = 180 + 120 - 50 = 250.
+PEMBAHASAN: Ubah persentase dan desimal ke pecahan istimewa ($37{,}5\% = \dfrac{3}{8}$ dan $0{,}25 = \dfrac{1}{4}$):
+$$ \left(\frac{3}{8} \times 480\right) + \left(\frac{5}{6} \times 144\right) - \left(\frac{1}{4} \times 200\right) = 180 + 120 - 50 = 250 $$
+
+Jadi, hasil akhirnya adalah **$250$**.
 ===
 KATEGORI: TIU
-SOAL: Nilai dari (7/9) × 54 + (7/9) × 36 - 12,5% × 160 adalah...
-A: 40
-B: 45
-C: 50
-D: 55
-E: 60
+SOAL: Nilai dari $\dfrac{7}{9} \times 54 + \dfrac{7}{9} \times 36 - 12{,}5\% \times 160$ adalah...
+A: $40$
+B: $45$
+C: $50$
+D: $55$
+E: $60$
 KUNCI: C
-PEMBAHASAN: Gunakan sifat distributif: (7/9) × (54 + 36) = (7/9) × 90 = 70. Sementara 12,5% = 1/8, sehingga 1/8 × 160 = 20. Hasil akhir: 70 - 20 = 50.
+PEMBAHASAN: Gunakan sifat distributif dan pecahan istimewa ($12{,}5\% = \dfrac{1}{8}$):
+$$ \frac{7}{9} \times (54 + 36) - \left(\frac{1}{8} \times 160\right) = \left(\frac{7}{9} \times 90\right) - 20 = 70 - 20 = 50 $$
+
+Jadi, nilainya adalah **$50$**.
 ===
 KATEGORI: TIU
-SOAL: Hasil perhitungan dari 0,625 × 320 : 0,4 + 15% × 400 adalah...
-A: 460
-B: 520
-C: 540
-D: 560
-E: 600
+SOAL: Hasil perhitungan dari $0{,}625 \times 320 \div 0{,}4 + 15\% \times 400$ adalah...
+A: $460$
+B: $520$
+C: $540$
+D: $560$
+E: $600$
 KUNCI: D
-PEMBAHASAN: 0,625 = 5/8, maka 5/8 × 320 = 200. Kemudian 200 : 0,4 = 200 × (5/2) = 500. Selanjutnya 15% × 400 = 60. Total = 500 + 60 = 560.
+PEMBAHASAN: Ubah $0{,}625 = \dfrac{5}{8}$ dan $0{,}4 = \dfrac{2}{5}$:
+$$ \left(\frac{5}{8} \times 320\right) \div \frac{2}{5} + \left(\frac{15}{100} \times 400\right) = \left(200 \times \frac{5}{2}\right) + 60 = 500 + 60 = 560 $$
+
+Jadi, hasil perhitungannya adalah **$560$**.
 ===
 KATEGORI: TIU
-SOAL: Hasil dari (85² - 15²) / (85 - 15) + 2,5 × 16 adalah...
-A: 110
-B: 125
-C: 130
-D: 140
-E: 150
+SOAL: Hasil dari $\dfrac{85^2 - 15^2}{85 - 15} + 2{,}5 \times 16$ adalah...
+A: $110$
+B: $125$
+C: $130$
+D: $140$
+E: $150$
 KUNCI: D
-PEMBAHASAN: Gunakan identitas a² - b² = (a + b)(a - b). Maka (85² - 15²)/(85 - 15) = 85 + 15 = 100. Kemudian 2,5 × 16 = 40. Total = 100 + 40 = 140.
+PEMBAHASAN: Gunakan identitas selisih kuadrat $a^2 - b^2 = (a + b)(a - b)$:
+$$ \frac{(85 + 15)(85 - 15)}{85 - 15} + (2{,}5 \times 16) = (85 + 15) + 40 = 100 + 40 = 140 $$
+
+Jadi, hasil akhirnya adalah **$140$**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan barisan bilangan berikut:
-120, 135, 165, 210, 270, ...
-Bilangan yang paling tepat untuk melanjutkan deret tersebut adalah...
-A: 325
-B: 330
-C: 345
-D: 350
-E: 360
+$$ 120,\; 135,\; 165,\; 210,\; 270,\; \dots $$
+
+Bilangan yang **paling tepat** untuk melanjutkan deret tersebut adalah...
+A: $325$
+B: $330$
+C: $345$
+D: $350$
+E: $360$
 KUNCI: C
-PEMBAHASAN: Pola pertambahan bertingkat dengan beda kelipatan 15: +15 (135), +30 (165), +45 (210), +60 (270). Pertambahan berikutnya adalah +75, sehingga 270 + 75 = 345.
+PEMBAHASAN: Pola pertambahan bertingkat dengan beda kelipatan $15$:
+- $120 + 15 = 135$
+- $135 + 30 = 165$
+- $165 + 45 = 210$
+- $210 + 60 = 270$
+
+Pertambahan berikutnya adalah $+75$:
+$$ 270 + 75 = 345 $$
+
+Jadi, bilangan selanjutnya adalah **$345$**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan deret angka berikut:
-1.200, 400, 1.150, 450, 1.100, 500, ..., ...
-Dua bilangan yang tepat untuk melengkapi deret tersebut secara berurutan adalah...
-A: 1.050 dan 550
-B: 1.000 dan 550
-C: 1.050 dan 600
-D: 1.150 dan 550
-E: 1.050 dan 450
+$$ 1.200,\; 400,\; 1.150,\; 450,\; 1.100,\; 500,\; \dots,\; \dots $$
+
+Dua bilangan yang **tepat** untuk melengkapi deret tersebut secara berurutan adalah...
+A: $1.050$ dan $550$
+B: $1.000$ dan $550$
+C: $1.050$ dan $600$
+D: $1.150$ dan $550$
+E: $1.050$ dan $450$
 KUNCI: A
 PEMBAHASAN: Deret terdiri atas dua larik bergantian:
-- Larik ganjil: 1.200, 1.150, 1.100 (pola -50) -> 1.050.
-- Larik genap: 400, 450, 500 (pola +50) -> 550.
+- **Larik ganjil** (pola $-50$): $1.200 \to 1.150 \to 1.100 \to \mathbf{1.050}$
+- **Larik genap** (pola $+50$): $400 \to 450 \to 500 \to \mathbf{550}$
+
+Jadi, dua bilangan berikutnya secara berurutan adalah **$1.050$ dan $550$**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan pola deret angka berikut:
-7, 14, 10, 20, 16, 32, 28, ...
-Angka selanjutnya yang tepat untuk mengisi titik-titik adalah...
-A: 24
-B: 48
-C: 52
-D: 56
-E: 64
+$$ 7,\; 14,\; 10,\; 20,\; 16,\; 32,\; 28,\; \dots $$
+
+Angka selanjutnya yang **tepat** untuk mengisi titik-titik adalah...
+A: $24$
+B: $48$
+C: $52$
+D: $56$
+E: $64$
 KUNCI: D
-PEMBAHASAN: Pola operasi bergantian ×2 dan -4:
-7 × 2 = 14; 14 - 4 = 10; 10 × 2 = 20; 20 - 4 = 16; 16 × 2 = 32; 32 - 4 = 28; berikutnya 28 × 2 = 56.
+PEMBAHASAN: Pola operasi bergantian adalah $\times 2$ dan $- 4$:
+- $7 \times 2 = 14$
+- $14 - 4 = 10$
+- $10 \times 2 = 20$
+- $20 - 4 = 16$
+- $16 \times 2 = 32$
+- $32 - 4 = 28$
+
+Langkah berikutnya adalah $\times 2$:
+$$ 28 \times 2 = 56 $$
+
+Jadi, angka selanjutnya adalah **$56$**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan hubungan bilangan pada tabel tiga baris berikut:
-Baris 1: 5 | 8 | 43
-Baris 2: 7 | 6 | 45
-Baris 3: 9 | 4 | X
-Berdasarkan pola operasi yang konsisten pada Baris 1 dan Baris 2, nilai X adalah...
-A: 36
-B: 38
-C: 39
-D: 41
-E: 42
-KUNCI: C
-PEMBAHASAN: Pola setiap baris adalah (Kolom 1 × Kolom 2) + 3 = Kolom 3.
-Cek Baris 1: (5 × 8) + 3 = 43.
-Cek Baris 2: (7 × 6) + 3 = 45.
-Maka Baris 3: (9 × 4) + 3 = 36 + 3 = 39.
-===
-KATEGORI: TIU
-SOAL: Diketahui nilai X = (3/4) dari 64, sedangkan nilai Y = 60% dari 80.
-Hubungan yang tepat antara X dan Y adalah...
-A: X > Y
-B: X < Y
-C: X = Y
-D: X = 2Y
-E: Hubungan X dan Y tidak dapat ditentukan
-KUNCI: C
-PEMBAHASAN: X = (3/4) × 64 = 48. Y = 0,6 × 80 = 48. Karena nilainya sama-sama 48, maka X = Y.
-===
-KATEGORI: TIU
-SOAL: Diketahui tiga data kuantitatif berikut:
-P = 20% dari 450
-Q = (5/8) dari 128
-R = 0,45 × 200
 
-Pernyataan hubungan yang paling tepat antara P, Q, dan R adalah...
-A: P > Q > R
-B: P = Q < R
-C: P = R > Q
-D: Q > P = R
-E: P < Q < R
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $5$ | $8$ | $43$ |
+| $7$ | $6$ | $45$ |
+| $9$ | $4$ | $X$ |
+
+Berdasarkan pola operasi yang konsisten pada baris pertama dan kedua, nilai $X$ adalah...
+A: $36$
+B: $38$
+C: $39$
+D: $41$
+E: $42$
 KUNCI: C
-PEMBAHASAN: Hitung masing-masing nilai:
-P = 20% × 450 = 90.
-Q = (5/8) × 128 = 5 × 16 = 80.
-R = 0,45 × 200 = 90.
-Jadi, P = R dan keduanya lebih besar daripada Q (P = R > Q).
+PEMBAHASAN: Pola pada setiap baris adalah $(\text{Kolom } 1 \times \text{Kolom } 2) + 3 = \text{Kolom } 3$:
+- Baris 1: $(5 \times 8) + 3 = 43$
+- Baris 2: $(7 \times 6) + 3 = 45$
+
+Terapkan pada Baris 3:
+$$ X = (9 \times 4) + 3 = 36 + 3 = 39 $$
+
+Jadi, nilai $X$ adalah **$39$**.
 ===
 KATEGORI: TIU
-SOAL: Sebuah proyek renovasi gedung dapat diselesaikan oleh 12 pekerja dalam waktu 20 hari. Diketahui tiga besaran berikut:
-P = jumlah hari yang dibutuhkan jika proyek dikerjakan oleh 15 pekerja dengan kecepatan kerja sama.
-Q = jumlah pekerja yang dibutuhkan agar proyek selesai tepat dalam 12 hari.
-R = 18.
+SOAL: Perhatikan tabel hubungan kuantitatif berikut:
 
-Urutan nilai P, Q, dan R dari yang terkecil hingga terbesar adalah...
-A: P, Q, R
-B: P, R, Q
-C: Q, P, R
-D: R, P, Q
-E: Q, R, P
+| $X$ | $Y$ |
+| :---: | :---: |
+| $\dfrac{3}{4}$ dari $64$ | $60\%$ dari $80$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $X$ dan $Y$ adalah...
+A: $X > Y$
+B: $X < Y$
+C: $X = Y$
+D: $X = 2Y$
+E: Hubungan $X$ dan $Y$ tidak dapat ditentukan
+KUNCI: C
+PEMBAHASAN: Hitung masing-masing nilai $X$ dan $Y$:
+$$ X = \frac{3}{4} \times 64 = 48 $$
+$$ Y = 60\% \times 80 = 0{,}6 \times 80 = 48 $$
+
+Karena keduanya bernilai $48$, maka **$X = Y$**.
+===
+KATEGORI: TIU
+SOAL: Perhatikan tiga data kuantitatif pada tabel berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| $20\%$ dari $450$ | $\dfrac{5}{8}$ dari $128$ | $0{,}45 \times 200$ |
+
+Pernyataan hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah...
+A: $P > Q > R$
+B: $P = Q < R$
+C: $P = R > Q$
+D: $Q > P = R$
+E: $P < Q < R$
+KUNCI: C
+PEMBAHASAN: Hitung nilai masing-masing variabel:
+$$ P = 20\% \times 450 = 90 $$
+$$ Q = \frac{5}{8} \times 128 = 5 \times 16 = 80 $$
+$$ R = 0{,}45 \times 200 = 90 $$
+
+Karena $P = R = 90$ dan $Q = 80$, maka **$P = R > Q$**.
+===
+KATEGORI: TIU
+SOAL: Sebuah proyek renovasi gedung dapat diselesaikan oleh $12$ pekerja dalam waktu $20$ hari. Diketahui tiga besaran berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Jumlah hari yang dibutuhkan jika dikerjakan $15$ pekerja dengan kecepatan sama | Jumlah pekerja yang dibutuhkan agar proyek selesai tepat dalam $12$ hari | $18$ |
+
+Urutan nilai $P$, $Q$, dan $R$ dari yang **terkecil hingga terbesar** adalah...
+A: $P, Q, R$
+B: $P, R, Q$
+C: $Q, P, R$
+D: $R, P, Q$
+E: $Q, R, P$
 KUNCI: B
-PEMBAHASAN: Total beban kerja = 12 × 20 = 240 orang-hari (perbandingan berbalik nilai).
-P = 240 / 15 = 16.
-Q = 240 / 12 = 20.
-R = 18.
-Urutan dari terkecil ke terbesar: 16 < 18 < 20, yaitu P, R, Q.
+PEMBAHASAN: Total beban kerja (perbandingan berbalik nilai) adalah $12 \times 20 = 240$ orang-hari. Hitung nilai $P$ dan $Q$:
+$$ P = \frac{240}{15} = 16 $$
+$$ Q = \frac{240}{12} = 20 $$
+
+Karena $R = 18$, urutan dari terkecil ke terbesar adalah $16 < 18 < 20$, yaitu **$P, R, Q$**.
 ===
 KATEGORI: TIU
-SOAL: Sebuah mesin cetak mampu mencetak 240 lembar brosur dalam waktu 8 menit. Jika X menyatakan waktu (dalam menit) yang dibutuhkan mesin tersebut untuk mencetak 450 lembar brosur dengan kecepatan konstan, dan Y = 14 menit, maka hubungan antara X dan Y adalah...
-A: X > Y
-B: X < Y
-C: X = Y
-D: 2X = 3Y
-E: Hubungan X dan Y tidak dapat ditentukan
+SOAL: Sebuah mesin cetak mampu mencetak $240$ lembar brosur dalam waktu $8$ menit dengan kecepatan konstan. Perhatikan tabel perbandingan berikut:
+
+| $X$ | $Y$ |
+| :---: | :---: |
+| Waktu (dalam menit) untuk mencetak $450$ lembar brosur | $14$ menit |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $X$ dan $Y$ adalah...
+A: $X > Y$
+B: $X < Y$
+C: $X = Y$
+D: $2X = 3Y$
+E: Hubungan $X$ dan $Y$ tidak dapat ditentukan
 KUNCI: A
-PEMBAHASAN: Kecepatan cetak = 240 / 8 = 30 lembar per menit. Untuk mencetak 450 lembar dibutuhkan X = 450 / 30 = 15 menit. Karena Y = 14 menit, maka X > Y.
+PEMBAHASAN: Hitung kecepatan cetak per menit terlebih dahulu:
+$$ v = \frac{240}{8} = 30 \text{ lembar/menit} $$
+
+Waktu untuk mencetak $450$ lembar adalah:
+$$ X = \frac{450}{30} = 15 \text{ menit} $$
+
+Karena $Y = 14$ menit, maka **$X > Y$**.
 ===
 KATEGORI: TIU
-SOAL: Sebuah printer untuk kebutuhan administrasi kantor dibanderol dengan harga katalog Rp2.000.000. Toko memberikan diskon 20%, lalu memberikan tambahan diskon 10% dari harga setelah diskon pertama. Berapa harga bersih yang harus dibayarkan?
-A: Rp1.400.000
-B: Rp1.440.000
-C: Rp1.480.000
-D: Rp1.500.000
-E: Rp1.600.000
+SOAL: Sebuah printer untuk kebutuhan administrasi kantor dibanderol dengan harga katalog $\text{Rp}2.000.000$. Toko memberikan diskon $20\%$, lalu memberikan tambahan diskon $10\%$ dari harga setelah diskon pertama.
+
+Berapa **harga bersih** yang harus dibayarkan?
+A: $\text{Rp}1.400.000$
+B: $\text{Rp}1.440.000$
+C: $\text{Rp}1.480.000$
+D: $\text{Rp}1.500.000$
+E: $\text{Rp}1.600.000$
 KUNCI: B
-PEMBAHASAN: Harga setelah diskon pertama 20% = 80% × Rp2.000.000 = Rp1.600.000. Setelah diskon tambahan 10% = 90% × Rp1.600.000 = Rp1.440.000.
+PEMBAHASAN: Hitung harga setelah diskon bertingkat:
+- Setelah diskon pertama $20\%$:
+$$ 80\% \times 2.000.000 = 1.600.000 $$
+
+- Setelah diskon tambahan $10\%$:
+$$ 90\% \times 1.600.000 = 1.440.000 $$
+
+Jadi, harga bersih yang harus dibayarkan adalah **$\text{Rp}1.440.000$**.
 ===
 KATEGORI: TIU
-SOAL: Jarak Kota A dan Kota B adalah 210 km. Andi berangkat dari Kota A menuju Kota B pukul 07.00 dengan kecepatan rata-rata 60 km/jam. Pada waktu yang sama, Budi berangkat dari Kota B menuju Kota A melalui rute yang sama dengan kecepatan rata-rata 80 km/jam. Pada pukul berapa keduanya berpapasan?
+SOAL: Jarak Kota A dan Kota B adalah $210\text{ km}$. Andi berangkat dari Kota A menuju Kota B pukul $07.00$ dengan kecepatan rata-rata $60\text{ km/jam}$. Pada waktu yang sama, Budi berangkat dari Kota B menuju Kota A melalui rute yang sama dengan kecepatan rata-rata $80\text{ km/jam}$.
+
+Pada pukul berapa keduanya **berpapasan**?
 A: 08.00
 B: 08.15
 C: 08.30
 D: 08.45
 E: 09.00
 KUNCI: C
-PEMBAHASAN: Waktu berpapasan (berangkat bersamaan) = Jarak / (v1 + v2) = 210 / (60 + 80) = 210 / 140 = 1,5 jam (1 jam 30 menit). Waktu bertemu = 07.00 + 01.30 = 08.30.
+PEMBAHASAN: Karena berangkat bersamaan, waktu berpapasan dihitung dengan rumus:
+$$ t = \frac{s}{v_1 + v_2} = \frac{210}{60 + 80} = \frac{210}{140} = 1{,}5\text{ jam} = 1\text{ jam } 30\text{ menit} $$
+
+Waktu bertemu adalah $07.00 + 01.30 =$ **08.30**.
 ===
 KATEGORI: TIU
-SOAL: Rata-rata skor SKD dari 18 peserta di ruang ujian A adalah 410. Setelah skor 2 peserta ujian susulan digabungkan, rata-rata keseluruhan 20 peserta menjadi 415. Berapakah rata-rata skor kedua peserta susulan tersebut?
-A: 440
-B: 450
-C: 455
-D: 460
-E: 470
+SOAL: Rata-rata skor SKD dari $18$ peserta di ruang ujian A adalah $410$. Setelah skor $2$ peserta ujian susulan digabungkan, rata-rata keseluruhan $20$ peserta menjadi $415$.
+
+Berapakah **rata-rata skor** kedua peserta susulan tersebut?
+A: $440$
+B: $450$
+C: $455$
+D: $460$
+E: $470$
 KUNCI: D
-PEMBAHASAN: Total skor 18 peserta = 18 × 410 = 7.380. Total skor 20 peserta = 20 × 415 = 8.300. Jumlah skor 2 peserta susulan = 8.300 - 7.380 = 920. Rata-rata keduanya = 920 / 2 = 460.
+PEMBAHASAN: Hitung selisih total skor sebelum dan sesudah penggabungan:
+$$ \text{Total}_{18} = 18 \times 410 = 7.380 $$
+$$ \text{Total}_{20} = 20 \times 415 = 8.300 $$
+
+Jumlah skor $2$ peserta susulan adalah $8.300 - 7.380 = 920$, sehingga rata-ratanya:
+$$ \bar{x} = \frac{920}{2} = 460 $$
+
+Jadi, rata-rata skor kedua peserta susulan tersebut adalah **$460$**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan rangkaian pola serial pada gambar berikut:
+
 [GAMBAR: img/SKD01/figural_1.webp]
-Berdasarkan pola perputaran dan pergeseran elemen pada empat kotak pertama, gambar yang paling tepat untuk melanjutkan kotak kelima adalah...
+
+Berdasarkan pola perputaran dan pergeseran elemen pada empat kotak pertama, gambar yang **paling tepat** untuk melanjutkan kotak kelima adalah...
 A: A
 B: B
 C: C
@@ -692,14 +830,17 @@ D: D
 E: E
 KUNCI: B
 PEMBAHASAN: Pola serial pada gambar mengikuti dua aturan serentak di setiap langkah:
-1. Anak panah utama di tengah berotasi 90 derajat searah jarum jam (atas -> kanan -> bawah -> kiri -> kembali ke atas).
+1. Anak panah utama di tengah berotasi $90^\circ$ searah jarum jam (atas $\to$ kanan $\to$ bawah $\to$ kiri $\to$ kembali ke atas).
 2. Lingkaran hitam kecil berpindah satu sudut berlawanan arah jarum jam pada tepi kotak.
-Menerapkan kedua aturan tersebut dari kotak keempat ke kotak kelima menghasilkan konfigurasi pada opsi B.
+
+Menerapkan kedua aturan tersebut dari kotak keempat ke kotak kelima menghasilkan konfigurasi pada **opsi B**.
 ===
 KATEGORI: TIU
 SOAL: Amati perubahan jumlah dan posisi bangun pada deret gambar berikut:
+
 [GAMBAR: img/SKD01/figural_2.webp]
-Gambar yang paling tepat untuk melengkapi bagian yang kosong pada rangkaian serial tersebut adalah...
+
+Gambar yang **paling tepat** untuk melengkapi bagian yang kosong pada rangkaian serial tersebut adalah...
 A: A
 B: B
 C: C
@@ -707,96 +848,112 @@ D: D
 E: E
 KUNCI: D
 PEMBAHASAN: Setiap langkah ke kanan mengalami dua perubahan teratur:
-1. Jumlah sisi bangun poligon bertambah 1 (segitiga -> segiempat -> segilima -> segienam).
-2. Warna arsiran bagian dalam berganti selang-seling (putih -> hitam -> putih -> hitam).
-Maka bangun berikutnya berupa segienam berarsir hitam penuh sesuai opsi D.
+1. Jumlah sisi bangun poligon bertambah $1$ (segitiga $\to$ segiempat $\to$ segilima $\to$ segienam).
+2. Warna arsiran bagian dalam berganti selang-seling (putih $\to$ hitam $\to$ putih $\to$ hitam).
+
+Maka bangun berikutnya berupa segienam berarsir hitam penuh sesuai **opsi D**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan rangkaian pola gerak dua simbol di dalam kotak berikut:
+
 [GAMBAR: img/SKD01/figural_3.webp]
-Gambar yang paling sesuai untuk melanjutkan urutan pada kotak keempat adalah...
+
+Gambar yang **paling sesuai** untuk melanjutkan urutan pada kotak keempat adalah...
 A: A
 B: B
 C: C
 D: D
 E: E
 KUNCI: A
-PEMBAHASAN: Di dalam petak 3×3:
-1. Simbol bintang bergerak lurus 1 petak ke kanan setiap langkah (berulang ke kiri jika mencapai tepi).
-2. Simbol titik bergerak diagonal 1 petak ke arah kanan bawah.
-Berdasarkan proyeksi posisi pada langkah keempat, letak kedua simbol yang tepat ditunjukkan oleh opsi A.
+PEMBAHASAN: Di dalam petak $3 \times 3$:
+1. Simbol bintang bergerak lurus $1$ petak ke kanan setiap langkah (berulang ke kiri jika mencapai tepi).
+2. Simbol titik bergerak diagonal $1$ petak ke arah kanan bawah.
+
+Berdasarkan proyeksi posisi pada langkah keempat, letak kedua simbol yang tepat ditunjukkan oleh **opsi A**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan pasangan analogi gambar berikut:
+
 [GAMBAR: img/SKD01/figural_4.webp]
-Jika hubungan antara gambar pertama dan gambar kedua diterapkan secara konsisten pada gambar ketiga, maka gambar keempat yang paling tepat adalah...
+
+Jika hubungan antara gambar pertama dan gambar kedua diterapkan secara konsisten pada gambar ketiga, maka gambar keempat yang **paling tepat** adalah...
 A: A
 B: B
 C: C
 D: D
 E: E
 KUNCI: E
-PEMBAHASAN: Transformasi dari gambar 1 ke gambar 2 adalah pencerminan horizontal (flip kiri-kanan) disertai pertukaran warna antara bangun luar dan bangun dalam (hitam menjadi putih, putih menjadi hitam). Menerapkan aturan identik pada gambar 3 menghasilkan opsi E.
+PEMBAHASAN: Transformasi dari gambar 1 ke gambar 2 adalah pencerminan horizontal (*flip* kiri-kanan) disertai pertukaran warna antara bangun luar dan bangun dalam (hitam menjadi putih, putih menjadi hitam). Menerapkan aturan identik pada gambar 3 menghasilkan **opsi E**.
 ===
 KATEGORI: TIU
 SOAL: Amati hubungan pasangan bangun pada gambar analogi berikut:
+
 [GAMBAR: img/SKD01/figural_5.webp]
-Gambar yang memiliki hubungan paling setara untuk melengkapi pasangan kedua adalah...
+
+Gambar yang memiliki hubungan **paling setara** untuk melengkapi pasangan kedua adalah...
 A: A
 B: B
 C: C
 D: D
 E: E
 KUNCI: C
-PEMBAHASAN: Dari gambar 1 ke gambar 2, bangun di bagian dalam diperbesar menjadi bangun luar, sedangkan bangun luar semula diperkecil masuk ke bagian dalam dan berotasi 45 derajat. Menerapkan pola yang sama pada gambar 3 menghasilkan opsi C.
+PEMBAHASAN: Dari gambar 1 ke gambar 2, bangun di bagian dalam diperbesar menjadi bangun luar, sedangkan bangun luar semula diperkecil masuk ke bagian dalam dan berotasi $45^\circ$. Menerapkan pola yang sama pada gambar 3 menghasilkan **opsi C**.
 ===
 KATEGORI: TIU
 SOAL: Perhatikan pola analogi bentuk pada gambar berikut:
+
 [GAMBAR: img/SKD01/figural_6.webp]
-Gambar yang paling tepat untuk menggantikan tanda tanya berdasarkan hubungan pasangan pertama adalah...
+
+Gambar yang **paling tepat** untuk menggantikan tanda tanya berdasarkan hubungan pasangan pertama adalah...
 A: A
 B: B
 C: C
 D: D
 E: E
 KUNCI: B
-PEMBAHASAN: Pada pasangan pertama, seluruh garis batas bangun tetap dipertahankan, namun jumlah titik di dalam bangun berkurang separuhnya dan posisi bangun diputar 180 derajat. Penerapan konsisten pada gambar ketiga menghasilkan opsi B.
+PEMBAHASAN: Pada pasangan pertama, seluruh garis batas bangun tetap dipertahankan, namun jumlah titik di dalam bangun berkurang separuhnya dan posisi bangun diputar $180^\circ$. Penerapan konsisten pada gambar ketiga menghasilkan **opsi B**.
 ===
 KATEGORI: TIU
-SOAL: Perhatikan matriks gambar 3×3 berikut ini:
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut ini:
+
 [GAMBAR: img/SKD01/figural_7.webp]
-Berdasarkan pola hubungan antarkolom pada setiap baris, gambar yang paling tepat untuk mengisi kotak kanan bawah (tanda tanya) adalah...
+
+Berdasarkan pola hubungan antarkolom pada setiap baris, gambar yang **paling tepat** untuk mengisi kotak kanan bawah (tanda tanya) adalah...
 A: A
 B: B
 C: C
 D: D
 E: E
 KUNCI: D
-PEMBAHASAN: Matriks 3×3 ini menerapkan aturan superposisi XOR per baris: gambar pada Kolom 1 dan Kolom 2 ditumpuk menjadi Kolom 3, dengan ketentuan garis yang berimpit (sama-sama muncul di Kolom 1 dan 2) saling menghapus, sedangkan garis yang hanya muncul di salah satu kotak dipertahankan. Pada baris ketiga, hasil XOR Kolom 1 dan 2 adalah opsi D.
+PEMBAHASAN: Matriks $3 \times 3$ ini menerapkan aturan superposisi **XOR** per baris: gambar pada Kolom 1 dan Kolom 2 ditumpuk menjadi Kolom 3, dengan ketentuan garis yang berimpit saling menghapus, sedangkan garis yang hanya muncul di salah satu kotak dipertahankan. Pada baris ketiga, hasil XOR Kolom 1 dan 2 adalah **opsi D**.
 ===
 KATEGORI: TIU
-SOAL: Amati pola distribusi bentuk dan arsiran pada matriks 9 kotak berikut:
+SOAL: Amati pola distribusi bentuk dan arsiran pada matriks $9$ kotak berikut:
+
 [GAMBAR: img/SKD01/figural_8.webp]
-Gambar yang paling tepat untuk melengkapi kotak kosong pada matriks tersebut adalah...
+
+Gambar yang **paling tepat** untuk melengkapi kotak kosong pada matriks tersebut adalah...
 A: A
 B: B
 C: C
 D: D
 E: E
 KUNCI: A
-PEMBAHASAN: Setiap baris dan setiap kolom wajib memuat tepat satu dari tiga bentuk dasar (lingkaran, persegi, segitiga) dan tepat satu dari tiga jenis arsiran (polos, garis miring, hitam penuh). Pada baris ketiga telah tersedia persegi (hitam) dan lingkaran (garis miring), sehingga kotak kosong harus diisi segitiga polos sesuai opsi A.
+PEMBAHASAN: Setiap baris dan setiap kolom wajib memuat tepat satu dari tiga bentuk dasar (lingkaran, persegi, segitiga) dan tepat satu dari tiga jenis arsiran (polos, garis miring, hitam penuh). Pada baris ketiga telah tersedia persegi (hitam) dan lingkaran (garis miring), sehingga kotak kosong harus diisi segitiga polos sesuai **opsi A**.
 ===
 KATEGORI: TIU
-SOAL: Perhatikan perubahan elemen pada matriks gambar 3×3 berikut:
+SOAL: Perhatikan perubahan elemen pada matriks gambar $3 \times 3$ berikut:
+
 [GAMBAR: img/SKD01/figural_9.webp]
-Berdasarkan konsistensi pola horizontal dan vertikal pada matriks tersebut, gambar yang paling tepat mengisi kotak kanan bawah adalah...
+
+Berdasarkan konsistensi pola horizontal dan vertikal pada matriks tersebut, gambar yang **paling tepat** mengisi kotak kanan bawah adalah...
 A: A
 B: B
 C: C
 D: D
 E: E
 KUNCI: C
-PEMBAHASAN: Setiap pergerakan ke kanan pada baris menambah 1 ruas garis, sedangkan setiap pergerakan ke bawah pada kolom memutar seluruh bangun sebesar 90 derajat searah jarum jam. Kombinasi penambahan ruas garis dan rotasi 90 derajat pada baris ketiga kolom ketiga menghasilkan gambar pada opsi C.
+PEMBAHASAN: Setiap pergerakan ke kanan pada baris menambah $1$ ruas garis, sedangkan setiap pergerakan ke bawah pada kolom memutar seluruh bangun sebesar $90^\circ$ searah jarum jam. Kombinasi penambahan ruas garis dan rotasi $90^\circ$ pada baris ketiga kolom ketiga menghasilkan gambar pada **opsi C**.
 ===
 KATEGORI: TKP
 SOAL: Anda bertugas di loket pelayanan perizinan. Seorang pemohon datang dengan ekspresi marah karena merasa berkasnya terlalu lama diproses, padahal setelah Anda cek di sistem, keterlambatan terjadi karena pemohon belum mengunggah satu dokumen wajib.
