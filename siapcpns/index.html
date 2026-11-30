@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CAT Try Out SKD CPNS</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <!-- KaTeX untuk rendering rumus matematika tajam & cepat -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <style>
     /* Custom scrollbar ringan untuk panel navigasi 110 soal */
     .custom-scroll::-webkit-scrollbar {
@@ -24,6 +27,82 @@
     }
     .tabular-nums {
       font-variant-numeric: tabular-nums;
+    }
+
+    /* Spasi vertikal nyaman agar pecahan / pangkat tidak menabrak baris lain */
+    .rich-content {
+      line-height: 1.8;
+    }
+
+    /* Styling Matematika (KaTeX) */
+    .math-inline .katex {
+      font-size: 1.08em;
+    }
+    .math-block {
+      margin: 0.75rem 0;
+      padding: 0.6rem 0.85rem;
+      overflow-x: auto;
+      overflow-y: hidden;
+      text-align: center;
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.625rem;
+    }
+    .math-block .katex-display {
+      margin: 0.2rem 0;
+    }
+    .math-fallback {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background-color: #f1f5f9;
+      padding: 0.1rem 0.35rem;
+      border-radius: 0.25rem;
+      font-size: 0.9em;
+    }
+
+    /* Styling Tabel Responsif untuk Soal, Opsi & Pembahasan */
+    .rich-table-wrap {
+      margin: 0.85rem 0;
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 0.625rem;
+      border: 1px solid #cbd5e1;
+      background-color: #ffffff;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .rich-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .rich-table thead th {
+      background-color: #f1f5f9;
+      color: #0f3a6d;
+      font-weight: 700;
+      padding: 0.65rem 0.9rem;
+      border-bottom: 2px solid #cbd5e1;
+      border-right: 1px solid #e2e8f0;
+    }
+    .rich-table thead th:last-child {
+      border-right: none;
+    }
+    .rich-table tbody td {
+      padding: 0.6rem 0.9rem;
+      border-bottom: 1px solid #e2e8f0;
+      border-right: 1px solid #e2e8f0;
+      vertical-align: middle;
+    }
+    .rich-table tbody td:last-child {
+      border-right: none;
+    }
+    .rich-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .rich-table tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+    .rich-table tbody tr:hover {
+      background-color: #eff6ff;
     }
   </style>
 </head>
@@ -156,7 +235,7 @@
     <!-- Konten Utama 2 Kolom -->
     <main class="flex-1 max-w-7xl w-full mx-auto p-3 sm:p-6 flex flex-col lg:flex-row gap-5">
       <!-- Kolom Kiri (70%): Area Soal -->
-      <div class="w-full lg:w-[70%] flex flex-col gap-4">
+      <div class="w-full lg:w-[70%] min-w-0 flex flex-col gap-4">
         <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex-1 flex flex-col">
           <!-- Sub-header Soal -->
           <div class="px-4 sm:px-6 py-3.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
@@ -168,8 +247,8 @@
           </div>
 
           <!-- Isi Pertanyaan -->
-          <div class="p-4 sm:p-6 flex-1 space-y-5">
-            <div id="exam-q-text" class="text-slate-800 text-sm sm:text-base leading-relaxed"></div>
+          <div class="p-4 sm:p-6 flex-1 space-y-5 min-w-0">
+            <div id="exam-q-text" class="text-slate-800 text-sm sm:text-base rich-content break-words"></div>
 
             <!-- Pilihan Ganda A-E -->
             <div id="exam-options" class="space-y-2.5 pt-2"></div>
@@ -364,7 +443,7 @@
 
     <main class="flex-1 max-w-7xl w-full mx-auto p-3 sm:p-6 flex flex-col lg:flex-row gap-5">
       <!-- Kiri (70%): Soal + Kunci + Pembahasan -->
-      <div class="w-full lg:w-[70%] flex flex-col gap-4">
+      <div class="w-full lg:w-[70%] min-w-0 flex flex-col gap-4">
         <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
           <div class="px-4 sm:px-6 py-3.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2.5">
@@ -374,21 +453,21 @@
             <span id="rev-q-verdict" class="text-xs font-bold px-2.5 py-1 rounded-full"></span>
           </div>
 
-          <div class="p-4 sm:p-6 space-y-5">
-            <div id="rev-q-text" class="text-slate-800 text-sm sm:text-base leading-relaxed"></div>
+          <div class="p-4 sm:p-6 space-y-5 min-w-0">
+            <div id="rev-q-text" class="text-slate-800 text-sm sm:text-base rich-content break-words"></div>
 
             <!-- Opsi Terkunci -->
             <div id="rev-options" class="space-y-2.5"></div>
 
             <!-- Kotak Pembahasan -->
-            <div class="rounded-xl bg-blue-50/70 border border-blue-200 p-4 sm:p-5 space-y-2">
+            <div class="rounded-xl bg-blue-50/70 border border-blue-200 p-4 sm:p-5 space-y-2 min-w-0">
               <div class="flex items-center gap-2 text-blue-900 font-bold text-sm">
                 <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
                 </svg>
                 <span>Pembahasan</span>
               </div>
-              <div id="rev-explanation" class="text-sm text-slate-700 leading-relaxed"></div>
+              <div id="rev-explanation" class="text-sm text-slate-700 rich-content break-words"></div>
             </div>
           </div>
 
@@ -468,7 +547,7 @@
   <!-- ==================== JAVASCRIPT APPLICATION ==================== -->
   <script>
     /* =========================================================================
-       KONFIGURASI GOOGLE FORMS (WAJIB DIISI SEBELUM DEPLOY)
+       KONFIGURASI GOOGLE FORMS
        ========================================================================= */
     const GFORM_CONFIG = {
       ACTION_URL: 'https://docs.google.com/forms/d/e/1FAIpQLSf0W_3PjqIwrCs5SbZsbbigYnmGESNO-iqa5rpddpkBpkTaSQ/formResponse',
@@ -501,7 +580,7 @@
     let reviewIndex = 0;
 
     /* =========================================================================
-       HELPER DOM & UTILITAS
+       HELPER DOM & RICH TEXT RENDERER (MATEMATIKA KaTeX + TABEL + GAMBAR)
        ========================================================================= */
     const $ = (id) => document.getElementById(id);
 
@@ -529,17 +608,163 @@
       imgEl.replaceWith(box);
     };
 
+    function renderMathExpr(expr, displayMode) {
+      const trimmed = expr.trim();
+      if (window.katex && typeof window.katex.renderToString === 'function') {
+        try {
+          const rendered = window.katex.renderToString(trimmed, {
+            displayMode,
+            throwOnError: false,
+            strict: false
+          });
+          return displayMode
+            ? `<div class="math-block">${rendered}</div>`
+            : `<span class="math-inline">${rendered}</span>`;
+        } catch {
+          return `<code class="math-fallback">${escapeHtml(trimmed)}</code>`;
+        }
+      }
+      return `<code class="math-fallback">${escapeHtml(trimmed)}</code>`;
+    }
+
+    function parseTableRow(line) {
+      let s = line.trim();
+      if (s.startsWith('|')) s = s.slice(1);
+      if (s.endsWith('|')) s = s.slice(0, -1);
+      return s.split('|').map((cell) => cell.trim());
+    }
+
+    function isTableSeparatorLine(line) {
+      if (!line || !line.includes('|')) return false;
+      const cells = parseTableRow(line);
+      return cells.length > 0 && cells.every((c) => /^:?-{2,}:?$/.test(c));
+    }
+
+    function getTableAlignClass(sepCell) {
+      const left = sepCell.startsWith(':');
+      const right = sepCell.endsWith(':');
+      if (left && right) return 'text-center';
+      if (right) return 'text-right';
+      return 'text-left';
+    }
+
+    function formatInlineMarkdown(str) {
+      let html = escapeHtml(str);
+      // Mendukung **teks tebal** (aman untuk simbol matematika karena * tunggal tidak diubah)
+      html = html.replace(/\*\*([^*\n]+?)\*\*/g, '<strong class="font-semibold text-slate-900">$1</strong>');
+      return html;
+    }
+
     /**
-     * Mengubah teks multiline & tag [GAMBAR: path/file] menjadi HTML responsif aman
+     * Mengubah teks soal/opsi/pembahasan menjadi HTML kaya & aman:
+     * - Matematika KaTeX: $$...$$, \[...\], $...$, \(...\)
+     * - Tabel Markdown: | Kolom 1 | Kolom 2 | dengan baris pemisah | --- | --- |
+     * - Gambar: [GAMBAR: path/file.png]
+     * - Teks tebal: **kata penting**
      */
     function renderRichText(rawText) {
       if (!rawText) return '-';
-      const withBreaks = escapeHtml(rawText.trim()).replace(/\n/g, '<br>');
-      return withBreaks.replace(/\[GAMBAR:\s*([^\]]+?)\s*\]/gi, (_, rawPath) => {
+
+      let text = String(rawText).replace(/\r\n/g, '\n').replace(/\r/g, '\n').trim();
+      const tokens = [];
+      const addToken = (html) => {
+        const idx = tokens.length;
+        tokens.push(html);
+        return `@@RICHTOKEN${idx}@@`;
+      };
+
+      // 1. Lindungi simbol \$ agar tampil sebagai tanda dolar biasa
+      text = text.replace(/\\\$/g, () => addToken('$'));
+
+      // 2. Ekstrak tag [GAMBAR: path] terlebih dahulu
+      text = text.replace(/\[GAMBAR:\s*([^\]]+?)\s*\]/gi, (_, rawPath) => {
         const cleanPath = rawPath.trim();
         if (/^javascript:/i.test(cleanPath)) return '';
-        return `<div class="my-3"><img src="${cleanPath}" data-path="${cleanPath}" alt="Ilustrasi Soal" loading="lazy" onerror="handleImgError(this)" class="max-w-full max-h-80 rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm object-contain" /></div>`;
+        const safePath = escapeHtml(cleanPath);
+        return addToken(
+          `<div class="my-3"><img src="${safePath}" data-path="${safePath}" alt="Ilustrasi Soal" loading="lazy" onerror="handleImgError(this)" class="max-w-full max-h-80 rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm object-contain" /></div>`
+        );
       });
+
+      // 3. Ekstrak rumus blok: $$...$$ dan \[...\]
+      text = text.replace(/\$\$([\s\S]+?)\$\$|\\\[([\s\S]+?)\\\]/g, (_, expr1, expr2) => {
+        return addToken(renderMathExpr(expr1 !== undefined ? expr1 : expr2, true));
+      });
+
+      // 4. Ekstrak rumus inline: \(...\)
+      text = text.replace(/\\\(([\s\S]+?)\\\)/g, (_, expr) => {
+        return addToken(renderMathExpr(expr, false));
+      });
+
+      // 5. Ekstrak rumus inline: $...$ (tanpa spasi langsung setelah $ pembuka / sebelum $ penutup)
+      text = text.replace(/\$([^\s$](?:[^$\n]*?[^\s$])?)\$/g, (_, expr) => {
+        return addToken(renderMathExpr(expr, false));
+      });
+
+      // 6. Proses baris demi baris untuk memisahkan blok Tabel Markdown & Teks biasa
+      const lines = text.split('\n');
+      const outputBlocks = [];
+      let textBuffer = [];
+      let hasTable = false;
+
+      const flushTextBuffer = (trimEdges) => {
+        if (textBuffer.length === 0) return;
+        let arr = textBuffer.slice();
+        if (trimEdges) {
+          while (arr.length && arr[0].trim() === '') arr.shift();
+          while (arr.length && arr[arr.length - 1].trim() === '') arr.pop();
+        }
+        if (arr.length > 0) {
+          outputBlocks.push(arr.map(formatInlineMarkdown).join('<br>'));
+        }
+        textBuffer = [];
+      };
+
+      for (let i = 0; i < lines.length; i++) {
+        if (lines[i].includes('|') && i + 1 < lines.length && isTableSeparatorLine(lines[i + 1])) {
+          hasTable = true;
+          flushTextBuffer(true);
+
+          const headers = parseTableRow(lines[i]);
+          const sepCells = parseTableRow(lines[i + 1]);
+          const alignments = headers.map((_, colIdx) => getTableAlignClass(sepCells[colIdx] || '---'));
+
+          const bodyRows = [];
+          let j = i + 2;
+          while (j < lines.length && lines[j].trim() !== '' && lines[j].includes('|')) {
+            bodyRows.push(parseTableRow(lines[j]));
+            j++;
+          }
+
+          const theadHtml = headers
+            .map((h, idx) => `<th class="${alignments[idx]}">${formatInlineMarkdown(h)}</th>`)
+            .join('');
+
+          const tbodyHtml = bodyRows
+            .map((row) => {
+              const cellsHtml = headers
+                .map((_, idx) => `<td class="${alignments[idx]}">${formatInlineMarkdown(row[idx] ?? '')}</td>`)
+                .join('');
+              return `<tr>${cellsHtml}</tr>`;
+            })
+            .join('');
+
+          outputBlocks.push(
+            `<div class="rich-table-wrap"><table class="rich-table"><thead><tr>${theadHtml}</tr></thead><tbody>${tbodyHtml}</tbody></table></div>`
+          );
+
+          i = j - 1;
+        } else {
+          textBuffer.push(lines[i]);
+        }
+      }
+
+      flushTextBuffer(hasTable);
+
+      // 7. Gabungkan & kembalikan semua token (KaTeX + Gambar)
+      let finalHtml = outputBlocks.join('');
+      finalHtml = finalHtml.replace(/@@RICHTOKEN(\d+)@@/g, (_, idx) => tokens[Number(idx)] || '');
+      return finalHtml || '-';
     }
 
     function formatTimer(ms) {
@@ -805,7 +1030,6 @@
         paketData = parsePaketTxt(text);
         sessionState = saved;
 
-        // Jika waktu ternyata sudah habis saat browser tertutup, langsung selesaikan
         if (sessionState.waktuSelesaiTimestamp <= Date.now()) {
           finishExam(true);
           return;
@@ -904,10 +1128,10 @@
 
         label.innerHTML = `
           <input type="radio" name="exam-choice" value="${letter}" ${isChecked ? 'checked' : ''}
-            class="mt-1 w-4 h-4 text-[#0f3a6d] focus:ring-[#0f3a6d] shrink-0 cursor-pointer" />
-          <div class="text-sm sm:text-base text-slate-800 leading-relaxed flex-1">
-            <span class="font-bold mr-1.5">${letter}.</span>
-            <span>${renderRichText(q.opsi[letter])}</span>
+            class="mt-1.5 w-4 h-4 text-[#0f3a6d] focus:ring-[#0f3a6d] shrink-0 cursor-pointer" />
+          <div class="text-sm sm:text-base text-slate-800 rich-content flex-1 min-w-0 flex items-start gap-1.5">
+            <span class="font-bold shrink-0">${letter}.</span>
+            <div class="flex-1 min-w-0 break-words">${renderRichText(q.opsi[letter])}</div>
           </div>
         `;
 
@@ -1140,7 +1364,6 @@
     async function submitScoresToGoogleForm(scores, useJitter = false) {
       setSubmitStatusUI('loading', 'Mengirim nilai...');
 
-      // Jeda acak (jitter) 1–5 detik saat auto-submit waktu habis
       if (useJitter) {
         const delayMs = Math.floor(Math.random() * 4000) + 1000;
         await new Promise((resolve) => setTimeout(resolve, delayMs));
@@ -1234,7 +1457,6 @@
       catEl.textContent = q.kategori;
       catEl.className = `text-xs font-bold px-2.5 py-0.5 rounded-full ${getCategoryBadgeClass(q.kategori)}`;
 
-      // Badge status jawaban peserta
       const verdictEl = $('rev-q-verdict');
       if (!userAns) {
         verdictEl.textContent = 'Tidak Dijawab (0 Poin)';
@@ -1298,10 +1520,13 @@
         const div = document.createElement('div');
         div.className = `flex items-start gap-3 p-3.5 rounded-xl border ${wrapperStyle}`;
         div.innerHTML = `
-          <input type="radio" disabled ${isUserChoice ? 'checked' : ''} class="mt-1 w-4 h-4 shrink-0 cursor-not-allowed" />
-          <div class="flex-1 text-sm sm:text-base text-slate-800 leading-relaxed">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div><span class="font-bold mr-1.5">${letter}.</span><span>${renderRichText(q.opsi[letter])}</span></div>
+          <input type="radio" disabled ${isUserChoice ? 'checked' : ''} class="mt-1.5 w-4 h-4 shrink-0 cursor-not-allowed" />
+          <div class="flex-1 min-w-0 text-sm sm:text-base text-slate-800 rich-content">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-start gap-1.5 flex-1 min-w-0">
+                <span class="font-bold shrink-0">${letter}.</span>
+                <div class="flex-1 min-w-0 break-words">${renderRichText(q.opsi[letter])}</div>
+              </div>
               <div class="flex items-center gap-1.5 shrink-0">${badges.join('')}</div>
             </div>
           </div>
