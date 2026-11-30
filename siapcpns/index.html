@@ -535,19 +535,12 @@
      */
     function renderRichText(rawText) {
       if (!rawText) return '-';
-      const escaped = escapeHtml(rawText.trim());
-      const withImages = escaped.replace(/\[GAMBAR:\s*([^\]]+?)\s*\]/gi, (_, rawPath) => {
+      const withBreaks = escapeHtml(rawText.trim()).replace(/\n/g, '<br>');
+      return withBreaks.replace(/\[GAMBAR:\s*([^\]]+?)\s*\]/gi, (_, rawPath) => {
         const cleanPath = rawPath.trim();
         if (/^javascript:/i.test(cleanPath)) return '';
-        return `
-          <div class="my-3">
-            <img src="${cleanPath}" data-path="${cleanPath}" alt="Ilustrasi Soal" loading="lazy"
-              onerror="handleImgError(this)"
-              class="max-w-full max-h-80 rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm object-contain" />
-          </div>
-        `;
+        return `<div class="my-3"><img src="${cleanPath}" data-path="${cleanPath}" alt="Ilustrasi Soal" loading="lazy" onerror="handleImgError(this)" class="max-w-full max-h-80 rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm object-contain" /></div>`;
       });
-      return withImages.replace(/\n/g, '<br>');
     }
 
     function formatTimer(ms) {
