@@ -958,7 +958,6 @@ SOAL: Perhatikan deret gambar berikut:
 
 [GAMBAR: img/EAS1/figural_serial_1.webp]
 
-*(Keterangan visual: Kotak 1 menampilkan 1 lingkaran hitam di kiri atas; Kotak 2 menampilkan 2 lingkaran hitam berjajar ke kanan; Kotak 3 menampilkan 3 lingkaran hitam berjajar ke kanan; Kotak 4 menampilkan 4 lingkaran hitam berjajar ke kanan).*
 
 Gambar yang **paling tepat** untuk mengisi Kotak 5 adalah....
 A: 4 lingkaran hitam berjajar ke kanan
@@ -976,7 +975,7 @@ SOAL: Perhatikan perubahan pada deret gambar berikut:
 
 [GAMBAR: img/EAS1/figural_serial_2.webp]
 
-*(Keterangan visual: Kotak 1 berisi tanda panah menunjuk ke atas; Kotak 2 berisi tanda panah menunjuk ke kanan; Kotak 3 berisi tanda panah menunjuk ke bawah; Kotak 4 berisi tanda panah menunjuk ke kiri).*
+
 
 Arah tanda panah yang **paling tepat** pada Kotak 5 adalah....
 A: menunjuk ke atas
@@ -999,7 +998,7 @@ SOAL: Perhatikan deret bangun datar berikut:
 
 [GAMBAR: img/EAS1/figural_serial_3.webp]
 
-*(Keterangan visual: Kotak 1 berisi segitiga dengan 3 sisi; Kotak 2 berisi persegi dengan 4 sisi; Kotak 3 berisi segilima dengan 5 sisi).*
+
 
 Bangun datar yang **paling tepat** untuk melengkapi Kotak 4 adalah....
 A: lingkaran tanpa sudut
@@ -1017,7 +1016,7 @@ SOAL: Perhatikan hubungan pasangan gambar berikut:
 
 [GAMBAR: img/EAS1/figural_analogi_1.webp]
 
-*(Keterangan visual: Pada pasangan pertama, persegi besar berwarna putih berubah menjadi persegi kecil berwarna hitam. Pada pasangan kedua, lingkaran besar berwarna putih mengalami perubahan dengan pola yang sama).*
+
 
 Hasil perubahan lingkaran besar berwarna putih tersebut adalah....
 A: lingkaran besar berwarna hitam
@@ -1037,7 +1036,7 @@ SOAL: Perhatikan hubungan pasangan gambar berikut:
 
 [GAMBAR: img/EAS1/figural_analogi_2.webp]
 
-*(Keterangan visual: Pada pasangan pertama, sebuah segitiga berdiri tegak di atas alasnya berubah menjadi segitiga terbalik dengan puncak menghadap ke bawah. Pada pasangan kedua, huruf T tegak mengalami perubahan dengan pola yang sama).*
+
 
 Hasil perubahan huruf T tegak tersebut adalah....
 A: huruf T miring ke kanan
@@ -1055,7 +1054,7 @@ SOAL: Perhatikan hubungan pasangan gambar berikut:
 
 [GAMBAR: img/EAS1/figural_analogi_3.webp]
 
-*(Keterangan visual: Pada pasangan pertama, 1 buah bintang di dalam kotak berubah menjadi 2 buah bintang identik di dalam kotak. Pada pasangan kedua, 1 buah segilima di dalam kotak mengalami perubahan dengan pola yang sama).*
+
 
 Hasil perubahan yang **paling tepat** untuk pasangan kedua adalah....
 A: 1 buah segilima di luar kotak
@@ -1073,11 +1072,6 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
 [GAMBAR: img/EAS1/figural_matriks_1.webp]
 
-| Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: |
-| 1 garis vertikal | 2 garis vertikal | 3 garis vertikal |
-| 1 garis horizontal | 2 garis horizontal | 3 garis horizontal |
-| 1 garis diagonal | 2 garis diagonal | **?** |
 
 Isi kotak kanan bawah bertanda **?** yang **paling tepat** adalah....
 A: 1 garis diagonal
@@ -1095,11 +1089,6 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
 [GAMBAR: img/EAS1/figural_matriks_2.webp]
 
-| Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: |
-| Lingkaran | Persegi | Segitiga |
-| Persegi | Segitiga | Lingkaran |
-| Segitiga | Lingkaran | **?** |
 
 Bentuk bangun pada kotak bertanda **?** yang **paling tepat** adalah....
 A: Lingkaran
@@ -1117,11 +1106,6 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
 [GAMBAR: img/EAS1/figural_matriks_3.webp]
 
-| Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: |
-| Lingkaran kecil | Lingkaran sedang | Lingkaran besar |
-| Kotak kecil | Kotak sedang | Kotak besar |
-| Bintang kecil | Bintang sedang | **?** |
 
 Gambar yang **paling tepat** untuk mengisi kotak bertanda **?** adalah....
 A: Bintang kecil
@@ -1139,11 +1123,7 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
 [GAMBAR: img/EAS1/figural_matriks_4.webp]
 
-| Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: |
-| Panah putih | Panah abu-abu | Panah hitam |
-| Hati putih | Hati abu-abu | Hati hitam |
-| Bulan putih | Bulan abu-abu | **?** |
+
 
 Gambar yang **paling tepat** untuk mengisi kotak kanan bawah bertanda **?** adalah....
 A: Bulan putih
