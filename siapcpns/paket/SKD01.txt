@@ -1,6 +1,6 @@
 JUDUL: Try Out Akbar SKD CPNS Paket 1
 DURASI: 100
-IZINKAN_REVIEW: true
+IZINKAN_REVIEW: false
 ===
 KATEGORI: TWK
 SOAL: Pemerintah daerah menggelar festival kuliner dan kerajinan lokal yang melibatkan pelaku UMKM dari berbagai suku. Namun, sebagian warga berpendapat bahwa produk impor lebih bergengsi untuk dipromosikan kepada wisatawan mancanegara.
