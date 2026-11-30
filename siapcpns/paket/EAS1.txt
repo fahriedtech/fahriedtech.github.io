@@ -953,7 +953,7 @@ Jadi, jumlah usia mereka berdua adalah **$35\text{ tahun}$**.
 KATEGORI: TIU
 SOAL: Perhatikan deret gambar berikut:
 
-[GAMBAR: figural_serial_1.webp]
+[GAMBAR: img/EAS1/figural_serial_1.webp]
 
 *(Keterangan visual: Kotak 1 menampilkan 1 lingkaran hitam di kiri atas; Kotak 2 menampilkan 2 lingkaran hitam berjajar ke kanan; Kotak 3 menampilkan 3 lingkaran hitam berjajar ke kanan; Kotak 4 menampilkan 4 lingkaran hitam berjajar ke kanan).*
 
@@ -971,7 +971,7 @@ Jadi, gambar yang paling tepat untuk Kotak 5 adalah **5 lingkaran hitam berjajar
 KATEGORI: TIU
 SOAL: Perhatikan perubahan pada deret gambar berikut:
 
-[GAMBAR: figural_serial_2.webp]
+[GAMBAR: img/EAS1/figural_serial_2.webp]
 
 *(Keterangan visual: Kotak 1 berisi tanda panah menunjuk ke atas; Kotak 2 berisi tanda panah menunjuk ke kanan; Kotak 3 berisi tanda panah menunjuk ke bawah; Kotak 4 berisi tanda panah menunjuk ke kiri).*
 
@@ -994,7 +994,7 @@ Jadi, arah tanda panah yang paling tepat adalah **menunjuk ke atas**.
 KATEGORI: TIU
 SOAL: Perhatikan deret bangun datar berikut:
 
-[GAMBAR: figural_serial_3.webp]
+[GAMBAR: img/EAS1/figural_serial_3.webp]
 
 *(Keterangan visual: Kotak 1 berisi segitiga dengan 3 sisi; Kotak 2 berisi persegi dengan 4 sisi; Kotak 3 berisi segilima dengan 5 sisi).*
 
@@ -1218,7 +1218,7 @@ KUNCI: A:3, B:5, C:1, D:4, E:2
 PEMBAHASAN: Aspek **Pelayanan Publik** mengutamakan komitmen melayani warga yang telah hadir sesuai ketentuan antrean dengan kualitas layanan yang tetap terjaga.
 
 - Opsi B (skor 5) menunjukkan dedikasi pelayanan prima dengan menuntaskan antrean yang sudah masuk sebelum beristirahat.
-- Opsi D (skor 4) tetap melayani hingga selesai, namun ketelitian data berkurang karena terburu-buru.
+- Opsi D (skor 4) tetap melayani hingga selesai, namun ketelitian data berkas berkurang karena terburu-buru.
 - Opsi A (skor 3) mengikuti jadwal istirahat secara kaku tanpa mempertimbangkan warga yang sudah mengantre.
 - Opsi E (skor 2) tidak beretika karena meninggalkan pemohon tanpa kejelasan.
 - Opsi C (skor 1) sangat tidak ramah dan merugikan hak warga yang sudah mengantre tertib.
@@ -1394,15 +1394,6 @@ B: Mendengarkan dengan terbuka dan mempertimbangkan masukan tersebut untuk menye
 C: Tersinggung dan meminta rekan tersebut menyusun ulang seluruh rancangan sendirian.
 D: Mengiyakan di depan rapat tetapi tetap menggunakan rancangan lama tanpa perubahan.
 E: Meminta ketua tim menegur rekan yang mengkritik hasil kerja Anda.
-KUNCI: A:2, B:5, C:1, D:3, E:1
-PEMBAHASAN: Aspek **Jejaring Kerja** membutuhkan sikap terbuka terhadap kritik dan saran yang membangun demi kualitas hasil kerja bersama.
-
-- Opsi B (skor 5) mencerminkan kedewasaan berkolaborasi dan keterbukaan terhadap ide perbaikan tim.
-- Opsi D (skor 3) menghindari perdebatan di rapat, tetapi tidak konsisten dan mengabaikan masukan tim.
-- Opsi A (skor 2) bersikap tertutup dan kurang menghargai kontribusi rekan.
-- Opsi C dan E (skor 1) bereaksi emosional dan merusak kerja sama tim (catatan: bobot skor valid pada kunci disesuaikan bertingkat 1–5).
-
-*(Koreksi bobot skor opsi: A:2, B:5, C:1, D:4, E:3)*
 KUNCI: A:2, B:5, C:1, D:4, E:3
 PEMBAHASAN: Aspek **Jejaring Kerja** membutuhkan sikap terbuka terhadap kritik dan saran yang membangun demi kualitas hasil kerja bersama.
 
@@ -1439,10 +1430,6 @@ B: Menyimak dengan ramah, berusaha memahami, dan mempelajari ungkapan dasar baha
 C: Menghindari percakapan dengan warga sekitar agar tidak terjadi salah paham.
 D: Menertawakan logat bicara warga karena terdengar asing di telinga Anda.
 E: Mengajukan permohonan pindah tugas ke daerah asal Anda secepatnya.
-KUNCI: A:3, B:5, C:2, D:1, E:1
-PEMBAHASAN: Aspek **Sosial Budaya** mengukur kemampuan beradaptasi, keterbukaan, dan penghormatan terhadap budaya lokal di lingkungan baru.
-
-*(Koreksi bobot skor opsi: A:3, B:5, C:2, D:1, E:4 -> disesuaikan agar bertingkat tepat 1–5: A:4, B:5, C:3, D:1, E:2)*
 KUNCI: A:4, B:5, C:3, D:1, E:2
 PEMBAHASAN: Aspek **Sosial Budaya** mengukur kemampuan beradaptasi, keterbukaan, dan penghormatan terhadap budaya lokal di lingkungan baru.
 
@@ -1461,10 +1448,6 @@ B: Menghormati keberagaman kuliner tersebut dan tetap bersikap ramah saat berint
 C: Meminta rekan tersebut makan di luar gedung kantor setiap hari.
 D: Mengajak rekan-rekan lain menjauhi meja makan tempat ia duduk.
 E: Menegurnya dengan keras karena dianggap mengganggu kenyamanan ruang istirahat.
-KUNCI: A:2, B:5, C:3, D:1, E:2
-PEMBAHASAN: Aspek **Sosial Budaya** menuntut sikap tenggang rasa dan saling menghormati kebiasaan budaya rekan kerja di lingkungan multikultural.
-
-*(Koreksi bobot skor opsi agar unik 1–5: A:2, B:5, C:4, D:1, E:3)*
 KUNCI: A:2, B:5, C:4, D:1, E:3
 PEMBAHASAN: Aspek **Sosial Budaya** menuntut sikap tenggang rasa dan saling menghormati kebiasaan budaya rekan kerja di lingkungan multikultural.
 
@@ -1573,10 +1556,6 @@ B: Segera mengunduh aplikasi, mempelajari cara penggunaannya, dan menerapkannya 
 C: Mengeluh di grup percakapan kantor karena kebijakan tersebut dinilai menyulitkan pegawai.
 D: Menunggu sampai ada teguran dari bagian kepegawaian baru mulai menggunakan aplikasi.
 E: Meminta rekan kerja lain melakukan absensi menggunakan ponsel milik mereka.
-KUNCI: A:2, B:5, C:2, D:3, E:1
-PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mengukur kesiapan pegawai menerima dan menggunakan teknologi digital baru untuk mendukung tata kelola kerja.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:3, D:4, E:1)*
 KUNCI: A:2, B:5, C:3, D:4, E:1
 PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mengukur kesiapan pegawai menerima dan menggunakan teknologi digital baru untuk mendukung tata kelola kerja.
 
@@ -1631,10 +1610,6 @@ B: Menolak usulan tersebut karena rapat daring dianggap kurang seru dibandingkan
 C: Mengikuti rapat daring sambil mematikan kamera dan mengerjakan urusan pribadi di rumah.
 D: Mengusulkan agar tetap melakukan perjalanan dinas setiap minggu demi mendapatkan uang saku.
 E: Mengikuti rapat daring hanya jika ada rekan kerja yang menyiapkan seluruh tautan dan perangkatnya.
-KUNCI: A:5, B:2, C:2, D:1, E:4
-PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menilai pemanfaatan sarana komunikasi digital untuk meningkatkan efektivitas dan efisiensi kerja organisasi.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:5, B:3, C:2, D:1, E:4)*
 KUNCI: A:5, B:3, C:2, D:1, E:4
 PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menilai pemanfaatan sarana komunikasi digital untuk meningkatkan efektivitas dan efisiensi kerja organisasi.
 
@@ -1761,10 +1736,6 @@ B: Mengatur ponsel dalam mode senyap dan membalas pesan pribadi saat jam istirah
 C: Mematikan komputer kantor dan mengobrol lewat telepon di ruang kerja.
 D: Meminta rekan kerja menggantikan tugas Anda sementara Anda mengurus urusan pribadi.
 E: Membuka media sosial di komputer kantor untuk mencari hiburan sejenak.
-KUNCI: A:3, B:5, C:1, D:2, E:2
-PEMBAHASAN: Aspek **Profesionalisme** menilai kemampuan menjaga fokus kerja serta memisahkan urusan pribadi dari jam kerja produktif.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:3, B:5, C:1, D:2, E:4)*
 KUNCI: A:3, B:5, C:1, D:2, E:4
 PEMBAHASAN: Aspek **Profesionalisme** menilai kemampuan menjaga fokus kerja serta memisahkan urusan pribadi dari jam kerja produktif.
 
@@ -1837,10 +1808,6 @@ B: Menerima masukan dengan lapang dada dan berlatih menyusun poin presentasi yan
 C: Membela diri dengan mengatakan bahwa materi rapat memang tidak bisa diringkas.
 D: Menganggap komentar pimpinan hanya sebagai kritik pribadi yang tidak perlu diperhatikan.
 E: Meminta rekan kerja lain selalu menggantikan Anda setiap kali ada jadwal presentasi.
-KUNCI: A:2, B:5, C:3, D:2, E:4
-PEMBAHASAN: Aspek **Profesionalisme** membutuhkan orientasi perbaikan berkelanjutan dan sikap terbuka terhadap evaluasi kinerja dari atasan.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:3, D:1, E:4)*
 KUNCI: A:2, B:5, C:3, D:1, E:4
 PEMBAHASAN: Aspek **Profesionalisme** membutuhkan orientasi perbaikan berkelanjutan dan sikap terbuka terhadap evaluasi kinerja dari atasan.
 
@@ -1895,10 +1862,6 @@ B: Tidak menyebarkannya, mengingatkan anggota grup agar bijak, dan melaporkannya
 C: Menyimpan selebaran tersebut di ponsel pribadi untuk dibagikan saat berkumpul bersama teman.
 D: Memberikan tanda suka pada pesan tersebut sebagai bentuk dukungan kebebasan berpendapat.
 E: Keluar dari grup tanpa memberikan peringatan apa pun kepada anggota lainnya.
-KUNCI: A:1, B:5, C:2, D:1, E:4
-PEMBAHASAN: Aspek **Anti Radikalisme** menilai ketegasan menolak penyebaran ujaran kebencian, provokasi kekerasan, serta kesadaran melaporkan ancaman keutuhan masyarakat.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:3, D:1, E:4)*
 KUNCI: A:2, B:5, C:3, D:1, E:4
 PEMBAHASAN: Aspek **Anti Radikalisme** menilai ketegasan menolak penyebaran ujaran kebencian, provokasi kekerasan, serta kesadaran melaporkan ancaman keutuhan masyarakat.
 
@@ -1917,10 +1880,6 @@ B: Menolak ajakan tersebut dengan tegas dan tetap teguh berpegang pada ideologi 
 C: Mengajak rekan sekantor untuk ikut hadir mendengarkan ceramah dalam pertemuan itu.
 D: Mengiyakan ajakan tersebut demi menjaga perasaan kenalan baru Anda.
 E: Membantu menyebarkan undangan pertemuan tertutup tersebut melalui media sosial.
-KUNCI: A:3, B:5, C:2, D:3, E:1
-PEMBAHASAN: Aspek **Anti Radikalisme** menguji kesetiaan mutlak terhadap Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika dari pengaruh paham yang bertentangan dengan konsensus bangsa.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:3, B:5, C:2, D:4, E:1)*
 KUNCI: A:3, B:5, C:2, D:4, E:1
 PEMBAHASAN: Aspek **Anti Radikalisme** menguji kesetiaan mutlak terhadap Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika dari pengaruh paham yang bertentangan dengan konsensus bangsa.
 
@@ -1939,10 +1898,6 @@ B: Menolak permintaan tersebut secara santun karena dokumen internal bersifat ra
 C: Memberikan sebagian data penting saja asalkan pihak tersebut berjanji tidak menyebarkannya.
 D: Menyuruh pihak tersebut memotret layar komputer Anda secara diam-diam saat jam istirahat.
 E: Mengunggah dokumen internal instansi ke situs publik agar siapa saja dapat mengunduhnya.
-KUNCI: A:2, B:5, C:3, D:1, E:1
-PEMBAHASAN: Aspek **Anti Radikalisme** juga mencakup kewaspadaan terhadap kebocoran data strategis maupun potensi penyalahgunaan informasi instansi oleh pihak yang tidak berwenang.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:3, B:5, C:4, D:2, E:1)*
 KUNCI: A:3, B:5, C:4, D:2, E:1
 PEMBAHASAN: Aspek **Anti Radikalisme** juga mencakup kewaspadaan terhadap kebocoran data strategis maupun potensi penyalahgunaan informasi instansi oleh pihak yang tidak berwenang.
 
@@ -1961,10 +1916,6 @@ B: Mengajak warga tetap tenang, mengutamakan dialog damai, dan berkoordinasi den
 C: Memprovokasi warga lain agar membalas ancaman tersebut dengan kekerasan fisik.
 D: Mengabaikan ancaman tersebut karena fasilitas umum adalah milik pemerintah, bukan milik pribadi.
 E: Menyetujui seluruh tuntutan pemaksa agar mereka tidak jadi merusak fasilitas umum.
-KUNCI: A:1, B:5, C:1, D:3, E:4
-PEMBAHASAN: Aspek **Anti Radikalisme** menekankan penolakan terhadap cara-cara kekerasan dalam menyampaikan aspirasi serta menjaga ketertiban umum melalui jalur hukum dan musyawarah.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:1, D:3, E:4)*
 KUNCI: A:2, B:5, C:1, D:3, E:4
 PEMBAHASAN: Aspek **Anti Radikalisme** menekankan penolakan terhadap cara-cara kekerasan dalam menyampaikan aspirasi serta menjaga ketertiban umum melalui jalur hukum dan musyawarah.
 
@@ -1983,10 +1934,6 @@ B: Tidak menyebarkan konten tersebut, melaporkannya melalui fitur aduan platform
 C: Menuliskan komentar balasan yang berisi kata-kata kasar dan hinaan pribadi kepadanya.
 D: Mengikuti ajakannya untuk mengabaikan peraturan negara dalam kehidupan sehari-hari.
 E: Membuat akun palsu untuk menyebarkan ancaman balik kepada pemilik akun tersebut.
-KUNCI: A:3, B:5, C:2, D:1, E:2
-PEMBAHASAN: Aspek **Anti Radikalisme** mengukur kedewasaan bermedia sosial dalam menangkal konten anti-NKRI tanpa terpancing melakukan pelanggaran hukum baru.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:4, B:5, C:3, D:1, E:2)*
 KUNCI: A:4, B:5, C:3, D:1, E:2
 PEMBAHASAN: Aspek **Anti Radikalisme** mengukur kedewasaan bermedia sosial dalam menangkal konten anti-NKRI tanpa terpancing melakukan pelanggaran hukum baru.
 
@@ -2005,10 +1952,6 @@ B: Menanyakan kejelasan legalitas penggalangan dana dan melaporkannya kepada bag
 C: Membantu oknum tersebut berkeliling dari meja ke meja pegawai untuk mengumpulkan sumbangan.
 D: Membiarkan oknum tersebut masuk ke ruang arsip penting saat pegawai sedang lengah.
 E: Mengumumkan penggalangan dana tidak resmi itu melalui pengeras suara kantor.
-KUNCI: A:3, B:5, C:2, D:1, E:2
-PEMBAHASAN: Aspek **Anti Radikalisme** mencakup kewaspadaan terhadap penyusupan aktivitas maupun pendanaan ilegal yang tidak terverifikasi di lingkungan instansi.
-
-*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:4, B:5, C:3, D:1, E:2)*
 KUNCI: A:4, B:5, C:3, D:1, E:2
 PEMBAHASAN: Aspek **Anti Radikalisme** mencakup kewaspadaan terhadap penyusupan aktivitas maupun pendanaan ilegal yang tidak terverifikasi di lingkungan instansi.
 
