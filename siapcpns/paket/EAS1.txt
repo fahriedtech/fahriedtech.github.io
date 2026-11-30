@@ -1015,7 +1015,7 @@ Jadi, bangun datar yang paling tepat untuk Kotak 4 adalah **segienam beraturan d
 KATEGORI: TIU
 SOAL: Perhatikan hubungan pasangan gambar berikut:
 
-[GAMBAR: figural_analogi_1.webp]
+[GAMBAR: img/EAS1/figural_analogi_1.webp]
 
 *(Keterangan visual: Pada pasangan pertama, persegi besar berwarna putih berubah menjadi persegi kecil berwarna hitam. Pada pasangan kedua, lingkaran besar berwarna putih mengalami perubahan dengan pola yang sama).*
 
@@ -1035,7 +1035,7 @@ Menerapkan pola yang sama pada lingkaran besar berwarna putih menghasilkan **lin
 KATEGORI: TIU
 SOAL: Perhatikan hubungan pasangan gambar berikut:
 
-[GAMBAR: figural_analogi_2.webp]
+[GAMBAR: img/EAS1/figural_analogi_2.webp]
 
 *(Keterangan visual: Pada pasangan pertama, sebuah segitiga berdiri tegak di atas alasnya berubah menjadi segitiga terbalik dengan puncak menghadap ke bawah. Pada pasangan kedua, huruf T tegak mengalami perubahan dengan pola yang sama).*
 
@@ -1053,7 +1053,7 @@ Jadi, hasil perubahan yang paling tepat adalah **huruf T terbalik dengan garis m
 KATEGORI: TIU
 SOAL: Perhatikan hubungan pasangan gambar berikut:
 
-[GAMBAR: figural_analogi_3.webp]
+[GAMBAR: img/EAS1/figural_analogi_3.webp]
 
 *(Keterangan visual: Pada pasangan pertama, 1 buah bintang di dalam kotak berubah menjadi 2 buah bintang identik di dalam kotak. Pada pasangan kedua, 1 buah segilima di dalam kotak mengalami perubahan dengan pola yang sama).*
 
@@ -1071,7 +1071,7 @@ Menerapkan aturan yang sama pada 1 buah segilima menghasilkan **2 buah segilima 
 KATEGORI: TIU
 SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
-[GAMBAR: figural_matriks_1.webp]
+[GAMBAR: img/EAS1/figural_matriks_1.webp]
 
 | Kolom 1 | Kolom 2 | Kolom 3 |
 | :---: | :---: | :---: |
@@ -1093,7 +1093,7 @@ Jadi, isi kotak kanan bawah pada baris ketiga adalah **3 garis diagonal**.
 KATEGORI: TIU
 SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
-[GAMBAR: figural_matriks_2.webp]
+[GAMBAR: img/EAS1/figural_matriks_2.webp]
 
 | Kolom 1 | Kolom 2 | Kolom 3 |
 | :---: | :---: | :---: |
@@ -1115,7 +1115,7 @@ Jadi, bentuk bangun yang paling tepat adalah **Persegi**.
 KATEGORI: TIU
 SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
-[GAMBAR: figural_matriks_3.webp]
+[GAMBAR: img/EAS1/figural_matriks_3.webp]
 
 | Kolom 1 | Kolom 2 | Kolom 3 |
 | :---: | :---: | :---: |
@@ -1137,7 +1137,7 @@ Jadi, gambar yang paling tepat adalah **Bintang besar**.
 KATEGORI: TIU
 SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 
-[GAMBAR: figural_matriks_4.webp]
+[GAMBAR: img/EAS1/figural_matriks_4.webp]
 
 | Kolom 1 | Kolom 2 | Kolom 3 |
 | :---: | :---: | :---: |
