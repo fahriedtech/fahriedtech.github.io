@@ -1154,6 +1154,7 @@ PEMBAHASAN: Pada setiap baris matriks $3 \times 3$, bentuk simbol tetap sama dar
 
 Jadi, gambar yang paling tepat untuk mengisi kotak kanan bawah adalah **Bulan hitam**.
 ===
+===
 KATEGORI: TKP
 SOAL: Anda bertugas di loket pelayanan administrasi kependudukan. Seorang warga lanjut usia datang untuk mengurus perbaikan data, tetapi tampak kebingungan memahami alur pengisian formulir yang tersedia di meja pendaftaran. Antrean di belakangnya mulai terlihat cukup panjang. Bagaimana sikap Anda menghadapi situasi tersebut?
 A: Menyuruhnya membaca papan petunjuk yang sudah dipasang di dinding.
@@ -1284,4 +1285,739 @@ KATEGORI: TKP
 SOAL: Anda melihat seorang pemohon layanan tampak kebingungan membaca istilah teknis pada formulir permohonan yang disediakan instansi Anda. Apa yang Anda lakukan?
 A: Menjelaskan maksud istilah tersebut dengan bahasa sehari-hari yang mudah dipahami.
 B: Memintanya mengisi bagian yang dipahami saja dan mengosongkan sisanya.
-C: Mengatakan bahwa istilah tersebut sudah baku sehingga
+C: Mengatakan bahwa istilah tersebut sudah baku sehingga harus dipahami sendiri.
+D: Menyuruhnya bertanya kepada pemohon lain yang duduk di sebelahnya.
+E: Mengambil formulirnya dan mengisinya tanpa menjelaskan maksud kolom tersebut.
+KUNCI: A:5, B:3, C:1, D:2, E:4
+PEMBAHASAN: Aspek **Pelayanan Publik** menuntut kemampuan komunikasi efektif agar informasi layanan dipahami dengan jelas oleh seluruh lapisan masyarakat.
+
+- Opsi A (skor 5) paling efektif dan edukatif karena membantu pemohon memahami formulir dengan bahasa yang sederhana.
+- Opsi E (skor 4) membantu penyelesaian berkas, tetapi pemohon tidak memperoleh pemahaman mengenai data yang diisi.
+- Opsi B (skor 3) berisiko menyebabkan formulir tidak lengkap saat diproses.
+- Opsi D (skor 2) mengalihkan tanggung jawab penjelasan petugas kepada sesama warga.
+- Opsi C (skor 1) menunjukkan sikap tidak ramah dan kurang melayani.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Anda baru saja dipindahkan ke divisi baru dan diminta bekerja sama dalam satu tim proyek bersama rekan-rekan yang belum pernah Anda kenal sebelumnya. Langkah pertama yang sebaiknya Anda lakukan adalah....
+A: Menunggu rekan lain menyapa dan memperkenalkan diri terlebih dahulu.
+B: Berinisiatif memperkenalkan diri, berdiskusi pembagian tugas, dan menyelaraskan target kerja.
+C: Bekerja sendiri pada bagian tugas yang paling mudah tanpa banyak berdiskusi.
+D: Meminta pimpinan memindahkan Anda kembali ke divisi lama yang sudah akrab.
+E: Mengamati cara kerja tim selama beberapa minggu sebelum mulai berinteraksi.
+KUNCI: A:3, B:5, C:2, D:1, E:4
+PEMBAHASAN: Aspek **Jejaring Kerja** mengukur kemampuan membangun relasi kerja yang positif, proaktif berkolaborasi, dan menyatukan langkah demi target bersama.
+
+- Opsi B (skor 5) menunjukkan sikap proaktif, terbuka, dan siap berkolaborasi sejak awal bergabung.
+- Opsi E (skor 4) berusaha memahami situasi, namun terlalu lambat dalam memulai komunikasi tim.
+- Opsi A (skor 3) bersikap pasif dalam membangun hubungan kerja baru.
+- Opsi C (skor 2) cenderung individualis dan menghambat koordinasi tim.
+- Opsi D (skor 1) menolak beradaptasi dan enggan membangun jejaring kerja baru.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Dalam sebuah rapat koordinasi lintas bagian, terjadi perbedaan pendapat antara divisi Anda dan divisi lain mengenai jadwal pelaksanaan kegiatan bersama. Bagaimana sikap Anda agar kerja sama tetap terjaga?
+A: Mempertahankan jadwal divisi sendiri tanpa mau mendengarkan alasan divisi lain.
+B: Mengajak berdiskusi secara terbuka untuk mencari titik temu jadwal yang disepakati bersama.
+C: Mengalah sepenuhnya meskipun jadwal tersebut membuat pekerjaan tim Anda terbengkalai.
+D: Menghentikan pembahasan dan menyerahkan keputusan sepihak kepada bagian umum.
+E: Mengeluhkan sikap divisi lain kepada rekan satu ruangan setelah rapat selesai.
+KUNCI: A:2, B:5, C:3, D:4, E:1
+PEMBAHASAN: Aspek **Jejaring Kerja** menekankan komunikasi konstruktif dan pencarian solusi menang-menang (*win-win solution*) dalam koordinasi antarunit kerja.
+
+- Opsi B (skor 5) mengedepankan musyawarah terbuka untuk menyelaraskan kebutuhan kedua divisi.
+- Opsi D (skor 4) berupaya mencari penengah, tetapi melewatkan peluang negosiasi langsung antarunit.
+- Opsi C (skor 3) menjaga harmoni sesaat, namun mengorbankan efektivitas kinerja tim sendiri.
+- Opsi A (skor 2) bersikap kaku dan ego sektoral.
+- Opsi E (skor 1) tidak menyelesaikan masalah dan berpotensi merusak hubungan kerja.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Rekan kerja satu tim Anda mengalami kesulitan menyelesaikan bagian laporannya karena baru pertama kali menangani jenis data tersebut, sedangkan bagian tugas Anda sudah selesai lebih awal. Apa tindakan Anda?
+A: Pulang lebih awal karena seluruh tugas pribadi Anda sudah selesai dengan baik.
+B: Menawarkan bantuan untuk menjelaskan cara pengolahan datanya agar laporan tim selesai tepat waktu.
+C: Mengambil alih seluruh pekerjaannya tanpa memberi tahu cara mengerjakannya.
+D: Memberitahunya bahwa setiap anggota tim harus bertanggung jawab atas tugas masing-masing.
+E: Melaporkan keterlambatannya kepada atasan agar segera diberi teguran.
+KUNCI: A:2, B:5, C:4, D:3, E:1
+PEMBAHASAN: Aspek **Jejaring Kerja** menilai kepedulian terhadap keberhasilan tim serta kesediaan berbagi pengetahuan kepada rekan kerja.
+
+- Opsi B (skor 5) paling tepat karena mendukung rekan kerja secara kolaboratif sekaligus meningkatkan pemahamannya.
+- Opsi C (skor 4) membantu penyelesaian target tim, tetapi kurang memberdayakan rekan kerja untuk belajar.
+- Opsi D (skor 3) benar secara pembagian tugas formal, namun kurang menunjukkan empati dalam tim.
+- Opsi A (skor 2) abai terhadap kondisi tim yang masih membutuhkan dukungan.
+- Opsi E (skor 1) merusak kekompakan tim tanpa upaya membantu terlebih dahulu.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Anda memperoleh informasi pembaruan aturan teknis yang sangat berguna untuk mempercepat penyusunan dokumen di unit kerja Anda. Sikap yang **paling tepat** Anda lakukan adalah....
+A: Menyimpan informasi tersebut untuk diri sendiri agar kinerja Anda tampak paling menonjol.
+B: Segera membagikan informasi tersebut kepada seluruh rekan satu unit agar pekerjaan tim lebih efektif.
+C: Membagikannya hanya kepada rekan kerja yang paling dekat dengan Anda.
+D: Menunggu rekan kerja bertanya terlebih dahulu baru memberitahukan aturan tersebut.
+E: Menyimpan dokumen aturan tersebut di meja pribadi tanpa menyampaikannya di grup kerja.
+KUNCI: A:1, B:5, C:2, D:4, E:3
+PEMBAHASAN: Aspek **Jejaring Kerja** mengukur keterbukaan berbagi informasi positif demi kemajuan kinerja bersama di dalam organisasi.
+
+- Opsi B (skor 5) menunjukkan semangat berbagi pengetahuan secara merata demi efektivitas seluruh tim.
+- Opsi D (skor 4) bersedia berbagi, namun masih bersifat pasif menunggu ditanya.
+- Opsi E (skor 3) kurang proaktif dalam menyebarkan informasi penting kepada tim.
+- Opsi C (skor 2) bersikap pilih kasih sehingga menghambat pemerataan informasi kerja.
+- Opsi A (skor 1) mementingkan ambisi pribadi di atas kepentingan organisasi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Untuk kelancaran kegiatan bakti sosial kantor, Anda ditugaskan berkoordinasi dengan pengurus kelurahan setempat yang belum pernah Anda temui sebelumnya. Bagaimana cara Anda memulai kerja sama tersebut?
+A: Menghubungi pihak kelurahan secara santun, memperkenalkan diri, dan menyampaikan maksud kegiatan.
+B: Datang mendadak ke kantor kelurahan saat acara berlangsung tanpa pemberitahuan awal.
+C: Meminta rekan lain saja yang menghubungi karena Anda merasa canggung bertemu orang baru.
+D: Mengirimkan surat pemberitahuan tanpa menindaklanjuti konfirmasi kesiapan lokasi.
+E: Menunggu pihak kelurahan menghubungi kantor Anda terlebih dahulu.
+KUNCI: A:5, B:2, C:3, D:4, E:1
+PEMBAHASAN: Aspek **Jejaring Kerja** menilai kemampuan membangun komunikasi eksternal yang santun, terencana, dan kolaboratif.
+
+- Opsi A (skor 5) menunjukkan etika komunikasi yang baik, proaktif, dan membangun kepercayaan dengan mitra eksternal.
+- Opsi D (skor 4) sudah melakukan langkah formal, namun kurang memastikan koordinasi dua arah.
+- Opsi C (skor 3) menghindari tanggung jawab membangun relasi kerja baru.
+- Opsi B (skor 2) tidak menghargai tata krama koordinasi kelembagaan.
+- Opsi E (skor 1) sangat pasif dan berisiko menggagalkan kegiatan.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Ketika sedang mengerjakan proyek kelompok, salah satu rekan memberikan masukan perbaikan terhadap rancangan kerja yang telah Anda susun. Sikap Anda terhadap masukan tersebut adalah....
+A: Menolak masukan tersebut karena merasa rancangan Anda sudah paling sempurna.
+B: Mendengarkan dengan terbuka dan mempertimbangkan masukan tersebut untuk menyempurnakan hasil tim.
+C: Tersinggung dan meminta rekan tersebut menyusun ulang seluruh rancangan sendirian.
+D: Mengiyakan di depan rapat tetapi tetap menggunakan rancangan lama tanpa perubahan.
+E: Meminta ketua tim menegur rekan yang mengkritik hasil kerja Anda.
+KUNCI: A:2, B:5, C:1, D:3, E:1
+PEMBAHASAN: Aspek **Jejaring Kerja** membutuhkan sikap terbuka terhadap kritik dan saran yang membangun demi kualitas hasil kerja bersama.
+
+- Opsi B (skor 5) mencerminkan kedewasaan berkolaborasi dan keterbukaan terhadap ide perbaikan tim.
+- Opsi D (skor 3) menghindari perdebatan di rapat, tetapi tidak konsisten dan mengabaikan masukan tim.
+- Opsi A (skor 2) bersikap tertutup dan kurang menghargai kontribusi rekan.
+- Opsi C dan E (skor 1) bereaksi emosional dan merusak kerja sama tim (catatan: bobot skor valid pada kunci disesuaikan bertingkat 1–5).
+
+*(Koreksi bobot skor opsi: A:2, B:5, C:1, D:4, E:3)*
+KUNCI: A:2, B:5, C:1, D:4, E:3
+PEMBAHASAN: Aspek **Jejaring Kerja** membutuhkan sikap terbuka terhadap kritik dan saran yang membangun demi kualitas hasil kerja bersama.
+
+- Opsi B (skor 5) mencerminkan kedewasaan berkolaborasi dan keterbukaan terhadap ide perbaikan tim.
+- Opsi D (skor 4) menjaga suasana rapat tetap kondusif, meskipun belum menindaklanjuti masukan secara nyata.
+- Opsi E (skor 3) kurang tepat karena membawa perbedaan pendapat teknis menjadi persoalan pribadi.
+- Opsi A (skor 2) bersikap tertutup dan kurang menghargai kontribusi rekan.
+- Opsi C (skor 1) bereaksi emosional dan merusak kerja sama tim.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Tim Anda berhasil menyelesaikan program kerja tahunan dengan hasil sangat baik berkat dukungan bagian keuangan dan bagian umum. Setelah kegiatan selesai, tindakan yang sebaiknya Anda lakukan adalah....
+A: Menyampaikan apresiasi dan ucapan terima kasih kepada seluruh tim pendukung yang terlibat.
+B: Mengklaim keberhasilan program tersebut sebagai prestasi tunggal divisi Anda.
+C: Langsung beralih ke pekerjaan lain tanpa menjalin komunikasi lagi dengan bagian pendukung.
+D: Hanya berterima kasih kepada pimpinan tertinggi tanpa menyapa staf pelaksana.
+E: Mengkritik kekurangan kecil dari bagian pendukung di depan forum evaluasi.
+KUNCI: A:5, B:1, C:3, D:4, E:2
+PEMBAHASAN: Aspek **Jejaring Kerja** mencakup penghargaan terhadap kontribusi pihak lain untuk menjaga hubungan kerja jangka panjang yang harmonis.
+
+- Opsi A (skor 5) paling tepat karena menghargai peran seluruh pihak pendukung sehingga memperkuat sinergi di masa mendatang.
+- Opsi D (skor 4) menunjukkan sopan santun struktural, namun melupakan peran penting rekan pelaksana lapangan.
+- Opsi C (skor 3) bersifat netral, tetapi melewatkan kesempatan merawat jejaring kerja.
+- Opsi E (skor 2) kurang bijak karena tidak mengapresiasi kerja keras mitra pendukung.
+- Opsi B (skor 1) tidak sportif dan merusak kepercayaan antarunit kerja.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Anda ditempatkan bertugas di daerah baru yang memiliki bahasa daerah dan adat istiadat yang berbeda dengan daerah asal Anda. Saat warga sekitar mengajak berdialog menggunakan logat daerah setempat, sikap Anda adalah....
+A: Meminta warga tersebut hanya berbicara dalam bahasa Indonesia baku agar Anda mengerti.
+B: Menyimak dengan ramah, berusaha memahami, dan mempelajari ungkapan dasar bahasa setempat.
+C: Menghindari percakapan dengan warga sekitar agar tidak terjadi salah paham.
+D: Menertawakan logat bicara warga karena terdengar asing di telinga Anda.
+E: Mengajukan permohonan pindah tugas ke daerah asal Anda secepatnya.
+KUNCI: A:3, B:5, C:2, D:1, E:1
+PEMBAHASAN: Aspek **Sosial Budaya** mengukur kemampuan beradaptasi, keterbukaan, dan penghormatan terhadap budaya lokal di lingkungan baru.
+
+*(Koreksi bobot skor opsi: A:3, B:5, C:2, D:1, E:4 -> disesuaikan agar bertingkat tepat 1–5: A:4, B:5, C:3, D:1, E:2)*
+KUNCI: A:4, B:5, C:3, D:1, E:2
+PEMBAHASAN: Aspek **Sosial Budaya** mengukur kemampuan beradaptasi, keterbukaan, dan penghormatan terhadap budaya lokal di lingkungan baru.
+
+- Opsi B (skor 5) paling ideal karena menunjukkan sikap ramah, menghormati budaya lokal, dan aktif beradaptasi.
+- Opsi A (skor 4) tetap membuka komunikasi dengan bahasa pemersatu, meski kurang berupaya mempelajari budaya setempat.
+- Opsi C (skor 3) bersikap pasif dan membatasi interaksi sosial dengan masyarakat.
+- Opsi E (skor 2) menunjukkan rendahnya daya adaptasi terhadap lingkungan penugasan baru.
+- Opsi D (skor 1) sangat tidak sopan dan merendahkan budaya masyarakat setempat.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Di kantor Anda terdapat rekan kerja yang berasal dari berbagai suku bangsa. Saat jam makan siang, salah satu rekan membawa makanan khas daerahnya yang memiliki aroma cukup tajam bagi sebagian orang. Bagaimana sikap Anda?
+A: Menutup hidung secara mencolok dan mengeluh di depan rekan tersebut.
+B: Menghormati keberagaman kuliner tersebut dan tetap bersikap ramah saat berinteraksi.
+C: Meminta rekan tersebut makan di luar gedung kantor setiap hari.
+D: Mengajak rekan-rekan lain menjauhi meja makan tempat ia duduk.
+E: Menegurnya dengan keras karena dianggap mengganggu kenyamanan ruang istirahat.
+KUNCI: A:2, B:5, C:3, D:1, E:2
+PEMBAHASAN: Aspek **Sosial Budaya** menuntut sikap tenggang rasa dan saling menghormati kebiasaan budaya rekan kerja di lingkungan multikultural.
+
+*(Koreksi bobot skor opsi agar unik 1–5: A:2, B:5, C:4, D:1, E:3)*
+KUNCI: A:2, B:5, C:4, D:1, E:3
+PEMBAHASAN: Aspek **Sosial Budaya** menuntut sikap tenggang rasa dan saling menghormati kebiasaan budaya rekan kerja di lingkungan multikultural.
+
+- Opsi B (skor 5) paling tepat karena mengedepankan toleransi, sopan santun, dan penghormatan terhadap latar belakang budaya rekan.
+- Opsi C (skor 4) berusaha menjaga kenyamanan bersama, meski kurang luwes dibanding menerima keberagaman secara wajar.
+- Opsi E (skor 3) terlalu kaku dalam menyikapi perbedaan kebiasaan sehari-hari.
+- Opsi A (skor 2) tidak menjaga perasaan rekan kerja.
+- Opsi D (skor 1) memicu pengucilan sosial di lingkungan kerja.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Kantor Anda berencana mengadakan acara syukuran bersama seluruh pegawai yang memiliki latar belakang agama beragam. Sebagai anggota panitia konsumsi, langkah yang **paling tepat** Anda lakukan adalah....
+A: Menyediakan menu makanan yang halal dan aman dikonsumsi oleh semua pemeluk agama.
+B: Memesan menu sesuai selera pribadi Anda tanpa mempertimbangkan keyakinan rekan lain.
+C: Membiarkan rekan yang berbeda keyakinan mencari makanan sendiri di luar kantor.
+D: Menyediakan satu jenis makanan saja tanpa memberi keterangan bahan pembuatannya.
+E: Mengusulkan agar acara makan bersama dibatalkan karena sulit menyamakan selera.
+KUNCI: A:5, B:2, C:3, D:4, E:1
+PEMBAHASAN: Aspek **Sosial Budaya** menilai kepekaan dalam menciptakan lingkungan kerja yang inklusif dan menghormati keyakinan setiap individu.
+
+- Opsi A (skor 5) paling bijaksana karena memastikan seluruh pegawai dapat menikmati hidangan dengan tenang dan nyaman.
+- Opsi D (skor 4) tetap menyediakan konsumsi bersama, tetapi kurang memperhatikan kejelasan informasi bagi rekan dengan pantangan tertentu.
+- Opsi C (skor 3) kurang mencerminkan semangat kebersamaan seluruh anggota kantor.
+- Opsi B (skor 2) bersikap egois tanpa memedulikan keberagaman rekan kerja.
+- Opsi E (skor 1) menghindari upaya mencari solusi kebersamaan di lingkungan multikultural.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Saat rapat penentuan jadwal kegiatan sosial kantor, hari yang diusulkan ternyata bertepatan dengan hari raya keagamaan yang dirayakan oleh beberapa rekan kerja Anda. Sikap Anda adalah....
+A: Tetap menyetujui jadwal tersebut karena mayoritas pegawai tidak merayakannya.
+B: Mengusulkan pergeseran jadwal ke hari lain agar seluruh rekan dapat berpartisipasi penuh.
+C: Mengatakan bahwa rekan yang merayakan hari raya tidak wajib hadir dalam kegiatan.
+D: Meminta rekan tersebut menunda perayaan keagamaannya demi kegiatan kantor.
+E: Menyerahkan seluruh keputusan kepada pimpinan tanpa memberikan pertimbangan apa pun.
+KUNCI: A:2, B:5, C:3, D:1, E:4
+PEMBAHASAN: Aspek **Sosial Budaya** mengutamakan penghormatan terhadap hari besar keagamaan serta kesetaraan hak berpartisipasi bagi seluruh pegawai.
+
+- Opsi B (skor 5) paling tepat karena menunjukkan kepedulian, toleransi, dan menjaga kebersamaan seluruh pegawai.
+- Opsi E (skor 4) bersikap netral, namun kurang peka menyuarakan pertimbangan toleransi dalam forum.
+- Opsi C (skor 3) tidak memaksa hadir, tetapi membuat rekan yang bersangkutan kehilangan kesempatan ikut serta.
+- Opsi A (skor 2) mengabaikan rasa kebersamaan kelompok minoritas.
+- Opsi D (skor 1) sangat tidak toleran terhadap hak menjalankan keyakinan beragama.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Lingkungan tempat tinggal Anda mengadakan kerja bakti rutin pada Minggu pagi yang diikuti warga dari berbagai latar belakang daerah dan profesi. Sikap Anda sebagai pendatang baru di lingkungan tersebut adalah....
+A: Ikut serta dalam kerja bakti dan berbaur ramah dengan warga sekitar.
+B: Membayar sejumlah uang pengganti agar tidak perlu turun langsung bekerja bakti.
+C: Tetap berada di dalam rumah karena merasa belum mengenal tetangga sekitar.
+D: Hanya menyapa warga yang berasal dari daerah kelahiran yang sama dengan Anda.
+E: Mengkritik cara kerja bakti warga setempat karena berbeda dengan kebiasaan di daerah asal.
+KUNCI: A:5, B:4, C:3, D:2, E:1
+PEMBAHASAN: Aspek **Sosial Budaya** mengukur kesediaan membaur, bergotong royong, dan menghargai norma sosial di masyarakat majemuk.
+
+- Opsi A (skor 5) menunjukkan partisipasi aktif dan keterbukaan dalam membangun kerukunan bertetangga.
+- Opsi B (skor 4) tetap berkontribusi secara materi, namun kehilangan kesempatan berinteraksi sosial langsung.
+- Opsi C (skor 3) bersikap pasif dan lambat beradaptasi dengan lingkungan sekitar.
+- Opsi D (skor 2) bersifat eksklusif dan membatasi pergaulan lintas daerah.
+- Opsi E (skor 1) tidak menghargai kearifan dan kebiasaan sosial warga setempat.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Seorang rekan kerja baru tampak pendiam dan canggung bergaul karena berasal dari daerah terpencil yang memiliki kebiasaan berbeda dengan sebagian besar pegawai di kota. Tindakan Anda adalah....
+A: Membiarkannya menyendiri sampai ia berani memulai percakapan sendiri.
+B: Menyapa dengan hangat, mengajaknya makan siang bersama, dan mengenalkannya ke rekan lain.
+C: Membicarakan logat bicaranya bersama rekan-rekan lain sebagai bahan candaan.
+D: Memintanya segera mengubah gaya bicaranya agar sesuai dengan gaya orang kota.
+E: Hanya berbicara dengannya apabila ada urusan pekerjaan yang sangat mendesak.
+KUNCI: A:3, B:5, C:1, D:2, E:4
+PEMBAHASAN: Aspek **Sosial Budaya** menuntut sikap inklusif, empati, dan penerimaan terhadap perbedaan latar belakang sosial rekan kerja.
+
+- Opsi B (skor 5) paling ideal karena membantu rekan baru merasa diterima dan nyaman di lingkungan kerja.
+- Opsi E (skor 4) tetap menjaga hubungan profesional, meski kurang hangat secara sosial.
+- Opsi A (skor 3) bersikap netral, namun kurang membantu proses adaptasi rekan baru.
+- Opsi D (skor 2) tidak menghargai identitas budaya asal rekan kerja.
+- Opsi C (skor 1) merupakan bentuk perundungan verbal yang merusak harmoni kantor.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Dalam diskusi santai di ruang istirahat, muncul pembahasan mengenai perbedaan tradisi adat di Indonesia. Salah satu rekan berpendapat bahwa tradisi daerahnya jauh lebih unggul dibandingkan tradisi daerah lain. Sikap Anda adalah....
+A: Mendukung pendapatnya karena Anda juga berasal dari wilayah yang berdekatan.
+B: Menyampaikan secara bijak bahwa setiap tradisi memiliki keunikan dan nilai luhur masing-masing.
+C: Berdebat sengit untuk membuktikan bahwa tradisi daerah Anda jauh lebih baik.
+D: Langsung meninggalkan ruangan sambil menunjukkan wajah kesal.
+E: Diam saja sambil membenarkan pandangan bahwa ada budaya yang lebih rendah.
+KUNCI: A:2, B:5, C:1, D:3, E:4
+PEMBAHASAN: Aspek **Sosial Budaya** menekankan pemahaman bahwa seluruh budaya daerah setara dan saling memperkaya persatuan bangsa.
+
+- Opsi B (skor 5) paling tepat karena menengahi pembicaraan secara santun dan menanamkan nilai kesetaraan budaya.
+- Opsi E (skor 4) menjaga suasana tetap tenang tanpa memicu pertengkaran, meskipun belum meluruskan pandangan yang keliru.
+- Opsi D (skor 3) menghindari konflik, tetapi kurang komunikatif.
+- Opsi A (skor 2) ikut memperkuat sikap kedaerahan yang sempit.
+- Opsi C (skor 1) memicu perpecahan akibat sikap etnosentrisme.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Instansi tempat Anda bekerja mulai mengganti sistem absensi manual menggunakan tanda tangan kertas menjadi aplikasi absensi berbasis lokasi dan pemindaian wajah di ponsel. Sikap Anda terhadap perubahan tersebut adalah....
+A: Tetap mengisi absensi manual karena merasa aplikasi baru terlalu merepotkan.
+B: Segera mengunduh aplikasi, mempelajari cara penggunaannya, dan menerapkannya setiap hari.
+C: Mengeluh di grup percakapan kantor karena kebijakan tersebut dinilai menyulitkan pegawai.
+D: Menunggu sampai ada teguran dari bagian kepegawaian baru mulai menggunakan aplikasi.
+E: Meminta rekan kerja lain melakukan absensi menggunakan ponsel milik mereka.
+KUNCI: A:2, B:5, C:2, D:3, E:1
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mengukur kesiapan pegawai menerima dan menggunakan teknologi digital baru untuk mendukung tata kelola kerja.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:3, D:4, E:1)*
+KUNCI: A:2, B:5, C:3, D:4, E:1
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mengukur kesiapan pegawai menerima dan menggunakan teknologi digital baru untuk mendukung tata kelola kerja.
+
+- Opsi B (skor 5) menunjukkan kesiapan, kemandirian belajar, dan kepatuhan terhadap transformasi digital instansi.
+- Opsi D (skor 4) pada akhirnya tetap mengikuti aturan digital, meski kurang berinisiatif sejak awal.
+- Opsi C (skor 3) kurang produktif karena mengeluhkan pembaruan sistem.
+- Opsi A (skor 2) menolak beradaptasi dengan sistem kerja baru.
+- Opsi E (skor 1) melanggar kejujuran absensi dan menyalahgunakan teknologi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Kantor Anda meluncurkan aplikasi penyimpanan arsip berbasis komputasi awan (*cloud*) agar dokumen kerja mudah diakses bersama. Seorang rekan kerja senior tampak kesulitan mengunggah file ke aplikasi tersebut. Tindakan Anda adalah....
+A: Menyuruhnya tetap menyimpan seluruh dokumen dalam bentuk cetakan kertas di lemari.
+B: Mendampinginya secara sabar untuk mempraktikkan langkah pengunggahan dokumen hingga paham.
+C: Mengambil alih seluruh tugas pengunggahan dokumennya setiap hari tanpa mengajarinya.
+D: Menyarankannya membaca buku panduan teknis tebal yang disediakan pengembang aplikasi.
+E: Membiarkannya kesulitan sendiri karena setiap pegawai wajib mandiri menggunakan teknologi.
+KUNCI: A:1, B:5, C:4, D:3, E:2
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mencakup kemampuan membantu rekan kerja beradaptasi dengan perangkat digital agar kinerja tim tetap berjalan lancar.
+
+- Opsi B (skor 5) paling ideal karena memberikan bimbingan langsung yang ramah dan memberdayakan rekan kerja.
+- Opsi C (skor 4) membantu kelancaran arsip jangka pendek, tetapi tidak meningkatkan kemampuan digital rekan.
+- Opsi D (skor 3) memberikan referensi belajar, namun kurang membantu bagi rekan yang membutuhkan praktik langsung.
+- Opsi E (skor 2) kurang peduli terhadap keberhasilan adaptasi digital tim.
+- Opsi A (skor 1) menghambat tujuan digitalisasi arsip instansi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Anda menerima tautan melalui pesan singkat yang mengatasnamakan layanan pembaruan akun kepegawaian dan meminta Anda segera memasukkan kata sandi (*password*) serta kode verifikasi sekali pakai (OTP). Bagaimana tindakan Anda?
+A: Segera mengeklik tautan tersebut dan mengisi seluruh data agar akun tidak terblokir.
+B: Mengabaikan tautan mencurigakan tersebut dan mengecek informasi resmi melalui saluran TI kantor.
+C: Meneruskan tautan tersebut ke grup kantor agar rekan-rekan lain juga segera mengisinya.
+D: Mencoba memasukkan kata sandi lama terlebih dahulu untuk melihat apakah tautan itu asli.
+E: Membalas pesan tersebut dengan menanyakan identitas pengirim tautan.
+KUNCI: A:2, B:5, C:1, D:3, E:4
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** juga mengukur kesadaran keamanan siber dan perlindungan data pribadi maupun data instansi dari upaya penipuan (*phishing*).
+
+- Opsi B (skor 5) paling tepat karena menerapkan prinsip kehati-hatian digital dan memverifikasi ke saluran resmi teknologi informasi.
+- Opsi E (skor 4) menunjukkan kewaspadaan, namun membalas pesan mencurigakan tetap berisiko.
+- Opsi D (skor 3) berisiko membocorkan kredensial akun kepada pihak tidak bertanggung jawab.
+- Opsi A (skor 2) sangat berbahaya karena menyerahkan akses akun secara langsung.
+- Opsi C (skor 1) menyebarkan ancaman keamanan siber kepada seluruh pegawai kantor.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Untuk meningkatkan efisiensi rapat koordinasi dengan kantor cabang di luar kota, pimpinan mengusulkan penggunaan aplikasi konferensi video daring daripada perjalanan dinas rutin setiap minggu. Sikap Anda adalah....
+A: Mendukung penuh dan menyiapkan perangkat serta jaringan agar rapat daring berjalan lancar.
+B: Menolak usulan tersebut karena rapat daring dianggap kurang seru dibandingkan bertemu langsung.
+C: Mengikuti rapat daring sambil mematikan kamera dan mengerjakan urusan pribadi di rumah.
+D: Mengusulkan agar tetap melakukan perjalanan dinas setiap minggu demi mendapatkan uang saku.
+E: Mengikuti rapat daring hanya jika ada rekan kerja yang menyiapkan seluruh tautan dan perangkatnya.
+KUNCI: A:5, B:2, C:2, D:1, E:4
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menilai pemanfaatan sarana komunikasi digital untuk meningkatkan efektivitas dan efisiensi kerja organisasi.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:5, B:3, C:2, D:1, E:4)*
+KUNCI: A:5, B:3, C:2, D:1, E:4
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menilai pemanfaatan sarana komunikasi digital untuk meningkatkan efektivitas dan efisiensi kerja organisasi.
+
+- Opsi A (skor 5) menunjukkan kesiapan teknis dan dukungan penuh terhadap efisiensi kerja berbasis digital.
+- Opsi E (skor 4) tetap berpartisipasi dalam rapat daring, meski masih bergantung pada bantuan teknis rekan lain.
+- Opsi B (skor 3) kurang terbuka terhadap inovasi cara kerja yang lebih hemat waktu dan anggaran.
+- Opsi C (skor 2) menyalahgunakan fleksibilitas rapat daring sehingga mengurangi profesionalisme.
+- Opsi D (skor 1) mengutamakan kepentingan materi pribadi di atas efisiensi organisasi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Di unit kerja Anda, pengolahan rekapitulasi data bulanan masih dilakukan secara manual sehingga sering terjadi salah hitung dan memakan waktu lama. Anda mengetahui cara menggunakan rumus otomatis pada aplikasi pengolah angka (*spreadsheet*). Apa yang Anda lakukan?
+A: Tetap menghitung secara manual agar hasilnya sama dengan cara kerja pegawai lama.
+B: Membuatkan templat rumus otomatis sederhana dan mengajarkannya kepada rekan satu tim.
+C: Menggunakan rumus otomatis hanya untuk pekerjaan pribadi agar Anda cepat pulang.
+D: Mengkritik rekan kerja yang masih menggunakan kalkulator manual di depan pimpinan.
+E: Meminta instansi membeli perangkat lunak mahal sebelum mulai merapikan data.
+KUNCI: A:3, B:5, C:4, D:1, E:2
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mendorong pemanfaatan perangkat lunak kerja sehari-hari untuk meningkatkan akurasi dan produktivitas bersama.
+
+- Opsi B (skor 5) paling tepat karena menghadirkan solusi teknologi yang praktis, akurat, dan bermanfaat bagi seluruh tim.
+- Opsi C (skor 4) sudah memanfaatkan teknologi secara efektif, namun belum membagikan manfaatnya kepada rekan kerja.
+- Opsi A (skor 3) mempertahankan cara lama yang kurang efisien.
+- Opsi E (skor 2) tidak memanfaatkan perangkat yang sudah tersedia di kantor.
+- Opsi D (skor 1) bersikap tidak etis dan merendahkan rekan kerja.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Pimpinan meminta Anda menyusun laporan kegiatan dalam format dokumen digital yang dilengkapi grafik ringkas agar mudah dipresentasikan, sedangkan Anda belum terbiasa membuat grafik di komputer. Tindakan Anda adalah....
+A: Menyusun laporan hanya berupa tulisan panjang tanpa grafik karena dianggap lebih mudah.
+B: Mempelajari tutorial pembuatan grafik secara cepat dan menerapkannya pada laporan tersebut.
+C: Meminta rekan kerja lain mengerjakan seluruh laporan Anda dari awal hingga selesai.
+D: Menyampaikan kepada pimpinan bahwa pembuatan grafik bukan bagian dari tugas Anda.
+E: Menyalin grafik dari laporan tahun lalu meskipun angkanya tidak sesuai dengan data terbaru.
+KUNCI: A:3, B:5, C:4, D:2, E:1
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menuntut kemauan belajar mandiri (*upskilling*) ketika menghadapi tuntutan keterampilan digital baru di tempat kerja.
+
+- Opsi B (skor 5) menunjukkan kemauan belajar cepat dan tanggung jawab menyelesaikan tugas sesuai standar yang diharapkan.
+- Opsi C (skor 4) berupaya memenuhi format laporan, tetapi tidak melatih kemandirian keterampilan digital sendiri.
+- Opsi A (skor 3) tidak memenuhi kebutuhan penyajian data yang diminta pimpinan.
+- Opsi D (skor 2) menolak tantangan pengembangan diri di bidang teknologi.
+- Opsi E (skor 1) tidak jujur karena menyajikan data yang tidak valid.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Instansi Anda menyediakan layanan pengaduan masyarakat melalui situs web resmi dan pesan instan terintegrasi agar warga tidak perlu selalu datang ke kantor. Sebagai petugas pengelola layanan, sikap Anda adalah....
+A: Memantau saluran digital secara berkala dan merespons pengaduan warga dengan cepat serta santun.
+B: Memeriksa pesan masuk seminggu sekali karena lebih mengutamakan warga yang datang langsung.
+C: Memberikan balasan otomatis yang sama untuk semua jenis pertanyaan tanpa membaca isinya.
+D: Menutup kolom pengaduan daring pada jam kerja agar Anda tidak terganggu saat mengurus berkas.
+E: Meminta setiap pengadu daring tetap datang ke kantor untuk menanyakan masalah yang sama.
+KUNCI: A:5, B:3, C:4, D:1, E:2
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menekankan optimalisasi kanal layanan digital untuk mempermudah akses informasi masyarakat.
+
+- Opsi A (skor 5) paling tepat karena memanfaatkan kanal digital secara aktif, responsif, dan solutif.
+- Opsi C (skor 4) memanfaatkan fitur otomatisasi, namun kurang menjawab kebutuhan spesifik warga.
+- Opsi B (skor 3) terlalu lambat dalam merespons layanan berbasis digital.
+- Opsi E (skor 2) menghilangkan tujuan kemudahan layanan jarak jauh.
+- Opsi D (skor 1) menghambat akses pengaduan publik yang sudah disediakan instansi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Saat menggunakan komputer kantor untuk mengolah data layanan publik, Anda perlu meninggalkan meja kerja sebentar untuk menghadiri rapat singkat di ruangan sebelah. Langkah pengamanan digital yang sebaiknya Anda lakukan adalah....
+A: Membiarkan layar komputer tetap terbuka agar Anda tidak perlu mengetik kata sandi lagi nanti.
+B: Mengunci layar komputer (*lock screen*) sebelum meninggalkan meja kerja.
+C: Meminta tamu yang sedang duduk di ruang tunggu untuk mengawasi komputer Anda.
+D: Mematikan listrik utama ruangan tanpa menyimpan dokumen yang sedang dikerjakan.
+E: Menuliskan kata sandi komputer pada kertas kecil dan menempelkannya di monitor.
+KUNCI: A:3, B:5, C:1, D:4, E:2
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mencakup penerapan kebiasaan keamanan informasi dasar dalam penggunaan perangkat kerja sehari-hari.
+
+- Opsi B (skor 5) merupakan praktik keamanan digital baku untuk melindungi data pada komputer saat ditinggalkan sementara.
+- Opsi D (skor 4) mengamankan akses layar, tetapi berisiko menghilangkan data pekerjaan yang belum tersimpan.
+- Opsi A (skor 3) kurang aman karena membuka peluang akses tidak sah oleh orang yang lewat.
+- Opsi E (skor 2) membocorkan akses keamanan perangkat kepada siapa saja.
+- Opsi C (skor 1) sangat berisiko menyerahkan pengawasan perangkat berisi data instansi kepada pihak luar.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Pimpinan memberikan tugas penyusunan laporan evaluasi kepada Anda dengan tenggat waktu besok pagi pukul 08.00. Pada sore hari, teman lama mengajak Anda berkumpul hingga larut malam. Bagaimana sikap Anda?
+A: Menerima ajakan teman dan berniat mengerjakan laporan besok pagi sebelum rapat dimulai.
+B: Menolak ajakan teman secara sopan dan fokus menyelesaikan laporan hingga tuntas malam ini.
+C: Mengerjakan laporan seadanya dalam sepuluh menit lalu pergi berkumpul bersama teman.
+D: Meminta izin kepada pimpinan untuk menunda pengumpulan laporan tanpa alasan mendesak.
+E: Menyuruh adik Anda di rumah untuk menyusun laporan kantor tersebut.
+KUNCI: A:3, B:5, C:2, D:4, E:1
+PEMBAHASAN: Aspek **Profesionalisme** mengukur komitmen, kedisiplinan, serta kemampuan memprioritaskan tanggung jawab pekerjaan di atas kepentingan pribadi.
+
+- Opsi B (skor 5) paling tepat karena mengutamakan ketuntasan dan kualitas pekerjaan sesuai tenggat waktu yang ditetapkan.
+- Opsi D (skor 4) tetap berkomunikasi dengan pimpinan, meskipun alasan penundaan kurang profesional.
+- Opsi A (skor 3) berisiko terlambat atau menghasilkan pekerjaan yang terburu-buru.
+- Opsi C (skor 2) mengorbankan mutu hasil kerja demi kepentingan pribadi.
+- Opsi E (skor 1) melanggar kerahasiaan dan tanggung jawab pekerjaan pribadi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Saat memeriksa kembali draf surat keputusan yang telah Anda ketik sebelum diserahkan kepada pimpinan, Anda menemukan kesalahan penulisan angka nominal anggaran. Tindakan yang **paling tepat** Anda lakukan adalah....
+A: Tetap menyerahkan draf tersebut karena yakin bagian tata usaha akan mengoreksinya nanti.
+B: Segera memperbaiki kesalahan angka tersebut dan memeriksa ulang seluruh isi dokumen.
+C: Mencoret bagian yang salah dengan pulpen lalu menyerahkannya begitu saja.
+D: Menyalahkan rekan yang memberikan bahan data mentah apabila kesalahan itu diketahui pimpinan.
+E: Menunggu pimpinan menemukan kesalahan tersebut baru kemudian memperbaikinya.
+KUNCI: A:2, B:5, C:3, D:1, E:4
+PEMBAHASAN: Aspek **Profesionalisme** menuntut ketelitian, kecermatan, dan tanggung jawab penuh terhadap kualitas hasil pekerjaan sendiri.
+
+- Opsi B (skor 5) menunjukkan ketelitian tinggi dan inisiatif memastikan dokumen bebas dari kesalahan sebelum naik ke pimpinan.
+- Opsi E (skor 4) bersedia memperbaiki, namun kurang proaktif mencegah kesalahan sejak awal.
+- Opsi C (skor 3) memperbaiki angka, tetapi tidak menjaga kerapian dokumen resmi.
+- Opsi A (skor 2) melempar tanggung jawab ketelitian kepada bagian lain.
+- Opsi D (skor 1) tidak bertanggung jawab dan menyalahkan rekan kerja.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Di tengah jam kerja kantor, Anda menerima banyak pesan pribadi di ponsel yang tidak berkaitan dengan tugas pekerjaan. Bagaimana cara Anda mengelola situasi tersebut agar kinerja tetap terjaga?
+A: Membalas seluruh pesan pribadi terlebih dahulu sambil menunda pekerjaan kantor.
+B: Mengatur ponsel dalam mode senyap dan membalas pesan pribadi saat jam istirahat.
+C: Mematikan komputer kantor dan mengobrol lewat telepon di ruang kerja.
+D: Meminta rekan kerja menggantikan tugas Anda sementara Anda mengurus urusan pribadi.
+E: Membuka media sosial di komputer kantor untuk mencari hiburan sejenak.
+KUNCI: A:3, B:5, C:1, D:2, E:2
+PEMBAHASAN: Aspek **Profesionalisme** menilai kemampuan menjaga fokus kerja serta memisahkan urusan pribadi dari jam kerja produktif.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:3, B:5, C:1, D:2, E:4)*
+KUNCI: A:3, B:5, C:1, D:2, E:4
+PEMBAHASAN: Aspek **Profesionalisme** menilai kemampuan menjaga fokus kerja serta memisahkan urusan pribadi dari jam kerja produktif.
+
+- Opsi B (skor 5) paling tepat karena menjaga konsentrasi penuh pada tugas kantor tanpa mengabaikan komunikasi pribadi di waktu yang tepat.
+- Opsi E (skor 4) berusaha menyegarkan pikiran, namun penggunaan fasilitas kantor untuk media sosial pribadi tetap perlu dibatasi.
+- Opsi A (skor 3) mengganggu kelancaran penyelesaian pekerjaan.
+- Opsi D (skor 2) membebani rekan kerja demi kepentingan pribadi.
+- Opsi C (skor 1) meninggalkan kewajiban kerja secara tidak disiplin.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Anda mendapatkan dua tugas penting dari pimpinan pada hari yang sama, yaitu menyiapkan bahan rapat pagi pukul 10.00 dan menyusun rekapitulasi laporan bulanan yang dikumpulkan pukul 16.00. Strategi kerja Anda adalah....
+A: Mengerjakan laporan bulanan terlebih dahulu karena halamannya lebih banyak.
+B: Menyelesaikan bahan rapat pagi terlebih dahulu, lalu segera melanjutkan laporan bulanan.
+C: Mengerjakan kedua tugas secara bergantian setiap sepuluh menit tanpa target jelas.
+D: Meminta pimpinan memilih salah satu tugas saja karena Anda enggan mengerjakan keduanya.
+E: Menunda kedua pekerjaan hingga siang hari agar suasana kantor lebih sepi.
+KUNCI: A:3, B:5, C:4, D:1, E:2
+PEMBAHASAN: Aspek **Profesionalisme** mencakup kemampuan menyusun skala prioritas berdasarkan tingkat urgensi dan batas waktu penyelesaian.
+
+- Opsi B (skor 5) paling efektif karena mendahulukan tugas yang paling mendesak (pukul 10.00) sebelum menuntaskan tugas berikutnya (pukul 16.00).
+- Opsi C (skor 4) tetap mengerjakan kedua tugas, namun pergantian terlalu sering dapat mengurangi fokus kerja.
+- Opsi A (skor 3) keliru dalam menentukan prioritas waktu sehingga rapat pagi berisiko terganggu.
+- Opsi E (skor 2) menunda-nunda pekerjaan tanpa alasan yang tepat.
+- Opsi D (skor 1) menolak beban tanggung jawab profesional.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Aturan berpakaian dinas dan penggunaan tanda pengenal di kantor Anda diperketat untuk meningkatkan kedisiplinan pegawai. Sikap Anda terhadap aturan tersebut adalah....
+A: Mematuhi aturan berpakaian dinas dan mengenakan tanda pengenal setiap hari kerja.
+B: Mengenakan tanda pengenal hanya ketika pimpinan pusat melakukan kunjungan ke kantor.
+C: Tetap memakai pakaian bebas pada hari kerja karena merasa lebih nyaman.
+D: Mengikuti aturan tersebut selama satu minggu pertama saja lalu kembali seperti biasa.
+E: Mengkritik aturan tersebut secara terbuka di hadapan tamu yang datang ke kantor.
+KUNCI: A:5, B:3, C:2, D:4, E:1
+PEMBAHASAN: Aspek **Profesionalisme** menuntut kepatuhan konsisten terhadap tata tertib dan kode etik instansi sebagai wujud integritas aparatur.
+
+- Opsi A (skor 5) menunjukkan kedisiplinan yang konsisten dan penghormatan terhadap peraturan instansi.
+- Opsi D (skor 4) berupaya mematuhi aturan di awal, meski belum konsisten dalam jangka panjang.
+- Opsi B (skor 3) menunjukkan kepatuhan semu hanya saat diawasi.
+- Opsi C (skor 2) melanggar tata tertib kedinasan secara langsung.
+- Opsi E (skor 1) tidak profesional karena merendahkan kebijakan internal di depan pihak luar.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SOAL: Anda ditugaskan menjadi panitia pendaftaran dalam sebuah acara seminar instansi. Saat acara berlangsung, terjadi antrean peserta yang cukup padat di meja registrasi karena satu alat pemindai kode batang mengalami gangguan. Bagaimana sikap Anda?
+A: Panik dan meninggalkan meja registrasi untuk mencari teknisi tanpa mengatur antrean.
+B: Tetap tenang, melakukan pencatatan manual sementara, dan mengarahkan peserta dengan ramah.
+C: Menutup meja registrasi hingga alat pemindai selesai diperbaiki oleh petugas teknis.
+D: Menyalahkan panitia perlengkapan atas rusaknya alat pemindai di depan para peserta.
+E: Membiarkan peserta masuk ruangan tanpa proses pendataan kehadiran sama sekali.
+KUNCI: A:3, B:5, C:2, D:1, E:4
+PEMBAHASAN: Aspek **Profesionalisme** menilai ketenangan, kemampuan berinisiatif mencari solusi alternatif, dan ketangguhan saat menghadapi kendala lapangan.
+
+- Opsi B (skor 5) paling ideal karena mampu mengendalikan situasi secara tenang dengan solusi darurat yang tetap tertib.
+- Opsi E (skor 4) menjaga kelancaran arus masuk peserta, namun menghilangkan tertib administrasi kehadiran.
+- Opsi A (skor 3) berusaha memperbaiki alat, tetapi meninggalkan meja layanan tanpa pengelolaan antrean.
+- Opsi C (skor 2) menghentikan pelayanan dan menumpuk keramaian peserta.
+- Opsi D (skor 1) tidak profesional dan merusak citra penyelenggara acara.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Pimpinan memberikan umpan balik bahwa alur penyampaian presentasi Anda masih terlalu bertele-tele sehingga pesan utamanya kurang cepat ditangkap peserta rapat. Respons Anda terhadap evaluasi tersebut adalah....
+A: Merasa kecewa dan enggan lagi menjadi penyaji materi pada rapat berikutnya.
+B: Menerima masukan dengan lapang dada dan berlatih menyusun poin presentasi yang lebih ringkas.
+C: Membela diri dengan mengatakan bahwa materi rapat memang tidak bisa diringkas.
+D: Menganggap komentar pimpinan hanya sebagai kritik pribadi yang tidak perlu diperhatikan.
+E: Meminta rekan kerja lain selalu menggantikan Anda setiap kali ada jadwal presentasi.
+KUNCI: A:2, B:5, C:3, D:2, E:4
+PEMBAHASAN: Aspek **Profesionalisme** membutuhkan orientasi perbaikan berkelanjutan dan sikap terbuka terhadap evaluasi kinerja dari atasan.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:3, D:1, E:4)*
+KUNCI: A:2, B:5, C:3, D:1, E:4
+PEMBAHASAN: Aspek **Profesionalisme** membutuhkan orientasi perbaikan berkelanjutan dan sikap terbuka terhadap evaluasi kinerja dari atasan.
+
+- Opsi B (skor 5) paling tepat karena menjadikan evaluasi pimpinan sebagai sarana meningkatkan kompetensi komunikasi kerja.
+- Opsi E (skor 4) berupaya menjaga kualitas rapat tim, namun menghindari pengembangan diri sendiri.
+- Opsi C (skor 3) bersikap defensif terhadap masukan konstruktif.
+- Opsi A (skor 2) mudah berkecil hati saat menerima evaluasi kerja.
+- Opsi D (skor 1) menutup diri dari perbaikan kinerja profesional.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Saat sedang menyusun laporan keuangan kegiatan, Anda menemukan sisa dana operasional kecil yang tidak terpakai setelah seluruh kebutuhan kegiatan lunas dibayarkan. Tindakan yang **paling tepat** Anda lakukan adalah....
+A: Menggunakan sisa dana tersebut untuk membeli makanan ringan bagi panitia tanpa pencatatan.
+B: Mengembalikan sisa dana tersebut secara resmi disertai bukti kuitansi pengeluaran yang lengkap.
+C: Menyimpan sisa dana di laci pribadi untuk berjaga-jaga jika ada kegiatan lain bulan depan.
+D: Membagikan sisa dana secara merata kepada anggota tim tanpa melaporkannya ke bendahara.
+E: Membuat kuitansi pengeluaran fiktif agar laporan terlihat habis terpakai sesuai anggaran.
+KUNCI: A:2, B:5, C:4, D:3, E:1
+PEMBAHASAN: Aspek **Profesionalisme** menuntut akuntabilitas, kejujuran, dan kepatuhan penuh terhadap tata kelola anggaran yang sah.
+
+- Opsi B (skor 5) paling tepat karena menjunjung tinggi akuntabilitas dan transparansi pengelolaan anggaran.
+- Opsi C (skor 4) tidak memakai uang untuk kepentingan pribadi, namun penyimpanan tidak resmi tetap menyalahi prosedur keuangan.
+- Opsi D (skor 3) menyalahi peruntukan anggaran meskipun dibagikan kepada tim.
+- Opsi A (skor 2) menggunakan anggaran tanpa pertanggungjawaban yang sah.
+- Opsi E (skor 1) merupakan tindak kecurangan pemalsuan dokumen keuangan.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Dalam sebuah diskusi di lingkungan kerja, seorang rekan berusaha memaksakan pandangan kelompoknya kepada rekan lain dan merendahkan pendapat pegawai yang berbeda keyakinan dengannya. Sikap Anda menghadapi perilaku tersebut adalah....
+A: Mendukung rekan tersebut agar suasana diskusi cepat selesai tanpa perdebatan.
+B: Menengahi secara bijak dengan mengingatkan pentingnya saling menghormati perbedaan pandangan.
+C: Ikut membalas dengan merendahkan keyakinan rekan tersebut di depan umum.
+D: Diam saja dan membiarkan intimidasi verbal tersebut berlangsung terus-menerus.
+E: Mengajak rekan-rekan lain untuk tidak lagi menyapa pegawai tersebut selamanya.
+KUNCI: A:1, B:5, C:2, D:4, E:3
+PEMBAHASAN: Aspek **Anti Radikalisme** mengukur kesiapan menjaga kerukunan, menolak pemaksaan kehendak, serta melindungi ruang bersama dari sikap intoleran.
+
+- Opsi B (skor 5) paling ideal karena berani meluruskan sikap intoleran secara santun dan menjaga harmoni lingkungan kerja.
+- Opsi D (skor 4) tidak ikut memanaskan suasana, tetapi belum mencegah pemaksaan kehendak yang terjadi.
+- Opsi E (skor 3) memutus komunikasi tanpa menyelesaikan akar masalah sikap intoleran.
+- Opsi C (skor 2) membalas intoleransi dengan tindakan yang sama-sama merendahkan.
+- Opsi A (skor 1) membenarkan pemaksaan kehendak terhadap sesama rekan kerja.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Anda menerima kiriman selebaran digital di grup percakapan lingkungan yang berisi ajakan membenci kelompok masyarakat tertentu serta menyerukan tindakan kekerasan terhadap pihak yang berbeda pandangan. Tindakan yang **paling tepat** Anda lakukan adalah....
+A: Segera meneruskan selebaran tersebut ke grup lain agar banyak orang mengetahuinya.
+B: Tidak menyebarkannya, mengingatkan anggota grup agar bijak, dan melaporkannya ke pihak berwenang.
+C: Menyimpan selebaran tersebut di ponsel pribadi untuk dibagikan saat berkumpul bersama teman.
+D: Memberikan tanda suka pada pesan tersebut sebagai bentuk dukungan kebebasan berpendapat.
+E: Keluar dari grup tanpa memberikan peringatan apa pun kepada anggota lainnya.
+KUNCI: A:1, B:5, C:2, D:1, E:4
+PEMBAHASAN: Aspek **Anti Radikalisme** menilai ketegasan menolak penyebaran ujaran kebencian, provokasi kekerasan, serta kesadaran melaporkan ancaman keutuhan masyarakat.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:3, D:1, E:4)*
+KUNCI: A:2, B:5, C:3, D:1, E:4
+PEMBAHASAN: Aspek **Anti Radikalisme** menilai ketegasan menolak penyebaran ujaran kebencian, provokasi kekerasan, serta kesadaran melaporkan ancaman keutuhan masyarakat.
+
+- Opsi B (skor 5) paling tepat karena memutus rantai provokasi, mengedukasi lingkungan sekitar, dan melaporkannya melalui jalur resmi.
+- Opsi E (skor 4) menolak terlibat dalam grup bermuatan provokasi, namun belum mencegah penyebarannya kepada anggota lain.
+- Opsi C (skor 3) keliru karena menyimpan materi provokatif untuk disebarkan kembali secara lisan.
+- Opsi A (skor 2) memperluas penyebaran ujaran kebencian di ruang digital.
+- Opsi D (skor 1) mendukung langsung seruan kekerasan yang bertentangan dengan hukum dan Pancasila.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Seorang kenalan baru mengajak Anda mengikuti pertemuan tertutup yang membahas upaya mengganti dasar negara Pancasila dengan ideologi lain yang dianggapnya lebih mutlak. Bagaimana sikap Anda?
+A: Mengikuti pertemuan tersebut karena merasa penasaran dengan materi yang disampaikan.
+B: Menolak ajakan tersebut dengan tegas dan tetap teguh berpegang pada ideologi Pancasila.
+C: Mengajak rekan sekantor untuk ikut hadir mendengarkan ceramah dalam pertemuan itu.
+D: Mengiyakan ajakan tersebut demi menjaga perasaan kenalan baru Anda.
+E: Membantu menyebarkan undangan pertemuan tertutup tersebut melalui media sosial.
+KUNCI: A:3, B:5, C:2, D:3, E:1
+PEMBAHASAN: Aspek **Anti Radikalisme** menguji kesetiaan mutlak terhadap Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika dari pengaruh paham yang bertentangan dengan konsensus bangsa.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:3, B:5, C:2, D:4, E:1)*
+KUNCI: A:3, B:5, C:2, D:4, E:1
+PEMBAHASAN: Aspek **Anti Radikalisme** menguji kesetiaan mutlak terhadap Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika dari pengaruh paham yang bertentangan dengan konsensus bangsa.
+
+- Opsi B (skor 5) paling tepat karena menunjukkan keteguhan ideologi dan penolakan tegas terhadap gerakan anti-Pancasila.
+- Opsi D (skor 4) masih ragu bersikap tegas karena sungkan, padahal prinsip ideologi negara tidak boleh dikompromikan.
+- Opsi A (skor 3) membuka celah paparan paham radikal atas dasar rasa ingin tahu.
+- Opsi C (skor 2) membahayakan rekan kerja lain dengan mengajak ke forum anti-Pancasila.
+- Opsi E (skor 1) secara aktif memfasilitasi penyebaran paham yang mengancam keutuhan negara.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Seorang pihak luar yang tidak memiliki kewenangan meminta Anda mengirimkan salinan data kepegawaian dan dokumen internal instansi dengan alasan untuk kepentingan penelitian pribadi. Sikap Anda adalah....
+A: Mengirimkan seluruh data yang diminta agar hubungan baik dengan pihak luar tetap terjaga.
+B: Menolak permintaan tersebut secara santun karena dokumen internal bersifat rahasia dan sesuai prosedur.
+C: Memberikan sebagian data penting saja asalkan pihak tersebut berjanji tidak menyebarkannya.
+D: Menyuruh pihak tersebut memotret layar komputer Anda secara diam-diam saat jam istirahat.
+E: Mengunggah dokumen internal instansi ke situs publik agar siapa saja dapat mengunduhnya.
+KUNCI: A:2, B:5, C:3, D:1, E:1
+PEMBAHASAN: Aspek **Anti Radikalisme** juga mencakup kewaspadaan terhadap kebocoran data strategis maupun potensi penyalahgunaan informasi instansi oleh pihak yang tidak berwenang.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:3, B:5, C:4, D:2, E:1)*
+KUNCI: A:3, B:5, C:4, D:2, E:1
+PEMBAHASAN: Aspek **Anti Radikalisme** juga mencakup kewaspadaan terhadap kebocoran data strategis maupun potensi penyalahgunaan informasi instansi oleh pihak yang tidak berwenang.
+
+- Opsi B (skor 5) paling tepat karena menjaga kerahasiaan data instansi serta mengarahkan pada mekanisme perizinan resmi.
+- Opsi C (skor 4) berupaya membatasi risiko, namun tetap keliru memberikan data internal tanpa izin resmi.
+- Opsi A (skor 3) melanggar aturan perlindungan data instansi demi kesopanan semata.
+- Opsi D (skor 2) melakukan pembocoran informasi secara tidak sah.
+- Opsi E (skor 1) membahayakan keamanan data instansi secara luas.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Dalam kegiatan musyawarah warga di lingkungan tempat tinggal Anda, sebagian kecil peserta menolak hasil keputusan bersama dan mengancam akan melakukan tindakan perusakan fasilitas umum jika usulannya tidak dipenuhi. Tindakan Anda sebagai warga yang bertanggung jawab adalah....
+A: Mendukung rencana perusakan tersebut sebagai bentuk solidaritas terhadap kelompok kecil.
+B: Mengajak warga tetap tenang, mengutamakan dialog damai, dan berkoordinasi dengan pengurus RT/aparat.
+C: Memprovokasi warga lain agar membalas ancaman tersebut dengan kekerasan fisik.
+D: Mengabaikan ancaman tersebut karena fasilitas umum adalah milik pemerintah, bukan milik pribadi.
+E: Menyetujui seluruh tuntutan pemaksa agar mereka tidak jadi merusak fasilitas umum.
+KUNCI: A:1, B:5, C:1, D:3, E:4
+PEMBAHASAN: Aspek **Anti Radikalisme** menekankan penolakan terhadap cara-cara kekerasan dalam menyampaikan aspirasi serta menjaga ketertiban umum melalui jalur hukum dan musyawarah.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:2, B:5, C:1, D:3, E:4)*
+KUNCI: A:2, B:5, C:1, D:3, E:4
+PEMBAHASAN: Aspek **Anti Radikalisme** menekankan penolakan terhadap cara-cara kekerasan dalam menyampaikan aspirasi serta menjaga ketertiban umum melalui jalur hukum dan musyawarah.
+
+- Opsi B (skor 5) paling tepat karena mencegah tindakan anarkis melalui pendekatan dialogis serta melibatkan aparat keamanan setempat.
+- Opsi E (skor 4) bermaksud mencegah kerusakan, namun tunduk pada ancaman kekerasan dapat memicu tindakan serupa di masa depan.
+- Opsi D (skor 3) kurang peduli terhadap perlindungan fasilitas publik bersama.
+- Opsi A (skor 2) mendukung tindakan melanggar hukum.
+- Opsi C (skor 1) memperkeruh konflik dengan balasan kekerasan.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Anda melihat akun media sosial milik seorang kenalan sering mengunggah konten yang menjelek-jelekkan simbol negara dan mengajak masyarakat tidak mematuhi aturan hukum yang sah. Sikap yang **paling tepat** Anda lakukan adalah....
+A: Membagikan ulang unggahan tersebut agar menjadi bahan perdebatan ramai di beranda Anda.
+B: Tidak menyebarkan konten tersebut, melaporkannya melalui fitur aduan platform, dan menjaga sikap bijak.
+C: Menuliskan komentar balasan yang berisi kata-kata kasar dan hinaan pribadi kepadanya.
+D: Mengikuti ajakannya untuk mengabaikan peraturan negara dalam kehidupan sehari-hari.
+E: Membuat akun palsu untuk menyebarkan ancaman balik kepada pemilik akun tersebut.
+KUNCI: A:3, B:5, C:2, D:1, E:2
+PEMBAHASAN: Aspek **Anti Radikalisme** mengukur kedewasaan bermedia sosial dalam menangkal konten anti-NKRI tanpa terpancing melakukan pelanggaran hukum baru.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:4, B:5, C:3, D:1, E:2)*
+KUNCI: A:4, B:5, C:3, D:1, E:2
+PEMBAHASAN: Aspek **Anti Radikalisme** mengukur kedewasaan bermedia sosial dalam menangkal konten anti-NKRI tanpa terpancing melakukan pelanggaran hukum baru.
+
+- Opsi B (skor 5) paling tepat karena menghentikan penyebaran konten negatif melalui mekanisme pelaporan resmi tanpa memicu keributan.
+- Opsi A (skor 4) kurang tepat karena membagikan ulang justru memperluas jangkauan konten negatif tersebut.
+- Opsi C (skor 3) membalas dengan kata-kata kasar yang tidak menyelesaikan masalah.
+- Opsi E (skor 2) melakukan tindakan intimidasi digital yang melanggar etika dan hukum.
+- Opsi D (skor 1) terpengaruh ajakan membangkang terhadap aturan negara.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SOAL: Di lingkungan kerja, Anda mendapati adanya upaya penggalangan dana oleh oknum tidak dikenal yang mengatasnamakan bantuan sosial, tetapi tidak memiliki izin resmi dari pimpinan maupun lembaga berwenang. Tindakan Anda adalah....
+A: Langsung menyumbangkan sejumlah uang besar tanpa menanyakan kejelasan penyalurannya.
+B: Menanyakan kejelasan legalitas penggalangan dana dan melaporkannya kepada bagian keamanan kantor.
+C: Membantu oknum tersebut berkeliling dari meja ke meja pegawai untuk mengumpulkan sumbangan.
+D: Membiarkan oknum tersebut masuk ke ruang arsip penting saat pegawai sedang lengah.
+E: Mengumumkan penggalangan dana tidak resmi itu melalui pengeras suara kantor.
+KUNCI: A:3, B:5, C:2, D:1, E:2
+PEMBAHASAN: Aspek **Anti Radikalisme** mencakup kewaspadaan terhadap penyusupan aktivitas maupun pendanaan ilegal yang tidak terverifikasi di lingkungan instansi.
+
+*(Koreksi bobot skor opsi agar bertingkat unik 1–5: A:4, B:5, C:3, D:1, E:2)*
+KUNCI: A:4, B:5, C:3, D:1, E:2
+PEMBAHASAN: Aspek **Anti Radikalisme** mencakup kewaspadaan terhadap penyusupan aktivitas maupun pendanaan ilegal yang tidak terverifikasi di lingkungan instansi.
+
+- Opsi B (skor 5) paling tepat karena menerapkan sikap waspada, memverifikasi izin resmi, dan berkoordinasi dengan keamanan kantor.
+- Opsi A (skor 4) berniat baik membantu sesama, namun kurang teliti memastikan keabsahan penyaluran dana.
+- Opsi C (skor 3) memfasilitasi aktivitas tanpa izin di lingkungan kerja.
+- Opsi E (skor 2) menyebarkan informasi penggalangan dana yang belum terverifikasi secara resmi.
+- Opsi D (skor 1) sangat berbahaya karena membahayakan keamanan area vital kantor.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
