@@ -1154,7 +1154,6 @@ PEMBAHASAN: Pada setiap baris matriks $3 \times 3$, bentuk simbol tetap sama dar
 
 Jadi, gambar yang paling tepat untuk mengisi kotak kanan bawah adalah **Bulan hitam**.
 ===
-===
 KATEGORI: TKP
 SOAL: Anda bertugas di loket pelayanan administrasi kependudukan. Seorang warga lanjut usia datang untuk mengurus perbaikan data, tetapi tampak kebingungan memahami alur pengisian formulir yang tersedia di meja pendaftaran. Antrean di belakangnya mulai terlihat cukup panjang. Bagaimana sikap Anda menghadapi situasi tersebut?
 A: Menyuruhnya membaca papan petunjuk yang sudah dipasang di dinding.
