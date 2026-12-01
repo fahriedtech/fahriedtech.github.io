@@ -963,7 +963,7 @@ B: Mendengarkan keluhannya dengan empati, menunjukkan status berkas di sistem se
 C: Menyuruh pemohon membaca ulang persyaratan di papan pengumuman tanpa menjelaskannya lagi
 D: Meminta maaf saja dan menyuruhnya kembali minggu depan setelah berkas lengkap
 E: Mengalihkan pemohon ke meja petugas lain karena ia berbicara dengan emosi
-POIN: A=2, B=5, C=1, D=3, E=4
+KUNCI: A=2, B=5, C=1, D=3, E=4
 PEMBAHASAN: Aspek Pelayanan Publik mengutamakan empati, komunikasi solutif, dan kejelasan informasi. Opsi B (5) meredam emosi sekaligus memberi bantuan konkret. Opsi E (4) kurang optimal karena melempar tanggung jawab meski tetap mengupayakan penanganan.
 ===
 KATEGORI: TKP
@@ -974,7 +974,7 @@ B: Menutup loket tepat waktu sesuai aturan jam kerja dan memintanya datang besok
 C: Menerima berkasnya saja hari ini lalu menjanjikan proses verifikasi besok siang
 D: Melayani dengan tergesa-gesa sambil mengeluhkan waktu pulang yang tertunda
 E: Meminta petugas keamanan menyampaikan bahwa loket sudah tutup
-POIN: A=5, B=2, C=4, D=3, E=1
+KUNCI: A=5, B=2, C=4, D=3, E=1
 PEMBAHASAN: Opsi A (5) menunjukkan kepedulian tinggi dan komitmen pelayanan prima dengan pengorbanan waktu minimal demi membantu warga yang terkendala jarak. Opsi C (4) cukup membantu namun masih menunda penyelesaian.
 ===
 KATEGORI: TKP
@@ -985,7 +985,7 @@ B: Menggunakan komunikasi tertulis secara sabar dan jelas serta memanfaatkan med
 C: Memintanya menunggu di ruang tunggu sampai atasan datang memberi arahan
 D: Mengarahkan warga tersebut ke kantor cabang lain yang fasilitasnya lebih lengkap
 E: Melayani dengan gerakan tangan seadanya tanpa memastikan ia memahami prosedur
-POIN: A=2, B=5, C=3, D=1, E=4
+KUNCI: A=2, B=5, C=3, D=1, E=4
 PEMBAHASAN: Pelayanan publik inklusif menuntut adaptasi media komunikasi. Opsi B (5) aktif memberikan aksesibilitas nyata melalui tulisan dan bantuan digital sehingga hak layanan kelompok rentan langsung terpenuhi.
 ===
 KATEGORI: TKP
@@ -996,7 +996,7 @@ B: Membela instansi di kolom komentar menggunakan akun pribadi bahwa petugas sud
 C: Mengumpulkan data puncak jam antrean dan mengusulkan sistem penjadwalan antrean daring serta penambahan loket cepat saat rapat evaluasi
 D: Mengurangi standar pemeriksaan berkas agar antrean cepat selesai
 E: Menunggu teguran resmi dari pimpinan sebelum melakukan perubahan cara kerja
-POIN: A=1, B=2, C=5, D=3, E=4
+KUNCI: A=1, B=2, C=5, D=3, E=4
 PEMBAHASAN: Opsi C (5) proaktif mengubah keluhan publik menjadi perbaikan sistem berbasis data tanpa mengorbankan ketelitian prosedur.
 ===
 KATEGORI: TKP
@@ -1007,7 +1007,7 @@ B: Diam-diam mengeluarkan uangnya dan meletakkannya di laci tanpa menjanjikan pe
 C: Menolak uangnya secara kasar di depan umum agar warga lain tidak meniru
 D: Mengembalikan uang tersebut dan tetap mempercepat berkasnya karena merasa iba
 E: Menerima uang tersebut untuk dimasukkan ke kas kegiatan sosial kantor
-POIN: A=5, B=1, C=3, D=2, E=1
+KUNCI: A=5, B=1, C=3, D=2, E=1
 PEMBAHASAN: Catatan penilaian standar TKP: A=5, C=4, D=3, E=2, B=1. Wait—pastikan setiap opsi bernilai unik 1–5! Opsi A (5) menolak gratifikasi dengan sopan sekaligus mengedukasi publik mengenai SOP yang adil.
 ===
 KATEGORI: TKP
@@ -1018,7 +1018,7 @@ B: Menyerahkan brosur panduan resmi dan memintanya membaca sendiri di ruang tung
 C: Mengisikan seluruh formulir secara sepihak tanpa mengonfirmasi data kepada warga
 D: Mengulangi penjelasan dengan kalimat yang persis sama namun suara lebih keras
 E: Meminta warga tersebut mencari bantuan jasa pengisian formulir di luar kantor
-POIN: A=5, B=3, C=4, D=2, E=1
+KUNCI: A=5, B=3, C=4, D=2, E=1
 PEMBAHASAN: Pelayanan prima menuntut kejelasan komunikasi yang ramah pengguna. Opsi A (5) menerjemahkan bahasa teknis ke bahasa sederhana sambil tetap memberdayakan warga mengisi datanya secara akurat.
 ===
 KATEGORI: TKP
@@ -1029,7 +1029,7 @@ B: Segera menyampaikan informasi kendala secara terbuka kepada warga, menenangka
 C: Meminta seluruh warga pulang dan kembali esok hari karena komputer mati
 D: Duduk di ruang belakang bersama rekan kerja sambil menunggu genset menyala
 E: Hanya melayani warga yang paling keras memprotes agar suasana tidak ricuh
-POIN: A=2, B=5, C=3, D=1, E=4
+KUNCI: A=2, B=5, C=3, D=1, E=4
 PEMBAHASAN: Opsi B (5) mencerminkan ketanggapan, transparansi komunikasi, dan inisiatif menjaga kesinambungan layanan publik dalam kondisi darurat.
 ===
 KATEGORI: TKP
@@ -1040,7 +1040,7 @@ B: Memberikan informasi umum mengenai instansi tujuan, lokasi atau kanal resminy
 C: Menebak persyaratan instansi lain agar terlihat serba tahu di hadapan warga
 D: Meminta warga tersebut mencari sendiri melalui mesin pencari internet
 E: Menjanjikan akan membantu menguruskan ke instansi lain lewat kenalan Anda
-POIN: A=2, B=5, C=3, D=4, E=1
+KUNCI: A=2, B=5, C=3, D=4, E=1
 PEMBAHASAN: Opsi B (5) memberikan bantuan informatif yang akurat dan bertanggung jawab tanpa melampaui kewenangan maupun memberi informasi spekulatif.
 ===
 KATEGORI: TKP
@@ -1051,7 +1051,7 @@ B: Menginisiasi pertemuan koordinasi untuk menyepakati format data terpadu yang 
 C: Menyerahkan seluruh proses pelaporan kepada dinas mitra agar tim Anda tidak repot
 D: Membuat dua laporan terpisah tanpa berkoordinasi dengan tim mitra
 E: Menunda pelaksanaan kegiatan hingga pimpinan pusat mengeluarkan surat edaran khusus
-POIN: A=2, B=5, C=1, D=4, E=3
+KUNCI: A=2, B=5, C=1, D=4, E=3
 PEMBAHASAN: Aspek Jejaring Kerja menuntut kemampuan membangun sinergi dan kompromi konstruktif lintas instansi. Opsi B (5) mencari solusi terpadu yang memperlancar kolaborasi.
 ===
 KATEGORI: TKP
@@ -1062,7 +1062,7 @@ B: Bersikap proaktif memperkenalkan diri, mempelajari pola kerja unit, serta men
 C: Melaporkan kepada atasan bahwa anggota tim kurang ramah terhadap pegawai baru
 D: Bekerja secara individual saja selama target pribadi Anda tercapai
 E: Mengkritik metode kerja lama mereka agar Anda segera terlihat kompeten
-POIN: A=3, B=5, C=1, D=4, E=2
+KUNCI: A=3, B=5, C=1, D=4, E=2
 PEMBAHASAN: Membangun jejaring kerja dimulai dari inisiatif membuka komunikasi, sikap rendah hati mempelajari kultur tim, dan kontribusi aktif yang membangun kepercayaan (Opsi B = 5).
 ===
 KATEGORI: TKP
@@ -1073,7 +1073,7 @@ B: Langsung mengirim surel keluhan kepada kepala divisinya agar ia mendapat tegu
 C: Menyindir keterlambatannya di grup percakapan umum agar ia merasa malu
 D: Mengerjakan sendiri bagian tugas divisi tersebut tanpa memberi tahu siapa pun
 E: Membiarkan proyek terlambat karena kesalahan ada pada divisi lain
-POIN: A=5, B=3, C=1, D=4, E=2
+KUNCI: A=5, B=3, C=1, D=4, E=2
 PEMBAHASAN: Opsi A (5) menjaga relasi kerja tetap sehat melalui komunikasi langsung yang empatik dan berorientasi solusi sebelum eskalasi formal diperlukan.
 ===
 KATEGORI: TKP
@@ -1084,7 +1084,7 @@ B: Aktif berdiskusi dan bertukar wawasan praktik baik dengan peserta dari instan
 C: Langsung pulang setelah sesi materi selesai agar terhindar dari kemacetan
 D: Sibuk menggunakan ponsel sendiri sambil menunggu sesi penutupan
 E: Mencatat materi seminar saja tanpa berinteraksi dengan peserta lain
-POIN: A=3, B=5, C=1, D=2, E=4
+KUNCI: A=3, B=5, C=1, D=2, E=4
 PEMBAHASAN: Opsi B (5) memanfaatkan momentum forum lintas instansi untuk memperluas relasi profesional dan pertukaran pengetahuan yang bermanfaat bagi tugas organisasi.
 ===
 KATEGORI: TKP
@@ -1095,7 +1095,7 @@ B: Menjadi penengah dengan merangkum kesamaan tujuan tim dan mengusulkan pembagi
 C: Memilih diam saja agar tidak ikut terbawa dalam perselisihan mereka
 D: Meminta rapat segera dibubarkan dan menyerahkan keputusan penuh kepada atasan
 E: Menyuruh keduanya melakukan undian agar cepat selesai tanpa perdebatan
-POIN: A=1, B=5, C=2, D=4, E=3
+KUNCI: A=1, B=5, C=2, D=4, E=3
 PEMBAHASAN: Dalam jejaring kerja, kemampuan memediasi konflik secara objektif dan mengarahkan tim kembali pada tujuan bersama (Opsi B = 5) sangat krusial menjaga kolaborasi.
 ===
 KATEGORI: TKP
@@ -1106,7 +1106,7 @@ B: Menolak halus karena membantu unit lain tidak masuk dalam penilaian kinerja p
 C: Menunda pemberian data sampai ia mengajukan surat permohonan berjenjang yang rumit
 D: Memberikan data mentah seadanya tanpa penjelasan agar cepat selesai
 E: Meminta imbalan bantuan tugas terlebih dahulu sebelum memberikan data
-POIN: A=5, B=2, C=4, D=3, E=1
+KUNCI: A=5, B=2, C=4, D=3, E=1
 PEMBAHASAN: Opsi A (5) mencerminkan semangat kolaboratif (BerAKHLAK: Kolaboratif) dengan mendukung kebutuhan kerja lintas unit secara prosedural dan responsif.
 ===
 KATEGORI: TKP
@@ -1117,7 +1117,7 @@ B: Memadukan gagasan inovatif pegawai muda dengan ketajaman pengalaman pegawai s
 C: Menyerahkan seluruh keputusan kepada pegawai senior demi menghormati pengalaman mereka
 D: Mengutamakan usulan pegawai muda saja karena dianggap lebih sesuai dengan perkembangan zaman
 E: Mengerjakan seluruh konsep awal sendiri lalu tinggal membagikan instruksi teknis kepada anggota
-POIN: A=3, B=5, C=2, D=2, E=1
+KUNCI: A=3, B=5, C=2, D=2, E=1
 PEMBAHASAN: Catatan skor unik TKP: A=3, B=5, C=4, D=2, E=1. Opsi B (5) mengoptimalkan sinergi antargenerasi dengan merangkul kelebihan tiap anggota secara setara.
 ===
 KATEGORI: TKP
@@ -1128,7 +1128,7 @@ B: Berusaha mempelajari kosakata dasar serta adat setempat dengan antusias sambi
 C: Menghindari kegiatan kemasyarakatan agar tidak merasa canggung
 D: Hanya berkomunikasi dengan pegawai yang berasal dari daerah yang sama dengan Anda
 E: Menganggap perbedaan bahasa sebagai hambatan dan segera mengajukan mutasi
-POIN: A=3, B=5, C=2, D=2, E=1
+KUNCI: A=3, B=5, C=2, D=2, E=1
 PEMBAHASAN: Skor TKP: A=3, B=5, C=4, D=2, E=1 (Catatan: B paling adaptif=5; A=4 jika tetap profesional namun kurang luwes, C=2, D=3? Mari perjelas: Opsi B=5 adalah puncak adaptasi sosial budaya—proaktif belajar budaya lokal tanpa kehilangan profesionalitas).
 ===
 KATEGORI: TKP
@@ -1139,7 +1139,7 @@ B: Mewajibkannya tetap hadir demi menunjukkan solidaritas kepada seluruh pegawai
 C: Mencatat ketidakhadirannya sebagai bentuk ketidakpedulian terhadap kegiatan sosial kantor
 D: Memintanya mengganti ketidakhadiran dengan sumbangan uang lebih besar
 E: Tidak lagi melibatkannya dalam seluruh kegiatan kebersamaan kantor di masa depan
-POIN: A=5, B=2, C=1, D=3, E=1
+KUNCI: A=5, B=2, C=1, D=3, E=1
 PEMBAHASAN: Penilaian TKP (unik 1–5): A=5, D=4, B=3, C=2, E=1. Opsi A (5) mencerminkan toleransi beragama yang autentik sekaligus tetap menjaga inklusivitas rekan kerja dalam tim.
 ===
 KATEGORI: TKP
@@ -1150,7 +1150,7 @@ B: Mengingatkan rekan tersebut secara sopan namun tegas bahwa candaan bernuansa 
 C: Diam saja lalu menghibur staf baru tersebut secara diam-diam di luar ruangan
 D: Memarahi rekan tersebut dengan suara keras di depan seluruh pengunjung kantin
 E: Pindah meja makan tanpa mengatakan apa pun
-POIN: A=1, B=5, C=4, D=3, E=2
+KUNCI: A=1, B=5, C=4, D=3, E=2
 PEMBAHASAN: Opsi B (5) menunjukkan keberanian moral menjaga lingkungan kerja yang inklusif dan bebas diskriminasi dengan cara komunikasi yang tetap beradab.
 ===
 KATEGORI: TKP
@@ -1161,7 +1161,7 @@ B: Mencicipi hidangan tersebut secukupnya dengan ramah sebagai bentuk penghormat
 C: Pura-pura makan lalu membuangnya secara diam-diam saat warga tidak melihat
 D: Meminta panitia menyediakan makanan cepat saji khusus untuk Anda
 E: Tidak hadir sama sekali pada acara tersebut dengan alasan sibuk
-POIN: A=2, B=5, C=1, D=3, E=4
+KUNCI: A=2, B=5, C=1, D=3, E=4
 PEMBAHASAN: Opsi B (5) menunjukkan penghargaan tulus terhadap kearifan lokal dan membangun kedekatan sosial dengan masyarakat binaan.
 ===
 KATEGORI: TKP
@@ -1172,7 +1172,7 @@ B: Menemui tokoh adat terlebih dahulu dengan santun untuk bersilaturahmi, menjel
 C: Menyerahkan sepenuhnya kegiatan sosialisasi kepada tokoh adat tanpa kehadiran tim Anda
 D: Membatalkan sosialisasi di desa tersebut karena prosesnya dianggap terlalu panjang
 E: Mengundang tokoh adat hanya sebagai tamu biasa tanpa koordinasi awal
-POIN: A=2, B=5, C=3, D=1, E=4
+KUNCI: A=2, B=5, C=3, D=1, E=4
 PEMBAHASAN: Opsi B (5) menghormati struktur sosial budaya lokal sekaligus memastikan efektivitas penerimaan program pemerintah di masyarakat.
 ===
 KATEGORI: TKP
@@ -1183,7 +1183,7 @@ B: Melarang seluruh atribut perayaan hari besar apa pun agar tidak pernah ada di
 C: Hanya mengizinkan dekorasi untuk hari besar agama mayoritas pegawai di kantor
 D: Membiarkan masing-masing pihak menghias sesukanya hingga terjadi perdebatan
 E: Menyerahkan pengaturan hanya kepada petugas kebersihan kantor
-POIN: A=5, B=4, C=2, D=1, E=3
+KUNCI: A=5, B=4, C=2, D=1, E=3
 PEMBAHASAN: Opsi A (5) membangun kesepakatan inklusif yang mengakui dan menghormati keberagaman seluruh pegawai secara setara.
 ===
 KATEGORI: TKP
@@ -1194,7 +1194,7 @@ B: Memahami perbedaan gaya komunikasi antarbudaya dan membantu menjembatani peng
 C: Meminta rekan tersebut mengubah logat dan cara bicaranya secara paksa
 D: Membiarkan kesalahpahaman berlanjut karena itu urusan pribadi mereka
 E: Mengusulkan pemindahan rekan tersebut ke unit kerja lain
-POIN: A=1, B=5, C=3, D=2, E=4
+KUNCI: A=1, B=5, C=3, D=2, E=4
 PEMBAHASAN: Kepekaan sosial budaya mencakup pemahaman bahwa intonasi dan gaya komunikasi dipengaruhi latar budaya. Opsi B (5) mencegah konflik melalui edukasi empatik.
 ===
 KATEGORI: TKP
@@ -1205,7 +1205,7 @@ B: Mendengarkan tradisi mereka dengan hormat lalu memberikan edukasi kesehatan s
 C: Membiarkan saja tanpa memberi edukasi kesehatan agar tidak menyinggung warga
 D: Memaksa warga menandatangani surat pernyataan meninggalkan tradisi lama
 E: Menghentikan program penyuluhan kesehatan di wilayah tersebut
-POIN: A=1, B=5, C=3, D=2, E=4
+KUNCI: A=1, B=5, C=3, D=2, E=4
 PEMBAHASAN: Opsi B (5) memadukan penghormatan budaya lokal dengan tujuan edukasi publik secara persuasif dan manusiawi.
 ===
 KATEGORI: TKP
@@ -1216,7 +1216,7 @@ B: Mempelajari aplikasi baru tersebut hingga mahir, lalu menawarkan pendampingan
 C: Melaporkan rekan senior yang belum menggunakan aplikasi kepada pimpinan agar diberi sanksi
 D: Mengambil alih seluruh pekerjaan persuratan mereka setiap hari agar mereka tidak perlu belajar
 E: Mengeluh di rapat bahwa pegawai senior menghambat digitalisasi kantor
-POIN: A=2, B=5, C=3, D=4, E=1
+KUNCI: A=2, B=5, C=3, D=4, E=1
 PEMBAHASAN: Aspek Adaptasi terhadap Perkembangan TIK menuntut penguasaan teknologi baru sekaligus empati kolaboratif untuk membantu rekan kerja bertransformasi (Opsi B = 5).
 ===
 KATEGORI: TKP
@@ -1227,7 +1227,7 @@ B: Tidak mengklik tautan, memverifikasi kebenarannya ke admin TI resmi, melapork
 C: Menghapus surel tersebut diam-diam tanpa memberi tahu siapa pun di kantor
 D: Meneruskan surel tersebut ke grup WhatsApp kantor untuk menanyakan apakah ada yang sudah mengkliknya
 E: Membalas surel tersebut untuk memarahi pengirimnya
-POIN: A=1, B=5, C=4, D=2, E=3
+KUNCI: A=1, B=5, C=4, D=2, E=3
 PEMBAHASAN: Literasi dan keamanan siber merupakan bagian penting dari adaptasi TIK ASN. Opsi B (5) melindungi akun pribadi sekaligus mencegah rekan kerja menjadi korban phishing.
 ===
 KATEGORI: TKP
@@ -1238,7 +1238,7 @@ B: Mempelajari cara kerja alat tersebut secara bertanggung jawab (tanpa mengungg
 C: Mengunggah seluruh data rahasia pegawai ke layanan AI publik agar laporan langsung selesai otomatis
 D: Menunggu instruksi tertulis wajib dari kementerian sebelum mau mencoba
 E: Menyerahkan hasil otomatis dari sistem tanpa mengecek ulang kebenaran angkanya
-POIN: A=2, B=5, C=1, D=4, E=3
+KUNCI: A=2, B=5, C=1, D=4, E=3
 PEMBAHASAN: Opsi B (5) menunjukkan adaptasi TIK yang cerdas, produktif, sekaligus sadar tata kelola keamanan data dan verifikasi manusia.
 ===
 KATEGORI: TKP
@@ -1249,7 +1249,7 @@ B: Segera beralih ke jaringan cadangan (tethering seluler), mematikan video seme
 C: Membiarkan rapat terhenti hingga tim teknisi datang memperbaiki router
 D: Menyalahkan penyedia layanan internet selama sesi rapat berlangsung
 E: Meminta rapat dibatalkan dan dijadwalkan ulang minggu depan
-POIN: A=2, B=5, C=3, D=1, E=4
+KUNCI: A=2, B=5, C=3, D=1, E=4
 PEMBAHASAN: Opsi B (5) mencerminkan kemampuan pemecahan masalah teknis secara cepat dan adaptif agar agenda kerja tetap berjalan lancar.
 ===
 KATEGORI: TKP
@@ -1260,7 +1260,7 @@ B: Membiarkannya saja karena perbaikan sistem bukan tugas jabatan Anda
 C: Menghapus data ganda secara manual setiap hari tanpa melaporkan akar masalahnya
 D: Mengeluhkan buruknya kualitas aplikasi instansi di media sosial pribadi
 E: Meminta masyarakat mengisi formulir kertas saja daripada memakai aplikasi
-POIN: A=5, B=2, C=4, D=1, E=3
+KUNCI: A=5, B=2, C=4, D=1, E=3
 PEMBAHASAN: Opsi A (5) menunjukkan sikap proaktif terhadap perbaikan sistem TIK secara konstruktif dan kolaboratif.
 ===
 KATEGORI: TKP
@@ -1271,7 +1271,7 @@ B: Mulai memindahkan dokumen kerja Anda ke sistem cloud sesuai struktur folder d
 C: Mengunggah seluruh berkas ke tautan publik terbuka agar siapa saja mudah mengunduhnya
 D: Menunggu tim arsip yang memindahkan seluruh file dari komputer Anda
 E: Mencetak semua dokumen digital ke kertas sebagai cadangan utama
-POIN: A=3, B=5, C=1, D=4, E=2
+KUNCI: A=3, B=5, C=1, D=4, E=2
 PEMBAHASAN: Opsi B (5) menunjukkan kesiapan beradaptasi pada ekosistem kerja digital kolaboratif sambil tetap mematuhi aturan hak akses keamanan informasi.
 ===
 KATEGORI: TKP
@@ -1282,7 +1282,7 @@ B: Memanfaatkan tutorial resmi dan dokumentasi daring untuk mempelajari perangka
 C: Meminta rekan lain mengerjakan seluruh dasbor atas nama Anda
 D: Mengerjakan seadanya dengan fitur paling dasar tanpa berusaha mempelajari fitur yang diminta
 E: Menolak penugasan karena belum pernah mengikuti pelatihan formal perangkat lunak tersebut
-POIN: A=2, B=5, C=1, D=4, E=3
+KUNCI: A=2, B=5, C=1, D=4, E=3
 PEMBAHASAN: Opsi B (5) mencerminkan kemandirian belajar (continuous learning) dan kelincahan mengadopsi perangkat teknologi baru untuk memenuhi tuntutan kerja.
 ===
 KATEGORI: TKP
@@ -1293,7 +1293,7 @@ B: Memperbarui basis pengetahuan chatbot berdasarkan pertanyaan yang sering munc
 C: Membiarkan keluhan tersebut karena warga akan terbiasa dengan sendirinya
 D: Membatasi warga agar hanya mengajukan pertanyaan sederhana pada chatbot
 E: Menyalahkan vendor pengembang di depan media massa
-POIN: A=2, B=5, C=3, D=4, E=1
+KUNCI: A=2, B=5, C=3, D=4, E=1
 PEMBAHASAN: Opsi B (5) memadukan optimalisasi teknologi digital dengan sentuhan layanan manusia (hybrid support) agar inovasi TIK benar-benar memecahkan masalah publik.
 ===
 KATEGORI: TKP
@@ -1304,7 +1304,7 @@ B: Menemani rekan tersebut dulu lalu mengerjakan laporan secara terburu-buru
 C: Langsung marah kepada rekan tersebut karena mengganggu jam kerja
 D: Ikut keluar kantor dan meminta perpanjangan tenggat laporan kepada atasan
 E: Menyetujui ajakannya lalu melimpahkan laporan Anda kepada staf magang
-POIN: A=5, B=3, C=2, D=2, E=1
+KUNCI: A=5, B=3, C=2, D=2, E=1
 PEMBAHASAN: Catatan skor unik TKP: A=5, C=4, B=3, D=2, E=1. Opsi A (5) menjaga fokus pada target prioritas pekerjaan dengan komunikasi yang tetap santun dan berempati.
 ===
 KATEGORI: TKP
@@ -1315,7 +1315,7 @@ B: Segera memperbaiki perhitungan secara teliti, lalu proaktif menghubungi atasa
 C: Menyalahkan sumber data dari unit lain jika besok atasan menanyakan kejanggalan angka
 D: Menunggu sampai atasan menegur terlebih dahulu baru mengirimkan perbaikan
 E: Meminta rekan kerja menggantikan Anda menghadiri rapat besok
-POIN: A=1, B=5, C=2, D=4, E=3
+KUNCI: A=1, B=5, C=2, D=4, E=3
 PEMBAHASAN: Profesionalisme ditandai oleh akuntabilitas dan tanggung jawab penuh terhadap kualitas output. Opsi B (5) segera memitigasi risiko kesalahan secara jujur dan solutif.
 ===
 KATEGORI: TKP
@@ -1326,7 +1326,7 @@ B: Memetakan estimasi waktu kedua tugas, lalu mengomunikasikan kondisi tersebut 
 C: Berusaha mengerjakan keduanya diam-diam meskipun hasilnya tidak optimal dan melewati tenggat
 D: Mengembalikan kedua tugas tersebut karena beban kerja dianggap tidak adil
 E: Menunda kedua tugas sampai salah satu atasan menanyakan perkembangannya
-POIN: A=3, B=5, C=4, D=1, E=2
+KUNCI: A=3, B=5, C=4, D=1, E=2
 PEMBAHASAN: Manajemen prioritas dan komunikasi transparan (Opsi B = 5) memastikan keputusan diambil berdasarkan kepentingan organisasi, bukan asumsi sepihak.
 ===
 KATEGORI: TKP
@@ -1337,7 +1337,7 @@ B: Bekerja sebatas kemampuan saat ini saja karena merasa ditempatkan tidak sesua
 C: Langsung mengajukan surat permohonan pindah unit pada minggu pertama
 D: Mengeluh kepada rekan kerja bahwa penempatan pegawai di instansi tidak objektif
 E: Menolak tugas-tugas teknis yang belum pernah dipelajari di bangku kuliah
-POIN: A=5, B=3, C=2, D=1, E=4
+KUNCI: A=5, B=3, C=2, D=1, E=4
 PEMBAHASAN: Skor TKP unik: A=5, B=4, C=3, E=2, D=1. Opsi A (5) mencerminkan etos belajar, adaptabilitas, dan profesionalisme ASN dalam mengemban setiap amanah jabatan.
 ===
 KATEGORI: TKP
@@ -1348,7 +1348,7 @@ B: Menerima umpan balik dengan lapang dada, mempelajari kembali pedoman tata nas
 C: Membela diri bahwa kesalahan terjadi akibat tenggat waktu yang terlalu singkat
 D: Meminta rekan kerja selalu memeriksa dokumen Anda sebelum diserahkan ke atasan
 E: Mengabaikan catatan tersebut selama isi pokok surat masih bisa dipahami
-POIN: A=1, B=5, C=2, D=4, E=3
+KUNCI: A=1, B=5, C=2, D=4, E=3
 PEMBAHASAN: Profesional sejati menjadikan evaluasi sebagai sarana peningkatan mutu berkelanjutan (Opsi B = 5) dengan membangun sistem kontrol kualitas mandiri.
 ===
 KATEGORI: TKP
@@ -1359,7 +1359,7 @@ B: Memberikan petunjuk singkat dan jelas mengenai lokasi arsip tersebut secara k
 C: Memarahi rekan tersebut karena berani menghubungi saat Anda cuti
 D: Mengatakan lupa dan memintanya mencari sendiri di seluruh lemari kantor
 E: Meminta cuti Anda dibatalkan dan langsung berangkat ke kantor meskipun hanya perlu informasi lokasi berkas
-POIN: A=2, B=5, C=1, D=3, E=4
+KUNCI: A=2, B=5, C=1, D=3, E=4
 PEMBAHASAN: Opsi B (5) menunjukkan keseimbangan profesionalisme—tetap bertanggung jawab mendukung kelancaran organisasi secara proporsional tanpa mengorbankan hak cuti secara berlebihan.
 ===
 KATEGORI: TKP
@@ -1370,7 +1370,7 @@ B: Menolak usulan tersebut secara tegas dan mengajak tim menyusun strategi perce
 C: Diam saja agar tidak menghambat keputusan rekan kerja
 D: Menjalankan verifikasi secara formalitas di atas kertas tanpa pemeriksaan fisik
 E: Mengundurkan diri dari kepanitiaan proyek secara mendadak
-POIN: A=1, B=5, C=3, D=2, E=4
+KUNCI: A=1, B=5, C=3, D=2, E=4
 PEMBAHASAN: Profesionalisme ASN memadukan kecepatan capaian target dengan kepatuhan mutlak pada prosedur dan akuntabilitas (Opsi B = 5).
 ===
 KATEGORI: TKP
@@ -1381,7 +1381,7 @@ B: Menanggapi secara tenang dan berbasis fakta mengenai pentingnya nilai kebangs
 C: Membalas dengan makian keras agar ia segera jera dan keluar dari grup
 D: Membiarkan saja karena menganggap itu sekadar kebebasan berpendapat di grup tidak resmi
 E: Ikut membagikan artikel tersebut ke grup lain untuk menanyakan pendapat orang lain
-POIN: A=3, B=5, C=2, D=4, E=1
+KUNCI: A=3, B=5, C=2, D=4, E=1
 PEMBAHASAN: Skor TKP unik: B=5, A=4, D=3, C=2, E=1. Aspek Anti Radikalisme menuntut sikap tegas namun beradab terhadap konten anti-Pancasila serta pelaporan berjenjang sesuai mekanisme disiplin ASN.
 ===
 KATEGORI: TKP
@@ -1392,7 +1392,7 @@ B: Menghentikan keterlibatan secara tegas, mengajak rekan kerja berdialog secara
 C: Menghentikan kehadiran secara diam-diam namun tidak peduli jika rekan lain ikut terpapar
 D: Merekam diam-diam lalu menyebarkannya secara viral di media sosial tanpa verifikasi aparat
 E: Mendebat narasumber secara emosional hingga memicu kericuhan di lokasi
-POIN: A=1, B=5, C=4, D=3, E=2
+KUNCI: A=1, B=5, C=4, D=3, E=2
 PEMBAHASAN: Opsi B (5) menunjukkan keteguhan ideologi, kepedulian mencegah paparan radikalisme pada rekan sejawat, dan penanganan melalui jalur resmi yang tepat.
 ===
 KATEGORI: TKP
@@ -1403,7 +1403,7 @@ B: Segera menegur secara profesional mengenai larangan mendokumentasikan arsip r
 C: Membicarakan kecurigaan Anda kepada rekan-rekan di kantin sebagai gosip kantor
 D: Memintanya menghapus foto tersebut saja lalu berjanji tidak melaporkannya ke siapa pun
 E: Menunggu sampai terjadi kebocoran data terlebih dahulu agar memiliki bukti kuat
-POIN: A=1, B=5, C=2, D=4, E=3
+KUNCI: A=1, B=5, C=2, D=4, E=3
 PEMBAHASAN: Kewaspadaan terhadap indikasi spionase dan kebocoran data strategis negara merupakan bagian krusial Anti Radikalisme dan Bela Negara. Opsi B (5) mencegah kerugian negara melalui tindakan cepat dan pelaporan resmi.
 ===
 KATEGORI: TKP
@@ -1414,7 +1414,7 @@ B: Menyampaikan informasi secara tenang dan objektif kepada ketua RT/RW serta ap
 C: Memposting foto rumah tetangga tersebut di media sosial dengan tuduhan jaringan teroris
 D: Bersikap acuh tak acuh karena keamanan lingkungan bukan tugas Anda
 E: Meminta warga memboikot keluarga tersebut agar segera pindah dari lingkungan
-POIN: A=2, B=5, C=1, D=3, E=4
+KUNCI: A=2, B=5, C=1, D=3, E=4
 PEMBAHASAN: Skor TKP unik: B=5, D=4, A=2, E=3, C=1. Opsi B (5) mengedepankan deteksi dini dan koordinasi dengan aparat berwenang secara proporsional tanpa main hakim sendiri atau menyebar stigma.
 ===
 KATEGORI: TKP
@@ -1425,7 +1425,7 @@ B: Menyampaikan secara santun dan tegas bahwa aturan kantor harus berpedoman pad
 C: Langsung meninggalkan ruang rapat sebagai bentuk protes diam
 D: Membalas dengan mengusulkan aturan yang memihak kelompok keyakinan Anda sendiri
 E: Diam saja dan menunggu pimpinan menyelesaikan perdebatan
-POIN: A=2, B=5, C=3, D=1, E=4
+KUNCI: A=2, B=5, C=3, D=1, E=4
 PEMBAHASAN: Intoleransi dan pemaksaan kehendak atas dasar keyakinan merupakan bibit radikalisme. Opsi B (5) menegakkan prinsip kebinekaan dan netralitas ruang publik secara tegas dan santun.
 ===
 KATEGORI: TKP
@@ -1436,7 +1436,7 @@ B: Menjelaskan secara objektif bahwa paparan paham intoleran dan ekstrem dapat m
 C: Menyindir rekan tersebut bahwa komentarnya menandakan ia sendiri sudah terpapar radikalisme
 D: Tidak menanggapi dan langsung menjauhinya dalam pergaulan kantor
 E: Meminta pimpinan mewajibkan ia menjadi panitia sebagai bentuk hukuman
-POIN: A=2, B=5, C=1, D=4, E=3
+KUNCI: A=2, B=5, C=1, D=4, E=3
 PEMBAHASAN: Opsi B (5) menunjukkan pemahaman matang bahwa pencegahan radikalisme adalah tanggung jawab kolektif yang perlu dikomunikasikan secara rasional, bukan dengan tuduhan emosional.
 ===
 KATEGORI: TKP
@@ -1447,5 +1447,5 @@ B: Mendekatinya secara persuasif dan empatik untuk berdiskusi meluruskan pemaham
 C: Membiarkannya saja karena ia masih keluarga sendiri dan tidak ingin memicu konflik keluarga
 D: Ikut menyukai unggahannya sekadar untuk menjaga silaturahmi
 E: Menyebarkan tangkapan layar unggahannya di grup keluarga besar untuk mempermalukannya
-POIN: A=3, B=5, C=4, D=1, E=2
+KUNCI: A=3, B=5, C=4, D=1, E=2
 PEMBAHASAN: Opsi B (5) memadukan pendekatan deradikalisasi persuasif pada lingkup terdekat dengan ketegasan hukum apabila terdapat potensi ancaman kekerasan yang membahayakan masyarakat.
