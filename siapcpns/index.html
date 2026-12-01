@@ -667,41 +667,38 @@
     };
 
     /* =========================================================================
-       PEMETAAN SUB-KATEGORI KISI-KISI SKD CPNS (SEGI-5, SEGI-10, SEGI-6)
+       PEMETAAN SUB-KATEGORI KISI-KISI SKD CPNS 2026 (SEGI-5, SEGI-10, SEGI-6)
        ========================================================================= */
     const SUB_KATEGORI_SCHEMA = {
       TWK: [
         { key: 'Nasionalisme', shortLabel: 'Nasionalisme', fullLabel: 'Nasionalisme' },
         { key: 'Integritas', shortLabel: 'Integritas', fullLabel: 'Integritas' },
         { key: 'Bela Negara', shortLabel: 'Bela Negara', fullLabel: 'Bela Negara' },
-        { key: 'Pilar Negara', shortLabel: 'Pilar Negara', fullLabel: 'Pilar Negara' },
-        { key: 'Bahasa Negara', shortLabel: 'Bahasa Negara', fullLabel: 'Bahasa Negara' }
+        { key: 'Empat Konsensus Kebangsaan', shortLabel: '4 Konsensus', fullLabel: 'Empat Konsensus Kebangsaan' },
+        { key: 'Bahasa Indonesia', shortLabel: 'Bhs. Indonesia', fullLabel: 'Bahasa Indonesia' }
       ],
       TIU: [
-        { key: 'Verbal - Analogi', shortLabel: 'V. Analogi', fullLabel: 'Verbal: Analogi' },
         { key: 'Verbal - Silogisme', shortLabel: 'V. Silogisme', fullLabel: 'Verbal: Silogisme' },
+        { key: 'Verbal - Penalaran Induktif', shortLabel: 'V. Induktif', fullLabel: 'Verbal: Penalaran Induktif' },
         { key: 'Verbal - Analitis', shortLabel: 'V. Analitis', fullLabel: 'Verbal: Analitis' },
         { key: 'Numerik - Berhitung', shortLabel: 'N. Berhitung', fullLabel: 'Numerik: Berhitung' },
         { key: 'Numerik - Deret Angka', shortLabel: 'N. Deret', fullLabel: 'Numerik: Deret Angka' },
         { key: 'Numerik - Perbandingan Kuantitatif', shortLabel: 'N. Kuantitatif', fullLabel: 'Numerik: Perbandingan Kuantitatif' },
         { key: 'Numerik - Soal Cerita', shortLabel: 'N. Soal Cerita', fullLabel: 'Numerik: Soal Cerita' },
-        { key: 'Figural - Analogi', shortLabel: 'F. Analogi', fullLabel: 'Figural: Analogi' },
-        { key: 'Figural - Ketidaksamaan', shortLabel: 'F. Ketidaksamaan', fullLabel: 'Figural: Ketidaksamaan' },
-        { key: 'Figural - Serial', shortLabel: 'F. Serial', fullLabel: 'Figural: Serial' }
+        { key: 'Figural - Analogi', shortLabel: 'F. Analogi', fullLabel: 'Figural: Analogi Gambar' },
+        { key: 'Figural - Serial', shortLabel: 'F. Serial', fullLabel: 'Figural: Serial' },
+        { key: 'Figural - Penalaran Matriks', shortLabel: 'F. Matriks', fullLabel: 'Figural: Penalaran Matriks' }
       ],
       TKP: [
         { key: 'Pelayanan Publik', shortLabel: 'Pelayanan Publik', fullLabel: 'Pelayanan Publik' },
         { key: 'Jejaring Kerja', shortLabel: 'Jejaring Kerja', fullLabel: 'Jejaring Kerja' },
         { key: 'Sosial Budaya', shortLabel: 'Sosial Budaya', fullLabel: 'Sosial Budaya' },
-        { key: 'Teknologi Informasi dan Komunikasi', shortLabel: 'TIK', fullLabel: 'Teknologi Informasi & Komunikasi (TIK)' },
+        { key: 'Adaptasi terhadap Perkembangan TIK', shortLabel: 'Adaptasi TIK', fullLabel: 'Adaptasi terhadap Perkembangan TIK' },
         { key: 'Profesionalisme', shortLabel: 'Profesionalisme', fullLabel: 'Profesionalisme' },
         { key: 'Anti Radikalisme', shortLabel: 'Anti Radikalisme', fullLabel: 'Anti Radikalisme' }
       ]
     };
 
-    /**
-     * Menormalkan penulisan SUB_KATEGORI dari file .txt agar toleran terhadap variasi penulisan
-     */
     function normalizeSubKategori(kategori, rawSub) {
       if (!rawSub) return null;
       const clean = rawSub.trim().toLowerCase().replace(/[:\-–—_]+/g, ' ').replace(/\s+/g, ' ');
@@ -711,26 +708,23 @@
         if (clean.includes('nasionalisme')) return 'Nasionalisme';
         if (clean.includes('integritas')) return 'Integritas';
         if (clean.includes('bela negara')) return 'Bela Negara';
-        if (clean.includes('pilar')) return 'Pilar Negara';
-        if (clean.includes('bahasa')) return 'Bahasa Negara';
+        if (clean.includes('konsensus') || clean.includes('pilar')) return 'Empat Konsensus Kebangsaan';
+        if (clean.includes('bahasa')) return 'Bahasa Indonesia';
       }
 
       if (kategori === 'TIU') {
-        // Figural harus dicek sebelum "analogi" umum agar "Figural Analogi" tidak tertukar dengan "Verbal Analogi"
         if (clean.includes('figural')) {
           if (clean.includes('analogi')) return 'Figural - Analogi';
-          if (clean.includes('ketidaksamaan') || clean.includes('beda')) return 'Figural - Ketidaksamaan';
           if (clean.includes('serial') || clean.includes('pola') || clean.includes('lanjut')) return 'Figural - Serial';
+          if (clean.includes('matriks') || clean.includes('ketidaksamaan') || clean.includes('beda')) return 'Figural - Penalaran Matriks';
         }
-        if (clean.includes('ketidaksamaan')) return 'Figural - Ketidaksamaan';
+        if (clean.includes('matriks') || clean.includes('ketidaksamaan')) return 'Figural - Penalaran Matriks';
         if (clean.includes('serial')) return 'Figural - Serial';
 
-        // Verbal
-        if (clean.includes('analogi')) return 'Verbal - Analogi';
         if (clean.includes('silogisme')) return 'Verbal - Silogisme';
+        if (clean.includes('induktif') || clean.includes('analogi')) return 'Verbal - Penalaran Induktif';
         if (clean.includes('analitis')) return 'Verbal - Analitis';
 
-        // Numerik
         if (clean.includes('berhitung') || clean.includes('hitung cepat') || clean.includes('aritmatika')) return 'Numerik - Berhitung';
         if (clean.includes('deret')) return 'Numerik - Deret Angka';
         if (clean.includes('kuantitatif') || clean.includes('perbandingan')) return 'Numerik - Perbandingan Kuantitatif';
@@ -741,12 +735,13 @@
         if (clean.includes('pelayanan')) return 'Pelayanan Publik';
         if (clean.includes('jejaring')) return 'Jejaring Kerja';
         if (clean.includes('sosial') || clean.includes('budaya')) return 'Sosial Budaya';
-        if (clean === 'tik' || clean.includes('teknologi') || clean.includes('informasi')) return 'Teknologi Informasi dan Komunikasi';
+        if (clean === 'tik' || clean.includes('teknologi') || clean.includes('informasi') || clean.includes('adaptasi')) {
+          return 'Adaptasi terhadap Perkembangan TIK';
+        }
         if (clean.includes('profesional')) return 'Profesionalisme';
         if (clean.includes('radikal')) return 'Anti Radikalisme';
       }
 
-      // Cek kecocokan persis dengan daftar baku
       const list = SUB_KATEGORI_SCHEMA[kategori] || [];
       const exact = list.find((item) => item.key.toLowerCase() === rawSub.trim().toLowerCase());
       return exact ? exact.key : null;
