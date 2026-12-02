@@ -1124,7 +1124,7 @@ B: B
 C: C
 D: D
 E: E
-KUNCI: D
+KUNCI: C
 PEMBAHASAN: Setiap langkah ke kanan mengalami dua perubahan teratur:
 1. Jumlah sisi bangun poligon bertambah $1$ (segitiga $\to$ segiempat $\to$ segilima $\to$ segienam).
 2. Warna arsiran bagian dalam berganti selang-seling (putih $\to$ hitam $\to$ putih $\to$ hitam).
@@ -1143,7 +1143,7 @@ B: B
 C: C
 D: D
 E: E
-KUNCI: A
+KUNCI: B
 PEMBAHASAN: Di dalam petak $3 \times 3$, kedua simbol bergerak dengan lintasan terpisah:
 1. Simbol bintang bergerak lurus $1$ petak ke kanan setiap langkah (berulang ke kolom paling kiri jika mencapai tepi kanan).
 2. Simbol titik bergerak diagonal $1$ petak ke arah kanan bawah.
