@@ -1021,11 +1021,11 @@ SOAL: Perhatikan deret gambar berikut:
 [GAMBAR: img/EAS1/figural_serial_1.webp]
 
 Gambar yang **paling tepat** untuk mengisi Kotak 5 adalah....
-A: 3 lingkaran hitam berjajar ke bawah
-B: 4 lingkaran hitam berjajar ke kanan
-C: 5 lingkaran putih berjajar ke kanan
-D: 5 lingkaran hitam berjajar ke kanan
-E: 6 lingkaran hitam berjajar ke kanan
+A: A
+B: B
+C: C
+D: D
+E: E
 KUNCI: D
 PEMBAHASAN: Pola serial pada gambar tersebut adalah penambahan **1 buah lingkaran hitam** yang tersusun berjajar ke kanan pada setiap langkah berikutnya ($1 \rightarrow 2 \rightarrow 3 \rightarrow 4 \rightarrow 5$). Warna dan bentuk objek tetap konsisten (lingkaran hitam).
 
@@ -1038,11 +1038,11 @@ SOAL: Perhatikan perubahan pada deret gambar berikut:
 [GAMBAR: img/EAS1/figural_serial_2.webp]
 
 Arah tanda panah yang **paling tepat** pada Kotak 5 adalah....
-A: menunjuk ke atas
-B: menunjuk ke kanan
-C: menunjuk ke bawah
-D: menunjuk ke kiri
-E: menunjuk ke serong kiri bawah
+A: A
+B: B
+C: C
+D: D
+E: E
 KUNCI: A
 PEMBAHASAN: Pola pergerakan tanda panah adalah rotasi sebesar **$90^\circ$ searah jarum jam** pada setiap langkah:
 - Kotak 1: Atas
@@ -1060,12 +1060,12 @@ SOAL: Perhatikan deret bangun datar berikut:
 [GAMBAR: img/EAS1/figural_serial_3.webp]
 
 Bangun datar yang **paling tepat** untuk melengkapi Kotak 4 adalah....
-A: lingkaran tanpa sudut
-B: segitiga sama sisi
-C: persegi panjang dengan 4 sisi
-D: segidelapan beraturan dengan 8 sisi
-E: segienam beraturan dengan 6 sisi
-KUNCI: E
+A: A
+B: B
+C: C
+D: D
+E: E
+KUNCI: C
 PEMBAHASAN: Pola perubahan bangun datar menunjukkan penambahan jumlah sisi sebanyak $+1$ pada setiap kotak secara berurutan (3 sisi $\rightarrow$ 4 sisi $\rightarrow$ 5 sisi $\rightarrow$ 6 sisi).
 
 Jadi, bangun datar yang paling tepat untuk Kotak 4 adalah **segienam beraturan dengan 6 sisi**.
@@ -1077,11 +1077,11 @@ SOAL: Perhatikan hubungan pasangan gambar berikut:
 [GAMBAR: img/EAS1/figural_analogi_1.webp]
 
 Hasil perubahan lingkaran besar berwarna putih tersebut adalah....
-A: lingkaran besar berwarna hitam
-B: lingkaran kecil berwarna putih
-C: lingkaran kecil berwarna hitam
-D: persegi kecil berwarna hitam
-E: segitiga kecil berwarna hitam
+A: A
+B: B
+C: C
+D: D
+E: E
 KUNCI: C
 PEMBAHASAN: Terdapat dua perubahan konsisten pada pasangan pertama:
 1. Ukuran mengecil (besar $\rightarrow$ kecil).
@@ -1096,11 +1096,11 @@ SOAL: Perhatikan hubungan pasangan gambar berikut:
 [GAMBAR: img/EAS1/figural_analogi_2.webp]
 
 Hasil perubahan huruf T tegak tersebut adalah....
-A: huruf T miring ke kanan
-B: huruf T terbalik dengan garis mendatar di bagian bawah
-C: dua buah huruf T tegak berdampingan
-D: huruf T berukuran dua kali lebih besar
-E: huruf L tegak
+A: A
+B: B
+C: C
+D: D
+E: E
 KUNCI: B
 PEMBAHASAN: Pola hubungan pada pasangan pertama adalah pencerminan vertikal (membalik posisi atas menjadi bawah). Jika huruf T tegak dicerminkan secara vertikal, garis mendatarnya berpindah ke bagian bawah.
 
@@ -1113,12 +1113,12 @@ SOAL: Perhatikan hubungan pasangan gambar berikut:
 [GAMBAR: img/EAS1/figural_analogi_3.webp]
 
 Hasil perubahan yang **paling tepat** untuk pasangan kedua adalah....
-A: 1 buah segilima di luar kotak
-B: 1 buah segilima berwarna gelap
-C: 2 buah bintang identik di dalam kotak
-D: 2 buah segilima identik di dalam kotak
-E: 3 buah segilima identik di dalam kotak
-KUNCI: D
+A: A
+B: B
+C: C
+D: D
+E: E
+KUNCI: B
 PEMBAHASAN: Pola perubahan pada pasangan pertama adalah penggandaan jumlah objek dari $1$ menjadi $2$ buah dengan bentuk dan posisi tetap di dalam kotak.
 
 Menerapkan aturan yang sama pada 1 buah segilima menghasilkan **2 buah segilima identik di dalam kotak**.
@@ -1130,12 +1130,12 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 [GAMBAR: img/EAS1/figural_matriks_1.webp]
 
 Isi kotak kanan bawah bertanda **?** yang **paling tepat** adalah....
-A: 1 garis diagonal
-B: 2 garis diagonal
-C: 3 garis vertikal
-D: 3 garis horizontal
-E: 3 garis diagonal
-KUNCI: E
+A: A
+B: B
+C: C
+D: D
+E: E
+KUNCI: C
 PEMBAHASAN: Pada setiap baris matriks $3 \times 3$, jenis garis tetap sama (baris 1 vertikal, baris 2 horizontal, baris 3 diagonal), sedangkan jumlah garis bertambah secara berurutan dari kiri ke kanan ($1 \rightarrow 2 \rightarrow 3$).
 
 Jadi, isi kotak kanan bawah pada baris ketiga adalah **3 garis diagonal**.
@@ -1147,11 +1147,11 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 [GAMBAR: img/EAS1/figural_matriks_2.webp]
 
 Bentuk bangun pada kotak bertanda **?** yang **paling tepat** adalah....
-A: Lingkaran
-B: Persegi
-C: Segitiga
-D: Segilima
-E: Belah ketupat
+A: A
+B: B
+C: C
+D: D
+E: E
 KUNCI: B
 PEMBAHASAN: Setiap baris dan setiap kolom dalam matriks $3 \times 3$ memuat tiga bangun yang berbeda tanpa pengulangan (Lingkaran, Persegi, dan Segitiga). Pada baris ketiga sudah terdapat Segitiga dan Lingkaran, sehingga bangun yang belum ada adalah **Persegi**.
 
@@ -1164,12 +1164,12 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 [GAMBAR: img/EAS1/figural_matriks_3.webp]
 
 Gambar yang **paling tepat** untuk mengisi kotak bertanda **?** adalah....
-A: Bintang kecil
-B: Bintang sedang
-C: Kotak besar
-D: Lingkaran besar
-E: Bintang besar
-KUNCI: E
+A: A
+B: B
+C: C
+D: D
+E: E
+KUNCI: C
 PEMBAHASAN: Pola setiap baris adalah mempertahankan bentuk bangun (baris 3 berupa bintang) sambil memperbesar ukurannya secara bertahap dari kolom 1 ke kolom 3 (kecil $\rightarrow$ sedang $\rightarrow$ besar).
 
 Jadi, gambar yang paling tepat adalah **Bintang besar**.
@@ -1181,12 +1181,12 @@ SOAL: Perhatikan tabel matriks gambar $3 \times 3$ berikut:
 [GAMBAR: img/EAS1/figural_matriks_4.webp]
 
 Gambar yang **paling tepat** untuk mengisi kotak kanan bawah bertanda **?** adalah....
-A: Bulan putih
-B: Bulan abu-abu
-C: Hati hitam
-D: Bulan hitam
-E: Panah hitam
-KUNCI: D
+A: A
+B: B
+C: C
+D: D
+E: E
+KUNCI: C
 PEMBAHASAN: Pada setiap baris matriks $3 \times 3$, bentuk simbol tetap sama dari kiri ke kanan (baris 3 berupa simbol bulan), sementara warnanya berubah secara berurutan dari putih $\rightarrow$ abu-abu $\rightarrow$ hitam.
 
 Jadi, gambar yang paling tepat untuk mengisi kotak kanan bawah adalah **Bulan hitam**.
