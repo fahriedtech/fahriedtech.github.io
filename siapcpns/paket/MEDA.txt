@@ -1104,7 +1104,7 @@ Jadi, rata-rata nilai kedua peserta susulan tersebut adalah **$86$**.
 KATEGORI: TIU
 SOAL: Perhatikan deret gambar berikut ini:
 
-[GAMBAR: figural_serial_56.webp]
+[GAMBAR: img/MEDA/figural_serial_56.webp]
 
 Gambar yang **paling tepat** untuk melanjutkan pola serial di atas adalah....
 A: opsi A dengan panah menghadap barat daya dan titik hitam di sudut kanan atas
@@ -1123,7 +1123,7 @@ Kombinasi kedua aturan pergerakan tersebut menghasilkan **opsi A dengan panah me
 KATEGORI: TIU
 SOAL: Perhatikan perubahan deret figural berikut:
 
-[GAMBAR: figural_serial_57.webp]
+[GAMBAR: img/MEDA/figural_serial_57.webp]
 
 Gambar kelima yang **paling tepat** untuk melengkapi seri tersebut adalah....
 A: segi enam beraturan dengan $2$ garis diagonal dan $1$ lingkaran kecil di dalam
@@ -1143,7 +1143,7 @@ Jadi, gambar kelima yang paling tepat adalah **opsi E dengan segi tujuh beratura
 KATEGORI: TIU
 SOAL: Perhatikan pola pergerakan elemen pada barisan gambar berikut:
 
-[GAMBAR: figural_serial_58.webp]
+[GAMBAR: img/MEDA/figural_serial_58.webp]
 
 Gambar kelima yang **paling tepat** sesuai pola serial di atas adalah....
 A: persegi dengan $5$ arsiran segitiga di sisi kiri dan bintang putih di kanan atas
@@ -1162,7 +1162,7 @@ Jadi, gambar kelima yang paling tepat adalah **opsi C dengan persegi dengan $5$ 
 KATEGORI: TIU
 SOAL: Perhatikan hubungan pasangan gambar pada analogi figural berikut:
 
-[GAMBAR: figural_analogi_59.webp]
+[GAMBAR: img/MEDA/figural_analogi_59.webp]
 
 Gambar yang **paling tepat** untuk melengkapi pasangan kedua di atas adalah....
 A: lingkaran besar berarsir di dalam persegi putih dengan posisi vertikal
@@ -1181,7 +1181,7 @@ Menerapkan aturan yang sama pada pasangan kedua (lingkaran kecil putih di dalam 
 KATEGORI: TIU
 SOAL: Perhatikan pasangan analogi figural berikut ini:
 
-[GAMBAR: figural_analogi_60.webp]
+[GAMBAR: img/MEDA/figural_analogi_60.webp]
 
 Gambar yang **paling tepat** untuk melengkapi analogi di atas adalah....
 A: pencerminan horizontal dengan penambahan $1$ titik hitam di bagian luar
@@ -1200,7 +1200,7 @@ Jika operasi pencerminan vertikal dan inversi warna diterapkan pada gambar perta
 KATEGORI: TIU
 SOAL: Perhatikan analogi hubungan dua pasangan bangun berikut:
 
-[GAMBAR: figural_analogi_61.webp]
+[GAMBAR: img/MEDA/figural_analogi_61.webp]
 
 Gambar yang **paling tepat** untuk melengkapi pasangan kedua tersebut adalah....
 A: bangun segi lima terbagi $5$ bagian dengan $2$ juring berarsir di sisi kanan
@@ -1219,7 +1219,7 @@ Pada pasangan kedua yang diawali bangun segi lima dengan $2$ bagian berarsir, ha
 KATEGORI: TIU
 SOAL: Perhatikan matriks gambar $3 \times 3$ berikut ini:
 
-[GAMBAR: figural_matriks_62.webp]
+[GAMBAR: img/MEDA/figural_matriks_62.webp]
 
 Gambar yang **paling tepat** untuk mengisi kotak kosong di pojok kanan bawah matriks adalah....
 A: lingkaran luar dengan tanda silang dan $2$ titik hitam di bagian bawah
@@ -1239,7 +1239,7 @@ Jadi, gambar yang paling tepat adalah **opsi D dengan lingkaran luar dengan gari
 KATEGORI: TIU
 SOAL: Perhatikan penalaran matriks $3 \times 3$ berikut:
 
-[GAMBAR: figural_matriks_63.webp]
+[GAMBAR: img/MEDA/figural_matriks_63.webp]
 
 Gambar yang **paling tepat** untuk melengkapi kotak tanda tanya pada matriks tersebut adalah....
 A: gabungan seluruh garis dari kolom pertama dan kolom kedua tanpa menghilangkan irisan
@@ -1258,7 +1258,7 @@ Dengan menerapkan operasi irisan pada kotak pertama dan kotak kedua di baris ket
 KATEGORI: TIU
 SOAL: Perhatikan matriks gambar $3 \times 3$ berikut ini:
 
-[GAMBAR: figural_matriks_64.webp]
+[GAMBAR: img/MEDA/figural_matriks_64.webp]
 
 Gambar yang **paling tepat** untuk mengisi sel kosong di baris ketiga kolom ketiga adalah....
 A: panah mengarah ke timur dengan $2$ garis melintang dan latar putih polos
