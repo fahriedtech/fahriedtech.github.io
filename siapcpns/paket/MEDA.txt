@@ -1,3 +1,6 @@
+JUDUL: Try Out Akbar SKD CPNS Paket 1
+DURASI: 100
+IZINKAN_REVIEW: TRUE
 ===
 KATEGORI: TWK
 SOAL: Pemerintah daerah meluncurkan kampanye belanja produk kerajinan dan pangan olahan usaha mikro lokal untuk memperkuat ketahanan ekonomi wilayah. Namun, sebagian warga masih menganggap produk luar negeri lebih bergengsi meskipun kualitas produk lokal setara dan harganya lebih terjangkau.
