@@ -1,8 +1,9 @@
-JUDUL: Try Out Akbar SKD CPNS Paket 1
+JUDUL: Try Out Akbar SKD CPNS Paket 3
 DURASI: 100
 IZINKAN_REVIEW: TRUE
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
 SOAL: Pemerintah daerah meluncurkan kampanye belanja produk kerajinan dan pangan olahan usaha mikro lokal untuk memperkuat ketahanan ekonomi wilayah. Namun, sebagian warga masih menganggap produk luar negeri lebih bergengsi meskipun kualitas produk lokal setara dan harganya lebih terjangkau.
 
 Tindakan yang **paling tepat** untuk menumbuhkan nasionalisme ekonomi di lingkungan masyarakat adalah....
@@ -22,6 +23,7 @@ PEMBAHASAN: Nasionalisme ekonomi diwujudkan melalui kecintaan terhadap produk da
 Jadi, jawaban yang paling tepat adalah **mengutamakan penggunaan produk lokal dalam kebutuhan sehari-hari serta mempromosikan keunggulannya**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
 SOAL: Dalam sebuah kejuaraan olahraga tingkat Asia, atlet Indonesia berhadapan dengan atlet dari negara tetangga. Saat lagu kebangsaan negara lawan dikumandangkan sebelum pertandingan dimulai, sebagian penonton tuan rumah bersorak gaduh sehingga suasana stadion menjadi kurang kondusif.
 
 Sikap yang **paling tepat** ditunjukkan warga negara yang memiliki wawasan kebangsaan dewasa adalah....
@@ -40,6 +42,7 @@ PEMBAHASAN: Nasionalisme yang sehat berpijak pada penghormatan terhadap martabat
 Jadi, jawaban yang paling tepat adalah **berdiri tegak dengan sikap hormat sampai lagu kebangsaan negara lawan selesai dikumandangkan**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
 SOAL: Pembangunan jalan tol lintas pulau membuka akses distribusi logistik bagi daerah terpencil, tetapi juga memicu kekhawatiran warga adat terhadap kelestarian situs budaya di sekitar trase proyek. Pemerintah daerah bersama tokoh masyarakat kemudian menggelar musyawarah untuk menyesuaikan jalur tanpa menghentikan pembangunan.
 
 Nilai nasionalisme yang tercermin dalam penyelesaian masalah tersebut adalah....
@@ -58,6 +61,7 @@ PEMBAHASAN: Nasionalisme Indonesia bersifat inklusif dan persatuan, yakni menemp
 Jadi, jawaban yang paling tepat adalah **menyelaraskan kepentingan kemajuan nasional dengan penghormatan terhadap identitas budaya lokal**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
 SOAL: Di sebuah perguruan tinggi, mahasiswa dari berbagai provinsi membentuk forum diskusi lintas daerah untuk membahas isu ketimpangan pembangunan. Dalam diskusi tersebut muncul perbedaan pandangan tajam mengenai prioritas alokasi anggaran antara wilayah barat dan timur Indonesia.
 
 Sikap yang **paling tepat** agar diskusi tetap memperkuat semangat kebangsaan adalah....
@@ -77,6 +81,7 @@ PEMBAHASAN: Semangat kebangsaan mendorong warga negara melihat persoalan daerah 
 Jadi, jawaban yang paling tepat adalah **mengarahkan pembahasan pada perumusan solusi pemerataan dalam kerangka keutuhan NKRI**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
 SOAL: Arus informasi global membuat generasi muda mudah mengakses budaya populer asing melalui platform digital. Di sisi lain, minat terhadap seni pertunjukan tradisional di daerah mulai menurun karena dianggap kurang relevan dengan perkembangan zaman.
 
 Upaya yang **paling tepat** untuk menjaga jati diri bangsa di tengah arus globalisasi adalah....
@@ -96,6 +101,7 @@ PEMBAHASAN: Nasionalisme di era global menuntut ketahanan budaya yang adaptif, y
 Jadi, jawaban yang paling tepat adalah **memadukan nilai budaya lokal dengan kemasan kreatif digital tanpa menghilangkan esensinya**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
 SOAL: Ketika bencana banjir bandang melanda sebuah kabupaten di luar pulau, masyarakat di berbagai provinsi secara sukarela menggalang dana, mengirim tenaga medis, serta menyalurkan logistik tanpa membedakan latar belakang suku maupun agama para penyintas.
 
 Fenomena tersebut menunjukkan bahwa nasionalisme bangsa Indonesia berlandaskan pada....
@@ -114,6 +120,7 @@ PEMBAHASAN: Secara historis dan sosiologis, nasionalisme Indonesia lahir dari ke
 Jadi, jawaban yang paling tepat adalah **rasa senasib sepenanggungan sebagai satu kesatuan bangsa yang utuh**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Integritas
 SOAL: Sebagai ketua panitia pengadaan barang di instansi pemerintah, Dimas ditawari sejumlah uang oleh salah satu penyedia jasa agar dokumen penawaran perusahaan tersebut diloloskan pada tahap evaluasi administrasi meskipun terdapat syarat yang belum terpenuhi.
 
 Tindakan berintegritas yang **paling tepat** dilakukan Dimas adalah....
@@ -133,6 +140,7 @@ PEMBAHASAN: Integritas menuntut keteguhan memegang prinsip kejujuran, kepatuhan 
 Jadi, jawaban yang paling tepat adalah **menolak pemberian tersebut dengan tegas serta menggugurkan penawaran sesuai ketentuan yang berlaku**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Integritas
 SOAL: Nadia bertugas mengelola anggaran perjalanan dinas di unit kerjanya. Setelah kegiatan selesai, terdapat sisa dana akomodasi karena tarif penginapan yang diperoleh lebih rendah daripada pagu anggaran yang telah dicairkan di awal kegiatan.
 
 Sikap yang **paling tepat** mencerminkan akuntabilitas dan integritas Nadia adalah....
@@ -151,6 +159,7 @@ PEMBAHASAN: Prinsip akuntabilitas keuangan negara mengharuskan setiap pengeluara
 Jadi, jawaban yang paling tepat adalah **menyetorkan kembali seluruh sisa dana ke kas negara disertai bukti pengeluaran yang sah**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Integritas
 SOAL: Seorang pejabat layanan perizinan mengetahui bahwa salah satu pemohon izin usaha merupakan kerabat dekatnya yang berkas persyaratannya masih kurang lengkap. Kerabat tersebut meminta berkasnya didahulukan agar dapat segera mengikuti lelang proyek pekan depan.
 
 Tindakan yang **paling tepat** dilakukan pejabat tersebut adalah....
@@ -169,6 +178,7 @@ PEMBAHASAN: Integritas penyelenggara pelayanan publik menuntut sikap imparsial, 
 Jadi, jawaban yang paling tepat adalah **menjelaskan kekurangan persyaratan secara objektif dan memproses berkas sesuai urutan antrean**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Integritas
 SOAL: Dalam rapat evaluasi kinerja, ditemukan kesalahan input data laporan capaian triwulan yang menyebabkan angka realisasi terlihat lebih tinggi daripada kondisi sebenarnya. Kesalahan tersebut terjadi akibat kekeliruan tim yang dipimpin oleh Arman, tetapi belum disadari oleh pimpinan puncak.
 
 Sikap yang **paling tepat** dilakukan Arman sebagai wujud integritas adalah....
@@ -187,6 +197,7 @@ PEMBAHASAN: Integritas mencakup keberanian bertanggung jawab atas kesalahan, kej
 Jadi, jawaban yang paling tepat adalah **mengakui kekeliruan input secara terbuka dan segera mengajukan revisi data yang akurat**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Integritas
 SOAL: Bima bekerja sebagai auditor internal yang sedang memeriksa laporan penggunaan dana bantuan sosial di sebuah dinas. Di tengah proses audit, seorang pejabat senior menawarinya promosi jabatan strategis apabila Bima bersedia menghapus temuan ketidaksesuaian administrasi dalam laporan akhir.
 
 Sikap yang **paling tepat** diambil Bima adalah....
@@ -205,6 +216,7 @@ PEMBAHASAN: Keteguhan moral dan independensi auditor merupakan inti integritas p
 Jadi, jawaban yang paling tepat adalah **mencatat seluruh temuan secara objektif dalam laporan audit sesuai fakta dan bukti lapangan**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Integritas
 SOAL: Di sebuah kantor pelayanan terpadu, terdapat aturan larangan menerima imbalan dalam bentuk apa pun dari pengguna layanan. Setelah membantu seorang warga lansia mengurus dokumen hingga selesai, warga tersebut memaksa memberikan bingkisan makanan sebagai tanda terima kasih.
 
 Tindakan yang **paling tepat** dilakukan petugas pelayanan adalah....
@@ -222,6 +234,7 @@ PEMBAHASAN: Konsistensi antara nilai kejujuran dan perilaku sehari-hari menuntut
 Jadi, jawaban yang paling tepat adalah **menolak secara santun sambil menjelaskan bahwa pelayanan gratis merupakan kewajiban petugas**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
 SOAL: Ancaman terhadap kedaulatan negara di era modern tidak hanya berbentuk agresi militer, tetapi juga serangan siber yang menargetkan pencurian data kependudukan dan kelumpuhan layanan publik digital.
 
 Perwujudan sikap bela negara yang **paling tepat** dilakukan aparatur sipil negara dalam menghadapi ancaman tersebut adalah....
@@ -241,6 +254,7 @@ PEMBAHASAN: Bela negara sesuai profesi diwujudkan melalui kesiapsiagaan menjaga 
 Jadi, jawaban yang paling tepat adalah **mematuhi protokol keamanan informasi serta tidak membagikan kredensial akses kepada pihak lain**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
 SOAL: Wilayah pesisir sebuah kabupaten mengalami abrasi parah akibat berkurangnya hutan mangrove yang beralih fungsi menjadi tambak ilegal. Kondisi ini mengancam permukiman warga serta garis pantai wilayah kedaulatan negara.
 
 Kontribusi warga masyarakat yang **paling tepat** sebagai wujud kesadaran bela negara adalah....
@@ -260,6 +274,7 @@ PEMBAHASAN: Bela negara mencakup kesadaran menjaga kelestarian lingkungan hidup 
 Jadi, jawaban yang paling tepat adalah **mengikuti program penanaman kembali mangrove dan mengawasi kelestarian kawasan pesisir**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
 SOAL: Menjelang pelaksanaan pemilihan umum, beredar pesan berantai di grup percakapan warga yang berisi kabar bohong untuk mendiskreditkan penyelenggara pemilu dan memprovokasi boikot terhadap proses demokrasi.
 
 Tindakan yang **paling tepat** mencerminkan semangat bela negara dalam menjaga stabilitas nasional adalah....
@@ -279,6 +294,7 @@ PEMBAHASAN: Kesetiaan pada Pancasila dan UUD 1945 sebagai dasar bela negara diwu
 Jadi, jawaban yang paling tepat adalah **memverifikasi kebenaran informasi melalui kanal resmi dan mengedukasi warga agar tidak terprovokasi**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
 SOAL: Seorang tenaga kesehatan mendapat penugasan dari kementerian untuk bertugas selama satu tahun di puskesmas wilayah perbatasan yang memiliki keterbatasan fasilitas komunikasi dan transportasi.
 
 Sikap yang **paling tepat** mencerminkan nilai kerelaan berkorban demi bangsa dan negara adalah....
@@ -297,6 +313,7 @@ PEMBAHASAN: Kerelaan berkorban demi bangsa dan negara merupakan salah satu nilai
 Jadi, jawaban yang paling tepat adalah **menerima penugasan dengan penuh tanggung jawab serta berinovasi melayani kesehatan warga setempat**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
 SOAL: Dalam kegiatan pembinaan kesadaran bela negara di lingkungan kampus, mahasiswa dilatih pertolongan pertama gawat darurat, manajemen logistik kebencanaan, serta kedisiplinan kerja tim.
 
 Tujuan utama pelatihan tersebut dalam kerangka bela negara adalah....
@@ -315,6 +332,7 @@ PEMBAHASAN: Salah satu unsur bela negara adalah memiliki **kemampuan awal bela n
 Jadi, jawaban yang paling tepat adalah **membentuk kemampuan awal bela negara agar siap membantu masyarakat saat situasi darurat**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
 SOAL: Warga di sebuah kelurahan menemukan aktivitas mencurigakan berupa penyebaran pamflet yang mengajak masyarakat menolak dasar negara Pancasila dan menggantinya dengan ideologi lain secara tertutup.
 
 Langkah bela negara yang **paling tepat** dilakukan warga adalah....
@@ -333,6 +351,7 @@ PEMBAHASAN: Kesetiaan pada Pancasila sebagai ideologi negara menuntut kewaspadaa
 Jadi, jawaban yang paling tepat adalah **mendokumentasikan temuan tersebut dan melaporkannya kepada aparat berwenang sesuai prosedur**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
 SOAL: Sejarah berdirinya Budi Utomo pada tahun $1908$ menandai pergeseran strategi perjuangan bangsa Indonesia dari perlawanan bersifat kedaerahan menuju organisasi modern yang terstruktur dan mengutamakan pendidikan.
 
 Relevansi nilai perjuangan Budi Utomo yang **paling tepat** diterapkan oleh generasi muda masa kini adalah....
@@ -350,6 +369,7 @@ PEMBAHASAN: Nilai kebangkitan nasional yang dipelopori Budi Utomo terletak pada 
 Jadi, jawaban yang paling tepat adalah **memajukan literasi, penguasaan ilmu pengetahuan, dan kolaborasi lintas daerah untuk kemajuan bangsa**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
 SOAL: Peristiwa Sumpah Pemuda tahun $1928$ melahirkan ikrar bertumpah darah satu, berbangsa satu, dan berbahasa satu, Indonesia, di tengah keragaman organisasi kepemudaan berbasis kedaerahan saat itu.
 
 Implementasi nilai Sumpah Pemuda yang **paling tepat** dalam kehidupan masyarakat digital saat ini adalah....
@@ -368,6 +388,7 @@ PEMBAHASAN: Sumpah Pemuda menempatkan bahasa Indonesia sebagai bahasa persatuan 
 Jadi, jawaban yang paling tepat adalah **menggunakan bahasa Indonesia yang baik di ruang publik lintas daerah tanpa merendahkan bahasa daerah**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
 SOAL: Di sebuah desa yang penduduknya menganut beragam agama, warga bersepakat mengatur jadwal penggunaan balai desa dan pengaturan lalu lintas lingkungan secara bergiliran setiap kali ada perayaan hari besar keagamaan.
 
 Perilaku warga desa tersebut merupakan pengamalan nilai Pancasila yang berfokus pada....
@@ -385,6 +406,7 @@ PEMBAHASAN: Kesepakatan warga menjaga kelancaran perayaan hari besar keagamaan l
 Jadi, jawaban yang paling tepat adalah **penghormatan terhadap kebebasan beribadah serta kerukunan hidup antarumat beragama**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
 SOAL: Ketika terjadi kelangkaan bahan pokok menjelang hari raya, seorang pemilik toko sembako memilih menjual stok barangnya dengan harga wajar dan membatasi jumlah pembelian per keluarga agar seluruh tetangga di lingkungannya tetap kebagian.
 
 Tindakan pemilik toko tersebut mencerminkan pengamalan nilai Pancasila, khususnya dalam hal....
@@ -403,6 +425,7 @@ PEMBAHASAN: Pengamalan **Sila Kelima Pancasila** (*Keadilan Sosial bagi Seluruh 
 Jadi, jawaban yang paling tepat adalah **menjaga keseimbangan antara hak mencari keuntungan usaha dan kepedulian sosial terhadap sesama**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
 SOAL: Negara Kesatuan Republik Indonesia menganut sistem desentralisasi dengan memberikan otonomi luas kepada daerah untuk mengatur urusan pemerintahan sesuai potensi wilayah masing-masing, namun tetap berada dalam kendali pemerintahan pusat.
 
 Makna utama penerapan prinsip tersebut dalam kerangka **Empat Konsensus Kebangsaan** adalah....
@@ -421,6 +444,7 @@ PEMBAHASAN: Dalam konsep **NKRI**, otonomi daerah diberikan untuk mendekatkan pe
 Jadi, jawaban yang paling tepat adalah **kewenangan daerah dijalankan untuk mempercepat kesejahteraan rakyat tanpa melemahkan keutuhan negara**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
 SOAL: Dalam masyarakat majemuk, perbedaan tradisi, bahasa, dan pandangan sering kali muncul dalam interaksi sosial sehari-hari. Semboyan **Bhinneka Tunggal Ika** menjadi landasan penting dalam mengelola kemajemukan tersebut.
 
 Penerapan prinsip **Bhinneka Tunggal Ika** yang **paling tepat** dalam kehidupan bermasyarakat adalah....
@@ -440,6 +464,7 @@ PEMBAHASAN: **Bhinneka Tunggal Ika** bermakna berbeda-beda tetapi tetap satu jua
 Jadi, jawaban yang paling tepat adalah **memandang keragaman budaya sebagai kekayaan bersama yang memperkuat persatuan bangsa**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
 SOAL: Bacalah paragraf berikut dengan cermat!
 
 "Transformasi layanan publik berbasis digital memberikan kemudahan bagi masyarakat dalam mengakses administrasi kependudukan dari mana saja. Melalui aplikasi terpadu, warga dapat memantau status pengajuan dokumen secara waktu nyata tanpa harus datang berulang kali ke kantor pelayanan. Meski demikian, keberhasilan digitalisasi tetap bergantung pada pendampingan bagi kelompok masyarakat yang belum terbiasa menggunakan perangkat pintar."
@@ -460,6 +485,7 @@ PEMBAHASAN: Paragraf tersebut berpola **deduktif** dengan kalimat utama terletak
 Jadi, jawaban yang paling tepat adalah **transformasi layanan publik digital memudahkan akses administrasi bagi masyarakat**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
 SOAL: Perhatikan kalimat berikut!
 
 "Para peneliti bidang kelautan melakukan pemetaan terumbu karang di perairan timur Indonesia sejak awal tahun lalu."
@@ -481,6 +507,7 @@ PEMBAHASAN: Analisis fungsi sintaksis setiap unsur kalimat tersebut adalah sebag
 Jadi, pola kalimat yang tepat adalah **$\text{S} - \text{P} - \text{O} - \text{K}$**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
 SOAL: Bacalah teks berikut!
 
 "Setiap akhir pekan, komunitas relawan lingkungan membersihkan saluran air di permukiman padat penduduk. Mereka juga mengajak warga memilah sampah organik dan anorganik sejak dari rumah tangga. Selain itu, edukasi pembuatan lubang resapan biopori rutin dilakukan bersama pengurus RT setempat. Berbagai langkah terpadu tersebut terbukti efektif mengurangi risiko genangan air saat musim hujan tiba."
@@ -497,6 +524,7 @@ PEMBAHASAN: Kalimat-kalimat awal pada paragraf tersebut menyajikan beberapa fakt
 Paragraf yang gagasan utamanya berada di akhir paragraf disebut paragraf **induktif**. Jadi, jawaban yang paling tepat adalah **induktif**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
 SOAL: Perhatikan kalimat berikut!
 
 "Dalam penyusunan *sistem* informasi *manajemen* kepegawaian, tim pengembang melakukan *analisa* kebutuhan pengguna secara *komprehensif* agar seluruh fitur berjalan *efektif*."
@@ -519,6 +547,7 @@ PEMBAHASAN: Periksa bentuk baku masing-masing kata serapan berdasarkan EYD V dan
 Jadi, penulisan kata serapan yang tidak sesuai kaidah ejaan adalah **analisa**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
 SOAL: Bacalah kalimat berikut!
 
 "Pemerintah tetap menyalurkan bantuan benih unggul kepada kelompok tani, *meskipun* sebagian wilayah pertanian masih mengalami keterlambatan musim tanam."
@@ -541,6 +570,7 @@ PEMBAHASAN: Kata *meskipun* merupakan konjungsi subordinatif konsesif yang mengh
 Jadi, jawaban yang paling tepat adalah **pertentangan**.
 ===
 KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
 SOAL: Bacalah kutipan teks berikut!
 
 "Penerapan arsip elektronik di lingkungan pemerintahan tidak hanya memangkas penggunaan kertas secara signifikan, tetapi juga mempercepat pencarian dokumen saat dibutuhkan untuk audit maupun pelayanan publik. Namun, tanpa tata kelola penamaan berkas yang seragam serta pencadangan data berkala, arsip digital tetap berisiko sulit ditemukan atau hilang akibat gangguan teknis."
@@ -561,6 +591,7 @@ PEMBAHASAN: Teks menyajikan dua gagasan utama: manfaat efisiensi arsip elektroni
 Jadi, jawaban yang paling tepat adalah **manfaat efisiensi arsip elektronik hanya optimal jika didukung tata kelola dan pencadangan data**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
 SOAL: Semua peserta pelatihan kepemimpinan wajib menyusun rancangan proyek perubahan. Sebagian peserta pelatihan kepemimpinan adalah pejabat pengawas dari instansi daerah.
 
 Simpulan yang **sah** berdasarkan kedua premis di atas adalah....
@@ -589,6 +620,7 @@ Dengan silogisme kategoris, karena sebagian pejabat pengawas dari instansi daera
 Jadi, simpulan yang sah adalah **sebagian pejabat pengawas dari instansi daerah wajib menyusun rancangan proyek perubahan**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
 SOAL: Jika jaringan server utama mengalami gangguan, maka seluruh transaksi layanan daring dialihkan ke server cadangan. Hari ini, seluruh transaksi layanan daring tidak dialihkan ke server cadangan.
 
 Simpulan yang **sah** berdasarkan premis tersebut adalah....
@@ -609,6 +641,7 @@ PEMBAHASAN: Gunakan aturan penarikan simpulan **Modus Tollens**:
 Jadi, simpulan yang sah adalah **jaringan server utama tidak mengalami gangguan**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
 SOAL: Tidak ada pegawai yang mendapatkan tunjangan kinerja penuh apabila memiliki catatan keterlambatan lebih dari tiga kali dalam sebulan. Rendra memiliki catatan keterlambatan sebanyak empat kali pada bulan Oktober.
 
 Simpulan yang **sah** berdasarkan pernyataan di atas adalah....
@@ -628,6 +661,7 @@ Pada bulan Oktober, Rendra terlambat $4$ kali ($4 > 3$), sehingga syarat tersebu
 Jadi, jawaban yang paling tepat adalah **Rendra tidak mendapatkan tunjangan kinerja penuh pada bulan Oktober**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
 SOAL: Seorang peneliti agronomi mengamati hasil panen padi pada tiga petak sawah dengan perlakuan pemupukan berbeda selama satu musim tanam:
 
 - Petak P menggunakan pupuk organik terfermentasi disertai pengaturan irigasi berselang dan hasil panennya meningkat $24\%$.
@@ -650,6 +684,7 @@ PEMBAHASAN: Pada **Penalaran Induktif**, simpulan ditarik berdasarkan konsistens
 Jadi, simpulan yang paling berpeluang benar adalah **hasil panen padi pada Petak S berpeluang besar mengalami peningkatan**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
 SOAL: Dinas Perhubungan mengevaluasi dampak penerapan jalur khusus sepeda dan pejalan kaki di tiga koridor jalan utama kota selama enam bulan terakhir:
 
 - Koridor M menata ulang trotoar serta menambahkan jalur sepeda terproteksi dan jumlah pelanggaran parkir liar turun $60\%$.
@@ -672,6 +707,7 @@ PEMBAHASAN: Berdasarkan pola tiga koridor jalan yang diamati, penyediaan trotoar
 Jadi, simpulan yang paling berpeluang benar adalah **jumlah pelanggaran parkir liar di Koridor P berpeluang besar menurun**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
 SOAL: Sebuah perpustakaan daerah mencatat tingkat kunjungan pemustaka setelah melakukan pembaruan fasilitas pada tiga cabang berikut:
 
 - Cabang 1 menyediakan ruang baca berpendingin udara serta akses internet nirkabel gratis dan rata-rata kunjungan harian naik $40\%$.
@@ -694,6 +730,7 @@ PEMBAHASAN: Pola data menunjukkan bahwa ketersediaan ruang baca yang nyaman dan 
 Jadi, simpulan yang paling berpeluang benar adalah **rata-rata kunjungan harian di Cabang 4 berpeluang besar mengalami kenaikan**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
 SOAL: Seorang analis ketenagakerjaan membandingkan produktivitas kerja jarak jauh (*remote working*) pada tiga perusahaan teknologi selama satu tahun:
 
 - Perusahaan K memberikan jadwal kerja fleksibel disertai evaluasi target mingguan yang terukur dan tingkat penyelesaian proyek tepat waktu mencapai $92\%$.
@@ -715,12 +752,14 @@ PEMBAHASAN: Perbandingan antara Perusahaan K, L, dan M memperlihatkan bahwa fakt
 Jadi, simpulan yang paling berpeluang benar adalah **kombinasi jadwal fleksibel dan evaluasi target mingguan berkorelasi dengan ketepatan proyek**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
 SOAL: Enam orang pejabat—Andi, Berta, Candra, Dina, Eko, dan Fani—duduk mengelilingi sebuah meja bundar dengan jarak antarkursi yang sama dan menghadap ke pusat meja. Diketahui ketentuan posisi duduk sebagai berikut:
 
 - Andi duduk berhadapan langsung dengan Dina.
 - Berta duduk tepat di sebelah kanan Andi.
 - Eko duduk berhadapan langsung dengan Fani.
 - Candra duduk tepat di sebelah kiri Dina.
+- Fani duduk bersebelahan langsung dengan Dina.
 
 Siapakah yang duduk tepat di antara Berta dan Dina?
 A: Andi
@@ -734,11 +773,12 @@ PEMBAHASAN: Susun posisi keenam orang pada $6$ kursi melingkar menghadap pusat m
 1. Misalkan Andi di kursi $1$, maka Dina berada di kursi $4$ (berhadapan).
 2. Saat menghadap pusat meja, sebelah kanan Andi ($1$) adalah kursi $6$ (Berta), dan sebelah kiri Dina ($4$) adalah kursi $3$ (Candra).
 3. Kursi yang tersisa adalah kursi $2$ (di antara Andi dan Candra) dan kursi $5$ (di antara Dina dan Berta), yang ditempati oleh pasangan berhadapan Eko dan Fani.
-4. Dengan memperhatikan urutan melingkar searah jarum jam: Andi ($1$) – Eko ($2$) – Candra ($3$) – Dina ($4$) – **Fani** ($5$) – Berta ($6$), posisi di antara Berta dan Dina ditempati oleh **Fani** (atau jika Eko di kursi $5$ dan Fani di kursi $2$, perhatikan bahwa soal menetapkan Fani berada di sisi yang bersebelahan dengan Dina sehingga kursi $5$ diisi oleh **Fani**).
+4. Karena Fani duduk bersebelahan dengan Dina ($4$), maka Fani menempati kursi $5$ dan Eko menempati kursi $2$.
 
-Jadi, pejabat yang duduk tepat di antara Berta dan Dina adalah **Fani**.
+Dengan demikian, susunan melingkar searah jarum jam adalah Andi ($1$) – Eko ($2$) – Candra ($3$) – Dina ($4$) – **Fani** ($5$) – Berta ($6$), sehingga pejabat yang duduk tepat di antara Berta dan Dina adalah **Fani**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
 SOAL: Lima berkas pengajuan izin—K, L, M, N, dan O—disusun dalam satu tumpukan vertikal dari urutan paling atas (nomor $1$) hingga paling bawah (nomor $5$) dengan aturan sebagai berikut:
 
 - Berkas M berada tepat di atas berkas K.
@@ -763,11 +803,13 @@ PEMBAHASAN: Tentukan urutan tunggal berkas dari atas ($1$) ke bawah ($5$) berdas
 Jadi, berkas yang berada pada urutan paling bawah adalah **N**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
 SOAL: Sebuah instansi menjadwalkan empat sesi wawancara kandidat—P, Q, R, dan S—pada hari Senin hingga Kamis (satu kandidat per hari) dengan ketentuan berikut:
 
 - Wawancara Q dilaksanakan pada hari Senin.
 - Wawancara R tidak dilaksanakan pada hari Kamis.
 - Wawancara P dilaksanakan tepat satu hari setelah wawancara R.
+- Wawancara S dilaksanakan lebih akhir daripada wawancara P.
 
 Urutan jadwal wawancara dari hari Senin hingga Kamis yang **paling tepat** adalah....
 A: Q, R, P, S
@@ -779,13 +821,13 @@ KUNCI: A
 PEMBAHASAN: Uji setiap syarat secara berurutan pada slot hari Senin, Selasa, Rabu, dan Kamis:
 
 1. Hari Senin ditempati oleh **Q**.
-2. Tersisa hari Selasa, Rabu, dan Kamis untuk P, R, dan S. Karena P tepat satu hari setelah R (`R - P`) dan R tidak di hari Kamis, maka kemungkinan pasangan `R - P` adalah:
-   - Jika R = Rabu dan P = Kamis, maka S = Selasa (urutan `Q, S, R, P`), sedangkan bila R dilaksanakan lebih awal daripada S maka R = **Selasa**, P = **Rabu**, dan S = **Kamis** (`Q, R, P, S`).
-3. Pada opsi A (`Q, R, P, S`), seluruh syarat terpenuhi secara konsisten: Q pada hari Senin, R pada hari Selasa (bukan Kamis), P pada hari Rabu (tepat satu hari setelah R), dan S pada hari Kamis.
+2. Tersisa hari Selasa, Rabu, dan Kamis untuk P, R, dan S.
+3. Karena P dilaksanakan tepat satu hari setelah R (`R - P`) dan S dilaksanakan lebih akhir daripada P (`R - P - S`), maka urutannya tunggal: R = **Selasa**, P = **Rabu**, dan S = **Kamis** (`Q, R, P, S`).
 
-Jadi, urutan jadwal wawancara yang tepat adalah **Q, R, P, S**.
+Jadi, urutan jadwal wawancara yang paling tepat adalah **Q, R, P, S**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
 SOAL: Dalam sebuah tim proyek beranggotakan $4$ orang yang dipilih dari $6$ kandidat—Dedi, Eka, Farhan, Gita, Hana, dan Irfan—berlaku aturan pembentukan tim sebagai berikut:
 
 - Jika Dedi dipilih, maka Farhan harus dipilih.
@@ -809,6 +851,7 @@ PEMBAHASAN: Analisis konsekuensi logis dari terpilihnya **Dedi** dan **Gita** da
 Jadi, dua anggota lain yang pasti terpilih adalah **Farhan dan Irfan**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
 SOAL: Hasil dari $37{,}5\% \times 160 + \dfrac{7}{12} \times 144 - 0{,}25 \times 120$ adalah....
 A: $96$
 B: $104$
@@ -827,6 +870,7 @@ $$ = 60 + 84 - 30 = 114 $$
 Jadi, hasil operasi hitung tersebut adalah **$114$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
 SOAL: Nilai dari $\dfrac{5}{6} \times 90 + 62{,}5\% \times 64 - \dfrac{3}{7} \times 84$ adalah....
 A: $69$
 B: $75$
@@ -842,6 +886,7 @@ $$ = 75 + 40 - 36 = 79 $$
 Jadi, nilai yang tepat adalah **$79$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
 SOAL: Hasil perhitungan dari $1{,}25 \times 48 + \dfrac{4}{9} \times 135 - 15\% \times 200$ adalah....
 A: $75$
 B: $80$
@@ -857,6 +902,7 @@ $$ = 60 + 60 - 30 = 90 $$
 Jadi, hasil perhitungan tersebut adalah **$90$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
 SOAL: Nilai dari $87{,}5\% \times 96 - \dfrac{5}{11} \times 121 + 0{,}4 \times 75$ adalah....
 A: $49$
 B: $54$
@@ -872,6 +918,7 @@ $$ = 84 - 55 + 30 = 59 $$
 Jadi, nilai yang tepat adalah **$59$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
 SOAL: Perhatikan barisan bilangan berikut:
 
 $$ 124,\; 131,\; 145,\; 166,\; 194,\; \dots $$
@@ -895,6 +942,7 @@ $$ 194 + 35 = 229 $$
 Jadi, bilangan yang paling tepat adalah **$229$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
 SOAL: Perhatikan barisan bilangan ribuan berikut:
 
 $$ 1.280,\; 1.265,\; 1.235,\; 1.190,\; 1.130,\; \dots $$
@@ -918,6 +966,7 @@ $$ 1.130 - 75 = 1.055 $$
 Jadi, bilangan yang paling tepat adalah **$1.055$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
 SOAL: Perhatikan pola bilangan pada tabel berikut:
 
 | Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
@@ -945,6 +994,7 @@ $$ X = 53 + 24 = 77 $$
 Jadi, nilai $X$ yang paling tepat adalah **$77$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
 SOAL: Sebuah proyek renovasi gedung arsip direncanakan selesai dalam waktu $24$ hari oleh $15$ orang pekerja dengan kecepatan kerja yang sama. Setelah berjalan selama $8$ hari, pekerjaan dihentikan selama $4$ hari karena kendala pengiriman material.
 
 Perhatikan hubungan dua kuantitas berikut:
@@ -976,6 +1026,7 @@ $$ P = 20 - 15 = 5\text{ orang} $$
 Karena $P = 5$ dan $Q = 6$, hubungan yang tepat adalah **$P < Q$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
 SOAL: Perhatikan tiga nilai kuantitatif berikut:
 
 | $P$ | $Q$ | $R$ |
@@ -997,6 +1048,7 @@ $$ R = \frac{5}{6} \times 90 = 5 \times 15 = 75 $$
 Diperoleh $P = 72$, $Q = 72$, dan $R = 75$. Jadi, hubungan yang paling tepat adalah **$P = Q < R$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
 SOAL: Sebuah mesin pencetak kartu identitas mampu mencetak $180$ kartu dalam waktu $12$ menit pada kecepatan konstan.
 
 Perhatikan dua nilai kuantitatif berikut:
@@ -1019,6 +1071,7 @@ $$ 15 = \frac{450}{X} \implies X = \frac{450}{15} = 30\text{ menit} $$
 Karena $X = 30$ dan $Y = 28$, maka $30 > 28$. Jadi, hubungan yang paling tepat adalah **$X > Y$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
 SOAL: Diketahui $a = 4$ dan $b = 3$. Perhatikan tiga ekspresi aljabar pada tabel berikut:
 
 | $P$ | $Q$ | $R$ |
@@ -1040,6 +1093,7 @@ $$ R = (4 + 3)^2 - 7 = 7^2 - 7 = 49 - 7 = 42 $$
 Diperoleh $P = 42$, $Q = 44$, dan $R = 42$. Jadi, hubungan yang paling tepat adalah **$P = R < Q$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
 SOAL: Sebuah toko buku memberikan diskon sebesar $20\%$ untuk pembelian paket buku referensi dengan harga label $\text{Rp}250.000$. Karena membayar menggunakan metode pembayaran nontunai resmi, pembeli memperoleh potongan tambahan sebesar $10\%$ dari harga setelah diskon pertama.
 
 Berapa rupiah total uang yang harus dibayarkan oleh pembeli tersebut?
@@ -1059,6 +1113,7 @@ $$ \text{Harga akhir} = \text{Rp}200.000 - \left(10\% \times \text{Rp}200.000\ri
 Jadi, total uang yang harus dibayarkan adalah **$\text{Rp}180.000$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
 SOAL: Seorang kurir mengantarkan dokumen dari Kantor Wilayah ke Kantor Cabang yang berjarak $120\text{ km}$. Pada perjalanan berangkat, ia melaju dengan kecepatan rata-rata $60\text{ km/jam}$. Saat perjalanan pulang melalui rute yang sama, ia melaju dengan kecepatan rata-rata $40\text{ km/jam}$ karena kepadatan lalu lintas.
 
 Berapa $\text{km/jam}$ kecepatan rata-rata kurir tersebut untuk seluruh perjalanan pulang-pergi?
@@ -1081,6 +1136,7 @@ $$ v_{\text{rata-rata}} = \frac{s_{\text{total}}}{t_{\text{total}}} = \frac{240}
 Jadi, kecepatan rata-rata kurir tersebut adalah **$48\text{ km/jam}$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
 SOAL: Rata-rata nilai tes kompetensi teknis dari $18$ peserta pelatihan adalah $76$. Setelah $2$ peserta susulan mengikuti tes dan nilainya digabungkan, rata-rata nilai keseluruhan menjadi $77$.
 
 Berapa rata-rata nilai dari kedua peserta susulan tersebut?
@@ -1102,6 +1158,7 @@ $$ \text{Rata-rata} = \frac{172}{2} = 86 $$
 Jadi, rata-rata nilai kedua peserta susulan tersebut adalah **$86$**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan deret gambar berikut ini:
 
 [GAMBAR: img/MEDA/figural_serial_56.webp]
@@ -1121,6 +1178,7 @@ PEMBAHASAN: Perhatikan dua komponen pola rotasi pada rangkaian gambar serial ter
 Kombinasi kedua aturan pergerakan tersebut menghasilkan **opsi A dengan panah menghadap barat daya dan titik hitam di sudut kanan atas**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan perubahan deret figural berikut:
 
 [GAMBAR: img/MEDA/figural_serial_57.webp]
@@ -1141,6 +1199,7 @@ PEMBAHASAN: Amati tiga perubahan bertahap dari gambar ke-$1$ hingga gambar ke-$4
 Jadi, gambar kelima yang paling tepat adalah **opsi E dengan segi tujuh beraturan dengan $2$ garis diagonal dan $1$ lingkaran kecil di dalam**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan pola pergerakan elemen pada barisan gambar berikut:
 
 [GAMBAR: img/MEDA/figural_serial_58.webp]
@@ -1160,6 +1219,7 @@ PEMBAHASAN: Identifikasi aturan perubahan bertahap dari gambar ke-$1$ hingga gam
 Jadi, gambar kelima yang paling tepat adalah **opsi C dengan persegi dengan $5$ arsiran segitiga di sisi atas dan bintang hitam di kiri atas**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan pasangan gambar pada analogi figural berikut:
 
 [GAMBAR: img/MEDA/figural_analogi_59.webp]
@@ -1179,6 +1239,7 @@ PEMBAHASAN: Analisis transformasi dari gambar pertama ke gambar kedua pada pasan
 Menerapkan aturan yang sama pada pasangan kedua (lingkaran kecil putih di dalam persegi besar berarsir) menghasilkan **opsi B dengan persegi besar putih di dalam lingkaran berarsir dengan posisi horizontal**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan pasangan analogi figural berikut ini:
 
 [GAMBAR: img/MEDA/figural_analogi_60.webp]
@@ -1198,6 +1259,7 @@ PEMBAHASAN: Pada pasangan gambar pertama, gambar kedua dibentuk dari gambar pert
 Jika operasi pencerminan vertikal dan inversi warna diterapkan pada gambar pertama di pasangan kedua, diperoleh **opsi C dengan pencerminan vertikal dengan perubahan warna persegi kecil menjadi hitam**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan analogi hubungan dua pasangan bangun berikut:
 
 [GAMBAR: img/MEDA/figural_analogi_61.webp]
@@ -1217,6 +1279,7 @@ PEMBAHASAN: Amati pola perubahan pada pasangan pertama:
 Pada pasangan kedua yang diawali bangun segi lima dengan $2$ bagian berarsir, hasilnya menjadi **opsi B dengan bangun segi enam terbagi $6$ bagian dengan $3$ juring berarsir berselang-seling**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan matriks gambar $3 \times 3$ berikut ini:
 
 [GAMBAR: img/MEDA/figural_matriks_62.webp]
@@ -1237,6 +1300,7 @@ PEMBAHASAN: Analisis pola baris dan kolom pada matriks $3 \times 3$:
 Jadi, gambar yang paling tepat adalah **opsi D dengan lingkaran luar dengan garis vertikal dan $3$ titik hitam di bagian tengah**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan penalaran matriks $3 \times 3$ berikut:
 
 [GAMBAR: img/MEDA/figural_matriks_63.webp]
@@ -1256,6 +1320,7 @@ PEMBAHASAN: Amati hubungan antar-kolom pada baris pertama dan baris kedua matrik
 Dengan menerapkan operasi irisan pada kotak pertama dan kotak kedua di baris ketiga, diperoleh **opsi B dengan hanya garis-garis yang beririsan (sama) antara kotak pertama dan kotak kedua pada baris ketiga**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan matriks gambar $3 \times 3$ berikut ini:
 
 [GAMBAR: img/MEDA/figural_matriks_64.webp]
@@ -1276,6 +1341,7 @@ PEMBAHASAN: Uraikan tiga aturan multivariabel pada matriks $3 \times 3$:
 Jadi, gambar yang paling tepat adalah **opsi E dengan panah mengarah ke selatan dengan $2$ garis melintang dan latar setengah arsir**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan matriks simbol $3 \times 3$ berikut ini:
 
 | Kolom 1 | Kolom 2 | Kolom 3 |
@@ -1300,6 +1366,7 @@ PEMBAHASAN: Perhatikan pola relasi dari Kolom $1$ dan Kolom $2$ menuju Kolom $3$
 Jadi, pasangan simbol yang paling tepat adalah **$\bigcirc \;\triangle$**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Anda bertugas di loket informasi dinas kependudukan. Menjelang jam istirahat siang, seorang warga dari desa terpencil datang tergesa-gesa untuk mengurus surat pindah domisili karena harus mengejar jadwal transportasi terakhir menuju desanya. Berkas yang dibawanya sudah lengkap, tetapi waktu menunjukkan pukul $11.58$ WIB. Apa tindakan yang Anda ambil?
 A: Memintanya menunggu hingga jam istirahat selesai pada pukul $13.00$ WIB.
 B: Memproses berkasnya terlebih dahulu hingga tuntas sebelum Anda beristirahat.
@@ -1318,6 +1385,7 @@ PEMBAHASAN: Aspek **Pelayanan Publik** menuntut kepekaan terhadap kebutuhan mend
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Seorang pemohon layanan datang ke meja pengaduan dengan nada suara tinggi karena permohonan izin usahanya ditolak sistem daring sebanyak dua kali. Setelah Anda periksa, penolakan terjadi akibat format dokumen pemindaian yang diunggah tidak sesuai ketentuan pada laman resmi. Bagaimana sikap Anda?
 A: Menjelaskan penyebab penolakan secara tenang lalu memandu perbaikan unggahan dokumen.
 B: Memintanya menurunkan nada bicara terlebih dahulu sebelum berkasnya diperiksa petugas.
@@ -1336,6 +1404,7 @@ PEMBAHASAN: Pada aspek **Pelayanan Publik**, petugas harus mampu mengendalikan e
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Di ruang tunggu pelayanan publik instansi Anda, fasilitas kursi prioritas bagi penyandang disabilitas dan ibu hamil sering ditempati oleh pengunjung umum karena papan penandanya berukuran kecil dan kurang terlihat. Sebagai petugas yang bertanggung jawab atas kenyamanan ruang layanan, langkah apa yang Anda lakukan?
 A: Menegur pengunjung umum yang duduk di kursi prioritas setiap kali terlihat.
 B: Mengusulkan penambahan jumlah kursi tunggu pada pengadaan anggaran tahun depan.
@@ -1354,6 +1423,7 @@ PEMBAHASAN: **Pelayanan Publik** yang inklusif menekankan perbaikan sistem dan f
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Anda menerima laporan masyarakat mengenai lambatnya penerbitan surat keterangan di unit Anda akibat alur verifikasi berlapis yang memakan waktu hingga lima hari kerja, padahal standar layanan menetapkan waktu penyelesaian maksimal dua hari kerja. Apa langkah perbaikan yang Anda usulkan?
 A: Memangkas tahapan verifikasi yang berulang agar sesuai standar dua hari kerja.
 B: Mengubah informasi standar waktu pada papan pengumuman menjadi lima hari kerja.
@@ -1372,6 +1442,7 @@ PEMBAHASAN: Peningkatan mutu **Pelayanan Publik** membutuhkan evaluasi berbasis 
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Seorang warga tunanetra datang ke kantor Anda untuk berkonsultasi mengenai persyaratan bantuan sosial, sementara formulir pendaftaran yang tersedia seluruhnya berbentuk cetak standar tanpa pendampingan khusus. Bagaimana sikap Anda?
 A: Memberikan formulir cetak dan memintanya meminta bantuan keluarga di rumah.
 B: Menyarankannya datang kembali esok hari bersama pendamping agar pengisian lancar.
@@ -1390,6 +1461,7 @@ PEMBAHASAN: Aspek **Pelayanan Publik** menuntut pelayanan yang setara, non-diskr
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Saat Anda sedang melayani antrean loket, sebuah panggilan telepon dari kerabat masuk berkali-kali ke ponsel pribadi Anda. Di hadapan Anda sudah duduk pemohon layanan berikutnya yang siap menyerahkan berkas administrasi. Apa yang Anda lakukan?
 A: Mengangkat telepon sebentar sambil memeriksa berkas pemohon di depan Anda.
 B: Mengheningkan ponsel dan fokus melayani pemohon hingga prosesnya selesai.
@@ -1408,6 +1480,7 @@ PEMBAHASAN: Dalam **Pelayanan Publik**, fokus penuh dan penghormatan terhadap pe
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Hasil survei kepuasan masyarakat pada triwulan ini menunjukkan bahwa indeks kepuasan unit Anda berada di kategori baik, tetapi terdapat beberapa catatan saran mengenai kurangnya kejelasan alur loket bagi pemohon baru. Bagaimana respons Anda terhadap hasil survei tersebut?
 A: Merasa puas karena nilai indeks keseluruhan sudah melampaui target instansi.
 B: Mencatat saran tersebut sebagai bahan laporan tahunan tanpa perubahan mendesak.
@@ -1426,6 +1499,7 @@ PEMBAHASAN: **Pelayanan Publik** yang berorientasi pada perbaikan berkelanjutan 
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
 SOAL: Seorang warga datang mengurus surat keterangan domisili untuk keperluan mendaftar pengobatan di rumah sakit hari itu juga, namun surat pengantar dari ketua RT setempat tertinggal di rumah. Sementara itu, data kependudukannya tercatat valid di basis data kelurahan. Tindakan apa yang Anda ambil?
 A: Menolak berkasnya secara tegas karena syarat fisik surat pengantar belum lengkap.
 B: Memintanya pulang mengambil surat pengantar lalu kembali mengantre dari awal.
@@ -1444,6 +1518,7 @@ PEMBAHASAN: Aspek **Pelayanan Publik** menuntut empati pada kondisi darurat kese
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
 SOAL: Instansi Anda membentuk tim lintas bidang untuk menyusun rancangan kebijakan penanganan sampah perkotaan. Dalam rapat perdana, perwakilan dari bidang teknis dan bidang perencanaan memiliki perbedaan pendekatan yang membuat diskusi berjalan alot. Sebagai anggota tim, bagaimana sikap Anda?
 A: Mendukung pendapat bidang asal Anda agar usulan unit kerja tetap dominan.
 B: Menunggu pimpinan rapat mengambil keputusan sepihak agar waktu tidak terbuang.
@@ -1462,6 +1537,7 @@ PEMBAHASAN: Aspek **Jejaring Kerja** mengukur kemampuan membangun sinergi, komun
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
 SOAL: Anda baru saja dimutasi ke unit kerja baru yang memiliki pola komunikasi dan ritme koordinasi berbeda dari unit Anda sebelumnya. Pada pekan pertama, Anda merasa belum banyak dilibatkan dalam pembagian tugas kelompok. Langkah apa yang Anda lakukan?
 A: Memperkenalkan diri secara aktif serta menawarkan bantuan pada tugas tim yang berjalan.
 B: Menunggu sampai kepala unit memberikan uraian tugas tertulis secara resmi.
@@ -1480,6 +1556,7 @@ PEMBAHASAN: **Jejaring Kerja** yang baik dimulai dari inisiatif membangun hubung
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
 SOAL: Dalam menyukseskan program pelatihan kewirausahaan pemuda daerah, instansi Anda perlu bekerja sama dengan komunitas kreatif dan pelaku usaha lokal. Namun, mitra komunitas masih ragu karena khawatir birokrasi pemerintah terlalu rumit. Bagaimana pendekatan Anda?
 A: Menjelaskan bahwa seluruh prosedur birokrasi wajib diikuti tanpa pengecualian.
 B: Mengajak dialog santai untuk memetakan kebutuhan mitra dan menyederhanakan koordinasi.
@@ -1498,6 +1575,7 @@ PEMBAHASAN: Membangun **Jejaring Kerja** eksternal memerlukan komunikasi yang lu
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
 SOAL: Seorang rekan kerja dari divisi lain meminta data statistik kegiatan unit Anda untuk bahan paparan rapat koordinasi besok pagi. Data tersebut sudah tersedia, tetapi masih perlu diperiksa ulang keakuratannya sebelum dibagikan. Apa tindakan Anda?
 A: Mengirimkan data mentah apa adanya agar rekan Anda tidak menunggu terlalu lama.
 B: Memintanya mengajukan surat permohonan data resmi terlebih dahulu agar tertib.
@@ -1516,6 +1594,7 @@ PEMBAHASAN: **Jejaring Kerja** internal yang solid bertumpu pada responsivitas m
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
 SOAL: Saat mengerjakan proyek bersama dengan tim yang anggotanya berasal dari beberapa instansi mitra, terjadi kesalahpahaman mengenai pembagian jadwal publikasi kegiatan sehingga dua instansi mengunggah pengumuman berbeda. Langkah apa yang Anda ambil?
 A: Menyalahkan admin media sosial instansi mitra yang mengunggah informasi lebih dulu.
 B: Menghapus unggahan instansi Anda tanpa memberi tahu tim mitra agar tidak terlihat salah.
@@ -1534,6 +1613,7 @@ PEMBAHASAN: Dalam **Jejaring Kerja**, ketika terjadi miskomunikasi antar-mitra, 
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
 SOAL: Anda diundang menghadiri forum diskusi perencanaan pembangunan daerah yang dihadiri akademisi, pelaku usaha, dan tokoh masyarakat. Selama sesi diskusi, banyak peserta menyampaikan masukan kritis terhadap program instansi Anda. Bagaimana sikap Anda?
 A: Membela seluruh kebijakan instansi agar citra unit kerja tetap terlihat tanpa celah.
 B: Mendengarkan diskusi seperlunya lalu segera meninggalkan forum setelah sesi pemaparan selesai.
@@ -1552,6 +1632,7 @@ PEMBAHASAN: **Jejaring Kerja** mencakup kemampuan memanfaatkan forum lintas pema
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
 SOAL: Rekan satu tim Anda mengalami kendala kesehatan sehingga tidak dapat menyelesaikan bagian laporan yang menjadi tanggung jawabnya menjelang rapat koordinasi antarunit. Padahal, bagian tersebut menjadi bahan utama pembahasan tim Anda. Tindakan apa yang Anda lakukan?
 A: Berkoordinasi dengan rekan tersebut untuk mengambil alih penyelesaian bagiannya bersama tim.
 B: Melaporkan kepada ketua tim bahwa rapat sebaiknya ditunda karena rekan sedang sakit.
@@ -1570,6 +1651,7 @@ PEMBAHASAN: Kerja sama tim dalam **Jejaring Kerja** menuntut solidaritas, komuni
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
 SOAL: Anda ditempatkan sebagai pegawai baru di sebuah kabupaten yang memiliki adat tutur kata dan tata krama pergaulan masyarakat yang berbeda dengan daerah asal Anda. Sebagian rekan kerja sering menggunakan ungkapan bahasa daerah setempat saat berbincang santai di ruang istirahat. Bagaimana sikap Anda?
 A: Meminta rekan kerja selalu menggunakan bahasa Indonesia formal di mana pun berada.
 B: Mempelajari ungkapan dasar dan tata krama setempat agar lebih mudah berbaur.
@@ -1588,6 +1670,7 @@ PEMBAHASAN: Aspek **Sosial Budaya** menilai kemampuan beradaptasi dan menghargai
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
 SOAL: Dalam sebuah tim proyek lapangan, dua anggota tim terlibat perdebatan cukup tegang karena perbedaan kebiasaan kerja yang dipengaruhi latar belakang budaya daerah masing-masing; satu pihak terbiasa menyampaikan kritik secara lugas, sedangkan pihak lain menganggapnya kurang sopan. Sebagai ketua subtim, apa yang Anda lakukan?
 A: Memindahkan salah satu anggota ke tim lain agar tidak lagi bekerja bersama.
 B: Meminta pihak yang berbicara lugas segera meminta maaf tanpa membahas akar masalah.
@@ -1606,6 +1689,7 @@ PEMBAHASAN: Pengelolaan keragaman dalam **Sosial Budaya** menuntut kemampuan men
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
 SOAL: Lingkungan tempat tinggal Anda yang majemuk akan mengadakan kerja bakti perbaikan saluran air lingkungan bertepatan dengan jadwal ibadah rutin pagi hari bagi sebagian warga pemeluk agama tertentu. Sebagai pengurus lingkungan, bagaimana Anda mengatur kegiatan tersebut?
 A: Tetap memulai kerja bakti pagi hari dan mencatat warga yang tidak hadir sebagai absen.
 B: Membatalkan rencana kerja bakti lingkungan karena sulit menyatukan waktu seluruh warga.
@@ -1624,6 +1708,7 @@ PEMBAHASAN: Aspek **Sosial Budaya** menekankan penghormatan terhadap keberagaman
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
 SOAL: Ketika menjalankan tugas sosialisasi program kesehatan di sebuah desa adat, Anda mendapati sebagian warga lebih memercayai ramuan tradisional turun-temurun dan ragu memeriksakan diri ke fasilitas kesehatan resmi. Bagaimana pendekatan komunikasi yang Anda pilih?
 A: Menyatakan bahwa kebiasaan pengobatan tradisional sudah ketinggalan zaman dan tidak ilmiah.
 B: Meminta aparat desa mewajibkan seluruh warga datang ke puskesmas dengan sanksi administratif.
@@ -1642,6 +1727,7 @@ PEMBAHASAN: Pendekatan **Sosial Budaya** yang efektif menghormati nilai tradisio
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
 SOAL: Di kantor Anda diadakan acara makan bersama dalam rangka syukuran capaian kinerja unit. Sebagai panitia konsumsi, Anda mengetahui bahwa terdapat beberapa rekan kerja yang memiliki pantangan makanan tertentu karena keyakinan agama maupun kondisi kesehatan. Apa yang Anda lakukan?
 A: Menyediakan variasi menu yang aman dan memberi label jelas sesuai kebutuhan rekan kerja.
 B: Memesan satu jenis menu umum yang paling disukai mayoritas pegawai agar praktis.
@@ -1660,6 +1746,7 @@ PEMBAHASAN: Kepedulian terhadap keberagaman kebutuhan individu dalam kebersamaan
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
 SOAL: Anda ditugaskan menjadi ketua panitia perayaan hari ulang tahun instansi yang melibatkan pegawai dari berbagai latar belakang daerah. Beberapa anggota panitia mengusulkan penampilan kesenian daerah tertentu saja karena dianggap paling meriah. Bagaimana sikap Anda?
 A: Menyetujui usulan tersebut agar persiapan acara menjadi lebih cepat dan hemat biaya.
 B: Mengakomodasi kolaborasi ragam kesenian daerah agar mencerminkan kebersamaan seluruh pegawai.
@@ -1678,6 +1765,7 @@ PEMBAHASAN: Dalam aspek **Sosial Budaya**, ruang ekspresi bersama seyogianya men
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
 SOAL: Seorang warga pendatang baru di kompleks perumahan Anda tampak jarang mengikuti pertemuan warga karena merasa canggung dengan perbedaan bahasa daerah yang dominan digunakan saat rapat RT. Sebagai tetangga dekat, apa yang Anda lakukan?
 A: Membiarkannya menyesuaikan diri sendiri seiring berjalannya waktu tinggal di kompleks.
 B: Menyampaikan kepada pengurus RT bahwa warga baru tersebut kurang peduli lingkungan.
@@ -1696,6 +1784,7 @@ PEMBAHASAN: Aspek **Sosial Budaya** mendorong sikap terbuka, ramah, dan membantu
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
 SOAL: Instansi Anda mulai menerapkan sistem tanda tangan elektronik dan pelacakan disposisi berbasis aplikasi awan (*cloud*) untuk seluruh surat dinas. Di bagian Anda, dua pegawai senior masih merasa canggung menggunakan aplikasi tersebut sehingga sering meminta Anda menginputkan dokumen mereka. Bagaimana sikap Anda?
 A: Mengerjakan seluruh input dokumen mereka setiap hari agar alur surat unit tidak terhambat.
 B: Menolak membantu karena setiap pegawai wajib mempelajari panduan aplikasi secara mandiri.
@@ -1714,6 +1803,7 @@ PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mengukur kesiapan menga
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
 SOAL: Pimpinan unit meminta tim kerja memanfaatkan perangkat lunak manajemen proyek berbasis daring untuk memantau progres tugas harian secara waktu nyata. Beberapa anggota tim mengeluh karena merasa cara tersebut menambah beban pencatatan dibandingkan laporan manual mingguan. Apa tindakan Anda?
 A: Ikut mengusulkan agar tim kembali memakai laporan manual karena lebih familiar bagi semua.
 B: Menggunakan aplikasi tersebut untuk tugas Anda sendiri tanpa memedulikan anggota tim lain.
@@ -1732,6 +1822,7 @@ PEMBAHASAN: **Adaptasi terhadap Perkembangan TIK** menuntut kemampuan melihat ma
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
 SOAL: Saat Anda sedang mengakses aplikasi basis data kepegawaian kantor, muncul jendela peringatan pembaruan keamanan sistem serta tautan mencurigakan yang dikirim melalui surel mengatasnamakan admin teknologi informasi, meminta Anda memasukkan kata sandi akun segera. Bagaimana sikap Anda?
 A: Memverifikasi keaslian surel kepada tim TIK resmi dan tidak mengeklik tautan mencurigakan.
 B: Segera memasukkan kata sandi pada tautan tersebut agar akses aplikasi tidak terblokir.
@@ -1750,6 +1841,7 @@ PEMBAHASAN: **Adaptasi terhadap Perkembangan TIK** mencakup literasi keamanan si
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
 SOAL: Anda menemukan bahwa proses rekapitulasi data bulanan di unit kerja masih dilakukan dengan menyalin angka satu per satu dari puluhan berkas terpisah, sehingga sering terjadi kesalahan ketik dan memakan waktu hingga tiga hari. Sebagai pegawai yang menguasai pengolahan data, apa yang Anda lakukan?
 A: Menyelesaikan bagian rekapitulasi Anda dengan rumus otomatis agar pulang lebih cepat.
 B: Merancang templat rumus otomatis untuk mempercepat rekapitulasi dan mengajarkannya ke tim.
@@ -1768,12 +1860,13 @@ PEMBAHASAN: Inovasi berbasis teknologi sederhana dalam **Adaptasi terhadap Perke
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
-SOAL: Instansi Anda mengadakan pelatihan daring mengenai pemanfaatan kecerdasan buatan generatif untuk membantu penyusunan draf ringkasan laporan dan analisis data awal. Namun, sebagian rekan kerja khawatir penggunaan alat tersebut justru akan membuat kesalahan informasi dalam dokumen dinas. Sikap Anda adalah....
-A: menghindari penggunaan teknologi kecerdasan buatan sama sekali demi menjaga keamanan dokumen
-B: menggunakan hasil tulisan kecerdasan buatan secara langsung tanpa pemeriksaan ulang isinya
-C: mengikuti pelatihan dengan antusias lalu mempraktikkan cara verifikasi faktual hasil olahan AI
-D: mengikuti pelatihan sekadar untuk memenuhi syarat presensi dan sertifikat pengembangan diri
-E: berdiskusi dengan rekan mengenai batasan etika dan ketelitian dalam memakai teknologi baru
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Instansi Anda mengadakan pelatihan daring mengenai pemanfaatan kecerdasan buatan generatif untuk membantu penyusunan draf ringkasan laporan dan analisis data awal. Namun, sebagian rekan kerja khawatir penggunaan alat tersebut justru akan membuat kesalahan informasi dalam dokumen dinas. Bagaimana sikap Anda menghadapi hal tersebut?
+A: Menghindari penggunaan teknologi kecerdasan buatan sama sekali demi menjaga keamanan dokumen.
+B: Menggunakan hasil tulisan kecerdasan buatan secara langsung tanpa pemeriksaan ulang isinya.
+C: Mengikuti pelatihan dengan antusias lalu mempraktikkan cara verifikasi faktual hasil olahan AI.
+D: Mengikuti pelatihan sekadar untuk memenuhi syarat presensi dan sertifikat pengembangan diri.
+E: Berdiskusi dengan rekan mengenai batasan etika dan ketelitian dalam memakai teknologi baru.
 KUNCI: A=2, B=1, C=5, D=3, E=4
 PEMBAHASAN: **Adaptasi terhadap Perkembangan TIK** menuntut keterbukaan mempelajari teknologi mutakhir secara kritis, etis, dan tetap mengedepankan verifikasi manusia.
 
@@ -1786,6 +1879,7 @@ PEMBAHASAN: **Adaptasi terhadap Perkembangan TIK** menuntut keterbukaan mempelaj
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
 SOAL: Dalam sebuah rapat koordinasi daring lintas wilayah, jaringan internet di kantor Anda tiba-tiba mengalami gangguan stabilitas sehingga suara dan tampilan layar Anda terputus-putus saat giliran memaparkan laporan unit. Langkah cepat apa yang Anda ambil?
 A: Menunggu jaringan kantor kembali normal sambil membiarkan peserta rapat menunggu lama.
 B: Keluar dari ruang rapat daring dan meminta jadwal ulang paparan pada pertemuan pekan depan.
@@ -1804,6 +1898,7 @@ PEMBAHASAN: Ketangkasan mengatasi kendala teknis komunikasi digital merupakan ba
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
 SOAL: Anda ditunjuk menjadi koordinator migrasi arsip fisik ke sistem penyimpanan digital terpusat. Di tengah proses, seorang pegawai administrasi yang berusia mendekati masa pensiun tampak enggan menyerahkan berkasnya karena takut data penting hilang jika hanya disimpan secara digital. Bagaimana tindakan Anda?
 A: Mengambil seluruh berkas dari mejanya secara paksa demi mengejar tenggat waktu migrasi.
 B: Mengecualikan berkas milik pegawai tersebut dari program digitalisasi sampai ia pensiun.
@@ -1822,6 +1917,7 @@ PEMBAHASAN: **Adaptasi terhadap Perkembangan TIK** memerlukan pendekatan edukati
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
 SOAL: Pemerintah daerah meluncurkan aplikasi layanan terpadu satu pintu untuk seluruh pegawai, termasuk fitur presensi, pengajuan cuti, dan pelaporan kinerja. Pada hari pertama peluncuran, banyak rekan kerja di ruangan Anda bingung mencari letak menu pelaporan kinerja. Apa yang Anda lakukan?
 A: Mengeksplorasi fitur aplikasi tersebut lalu membagikan panduan singkat langkahnya di grup unit.
 B: Menunggu tim pengembang aplikasi mengadakan sosialisasi ulang minggu depan.
@@ -1840,6 +1936,7 @@ PEMBAHASAN: Cepat mempelajari sistem digital baru dan berbagi pengetahuan kepada
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Pada pukul $15.30$ WIB, atasan meminta Anda menyiapkan bahan evaluasi kegiatan yang akan dibahas dalam rapat pimpinan besok pukul $08.30$ WIB. Pada saat yang sama, Anda sedang menyelesaikan verifikasi laporan pertanggungjawaban keuangan yang wajib diunggah ke sistem sebelum pukul $17.00$ WIB hari ini. Bagaimana Anda mengatur pekerjaan tersebut?
 A: Mengerjakan bahan evaluasi atasan terlebih dahulu dan mengunggah laporan keuangan esok pagi.
 B: Menyelesaikan unggah laporan keuangan sebelum pukul $17.00$ WIB lalu menyusun bahan evaluasi.
@@ -1858,6 +1955,7 @@ PEMBAHASAN: Aspek **Profesionalisme** menguji ketepatan manajemen waktu dan pene
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Anda menyadari bahwa draf surat keputusan yang telah Anda susun dan hampir ditandatangani oleh pimpinan ternyata memuat kekeliruan penulisan nomor referensi regulasi. Pimpinan sedang bersiap menandatangani berkas tersebut di ruang kerjanya. Apa tindakan Anda?
 A: Membiarkan pimpinan menandatanganinya dahulu lalu mengoreksinya pada salinan arsip saja.
 B: Menunggu sampai berkas selesai ditandatangani baru mengusulkan surat ralat pekan depan.
@@ -1876,6 +1974,7 @@ PEMBAHASAN: **Profesionalisme** menuntut ketelitian, keberanian mengakui kekelir
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Dalam sebuah proyek strategis, Anda diberi tanggung jawab menyusun analisis kelayakan program dengan batas waktu yang cukup ketat. Seorang rekan mengajak Anda mengikuti kegiatan nonformal di luar kantor pada jam kerja karena menganggap pekerjaan analisis tersebut masih bisa dikerjakan nanti malam. Bagaimana sikap Anda?
 A: Ikut keluar kantor sebentar selama satu jam lalu kembali melanjutkan analisis dengan terburu-buru.
 B: Menerima ajakan rekan dan meminta perpanjangan waktu pengumpulan analisis kepada ketua tim.
@@ -1894,6 +1993,7 @@ PEMBAHASAN: Komitmen terhadap disiplin jam kerja dan fokus menuntaskan amanah tu
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Anda mendapatkan penugasan baru di bidang perencanaan anggaran yang belum pernah Anda tangani sebelumnya. Sementara itu, rekan yang biasa menangani bidang tersebut sedang cuti panjang dan rapat penyusunan anggaran akan dimulai dalam tiga hari. Langkah apa yang Anda lakukan?
 A: Meminta atasan menunjuk pegawai lain yang lebih berpengalaman di bidang perencanaan anggaran.
 B: Menghadiri rapat sebagai pendengar pasif karena merasa belum memahami teknis penyusunan.
@@ -1912,6 +2012,7 @@ PEMBAHASAN: **Profesionalisme** ditunjukkan melalui kemandirian belajar, kesiapa
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Setelah Anda mempresentasikan rancangan inovasi efisiensi kerja di hadapan tim evaluasi, salah seorang penguji memberikan kritik tajam bahwa metode pengukuran dampak yang Anda gunakan masih lemah dan belum teruji. Bagaimana reaksi Anda?
 A: Mencatat poin kritik penguji dengan terbuka dan menyempurnakan indikator pengukuran dampak.
 B: Mempertahankan metode lama dengan alasan rancangan sudah disusun menggunakan referensi buku.
@@ -1930,6 +2031,7 @@ PEMBAHASAN: Sikap dewasa menerima evaluasi konstruktif demi meningkatkan mutu ha
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Anda bertugas mengelola logistik peralatan survei lapangan yang harus didistribusikan ke empat kecamatan esok pagi. Menjelang sore, Anda mendapati dua unit alat ukur mengalami gangguan kalibrasi saat diuji coba sebelum pengemasan. Tindakan apa yang Anda ambil?
 A: Tetap mengirimkan kedua alat tersebut dengan catatan agar tim lapangan memperkirakan hasilnya.
 B: Segera berkoordinasi dengan teknisi untuk mengkalibrasi ulang atau menyiapkan unit cadangan.
@@ -1948,6 +2050,7 @@ PEMBAHASAN: **Profesionalisme** menuntut pengendalian mutu sebelum pelaksanaan t
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Di tengah padatnya jadwal penyelesaian laporan tahunan instansi, seorang rekan kerja mengajak Anda membicarakan isu pribadi mengenai kehidupan rumah tangga anggota tim lain di ruang kerja. Bagaimana sikap Anda?
 A: Ikut mendengarkan cerita tersebut sebentar agar tidak dianggap kaku oleh rekan kerja.
 B: Menegur rekan tersebut dengan suara keras di depan pegawai lain agar tidak bergosip.
@@ -1966,6 +2069,7 @@ PEMBAHASAN: Menjaga etika profesional, fokus produktivitas, dan suasana kerja ya
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
 SOAL: Anda mendapatkan kepercayaan mewakili instansi dalam seminar nasional sebagai narasumber pendamping. Tiga hari sebelum acara, panitia menginformasikan adanya perubahan fokus topik diskusi yang menuntut penyesuaian data pendukung pada materi paparan Anda. Apa yang Anda lakukan?
 A: Tetap menggunakan materi lama karena sudah disetujui pimpinan unit pekan sebelumnya.
 B: Meminta panitia membatalkan sesi paparan Anda karena perubahan topik terlalu mendadak.
@@ -1984,6 +2088,7 @@ PEMBAHASAN: Adaptabilitas dan komitmen memberikan performa terbaik saat mewakili
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
 SOAL: Anda bekerja di bagian pengelolaan dokumen strategis instansi. Suatu hari, seorang kenalan lama yang kini bekerja di perusahaan konsultan swasta menghubungi Anda dan menawarkan imbalan cukup besar apabila Anda bersedia mengirimkan salinan draf rencana induk proyek yang belum dipublikasikan kepada publik. Bagaimana sikap Anda?
 A: Menolak permintaan tersebut secara halus namun tidak menceritakannya kepada siapa pun.
 B: Memberikan ringkasan umum isi dokumen saja tanpa mengirimkan berkas lengkapnya.
@@ -2002,6 +2107,7 @@ PEMBAHASAN: Aspek **Anti Radikalisme** mencakup kewaspadaan terhadap **indikasi 
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
 SOAL: Dalam sebuah diskusi kelompok di lingkungan tempat tinggal, seorang warga bersikeras memaksakan agar seluruh kegiatan sosial lingkungan mengikuti aturan kelompok keyakinannya saja, serta menilai warga yang berbeda pandangan sebagai pihak yang tidak bermoral. Sebagai tokoh pemuda setempat, sikap apa yang Anda ambil?
 A: Menegaskan pentingnya kesepakatan bersama yang menghormati keragaman keyakinan seluruh warga.
 B: Mendiamkan pernyataan tersebut agar suasana diskusi warga tidak berubah menjadi pertengkaran.
@@ -2020,6 +2126,7 @@ PEMBAHASAN: Aspek **Anti Radikalisme** menuntut sikap tegas namun konstruktif me
 Jadi, pilihan dengan skor tertinggi adalah **opsi A**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
 SOAL: Anda melihat seorang rekan kerja baru sering membagikan tautan artikel di grup percakapan nonformal kantor yang isinya mempertentangkan dasar negara Pancasila dengan ideologi transnasional serta mengajak anggota grup menolak upacara penghormatan bendera. Tindakan apa yang Anda lakukan?
 A: Mengeluarkan rekan tersebut dari grup percakapan secara diam-diam tanpa penjelasan apa pun.
 B: Memberikan pemahaman mengenai komitmen ASN terhadap Pancasila dan melaporkan ke unit pembina.
@@ -2038,6 +2145,7 @@ PEMBAHASAN: **Anti Radikalisme** pada aparatur negara menuntut keteguhan pada em
 Jadi, pilihan dengan skor tertinggi adalah **opsi B**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
 SOAL: Seorang tamu yang mengaku sebagai peneliti independen datang ke kantor Anda dan meminta izin memotret ruang server, peta jaringan komunikasi internal, serta daftar pejabat pengelola data strategis dengan alasan untuk keperluan riset akademis tanpa membawa surat izin resmi instansi. Bagaimana sikap Anda?
 A: Mengizinkan pemotretan bagian luar ruangan saja sebagai bentuk keramahan pelayanan publik.
 B: Memintanya menunggu di lobi sambil Anda menanyakan izin secara lisan kepada rekan sejawat.
@@ -2056,6 +2164,7 @@ PEMBAHASAN: Kewaspadaan tinggi terhadap **indikasi spionase** dan pengumpulan in
 Jadi, pilihan dengan skor tertinggi adalah **opsi C**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
 SOAL: Di lingkungan tempat tinggal Anda, muncul kelompok kajian tertutup yang melarang anggotanya bergaul dengan tetangga berbeda keyakinan serta melarang anak-anak mereka mengikuti kegiatan kebangsaan di sekolah. Sebagai warga yang peduli terhadap kerukunan sosial, langkah apa yang Anda ambil?
 A: Melakukan penggerudukan bersama warga agar kelompok tersebut segera membubarkan kegiatannya.
 B: Mengucilkan keluarga anggota kelompok tersebut dari seluruh aktivitas sosial di lingkungan.
@@ -2074,6 +2183,7 @@ PEMBAHASAN: Pencegahan paham eksklusif dan **Anti Radikalisme** di masyarakat di
 Jadi, pilihan dengan skor tertinggi adalah **opsi D**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
 SOAL: Ketika sedang bertugas mendampingi kegiatan pertukaran pemuda antarprovinsi, Anda mendengar seorang peserta melontarkan ujaran yang merendahkan suku dan tradisi peserta lain serta menganggap budaya daerahnya paling benar. Bagaimana tindakan Anda sebagai pendamping kegiatan?
 A: Memindahkan peserta tersebut ke kelompok terpisah agar tidak berinteraksi dengan peserta lain.
 B: Mendiamkan ucapan tersebut karena dianggap hanya candaan remaja yang tidak perlu dibesar-besarkan.
@@ -2092,6 +2202,7 @@ PEMBAHASAN: **Anti Radikalisme** menuntut penolakan tegas terhadap sikap ekstrem
 Jadi, pilihan dengan skor tertinggi adalah **opsi E**.
 ===
 KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
 SOAL: Anda menerima pesan surel dari alamat luar negeri yang menawarkan kerja sama penelitian berbayar tinggi dengan syarat Anda mengirimkan data demografi penduduk serta peta distribusi logistik wilayah kerja instansi Anda secara berkala. Bagaimana sikap Anda?
 A: Menolak tawaran tersebut dan melaporkannya kepada atasan serta unit keamanan informasi.
 B: Menghapus surel tersebut segera tanpa memberi tahu pihak mana pun di kantor.
