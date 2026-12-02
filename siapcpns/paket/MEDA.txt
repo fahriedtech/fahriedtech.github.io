@@ -1107,11 +1107,11 @@ SOAL: Perhatikan deret gambar berikut ini:
 [GAMBAR: img/MEDA/figural_serial_56.webp]
 
 Gambar yang **paling tepat** untuk melanjutkan pola serial di atas adalah....
-A: opsi A dengan panah menghadap barat daya dan titik hitam di sudut kanan atas
-B: opsi B dengan panah menghadap tenggara dan titik hitam di sudut kiri atas
-C: opsi C dengan panah menghadap barat laut dan titik hitam di sudut kanan bawah
-D: opsi D dengan panah menghadap timur laut dan titik hitam di sudut kiri bawah
-E: opsi E dengan panah menghadap selatan dan titik hitam di bagian tengah
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: A
 PEMBAHASAN: Perhatikan dua komponen pola rotasi pada rangkaian gambar serial tersebut:
 
@@ -1126,11 +1126,11 @@ SOAL: Perhatikan perubahan deret figural berikut:
 [GAMBAR: img/MEDA/figural_serial_57.webp]
 
 Gambar kelima yang **paling tepat** untuk melengkapi seri tersebut adalah....
-A: segi enam beraturan dengan $2$ garis diagonal dan $1$ lingkaran kecil di dalam
-B: segi tujuh beraturan dengan $1$ garis diagonal dan $2$ lingkaran kecil di dalam
-C: segi enam beraturan dengan $1$ garis diagonal dan $2$ lingkaran kecil di dalam
-D: segi lima beraturan dengan $2$ garis diagonal dan $1$ lingkaran kecil di dalam
-E: segi tujuh beraturan dengan $2$ garis diagonal dan $1$ lingkaran kecil di dalam
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: E
 PEMBAHASAN: Amati tiga perubahan bertahap dari gambar ke-$1$ hingga gambar ke-$4$:
 
@@ -1146,11 +1146,11 @@ SOAL: Perhatikan pola pergerakan elemen pada barisan gambar berikut:
 [GAMBAR: img/MEDA/figural_serial_58.webp]
 
 Gambar kelima yang **paling tepat** sesuai pola serial di atas adalah....
-A: persegi dengan $5$ arsiran segitiga di sisi kiri dan bintang putih di kanan atas
-B: persegi dengan $4$ arsiran segitiga di sisi bawah dan bintang hitam di kiri bawah
-C: persegi dengan $5$ arsiran segitiga di sisi atas dan bintang hitam di kiri atas
-D: persegi dengan $4$ arsiran segitiga di sisi atas dan bintang putih di kanan bawah
-E: persegi dengan $6$ arsiran segitiga di sisi kanan dan bintang hitam di kiri atas
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: C
 PEMBAHASAN: Identifikasi aturan perubahan bertahap dari gambar ke-$1$ hingga gambar ke-$4$:
 
@@ -1165,11 +1165,11 @@ SOAL: Perhatikan hubungan pasangan gambar pada analogi figural berikut:
 [GAMBAR: img/MEDA/figural_analogi_59.webp]
 
 Gambar yang **paling tepat** untuk melengkapi pasangan kedua di atas adalah....
-A: lingkaran besar berarsir di dalam persegi putih dengan posisi vertikal
-B: persegi besar putih di dalam lingkaran berarsir dengan posisi horizontal
-C: segitiga besar berarsir di dalam belah ketupat putih dengan garis tengah
-D: belah ketupat besar putih di dalam segitiga berarsir tanpa garis tengah
-E: lingkaran besar putih di dalam persegi berarsir dengan posisi miring
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: B
 PEMBAHASAN: Analisis transformasi dari gambar pertama ke gambar kedua pada pasangan pertama:
 
@@ -1184,11 +1184,11 @@ SOAL: Perhatikan pasangan analogi figural berikut ini:
 [GAMBAR: img/MEDA/figural_analogi_60.webp]
 
 Gambar yang **paling tepat** untuk melengkapi analogi di atas adalah....
-A: pencerminan horizontal dengan penambahan $1$ titik hitam di bagian luar
-B: rotasi $90^\circ$ berlawanan jarum jam dengan pengurangan $1$ garis lurus
-C: pencerminan vertikal dengan perubahan warna persegi kecil menjadi hitam
-D: rotasi $180^\circ$ dengan penghapusan seluruh garis diagonal di bagian dalam
-E: pencerminan horizontal dengan pengurangan $1$ titik hitam di bagian dalam
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: C
 PEMBAHASAN: Pada pasangan gambar pertama, gambar kedua dibentuk dari gambar pertama melalui dua operasi:
 
@@ -1203,11 +1203,11 @@ SOAL: Perhatikan analogi hubungan dua pasangan bangun berikut:
 [GAMBAR: img/MEDA/figural_analogi_61.webp]
 
 Gambar yang **paling tepat** untuk melengkapi pasangan kedua tersebut adalah....
-A: bangun segi lima terbagi $5$ bagian dengan $2$ juring berarsir di sisi kanan
-B: bangun segi enam terbagi $6$ bagian dengan $3$ juring berarsir berselang-seling
-C: bangun segi empat terbagi $4$ bagian dengan $2$ juring berarsir berdampingan
-D: bangun segi enam terbagi $6$ bagian dengan $2$ juring berarsir di sisi kiri
-E: bangun segi lima terbagi $5$ bagian dengan $3$ juring berarsir di bagian atas
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: B
 PEMBAHASAN: Amati pola perubahan pada pasangan pertama:
 
@@ -1222,11 +1222,11 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut ini:
 [GAMBAR: img/MEDA/figural_matriks_62.webp]
 
 Gambar yang **paling tepat** untuk mengisi kotak kosong di pojok kanan bawah matriks adalah....
-A: lingkaran luar dengan tanda silang dan $2$ titik hitam di bagian bawah
-B: persegi luar dengan garis vertikal dan $3$ titik hitam di bagian atas
-C: segitiga luar dengan garis horizontal dan $2$ titik hitam di bagian tengah
-D: lingkaran luar dengan garis vertikal dan $3$ titik hitam di bagian tengah
-E: segitiga luar dengan tanda silang dan $1$ titik hitam di bagian atas
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: D
 PEMBAHASAN: Analisis pola baris dan kolom pada matriks $3 \times 3$:
 
@@ -1242,11 +1242,11 @@ SOAL: Perhatikan penalaran matriks $3 \times 3$ berikut:
 [GAMBAR: img/MEDA/figural_matriks_63.webp]
 
 Gambar yang **paling tepat** untuk melengkapi kotak tanda tanya pada matriks tersebut adalah....
-A: gabungan seluruh garis dari kolom pertama dan kolom kedua tanpa menghilangkan irisan
-B: hanya garis-garis yang beririsan (sama) antara kotak pertama dan kotak kedua pada baris ketiga
-C: garis-garis yang berbeda saja antara kotak pertama dan kotak kedua dengan warna berarsir
-D: pencerminan dari kotak pertama pada baris ketiga setelah diputar $90^\circ$ searah jarum jam
-E: pengurangan garis kotak kedua dari kotak pertama dengan penambahan bingkai lingkaran luar
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: B
 PEMBAHASAN: Amati hubungan antar-kolom pada baris pertama dan baris kedua matriks $3 \times 3$:
 
@@ -1261,11 +1261,11 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut ini:
 [GAMBAR: img/MEDA/figural_matriks_64.webp]
 
 Gambar yang **paling tepat** untuk mengisi sel kosong di baris ketiga kolom ketiga adalah....
-A: panah mengarah ke timur dengan $2$ garis melintang dan latar putih polos
-B: panah mengarah ke utara dengan $3$ garis melintang dan latar berarsir penuh
-C: panah mengarah ke selatan dengan $1$ garis melintang dan latar setengah arsir
-D: panah mengarah ke barat dengan $3$ garis melintang dan latar putih polos
-E: panah mengarah ke selatan dengan $2$ garis melintang dan latar setengah arsir
+A: opsi A
+B: opsi B
+C: opsi C
+D: opsi D
+E: opsi E
 KUNCI: E
 PEMBAHASAN: Uraikan tiga aturan multivariabel pada matriks $3 \times 3$:
 
