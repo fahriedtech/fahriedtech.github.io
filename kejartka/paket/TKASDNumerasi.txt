@@ -1,0 +1,599 @@
+JUDUL: Simulasi TKA SD/MI Matematika - Paket TKASD1
+JENJANG: SD
+MAPEL: Matematika
+DURASI: 75
+IZINKAN_REVIEW: true
+SKEMA_PGK: PARSIAL
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Pemahaman
+SOAL:
+Hasil dari $4.250 - 1.375 + 2.640$ adalah ....
+A: $5.515$
+B: $5.415$
+C: $5.615$
+D: $235$
+KUNCI: A
+PEMBAHASAN:
+Operasi pengurangan dan penjumlahan memiliki kedudukan setara sehingga dikerjakan urut dari kiri:
+$4.250 - 1.375 = 2.875$.
+Selanjutnya, $2.875 + 2.640 = 5.515$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penerapan
+SOAL:
+Perhatikan bilangan $36$ dan $54$. Pilih semua bilangan berikut yang merupakan faktor persekutuan dari $36$ dan $54$!
+A: $6$
+B: $9$
+C: $12$
+D: $18$
+KUNCI: A, B, D
+PEMBAHASAN:
+Faktor dari $36$ adalah $1, 2, 3, 4, 6, 9, 12, 18, 36$.
+Faktor dari $54$ adalah $1, 2, 3, 6, 9, 18, 27, 54$.
+Faktor persekutuan kedua bilangan tersebut adalah $1, 2, 3, 6, 9,$ dan $18$. Bilangan $12$ bukan faktor dari $54$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS:
+[KARTU: Daftar Harga Toko Alat Tulis Cerdas]
+- Buku tulis: **Rp4.500,00** per buah
+- Pensil 2B: **Rp2.500,00** per buah
+- Penghapus: **Rp1.500,00** per buah
+- Penggaris: **Rp3.000,00** per buah
+
+**Promo Spesial:** Setiap pembelian minimal $4$ buku tulis dalam satu transaksi mendapatkan potongan harga total sebesar **Rp2.000,00**.
+[/KARTU]
+SOAL:
+Berdasarkan informasi pada kartu daftar harga tersebut, tentukan kebenaran setiap pernyataan berikut!
+P1: Harga $4$ buku tulis setelah mendapat potongan promo adalah Rp16.000,00.
+P2: Uang Rp20.000,00 cukup untuk membeli $3$ buku tulis, $2$ pensil 2B, dan $1$ penggaris.
+P3: Kembalian yang diterima jika membayar Rp50.000,00 untuk membeli $5$ buku tulis dan $4$ penghapus adalah Rp23.500,00.
+KUNCI: P1=Benar, P2=Salah, P3=Benar
+PEMBAHASAN:
+- P1 Benar: $(4 \times \text{Rp4.500,00}) - \text{Rp2.000,00} = \text{Rp18.000,00} - \text{Rp2.000,00} = \text{Rp16.000,00}$.
+- P2 Salah: $(3 \times \text{Rp4.500,00}) + (2 \times \text{Rp2.500,00}) + \text{Rp3.000,00} = \text{Rp13.500,00} + \text{Rp5.000,00} + \text{Rp3.000,00} = \text{Rp21.500,00}$ (melebihi Rp20.000,00).
+- P3 Benar: Total belanja $= (5 \times \text{Rp4.500,00}) - \text{Rp2.000,00} + (4 \times \text{Rp1.500,00}) = \text{Rp22.500,00} - \text{Rp2.000,00} + \text{Rp6.000,00} = \text{Rp26.500,00}$. Kembalian $= \text{Rp50.000,00} - \text{Rp26.500,00} = \text{Rp23.500,00}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penerapan
+STIMULUS: @SAMA
+SOAL:
+Rani membawa uang sebesar Rp35.000,00 untuk membeli $4$ buku tulis dan $4$ pensil 2B di Toko Alat Tulis Cerdas. Sisa uang Rani setelah membayar belanjaan tersebut adalah ....
+A: Rp7.000,00
+B: Rp9.000,00
+C: Rp11.000,00
+D: Rp19.000,00
+KUNCI: B
+PEMBAHASAN:
+Harga $4$ buku tulis (dengan potongan promo) $= (4 \times \text{Rp4.500,00}) - \text{Rp2.000,00} = \text{Rp16.000,00}$.
+Harga $4$ pensil 2B $= 4 \times \text{Rp2.500,00} = \text{Rp10.000,00}$.
+Total belanja $= \text{Rp16.000,00} + \text{Rp10.000,00} = \text{Rp26.000,00}$.
+Sisa uang Rani $= \text{Rp35.000,00} - \text{Rp26.000,00} = \text{Rp9.000,00}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Pemahaman
+SOAL:
+Tiga lampu hias di taman kota menyala secara berkala. Lampu merah menyala setiap $12$ detik, lampu kuning setiap $15$ detik, dan lampu hijau setiap $20$ detik. Jika ketiga lampu menyala bersamaan pada pukul $08.15.00$, ketiga lampu tersebut akan menyala bersamaan lagi pada pukul ....
+A: $08.15.30$
+B: $08.16.00$
+C: $08.16.30$
+D: $08.20.00$
+KUNCI: B
+PEMBAHASAN:
+Faktorisasi prima: $12 = 2^2 \times 3$, $15 = 3 \times 5$, dan $20 = 2^2 \times 5$.
+$\text{KPK}(12, 15, 20) = 2^2 \times 3 \times 5 = 60$ detik $= 1$ menit.
+Jadi, ketiga lampu menyala bersamaan lagi pada pukul $08.15.00 + 1\text{ menit} = 08.16.00$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+SOAL:
+Panitia bakti sosial menyiapkan $72$ bungkus beras, $96$ botol minyak goreng, dan $120$ bungkus gula pasir. Seluruh barang tersebut akan dikemas ke dalam beberapa paket dengan jenis dan jumlah yang sama banyak untuk dibagikan kepada sebanyak-banyaknya keluarga. Pilih semua pernyataan yang benar terkait pembagian paket tersebut!
+A: Banyak keluarga penerima bantuan paling banyak adalah $24$ keluarga.
+B: Setiap keluarga menerima $3$ bungkus beras dan $5$ bungkus gula pasir.
+C: Setiap keluarga menerima $6$ botol minyak goreng.
+D: Jumlah seluruh barang dalam satu paket adalah $12$ barang.
+KUNCI: A, B, D
+PEMBAHASAN:
+Faktorisasi prima: $72 = 2^3 \times 3^2$, $96 = 2^5 \times 3$, $120 = 2^3 \times 3 \times 5$.
+$\text{FPB}(72, 96, 120) = 2^3 \times 3 = 24$ keluarga (A benar).
+Isi setiap paket: beras $= 72 \div 24 = 3$ bungkus, minyak goreng $= 96 \div 24 = 4$ botol (C salah), gula pasir $= 120 \div 24 = 5$ bungkus (B benar).
+Total barang per paket $= 3 + 4 + 5 = 12$ barang (D benar).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan Rasional
+LEVEL: Pemahaman
+SOAL:
+Perhatikan bagian yang diarsir pada gambar lingkaran berikut!
+
+[PECAHAN: 3/8 | lingkaran]
+
+Pecahan yang senilai dengan bagian yang diarsir pada gambar tersebut adalah ....
+A: $\frac{6}{14}$
+B: $\frac{9}{24}$
+C: $\frac{12}{28}$
+D: $\frac{15}{32}$
+KUNCI: B
+PEMBAHASAN:
+Bagian yang diarsir menyatakan pecahan $\frac{3}{8}$.
+Jika pembilang dan penyebut dikalikan $3$, diperoleh $\frac{3 \times 3}{8 \times 3} = \frac{9}{24}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Bilangan Rasional
+LEVEL: Penerapan
+SOAL:
+Perhatikan bagian yang diarsir pada gambar berikut!
+
+[PECAHAN: 4/5 | persegi]
+
+Pilih semua bilangan yang memiliki nilai sama dengan bagian yang diarsir pada gambar tersebut!
+A: $0,8$
+B: $80\%$
+C: $0,45$
+D: $\frac{16}{20}$
+KUNCI: A, B, D
+PEMBAHASAN:
+Bagian yang diarsir menunjukkan pecahan $\frac{4}{5}$.
+Bentuk desimal: $\frac{4}{5} = \frac{8}{10} = 0,8$ (A benar, C salah).
+Bentuk persen: $0,8 \times 100\% = 80\%$ (B benar).
+Pecahan senilai: $\frac{4 \times 4}{5 \times 4} = \frac{16}{20}$ (D benar).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan Rasional
+LEVEL: Penerapan
+SOAL:
+Ibu memiliki persediaan tepung terigu sebanyak $2\frac{1}{2}\text{ kg}$. Sebanyak $1,25\text{ kg}$ tepung digunakan untuk membuat kue bolu, kemudian Ibu membeli lagi tepung terigu sebanyak $\frac{3}{4}\text{ kg}$. Persediaan tepung terigu Ibu sekarang adalah ....
+A: $1\frac{1}{2}\text{ kg}$
+B: $1\frac{3}{4}\text{ kg}$
+C: $2\text{ kg}$
+D: $2\frac{1}{4}\text{ kg}$
+KUNCI: C
+PEMBAHASAN:
+Ubah seluruh bilangan ke bentuk desimal atau pecahan biasa:
+$2\frac{1}{2} - 1,25 + \frac{3}{4} = 2,5 - 1,25 + 0,75 = 1,25 + 0,75 = 2\text{ kg}$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Bilangan Rasional
+LEVEL: Penalaran
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS:
+[KARTU: Resep Adonan Bolu Kukus (Takaran 1 Loyang)]
+- Tepung terigu: **$0,4\text{ kg}$**
+- Gula pasir: **$\frac{1}{4}\text{ kg}$**
+- Mentega cair: **$150\text{ gram}$**
+- Susu cair: **$0,25\text{ liter}$**
+[/KARTU]
+SOAL:
+Berdasarkan takaran resep bolu kukus tersebut, tentukan kesesuaian setiap pernyataan berikut!
+P1: Takaran gula pasir untuk $1$ loyang sama beratnya dengan $250\text{ gram}$.
+P2: Untuk membuat $3$ loyang bolu kukus, dibutuhkan $1,5\text{ kg}$ tepung terigu.
+P3: Selisih berat tepung terigu dan mentega cair pada takaran $1$ loyang adalah $250\text{ gram}$.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+PEMBAHASAN:
+- P1 Sesuai: $\frac{1}{4}\text{ kg} = \frac{1}{4} \times 1.000\text{ gram} = 250\text{ gram}$.
+- P2 Tidak Sesuai: $3 \times 0,4\text{ kg} = 1,2\text{ kg}$ tepung terigu.
+- P3 Sesuai: Tepung terigu $0,4\text{ kg} = 400\text{ gram}$. Selisihnya dengan mentega cair adalah $400 - 150 = 250\text{ gram}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan Rasional
+LEVEL: Penerapan
+STIMULUS: @SAMA
+SOAL:
+Jika Sinta ingin membuat $2\frac{1}{2}$ loyang bolu kukus menggunakan resep tersebut, total susu cair yang diperlukan adalah ....
+A: $0,50\text{ liter}$
+B: $0,625\text{ liter}$
+C: $0,75\text{ liter}$
+D: $1,25\text{ liter}$
+KUNCI: B
+PEMBAHASAN:
+Takaran susu cair untuk $1$ loyang adalah $0,25\text{ liter}$.
+Untuk $2\frac{1}{2} = 2,5$ loyang, susu cair yang diperlukan $= 2,5 \times 0,25 = 0,625\text{ liter}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Bilangan Rasional
+LEVEL: Penalaran
+SOAL:
+Diketahui empat bilangan pecahan berikut: $\frac{5}{8}$; $65\%$; $0,6$; dan $\frac{2}{3}$. Pilih semua pernyataan yang benar mengenai perbandingan keempat bilangan tersebut!
+A: Bilangan yang nilainya paling kecil adalah $0,6$.
+B: Nilai $\frac{5}{8}$ lebih besar daripada $65\%$.
+C: Bilangan yang nilainya paling besar adalah $\frac{2}{3}$.
+D: Selisih antara $65\%$ dan $0,6$ adalah $\frac{1}{20}$.
+KUNCI: A, C, D
+PEMBAHASAN:
+Ubah seluruh bilangan ke bentuk desimal tiga angka di belakang koma:
+- $\frac{5}{8} = 0,625$
+- $65\% = 0,650$
+- $0,6 = 0,600$
+- $\frac{2}{3} \approx 0,667$
+Urutan dari terkecil ke terbesar adalah $0,6$; $\frac{5}{8}$; $65\%$; $\frac{2}{3}$.
+Maka A benar, B salah ($0,625$ lebih kecil dari $0,650$), C benar, dan D benar karena $0,65 - 0,60 = 0,05 = \frac{5}{100} = \frac{1}{20}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri
+LEVEL: Pemahaman
+SOAL:
+Perhatikan gambar bangun trapesium siku-siku berikut!
+
+[SVG]
+<svg viewBox="0 0 240 135" width="240" height="135">
+  <polygon points="40,25 140,25 200,105 40,105" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+  <rect x="40" y="91" width="14" height="14" fill="none" stroke="#b45309" stroke-width="1.8"/>
+  <text x="90" y="18" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">10 cm</text>
+  <text x="120" y="124" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">16 cm</text>
+  <text x="19" y="68" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">8 cm</text>
+</svg>
+[/SVG]
+
+Luas bangun trapesium pada gambar di atas adalah ....
+A: $80\text{ cm}^2$
+B: $104\text{ cm}^2$
+C: $128\text{ cm}^2$
+D: $208\text{ cm}^2$
+KUNCI: B
+PEMBAHASAN:
+Luas trapesium $= \frac{(\text{sisi atas} + \text{sisi bawah}) \times \text{tinggi}}{2} = \frac{(10 + 16) \times 8}{2} = \frac{26 \times 8}{2} = 104\text{ cm}^2$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Geometri
+LEVEL: Penerapan
+SOAL:
+Perhatikan bangun datar gabungan persegi dan setengah lingkaran berikut ($\pi = \frac{22}{7}$)!
+
+[SVG]
+<svg viewBox="0 0 230 150" width="230" height="150">
+  <path d="M 40,25 L 130,25 A 45,45 0 0,1 130,115 L 40,115 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <line x1="130" y1="25" x2="130" y2="115" stroke="#15803d" stroke-width="1.8" stroke-dasharray="4,4"/>
+  <text x="85" y="18" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">14 cm</text>
+  <text x="18" y="74" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">14 cm</text>
+</svg>
+[/SVG]
+
+Pilih semua pernyataan yang benar mengenai bangun gabungan tersebut!
+A: Luas bagian persegi adalah $196\text{ cm}^2$.
+B: Luas daerah setengah lingkaran adalah $154\text{ cm}^2$.
+C: Luas total bangun gabungan tersebut adalah $273\text{ cm}^2$.
+D: Keliling bangun gabungan tersebut adalah $64\text{ cm}$.
+KUNCI: A, C, D
+PEMBAHASAN:
+- Luas persegi $= 14 \times 14 = 196\text{ cm}^2$ (A benar).
+- Diameter lingkaran $= 14\text{ cm}$, maka jari-jari $r = 7\text{ cm}$. Luas setengah lingkaran $= \frac{1}{2} \times \frac{22}{7} \times 7 \times 7 = 77\text{ cm}^2$ (B salah).
+- Luas total $= 196 + 77 = 273\text{ cm}^2$ (C benar).
+- Keliling bangun gabungan $= (3 \times 14) + (\frac{1}{2} \times \frac{22}{7} \times 14) = 42 + 22 = 64\text{ cm}$ (D benar).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri
+LEVEL: Penerapan
+SOAL:
+Suatu bangun datar memiliki ciri-ciri sebagai berikut:
+1. Memiliki empat sisi yang sama panjang.
+2. Sudut-sudut yang berhadapan sama besar, tetapi bukan sudut siku-siku.
+3. Kedua diagonalnya berpotongan tegak lurus dan tidak sama panjang.
+
+Bangun datar yang memiliki seluruh sifat tersebut adalah ....
+A: persegi
+B: persegi panjang
+C: belah ketupat
+D: layang-layang
+KUNCI: C
+PEMBAHASAN:
+Belah ketupat memiliki empat sisi sama panjang, sudut berhadapan sama besar (bukan $90^\circ$), serta dua diagonal berbeda panjang yang berpotongan saling tegak lurus.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Geometri
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS:
+Sebuah akuarium kaca berbentuk balok tanpa tutup memiliki ukuran seperti tampak pada gambar berikut:
+
+[SVG]
+<svg viewBox="0 0 250 155" width="250" height="155">
+  <polygon points="35,55 155,55 155,125 35,125" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <polygon points="35,55 75,30 195,30 155,55" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+  <polygon points="155,55 195,30 195,100 155,125" fill="#7dd3fc" stroke="#0369a1" stroke-width="2"/>
+  <text x="95" y="142" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">60 cm</text>
+  <text x="188" y="122" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">40 cm</text>
+  <text x="220" y="68" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">50 cm</text>
+</svg>
+[/SVG]
+SOAL:
+Berdasarkan ukuran akuarium pada gambar tersebut ($1\text{ liter} = 1.000\text{ cm}^3$), tentukan kebenaran setiap pernyataan berikut!
+P1: Volume maksimal air yang dapat ditampung akuarium adalah $120\text{ liter}$.
+P2: Jika akuarium diisi air setinggi $\frac{3}{5}$ bagian, volume air di dalamnya adalah $72\text{ liter}$.
+P3: Luas alas akuarium tersebut adalah $2.000\text{ cm}^2$.
+KUNCI: P1=Benar, P2=Benar, P3=Salah
+PEMBAHASAN:
+- P1 Benar: Volume maksimal $= 60 \times 40 \times 50 = 120.000\text{ cm}^3 = 120\text{ liter}$.
+- P2 Benar: Volume $\frac{3}{5}$ bagian $= \frac{3}{5} \times 120\text{ liter} = 72\text{ liter}$.
+- P3 Salah: Luas alas $= \text{panjang} \times \text{lebar} = 60 \times 40 = 2.400\text{ cm}^2$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Ke dalam akuarium tersebut yang mula-mula berisi air setinggi $30\text{ cm}$ dimasukkan beberapa batu hias sehingga ketinggian air naik menjadi $34\text{ cm}$. Volume seluruh batu hias yang dimasukkan adalah ....
+A: $2.400\text{ cm}^3$
+B: $4.800\text{ cm}^3$
+C: $9.600\text{ cm}^3$
+D: $12.000\text{ cm}^3$
+KUNCI: C
+PEMBAHASAN:
+Volume batu hias sama dengan volume kenaikan air di dalam akuarium.
+Kenaikan tinggi air $= 34\text{ cm} - 30\text{ cm} = 4\text{ cm}$.
+Volume batu hias $= 60 \times 40 \times 4 = 9.600\text{ cm}^3$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri
+LEVEL: Pemahaman
+SOAL:
+Sebuah kotak kado berbentuk kubus memiliki luas permukaan $384\text{ cm}^2$. Panjang rusuk kotak kado tersebut adalah ....
+A: $6\text{ cm}$
+B: $8\text{ cm}$
+C: $12\text{ cm}$
+D: $16\text{ cm}$
+KUNCI: B
+PEMBAHASAN:
+Luas permukaan kubus $= 6 \times s^2 = 384\text{ cm}^2$.
+$s^2 = 384 \div 6 = 64$, sehingga panjang rusuk $s = \sqrt{64} = 8\text{ cm}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Pengukuran
+LEVEL: Pemahaman
+SOAL:
+Sebuah truk mengangkut $2,4\text{ ton}$ beras, $8,5\text{ kuintal}$ gula pasir, dan $350\text{ kg}$ tepung terigu. Berat seluruh muatan truk tersebut adalah ....
+A: $3.250\text{ kg}$
+B: $3.500\text{ kg}$
+C: $3.600\text{ kg}$
+D: $3.750\text{ kg}$
+KUNCI: C
+PEMBAHASAN:
+Konversikan semua satuan berat ke kilogram ($\text{kg}$):
+$2,4\text{ ton} = 2,4 \times 1.000 = 2.400\text{ kg}$.
+$8,5\text{ kuintal} = 8,5 \times 100 = 850\text{ kg}$.
+Total berat muatan $= 2.400 + 850 + 350 = 3.600\text{ kg}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Pengukuran
+LEVEL: Penerapan
+SOAL:
+Pak Budi memiliki lahan pertanian seluas $0,45\text{ hektare}$. Lahan tersebut digunakan seluas $1.800\text{ m}^2$ untuk menanam jagung, $15\text{ are}$ untuk menanam cabai, dan sisanya dibuat kolam ikan ($1\text{ hektare} = 10.000\text{ m}^2$ dan $1\text{ are} = 100\text{ m}^2$). Pilih semua pernyataan yang benar!
+A: Luas seluruh lahan Pak Budi adalah $4.500\text{ m}^2$.
+B: Lahan yang ditanami jagung lebih sempit daripada lahan cabai.
+C: Luas kolam ikan adalah $1.200\text{ m}^2$.
+D: Luas kolam ikan setara dengan $12\text{ are}$.
+KUNCI: A, C, D
+PEMBAHASAN:
+- Luas total lahan $= 0,45 \times 10.000 = 4.500\text{ m}^2$ (A benar).
+- Lahan jagung $= 1.800\text{ m}^2$ dan lahan cabai $= 15 \times 100 = 1.500\text{ m}^2$, sehingga lahan jagung lebih luas (B salah).
+- Luas kolam ikan $= 4.500 - (1.800 + 1.500) = 4.500 - 3.300 = 1.200\text{ m}^2$ (C benar), atau setara dengan $1.200 \div 100 = 12\text{ are}$ (D benar).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Pengukuran
+LEVEL: Penerapan
+SOAL:
+Perhatikan gambar jam dinding yang menunjukkan pukul $02.30$ berikut!
+
+[SVG]
+<svg viewBox="0 0 150 150" width="150" height="150">
+  <circle cx="75" cy="75" r="62" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
+  <text x="75" y="28" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">12</text>
+  <text x="124" y="79" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+  <text x="75" y="130" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+  <text x="26" y="79" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">9</text>
+  <line x1="75" y1="75" x2="107" y2="66" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="75" y1="75" x2="75" y2="122" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="75" cy="75" r="4" fill="#1e293b"/>
+</svg>
+[/SVG]
+
+Besar sudut terkecil yang dibentuk oleh jarum pendek dan jarum panjang pada pukul $02.30$ adalah ....
+A: $90^\circ$
+B: $105^\circ$
+C: $120^\circ$
+D: $135^\circ$
+KUNCI: B
+PEMBAHASAN:
+Setiap jarak antarangka pada jam bernilai $\frac{360^\circ}{12} = 30^\circ$.
+Pada pukul $02.30$, jarum panjang menunjuk tepat di angka $6$, sedangkan jarum pendek berada tepat di tengah antara angka $2$ dan $3$ ($2,5$).
+Jarak keduanya adalah $6 - 2,5 = 3,5$ bagian angka, sehingga besar sudut terkecilnya $= 3,5 \times 30^\circ = 105^\circ$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Pengukuran
+LEVEL: Penalaran
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS:
+[KARTU: Jadwal Perjalanan Kereta Api Argo Dwipangga]
+Rute: **Stasiun Gambir - Stasiun Solo Balapan** (Jarak tempuh: **$600\text{ km}$**)
+- Berangkat Gambir: pukul **$09.15$ WIB**
+- Tiba Cirebon: pukul **$11.35$ WIB** (berhenti $5$ menit)
+- Tiba Purwokerto: pukul **$13.40$ WIB** (berhenti $10$ menit)
+- Tiba Yogyakarta: pukul **$15.55$ WIB** (berhenti $5$ menit)
+- Tiba Solo Balapan: pukul **$16.45$ WIB**
+[/KARTU]
+SOAL:
+Berdasarkan jadwal perjalanan kereta api tersebut, tentukan kesesuaian setiap pernyataan berikut!
+P1: Lama perjalanan kereta dari Stasiun Gambir hingga tiba di Stasiun Cirebon adalah $2\text{ jam } 20\text{ menit}$.
+P2: Total waktu berhenti kereta di tiga stasiun transit adalah $20\text{ menit}$.
+P3: Lama perjalanan kereta dari Stasiun Purwokerto hingga tiba di Stasiun Solo Balapan adalah $3\text{ jam } 15\text{ menit}$.
+KUNCI: P1=Sesuai, P2=Sesuai, P3=Tidak Sesuai
+PEMBAHASAN:
+- P1 Sesuai: $11.35 - 09.15 = 2\text{ jam } 20\text{ menit}$.
+- P2 Sesuai: Total waktu berhenti $= 5 + 10 + 5 = 20\text{ menit}$.
+- P3 Tidak Sesuai: $16.45 - 13.40 = 3\text{ jam } 5\text{ menit}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Pengukuran
+LEVEL: Penerapan
+STIMULUS: @SAMA
+SOAL:
+Kecepatan rata-rata kereta api tersebut dari Stasiun Gambir hingga tiba di Stasiun Solo Balapan (termasuk waktu berhenti di stasiun transit) adalah ....
+A: $75\text{ km/jam}$
+B: $80\text{ km/jam}$
+C: $85\text{ km/jam}$
+D: $90\text{ km/jam}$
+KUNCI: B
+PEMBAHASAN:
+Total waktu tempuh dari pukul $09.15$ hingga pukul $16.45$ adalah $7\text{ jam } 30\text{ menit} = 7,5\text{ jam}$.
+Kecepatan rata-rata $= \frac{\text{jarak}}{\text{waktu}} = \frac{600\text{ km}}{7,5\text{ jam}} = 80\text{ km/jam}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Pengukuran
+LEVEL: Penalaran
+SOAL:
+Sebuah tandon air kosong berkapasitas $900\text{ liter}$ diisi air melalui kran dengan debit $15\text{ liter/menit}$ selama $40\text{ menit}$. Setelah itu, kran ditutup dan air di dalam tandon digunakan sebanyak $240\text{ liter}$. Pilih semua pernyataan yang benar!
+A: Volume air yang mengalir dari kran selama $40\text{ menit}$ adalah $600\text{ liter}$.
+B: Sisa air di dalam tandon setelah digunakan adalah $360\text{ liter}$.
+C: Tandon air tersebut kini terisi setengah bagian.
+D: Diperlukan tambahan $540\text{ liter}$ air agar tandon terisi penuh.
+KUNCI: A, B, D
+PEMBAHASAN:
+- Volume air masuk $= \text{debit} \times \text{waktu} = 15 \times 40 = 600\text{ liter}$ (A benar).
+- Sisa air setelah digunakan $= 600 - 240 = 360\text{ liter}$ (B benar).
+- Bagian yang terisi $= \frac{360}{900} = \frac{2}{5}$ bagian, bukan setengah bagian (C salah).
+- Tambahan air untuk memenuhi tandon $= 900 - 360 = 540\text{ liter}$ (D benar).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data
+LEVEL: Pemahaman
+STIMULUS:
+Petugas perpustakaan SD Harapan mencatat banyak siswa yang berkunjung selama lima hari sekolah dalam diagram batang berikut:
+
+[GRAFIK: batang | Judul: Pengunjung Perpustakaan SD Harapan (Orang) | Senin:42, Selasa:38, Rabu:55, Kamis:47, Jumat:68]
+SOAL:
+Jumlah seluruh siswa yang berkunjung ke perpustakaan dari hari Senin sampai Jumat adalah ....
+A: $240$ orang
+B: $250$ orang
+C: $255$ orang
+D: $260$ orang
+KUNCI: B
+PEMBAHASAN:
+Jumlah pengunjung $= 42 + 38 + 55 + 47 + 68 = 250$ orang.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Data
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan diagram batang pengunjung perpustakaan tersebut, tentukan kebenaran setiap pernyataan berikut!
+P1: Rata-rata banyak pengunjung perpustakaan setiap hari adalah $50$ orang.
+P2: Banyak pengunjung pada hari Kamis berada di atas rata-rata harian.
+P3: Selisih pengunjung terbanyak dan tersedikit adalah $30$ orang.
+KUNCI: P1=Benar, P2=Salah, P3=Benar
+PEMBAHASAN:
+- P1 Benar: Rata-rata $= \frac{250}{5} = 50$ orang.
+- P2 Salah: Pengunjung hari Kamis berjumlah $47$ orang, yang nilainya di bawah rata-rata harian ($50$ orang).
+- P3 Benar: Pengunjung terbanyak pada hari Jumat ($68$ orang) dan tersedikit pada hari Selasa ($38$ orang). Selisihnya $= 68 - 38 = 30$ orang.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data
+LEVEL: Penalaran
+STIMULUS:
+Hasil pengamatan perubahan suhu udara di Kota Bandung dari pagi hingga sore hari disajikan pada grafik garis berikut:
+
+[GRAFIK: garis | Judul: Suhu Udara Kota Bandung (°C) | 06.00:18, 09.00:22, 12.00:27, 15.00:25, 18.00:20]
+SOAL:
+Kenaikan suhu udara tertinggi terjadi pada rentang waktu ....
+A: pukul $06.00$ sampai $09.00$
+B: pukul $09.00$ sampai $12.00$
+C: pukul $12.00$ sampai $15.00$
+D: pukul $15.00$ sampai $18.00$
+KUNCI: B
+PEMBAHASAN:
+- Pukul $06.00 - 09.00$: naik $22 - 18 = 4^\circ\text{C}$.
+- Pukul $09.00 - 12.00$: naik $27 - 22 = 5^\circ\text{C}$ (kenaikan tertinggi).
+- Pukul $12.00 - 15.00$ dan $15.00 - 18.00$: suhu mengalami penurunan.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Data
+LEVEL: Penerapan
+STIMULUS:
+Diagram lingkaran berikut menunjukkan data kegemaran olahraga dari $120$ siswa kelas VI SD Merdeka:
+
+[GRAFIK: lingkaran | Judul: Kegemaran Olahraga 120 Siswa (%) | Sepak Bola:35, Renang:25, Bulu Tangkis:20, Basket:20]
+SOAL:
+Pilih semua pernyataan yang sesuai dengan data pada diagram lingkaran tersebut!
+A: Banyak siswa yang gemar sepak bola adalah $42$ anak.
+B: Selisih siswa yang gemar renang dan bulu tangkis adalah $6$ anak.
+C: Banyak siswa yang gemar basket adalah $20$ anak.
+D: Jumlah siswa yang gemar bulu tangkis dan basket adalah $48$ anak.
+KUNCI: A, B, D
+PEMBAHASAN:
+- Sepak bola $= 35\% \times 120 = 42$ anak (A benar).
+- Renang $= 25\% \times 120 = 30$ anak dan bulu tangkis $= 20\% \times 120 = 24$ anak. Selisihnya $= 30 - 24 = 6$ anak (B benar).
+- Basket $= 20\% \times 120 = 24$ anak, bukan $20$ anak (C salah).
+- Jumlah bulu tangkis dan basket $= 24 + 24 = 48$ anak (D benar).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data
+LEVEL: Penerapan
+SOAL:
+Nilai rata-rata ulangan Matematika dari $8$ orang siswa adalah $82$. Setelah $2$ orang siswa mengikuti ulangan susulan, nilai rata-ratanya meningkat menjadi $84$. Jika kedua siswa susulan tersebut memperoleh nilai yang sama, nilai masing-masing siswa susulan adalah ....
+A: $86$
+B: $90$
+C: $92$
+D: $94$
+KUNCI: C
+PEMBAHASAN:
+Jumlah nilai awal ($8$ siswa) $= 8 \times 82 = 656$.
+Jumlah nilai setelah susulan ($10$ siswa) $= 10 \times 84 = 840$.
+Jumlah nilai $2$ siswa susulan $= 840 - 656 = 184$.
+Nilai masing-masing siswa susulan $= 184 \div 2 = 92$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Data
+LEVEL: Penalaran
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS:
+[KARTU: Catatan Hasil Panen Kebun Buah Makmur]
+- **Mangga:** Senin $45\text{ kg}$, Rabu $55\text{ kg}$, Jumat $50\text{ kg}$
+- **Jeruk:** Senin $40\text{ kg}$, Rabu $35\text{ kg}$, Jumat $45\text{ kg}$
+- **Jambu:** Senin $30\text{ kg}$, Rabu $40\text{ kg}$, Jumat $35\text{ kg}$
+[/KARTU]
+SOAL:
+Berdasarkan catatan hasil panen tersebut, tentukan kesesuaian setiap pernyataan berikut!
+P1: Rata-rata hasil panen mangga pada setiap hari panen adalah $50\text{ kg}$.
+P2: Hasil panen tertinggi terjadi pada hari Jumat dengan total $135\text{ kg}$.
+P3: Modus jenis buah berdasarkan berat total hasil panen adalah buah mangga.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+PEMBAHASAN:
+- P1 Sesuai: Total panen mangga $= 45 + 55 + 50 = 150\text{ kg}$, sehingga rata-ratanya $= 150 \div 3 = 50\text{ kg}$.
+- P2 Tidak Sesuai: Total panen Senin $= 115\text{ kg}$, Rabu $= 130\text{ kg}$, dan Jumat $= 50 + 45 + 35 = 130\text{ kg}$.
+- P3 Sesuai: Total panen mangga ($150\text{ kg}$) paling banyak dibandingkan jeruk ($120\text{ kg}$) dan jambu ($105\text{ kg}$).
