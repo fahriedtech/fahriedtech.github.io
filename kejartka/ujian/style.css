@@ -1,0 +1,346 @@
+/* =========================================================================
+   Kejar TKA — Stylesheet Khusus Ruang Ujian & Laporan Hasil (ujian/style.css)
+   ========================================================================= */
+
+/* 1. Scrollbar Halus (Wacana, Modal Navigasi, & Tabel) */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 2. Kontrol Ukuran Teks (A- / A / A+) */
+.font-size-btn.active {
+  background-color: #0b3d91;
+  color: #ffffff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.12);
+}
+
+.exam-content.font-size-sm {
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.65;
+}
+
+.exam-content.font-size-md {
+  font-size: 1rem; /* 16px */
+  line-height: 1.7;
+}
+
+.exam-content.font-size-lg {
+  font-size: 1.1875rem; /* 19px */
+  line-height: 1.75;
+}
+
+.exam-content.font-size-sm .option-label-text {
+  font-size: 0.875rem;
+}
+
+.exam-content.font-size-md .option-label-text {
+  font-size: 0.95rem;
+}
+
+.exam-content.font-size-lg .option-label-text {
+  font-size: 1.125rem;
+}
+
+/* 3. Tata Letak Split-Screen Wacana & Soal (Pusmendik Style) */
+#exam-split-container {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 1024px) {
+  #exam-split-container.has-stimulus {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  }
+
+  #exam-split-container.has-stimulus #stimulus-panel {
+    position: sticky;
+    top: 7.5rem;
+  }
+
+  #exam-split-container.has-stimulus .stimulus-scroll {
+    max-height: calc(100vh - 13.75rem);
+    overflow-y: auto;
+  }
+}
+
+/* 4. Format Konten Wacana, Tabel, Grafik, & Rumus KaTeX */
+#stimulus-content p + p,
+#question-content p + p {
+  margin-top: 0.75rem;
+}
+
+#stimulus-content ul,
+#question-content ul {
+  list-style-type: disc;
+  padding-left: 1.4rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#stimulus-content ol,
+#question-content ol {
+  list-style-type: decimal;
+  padding-left: 1.4rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#stimulus-content blockquote {
+  border-left: 3px solid #0b3d91;
+  background-color: #f8fafc;
+  padding: 0.75rem 1rem;
+  border-radius: 0 0.75rem 0.75rem 0;
+  color: #334155;
+}
+
+/* Tabel di dalam wacana atau soal */
+.soal-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5e1;
+}
+
+.soal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+
+.soal-table th {
+  background-color: #0b3d91;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.soal-table td {
+  padding: 0.55rem 0.85rem;
+  border-top: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.soal-table tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+/* Gambar & SVG interaktif */
+.zoomable-media {
+  cursor: zoom-in;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.zoomable-media:hover {
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.1);
+}
+
+/* Rumus Matematika KaTeX agar tidak melebar keluar layar HP */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+  margin: 0.5rem 0;
+}
+
+/* 5. Kartu Pilihan Jawaban (PG & PGK MCMA) */
+.option-card {
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff;
+  border-radius: 0.875rem;
+  padding: 0.85rem 1rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.option-card:hover {
+  border-color: #64748b;
+  background-color: #f8fafc;
+}
+
+.option-card.selected {
+  border-color: #0b3d91;
+  background-color: #eff6ff;
+  box-shadow: 0 0 0 1px #0b3d91;
+}
+
+.option-badge {
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 0.55rem;
+  border: 1.5px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #334155;
+  font-weight: 800;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.option-card.selected .option-badge {
+  border-color: #0b3d91;
+  background-color: #0b3d91;
+  color: #ffffff;
+}
+
+/* Checkbox indikator khusus PGK MCMA */
+.mcma-box {
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 0.4rem;
+  border: 2px solid #94a3b8;
+  background-color: #ffffff;
+  color: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.option-card.selected .mcma-box {
+  border-color: #0b3d91;
+  background-color: #0b3d91;
+  color: #ffffff;
+}
+
+/* 6. Tabel PGK Kategori (Benar/Salah atau Sesuai/Tidak Sesuai) */
+.pgk-kategori-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 0.875rem;
+  border: 1.5px solid #cbd5e1;
+}
+
+.pgk-kategori-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pgk-kategori-table thead th {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  font-weight: 800;
+  font-size: 0.8rem;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1.5px solid #cbd5e1;
+}
+
+.pgk-kategori-table tbody td {
+  padding: 0.75rem 0.9rem;
+  border-top: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.pgk-kategori-table tbody tr:hover td {
+  background-color: #f8fafc;
+}
+
+.pgk-radio-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.pgk-radio-label:hover {
+  background-color: #e2e8f0;
+}
+
+.pgk-radio-label input[type="radio"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: #0b3d91;
+  cursor: pointer;
+}
+
+/* 7. Status Tombol Ragu-Ragu & Timer */
+#btn-ragu.is-ragu {
+  background-color: #f59e0b;
+  border-color: #d97706;
+  color: #0f172a;
+}
+
+#btn-ragu.is-ragu #ragu-indicator {
+  background-color: #0f172a;
+  border-color: #0f172a;
+  color: #fbbf24;
+}
+
+#exam-timer-box.timer-warning {
+  background-color: rgba(245, 158, 11, 0.25);
+  border-color: #fbbf24;
+}
+
+#exam-timer-box.timer-danger {
+  background-color: rgba(225, 29, 72, 0.35);
+  border-color: #fda4af;
+  animation: pulseTimer 1.2s infinite;
+}
+
+@keyframes pulseTimer {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.72;
+  }
+}
+
+/* 8. Tab Filter Pembahasan di Halaman Hasil */
+.review-filter-btn.active {
+  background-color: #0b3d91;
+  color: #ffffff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.12);
+}
+
+/* 9. Mode Cetak / Simpan PDF Laporan Hasil */
+@media print {
+  body {
+    background-color: #ffffff !important;
+  }
+
+  .no-print,
+  #modal-nav,
+  #modal-confirm,
+  #modal-image {
+    display: none !important;
+  }
+
+  #view-result {
+    display: block !important;
+  }
+
+  .review-item-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
