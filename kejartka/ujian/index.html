@@ -160,7 +160,7 @@
             class="flex-1 bg-[#0b3d91] hover:bg-[#082d6b] text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition">
             Coba Muat Ulang
           </button>
-          <a href="index.html"
+          <a href="../index.html"
             class="flex-1 text-center bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition">
             Kembali ke Beranda
           </a>
@@ -256,7 +256,6 @@
     <!-- Konten Utama Ujian (Adaptif 1 Kolom / Split-Screen 2 Kolom) -->
     <main class="flex-1 max-w-7xl w-full mx-auto p-3 sm:p-5 pb-24">
       <div id="exam-content-shell" class="exam-font-md">
-        <!-- Layout Wrapper diubah dinamis oleh JS: 1 kolom atau 2 kolom split-screen -->
         <div id="exam-layout-grid" class="grid grid-cols-1 gap-4 items-start">
           <!-- Panel Kiri: Stimulus / Wacana (tampil jika soal punya stimulus) -->
           <div id="exam-stimulus-panel" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col lg:max-h-[calc(100vh-14rem)]">
@@ -300,7 +299,6 @@
     <!-- Footer Navigasi 3 Tombol Ala Try Out TKA Pusmendik -->
     <footer class="fixed bottom-0 inset-x-0 z-20 bg-white border-t border-slate-200 shadow-[0_-4px_12px_rgba(15,23,42,0.06)]">
       <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-4">
-        <!-- Tombol Kiri: Soal Sebelumnya -->
         <button id="btn-prev-q" type="button"
           class="inline-flex items-center justify-center gap-1.5 bg-rose-600 hover:bg-rose-700 disabled:bg-slate-200 disabled:text-slate-400 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-5 py-2.5 rounded-xl transition shadow-sm">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -310,7 +308,6 @@
           <span class="sm:hidden">Sebelumnya</span>
         </button>
 
-        <!-- Tombol Tengah: Ragu-ragu (Kuning khas Pusmendik) -->
         <button id="btn-toggle-ragu" type="button"
           class="inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-500 text-slate-950 text-xs sm:text-sm font-extrabold px-4 sm:px-6 py-2.5 rounded-xl transition shadow-sm border-2 border-amber-500/80 select-none">
           <span id="ragu-checkbox-box" class="w-4 h-4 rounded bg-white border-2 border-slate-700 flex items-center justify-center shrink-0">
@@ -321,7 +318,6 @@
           <span>Ragu-ragu</span>
         </button>
 
-        <!-- Tombol Kanan: Soal Berikutnya / Selesai Tes -->
         <button id="btn-next-q" type="button"
           class="inline-flex items-center justify-center gap-1.5 bg-[#0b3d91] hover:bg-[#082d6b] text-white text-xs sm:text-sm font-bold px-3.5 sm:px-5 py-2.5 rounded-xl transition shadow-sm">
           <span id="btn-next-q-label">Soal Berikutnya</span>
@@ -678,14 +674,14 @@
     </div>
   </div>
 
-  <!-- ==================== JAVASCRIPT HALAMAN UJIAN ==================== -->
+  <!-- ==================== JAVASCRIPT HALAMAN UJIAN (ujian/index.html) ==================== -->
   <script>
     /* =========================================================================
        1. KONFIGURASI UTAMA & INTEGRASI GOOGLE FORMS
        ========================================================================= */
     const APP_CONFIG = {
       PLATFORM_NAME: 'Kejar TKA',
-      HOME_PAGE_URL: 'index.html'
+      HOME_PAGE_URL: '../index.html'
     };
 
     const PAKET_CONFIG = {
@@ -1331,10 +1327,13 @@
       text = text.replace(/\[JAM:\s*([^\]]+?)\s*\]/gi, (_, spec) => addToken(renderClockSvg(spec)));
       text = text.replace(/\[GARIS_BILANGAN:\s*([^\]]+?)\s*\]/gi, (_, spec) => addToken(renderNumberLineSvg(spec)));
 
-      // 5. Fallback Gambar jika digunakan
+      // 5. Fallback Gambar jika digunakan (otomatis diarahkan ke ../ dari folder ujian/)
       text = text.replace(/\[GAMBAR:\s*([^\]]+?)\s*\]/gi, (_, rawPath) => {
-        const cleanPath = rawPath.trim();
+        let cleanPath = rawPath.trim();
         if (/^javascript:/i.test(cleanPath)) return '';
+        if (!/^(https?:\/\/|data:|\/|\.\.\/)/i.test(cleanPath)) {
+          cleanPath = '../' + cleanPath;
+        }
         const safePath = escapeHtml(cleanPath);
         return addToken(
           `<div class="my-3"><img src="${safePath}" data-path="${safePath}" alt="Ilustrasi Soal" loading="lazy" onerror="handleImgError(this)" class="max-w-full max-h-80 rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm object-contain" /></div>`
@@ -1457,7 +1456,7 @@
     }
 
     /* =========================================================================
-       7. FETCH & PARSER BANK SOAL (.TXT) TKA (PG, PGK_MCMA, PGK_KATEGORI)
+       7. FETCH & PARSER BANK SOAL (.TXT) TKA (../paket/<TOKEN>.txt)
        ========================================================================= */
     function getKnownTokens() {
       return [...PAKET_CONFIG.SD.tokens, ...PAKET_CONFIG.SMP.tokens];
@@ -1479,7 +1478,7 @@
       for (const tok of candidateSet) {
         try {
           const bust = `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
-          const res = await fetch(`paket/${encodeURIComponent(tok)}.txt?v=${bust}`, {
+          const res = await fetch(`../paket/${encodeURIComponent(tok)}.txt?v=${bust}`, {
             cache: 'no-store',
             headers: { 'Cache-Control': 'no-cache, no-store, must-revalidate', Pragma: 'no-cache' }
           });
