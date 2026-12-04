@@ -1,0 +1,560 @@
+JUDUL: Simulasi TKA SD/MI Bahasa Indonesia - Paket TKASD1
+JENJANG: SD
+MAPEL: Bahasa Indonesia
+DURASI: 75
+IZINKAN_REVIEW: true
+SKEMA_PGK: PARSIAL
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS:
+[KARTU: Pengumuman Lomba Kelas Asri SD Nusantara]
+Dalam rangka memperingati Hari Bumi, SD Nusantara mengadakan **Lomba Kelas Asri** untuk kelas I sampai kelas VI pada hari **Sabtu, 18 April 2026**.
+Kriteria penilaian meliputi kebersihan lantai, kerapian pojok baca, serta pengelolaan tempat sampah terpilah (organik dan anorganik).
+Setiap kelas diperbolehkan menghias teras dengan **maksimal 6 pot tanaman hias** dan dilarang menggunakan hiasan berbahan plastik sekali pakai.
+Penilaian dilaksanakan oleh dewan juri mulai pukul **08.30-10.30 WIB**.
+[/KARTU]
+SOAL:
+Berdasarkan pengumuman tersebut, tentukan kesesuaian setiap pernyataan berikut!
+P1: Lomba Kelas Asri hanya diikuti oleh siswa kelas IV sampai kelas VI.
+P2: Kerapian pojok baca termasuk salah satu aspek yang dinilai oleh dewan juri.
+P3: Setiap kelas tidak diperbolehkan memakai hiasan dari plastik sekali pakai.
+KUNCI: P1=Tidak Sesuai, P2=Sesuai, P3=Sesuai
+PEMBAHASAN:
+Pada pengumuman tertulis bahwa lomba diikuti kelas I sampai kelas VI, sehingga P1 tidak sesuai. Kerapian pojok baca termasuk kriteria penilaian (P2 sesuai) dan kelas dilarang memakai hiasan berbahan plastik sekali pakai (P3 sesuai).
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Alasan panitia melarang penggunaan hiasan berbahan plastik sekali pakai dalam Lomba Kelas Asri adalah ....
+A: harga hiasan plastik di toko terlalu mahal bagi siswa
+B: menumbuhkan kepedulian terhadap lingkungan sesuai semangat Hari Bumi
+C: warna hiasan plastik tidak cocok dipadukan dengan pot tanaman hias
+D: waktu menghias kelas terlalu singkat sehingga hiasan plastik sulit dipasang
+KUNCI: B
+PEMBAHASAN:
+Lomba diadakan untuk memperingati Hari Bumi dan menilai pengelolaan sampah terpilah. Larangan plastik sekali pakai bertujuan menumbuhkan kepedulian siswa terhadap kelestarian lingkungan.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pilih semua tindakan persiapan kelas yang paling tepat dilakukan siswa agar memenuhi seluruh ketentuan lomba!
+A: Menata buku di pojok baca agar rapi dan mudah diambil.
+B: Menempatkan delapan pot bunga di sepanjang teras kelas agar tampak rimbun.
+C: Menyediakan dua tempat sampah berlabel organik dan anorganik di sudut kelas.
+D: Membuat hiasan dinding kelas dari kertas daur ulang dan daun kering.
+KUNCI: A, C, D
+PEMBAHASAN:
+Menata pojok baca (A), menyediakan tempat sampah terpilah (C), dan memakai bahan daur ulang nonplastik (D) sesuai ketentuan. Opsi B tidak tepat karena batas maksimal tanaman hias adalah 6 pot.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+Sepeda biru milik Bagas sudah dua bulan tersandar di sudut gudang. Rantainya berkarat dan ban belakangnya kempis. Setiap pagi, Bagas harus berangkat lebih awal agar tidak terlambat berjalan kaki ke sekolah.
+
+Pada hari Minggu, Bagas tidak meminta sepeda baru kepada ayahnya. Ia justru mengeluarkan kunci pas kecil dan sebotol minyak pelumas dari kotak perkakas kakek. Dengan sabar, ia membersihkan karat pada rantai menggunakan sikat kawat, lalu mengoleskan pelumas. Kakek datang membantu menambal ban yang bocor dan memompanya hingga kencang. Menjelang sore, sepeda biru itu kembali melaju mulus di halaman rumah. Wajah Bagas berbinar puas melihat hasil kerja kerasnya sendiri.
+SOAL:
+Apa yang dilakukan Bagas pertama kali untuk memperbaiki rantai sepedanya yang berkarat?
+A: Membeli rantai baru di bengkel dekat rumah.
+B: Meminta kakek mengganti seluruh roda sepeda.
+C: Membersihkan karat pada rantai menggunakan sikat kawat.
+D: Memompa ban belakang sepeda hingga kembali kencang.
+KUNCI: C
+PEMBAHASAN:
+Pada paragraf kedua disebutkan secara tersurat bahwa Bagas membersihkan karat pada rantai menggunakan sikat kawat sebelum mengoleskan minyak pelumas.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Pilih semua sifat tokoh Bagas yang tergambar dalam cerita tersebut!
+A: Mandiri dan tidak manja
+B: Tekun dan sabar dalam berusaha
+C: Mudah menyerah saat menghadapi kerusakan
+D: Menghargai hasil usaha sendiri
+KUNCI: A, B, D
+PEMBAHASAN:
+Bagas tidak meminta sepeda baru (mandiri, A benar), membersihkan karat dengan sabar (tekun, B benar), dan merasa puas melihat hasil kerja kerasnya (D benar). Opsi C bertentangan dengan tindakan Bagas.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pesan moral yang paling tepat dipetik dari cerita tentang Bagas dan sepedanya adalah ....
+A: barang lama yang rusak sebaiknya dirawat dan diperbaiki terlebih dahulu sebelum membeli baru
+B: berjalan kaki ke sekolah selalu lebih menyenangkan daripada mengendarai sepeda
+C: anak-anak sebaiknya menyerahkan semua pekerjaan perbaikan kepada orang dewasa
+D: menyimpan sepeda di dalam gudang dapat membuat rantai sepeda tetap berkilau
+KUNCI: A
+PEMBAHASAN:
+Cerita menunjukkan nilai kemandirian dan hemat dengan merawat serta memperbaiki barang yang masih bisa digunakan, alih-alih langsung meminta barang baru.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+SD Tunas Karya menjalankan program **Lima Belas Menit Membaca** setiap pagi sebelum pelajaran dimulai. Setelah berjalan satu semester, petugas perpustakaan mencatat rata-rata jumlah buku yang dipinjam dan dibaca siswa per bulan pada tiap jenjang kelas sebagai berikut:
+
+[GRAFIK: batang | Judul: Jumlah Buku Dibaca per Bulan (Eksemplar) | Kelas 3:40, Kelas 4:55, Kelas 5:65, Kelas 6:80]
+
+Kepala sekolah menyampaikan bahwa kebiasaan membaca rutin membantu siswa memperkaya kosakata, meningkatkan daya konsentrasi, serta memudahkan mereka memahami soal cerita di berbagai mata pelajaran.
+SOAL:
+Berdasarkan grafik tersebut, kelas yang mencatat jumlah buku dibaca terbanyak dalam satu bulan adalah ....
+A: Kelas 3
+B: Kelas 4
+C: Kelas 5
+D: Kelas 6
+KUNCI: D
+PEMBAHASAN:
+Pada grafik batang terlihat Kelas 3 membaca 40 eksemplar, Kelas 4 sebanyak 55 eksemplar, Kelas 5 sebanyak 65 eksemplar, dan Kelas 6 sebanyak 80 eksemplar (terbanyak).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+LABEL_KOLOM: Benar | Salah
+SOAL:
+Berdasarkan teks dan grafik tersebut, tentukan benar atau salah setiap pernyataan berikut!
+P1: Semakin tinggi jenjang kelas di SD Tunas Karya, jumlah buku yang dibaca per bulan cenderung semakin meningkat.
+P2: Jumlah buku yang dibaca siswa Kelas 6 adalah dua kali lipat jumlah buku yang dibaca siswa Kelas 3.
+P3: Program membaca rutin hanya bermanfaat bagi pelajaran Bahasa Indonesia saja.
+KUNCI: P1=Benar, P2=Benar, P3=Salah
+PEMBAHASAN:
+Data meningkat berturut-turut dari 40, 55, 65, hingga 80 (P1 benar). Jumlah buku Kelas 6 (80) adalah dua kali lipat Kelas 3 (40) (P2 benar). Kepala sekolah menyatakan membaca membantu memahami soal cerita di berbagai mata pelajaran, bukan hanya Bahasa Indonesia (P3 salah).
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Jika sekolah ingin meningkatkan minat baca siswa Kelas 3 agar mendekati capaian kelas lainnya, langkah berikut yang paling relevan dengan isi teks adalah ....
+A: menghapus program membaca pagi khusus bagi siswa Kelas 3
+B: menambah koleksi buku bergambar menarik yang sesuai usia siswa Kelas 3
+C: mewajibkan siswa Kelas 3 membaca buku tebal milik siswa Kelas 6
+D: memindahkan ruang perpustakaan jauh dari ruang belajar Kelas 3
+KUNCI: B
+PEMBAHASAN:
+Menyediakan buku bergambar yang sesuai usia dan minat anak kelas rendah adalah langkah evaluatif paling efektif untuk mendorong siswa Kelas 3 lebih gemar membaca.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+Hujan deras semalam membuat anak sungai di pinggir hutan meluap. Pagi itu, Kancil, Rusa, dan Kura-Kura kebingungan karena jembatan kayu tua telah hanyut. Mereka harus menyeberang untuk mencari buah segar di kebun seberang.
+
+Seekor Tupai kecil melompat turun dari dahan beringin. "Aku bisa membantu! Mari kita ikat batang bambu yang tumbang dengan akar rotan," usulnya. Awalnya Rusa ragu melihat tubuh Tupai yang mungil. Namun, Tupai dengan lincah memanjat tebing untuk mengaitkan ujung akar rotan ke pohon besar di seberang sungai. Sementara itu, Rusa dan Kancil mendorong batang bambu hingga terpasang kokoh. Kura-Kura ikut mengganjal ujung jembatan dengan batu-batu sungai. Akhirnya, jembatan darurat selesai dan seluruh penghuni hutan dapat menyeberang dengan aman.
+SOAL:
+Apa peran Kura-Kura dalam pembuatan jembatan darurat tersebut?
+A: Mengganjal ujung jembatan menggunakan batu-batu sungai.
+B: Mengaitkan ujung akar rotan ke pohon besar di seberang sungai.
+C: Mendorong batang bambu yang tumbang menuju tepi sungai.
+D: Mencari buah segar di kebun seberang untuk teman-temannya.
+KUNCI: A
+PEMBAHASAN:
+Pada paragraf kedua dijelaskan secara tersurat bahwa Kura-Kura ikut mengganjal ujung jembatan dengan batu-batu sungai.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+SOAL:
+Berdasarkan fabel tersebut, tentukan kesesuaian setiap pernyataan berikut!
+P1: Penyebab para hewan tidak bisa menyeberang sungai adalah jembatan lama hanyut akibat sungai meluap.
+P2: Rusa sejak awal langsung yakin bahwa Tupai mampu menyelesaikan pekerjaan berat sendirian.
+P3: Keberhasilan pembuatan jembatan darurat tercapai karena setiap hewan bekerja sesuai kelebihannya masing-masing.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+PEMBAHASAN:
+Sungai meluap menghanyutkan jembatan lama (P1 sesuai). Rusa awalnya meragukan Tupai karena bertubuh mungil (P2 tidak sesuai). Semua hewan saling melengkapi sesuai kemampuan masing-masing (P3 sesuai).
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang mencerminkan nilai keteladanan dari cerita fabel tersebut!
+A: Kita hanya perlu bekerja sama dengan teman yang bertubuh besar dan kuat.
+B: Jangan menilai kemampuan seseorang hanya dari ukuran tubuh atau penampilannya.
+C: Masalah yang berat akan lebih ringan diselesaikan apabila dikerjakan secara gotong royong.
+D: Sebaiknya kita menunggu jembatan baru dibuat orang lain tanpa berusaha mencari solusi.
+KUNCI: B, C
+PEMBAHASAN:
+Fabel ini mengajarkan agar tidak meremehkan orang lain dari fisiknya (B benar) serta pentingnya gotong royong memecahkan masalah (C benar). Opsi A dan D bertentangan dengan pesan cerita.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+[KARTU: Cara Membuat Kompos Daun Kering di Rumah]
+Bahan: ember bekas bertutup yang sudah dilubangi bagian bawahnya, daun kering, sisa sayuran mentah, sedikit tanah kebun, dan air secukupnya.
+
+Langkah-langkah:
+1. Masukkan lapisan tanah kebun setebal 5 cm di dasar ember sebagai alas.
+2. Tambahkan potongan daun kering dan sisa sayuran mentah di atas lapisan tanah.
+3. Percikkan air secukupnya agar bahan terasa lembap, tetapi tidak sampai tergenang.
+4. Tutup rapat ember dan letakkan di tempat teduh yang terhindar dari hujan langsung.
+5. Aduk isi ember setiap seminggu sekali agar udara masuk merata. Dalam 4-6 minggu, kompos siap digunakan jika sudah berwarna cokelat kehitaman dan berbau seperti tanah.
+[/KARTU]
+SOAL:
+Tanda yang menunjukkan bahwa kompos daun kering sudah matang dan siap digunakan adalah ....
+A: daun masih utuh dan ember penuh genangan air
+B: bahan berubah warna menjadi hijau cerah dan terasa keras
+C: berwarna cokelat kehitaman dan berbau seperti tanah
+D: mengeluarkan bau menyengat dan tidak perlu diaduk lagi
+KUNCI: C
+PEMBAHASAN:
+Pada langkah ke-5 tercantum secara langsung bahwa kompos siap digunakan jika sudah berwarna cokelat kehitaman dan berbau seperti tanah.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan prosedur pembuatan kompos tersebut, pilih semua akibat yang kemungkinan terjadi jika ember tidak dilubangi dan disiram air terlalu banyak!
+A: Air akan menggenang di dasar ember.
+B: Bahan kompos menjadi terlalu basah sehingga mudah membusuk dan berbau tidak sedap.
+C: Proses pengomposan berlangsung lebih cepat dalam dua hari.
+D: Daun kering berubah menjadi tanah dalam sekejap tanpa diaduk.
+KUNCI: A, B
+PEMBAHASAN:
+Lubang di dasar ember berfungsi membuang kelebihan air, dan teks mengingatkan agar bahan lembap tetapi tidak tergenang. Tanpa lubang dan kelebihan air, air akan menggenang (A benar) serta bahan mudah membusuk dan berbau tidak sedap (B benar).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+LABEL_KOLOM: Tepat | Tidak Tepat
+SOAL:
+Sinta ingin mempraktikkan cara membuat kompos tersebut di rumah. Tentukan tepat atau tidak tepat setiap tindakan Sinta berikut!
+P1: Sinta meletakkan ember kompos di bawah terik matahari dan tempat terbuka yang sering kehujanan.
+P2: Sinta mengaduk isi ember setiap hari Minggu agar aliran udara di dalam ember tetap terjaga.
+P3: Sinta mencampurkan potongan kantong plastik bersama daun kering agar kompos lebih banyak.
+KUNCI: P1=Tidak Tepat, P2=Tepat, P3=Tidak Tepat
+PEMBAHASAN:
+Ember harus diletakkan di tempat teduh dan terhindar dari hujan langsung (P1 tidak tepat). Mengaduk setiap seminggu sekali sesuai langkah ke-5 (P2 tepat). Plastik tidak dapat terurai menjadi kompos organik dan tidak ada dalam daftar bahan (P3 tidak tepat).
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+**Hujan Pertama di Musim Kemarau**
+
+Langit kelabu memeluk puncak bukit,
+angin sore berbisik membawa aroma tanah.
+Tetes demi tetes jatuh menyapa genting,
+seperti tabuhan rebana yang riang bernyanyi.
+
+Daun mangga yang berdebu kini berkilau,
+akar-akar tua di kebun meneguk kesejukan.
+Anak-anak berlari di teras sambil tertawa,
+menyambut berkah yang lama dinantikan.
+SOAL:
+Dalam puisi tersebut, bunyi tetes hujan yang jatuh menyapa genting diibaratkan seperti ....
+A: bisikan angin sore di puncak bukit
+B: tabuhan rebana yang riang bernyanyi
+C: tawa anak-anak yang berlari di teras
+D: kilau daun mangga yang tersapu debu
+KUNCI: B
+PEMBAHASAN:
+Pada larik ketiga dan keempat bait pertama tertulis jelas: "Tetes demi tetes jatuh menyapa genting, seperti tabuhan rebana yang riang bernyanyi."
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Makna larik *"akar-akar tua di kebun meneguk kesejukan"* pada bait kedua puisi tersebut adalah ....
+A: tanaman di kebun dicabut karena sudah terlalu tua
+B: kebun di dekat rumah terendam banjir bandang
+C: akar tanaman rusak akibat tertimpa ranting mangga
+D: pepohonan yang lama kekeringan akhirnya menyerap air hujan
+KUNCI: D
+PEMBAHASAN:
+Larik tersebut menggunakan majas personifikasi ("meneguk kesejukan") untuk menggambarkan akar pepohonan yang sudah lama mengalami kemarau akhirnya mendapatkan dan menyerap air hujan.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+SOAL:
+Tentukan kesesuaian setiap penilaian berikut terhadap suasana dan pilihan kata dalam puisi tersebut!
+P1: Suasana yang tergambar dalam puisi tersebut adalah rasa syukur dan kegembiraan menyambut turunnya hujan.
+P2: Kata "berkah" pada larik terakhir menunjukkan bahwa kehadiran hujan sangat merugikan warga.
+P3: Penggunaan kata "memeluk", "berbisik", dan "menyapa" membuat alam terasa hidup dan dekat dengan pembaca.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+PEMBAHASAN:
+Puisi menghadirkan suasana gembira dan lega menyambut hujan setelah kemarau (P1 sesuai). Kata "berkah" bermakna anugerah atau kebaikan, bukan kerugian (P2 tidak sesuai). Majas personifikasi pada kata memeluk, berbisik, dan menyapa memang membuat penggambaran alam terasa hidup (P3 sesuai).
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+Hutan bakau atau mangrove tumbuh subur di sepanjang garis pantai yang berlumpur. Berbeda dengan pohon darat biasa, bakau memiliki akar tunjang yang kokoh dan menjulang di atas permukaan air. Susunan akar yang rapat ini berfungsi memecah hantaman ombak besar sehingga tanah di pesisir tidak mudah terkikis atau mengalami abrasi.
+
+Selain melindungi daratan, celah-celah akar bakau menjadi tempat tinggal yang aman bagi kepiting, udang kecil, dan anak-anak ikan dari pemangsa. Sayangnya, penebangan hutan bakau secara liar untuk dijadikan tambak atau permukiman membuat beberapa wilayah pesisir rawan terkena banjir rob. Oleh sebab itu, penanaman kembali bibit bakau sangat penting dilakukan bersama masyarakat pesisir.
+SOAL:
+Fungsi akar tunjang pohon bakau yang rapat bagi tanah di pesisir pantai adalah ....
+A: memecah hantaman ombak besar agar pantai tidak mudah mengalami abrasi
+B: mengubah air laut yang asin menjadi air tawar siap minum
+C: mempercepat pengeringan lumpur agar bisa dijadikan permukiman
+D: menghalangi kepiting dan anak ikan masuk ke area pantai
+KUNCI: A
+PEMBAHASAN:
+Pada paragraf pertama disebutkan bahwa susunan akar tunjang bakau yang rapat berfungsi memecah hantaman ombak besar sehingga tanah pesisir tidak mudah terkikis (abrasi).
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan bacaan tersebut, pilih semua dampak yang dapat muncul jika hutan bakau di pesisir terus ditebangi secara liar!
+A: Wilayah pesisir menjadi lebih rawan mengalami abrasi dan banjir rob.
+B: Anak ikan, udang kecil, dan kepiting kehilangan tempat berlindung yang aman.
+C: Hasil tangkapan nelayan tradisional di sekitar pantai berisiko menurun.
+D: Garis pantai akan bertambah luas karena tidak ada akar pohon.
+KUNCI: A, B, C
+PEMBAHASAN:
+Tanpa bakau, pesisir rawan abrasi dan banjir rob (A benar), biota laut kecil kehilangan habitat berlindung (B benar), yang pada akhirnya berdampak pada berkurangnya populasi ikan/udang tangkapan nelayan (C benar). Opsi D salah karena abrasi justru mengikis garis pantai.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Judul lain yang paling tepat dan menggambarkan keseluruhan isi bacaan tersebut adalah ....
+A: Cara Memasak Kepiting dan Udang Segar dari Pantai
+B: Jenis-Jenis Permukiman Modern di Tepi Laut
+C: Petualangan Nelayan Mencari Ikan di Tengah Samudra
+D: Peran Penting Hutan Bakau sebagai Penjaga Pesisir
+KUNCI: D
+PEMBAHASAN:
+Seluruh teks membahas manfaat ekologis hutan bakau dalam menahan abrasi, menyediakan habitat biota laut, serta pentingnya melestarikan bakau. Judul pada opsi D paling mewakili keseluruhan isi bacaan.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+Musim kemarau panjang melanda Desa Bukit Batu. Warga harus berjalan jauh menuju mata air di lembah demi mendapatkan seember air bersih. Suatu siang, Raka berjalan pulang sambil memikul kendi tanah liat berisi air. Keringat membasahi keningnya, dan tenggorokannya terasa sangat kering.
+
+Di bawah pohon jati yang meranggas, Raka melihat seorang pengelana tua duduk terengah-engah memegang dadanya. "Nak, bolehkah kakek meminta seteguk air?" tanyanya lirih. Tanpa ragu, Raka menurunkan kendinya dan menuangkan air ke batok kelapa miliknya, lalu menyerahkannya kepada pengelana itu. Sang pengelana meminumnya dengan lega. Sebelum berpisah, ia tersenyum sambil menepuk bahu Raka, "Kebaikan hatimu akan selalu mengalir seperti mata air yang tidak pernah kering."
+SOAL:
+Mengapa warga Desa Bukit Batu harus berjalan jauh ke lembah?
+A: Untuk mencari kayu bakar dari pohon jati yang meranggas.
+B: Untuk mengambil air bersih di mata air karena kemarau panjang.
+C: Untuk menyambut kedatangan para pengelana dari desa seberang.
+D: Untuk menjual kendi tanah liat hasil kerajinan warga desa.
+KUNCI: B
+PEMBAHASAN:
+Pada paragraf pertama dinyatakan secara langsung bahwa musim kemarau panjang membuat warga harus berjalan jauh menuju mata air di lembah untuk mendapatkan air bersih.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang paling tepat menggambarkan alasan tindakan Raka disebut sangat mulia!
+A: Raka memiliki persediaan air yang berlimpah di rumahnya.
+B: Raka rela berbagi air meskipun dirinya sendiri sedang lelah dan kehausan.
+C: Raka mengharapkan imbalan uang dari pengelana tua tersebut.
+D: Raka mendahulukan kebutuhan orang lain yang kondisinya lebih lemah darinya.
+KUNCI: B, D
+PEMBAHASAN:
+Raka sendiri merasa sangat haus setelah memikul kendi jauh-jauh, namun tetap tanpa ragu memberi air kepada pengelana tua yang kelelahan (B dan D benar). Teks tidak menunjukkan Raka berlimpah air ataupun mengharapkan imbalan.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Ungkapan *"Kebaikan hatimu akan selalu mengalir seperti mata air yang tidak pernah kering"* pada akhir cerita memberikan kesan bahwa ....
+A: desa tersebut tidak akan pernah lagi mengalami musim kemarau
+B: kendi milik Raka berubah menjadi kendi ajaib yang terus penuh
+C: perbuatan tulus menolong sesama akan terus membawa kebaikan bagi pelakunya
+D: pengelana tua itu berjanji membangun saluran pipa air menuju rumah Raka
+KUNCI: C
+PEMBAHASAN:
+Ungkapan tersebut merupakan doa dan pujian kiasan dari sang pengelana bahwa ketulusan hati dalam menolong sesama akan senantiasa menghadirkan kebaikan yang tiada henti.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+Siswa kelas V SD Cendekia akan melakukan kunjungan belajar ke Kebun Raya Mini. Sebelum berkeliling, pemandu membagikan denah lokasi sebagai berikut:
+
+[SVG]
+<svg viewBox="0 0 360 210" width="360" height="210">
+  <line x1="160" y1="56" x2="160" y2="170" stroke="#94a3b8" stroke-width="6"/>
+  <line x1="125" y1="105" x2="205" y2="105" stroke="#94a3b8" stroke-width="6"/>
+  <line x1="255" y1="125" x2="255" y2="148" stroke="#94a3b8" stroke-width="5"/>
+  <rect x="110" y="20" width="100" height="36" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="160" y="42" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">Rumah Kaca</text>
+  <rect x="15" y="85" width="110" height="40" rx="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+  <text x="70" y="109" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">Taman Kupu-Kupu</text>
+  <rect x="205" y="85" width="100" height="40" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="255" y="109" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">Kolam Teratai</text>
+  <rect x="215" y="148" width="80" height="32" rx="6" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="255" y="168" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">Kantin</text>
+  <rect x="105" y="170" width="110" height="30" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="160" y="189" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">Gerbang Utama</text>
+  <text x="332" y="18" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">U</text>
+  <line x1="332" y1="24" x2="332" y2="48" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="332,21 327,29 337,29" fill="#0f172a"/>
+</svg>
+[/SVG]
+
+Pemandu menjelaskan bahwa rute pengamatan dimulai dari Gerbang Utama, kemudian rombongan harus terlebih dahulu mendata jenis serangga penyerbuk sebelum melihat koleksi tanaman langka di Rumah Kaca.
+SOAL:
+Berdasarkan denah dan penjelasan pemandu, lokasi pertama yang harus dikunjungi siswa setelah masuk dari Gerbang Utama adalah ....
+A: Taman Kupu-Kupu di arah barat persimpangan
+B: Kolam Teratai di arah timur persimpangan
+C: Kantin di sebelah selatan Kolam Teratai
+D: Rumah Kaca di ujung utara jalan utama
+KUNCI: A
+PEMBAHASAN:
+Pemandu menyatakan rombongan harus mendata jenis serangga penyerbuk terlebih dahulu. Kupu-kupu adalah serangga penyerbuk, sehingga lokasi pertama adalah Taman Kupu-Kupu yang berada di sebelah barat (kiri) persimpangan.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+LABEL_KOLOM: Benar | Salah
+SOAL:
+Berdasarkan denah Kebun Raya Mini tersebut, tentukan benar atau salah setiap petunjuk arah berikut!
+P1: Dari Gerbang Utama, siswa cukup berjalan lurus ke arah utara untuk langsung mencapai Rumah Kaca.
+P2: Untuk menuju Kantin dari Taman Kupu-Kupu, siswa harus berjalan ke arah timur melewati persimpangan dan Kolam Teratai, lalu berbelok ke selatan.
+P3: Kolam Teratai terletak di sebelah barat Rumah Kaca.
+KUNCI: P1=Benar, P2=Benar, P3=Salah
+PEMBAHASAN:
+Jalan lurus dari Gerbang Utama ke utara langsung mengarah ke Rumah Kaca (P1 benar). Dari Taman Kupu-Kupu ke timur melewati persimpangan sampai Kolam Teratai lalu ke selatan menuju Kantin (P2 benar). Kolam Teratai berada di tenggara (timur dan agak selatan) dari Rumah Kaca, bukan di barat (P3 salah).
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pilih semua saran perbaikan informasi yang tepat jika pengelola ingin membuat denah Kebun Raya Mini tersebut semakin memudahkan pengunjung!
+A: Menambahkan keterangan lokasi toilet dan tempat istirahat pada denah.
+B: Menghapus penunjuk arah utara (U) agar tampilan denah terlihat lebih kosong.
+C: Menghilangkan garis jalan penghubung antarwahana agar gambar lebih sederhana.
+D: Menambahkan perkiraan jarak atau waktu tempuh berjalan kaki antarlokasi.
+KUNCI: A, D
+PEMBAHASAN:
+Menambahkan fasilitas umum seperti toilet/tempat istirahat (A) dan perkiraan jarak (D) sangat membantu pengunjung. Menghapus arah mata angin (B) atau jalur penghubung (C) justru menyulitkan pembacaan denah.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+Pagi itu, pukul 06.45 WIB, ruang kelas VI masih tampak berantakan. Nisa dan Rafi sedang sibuk menyapu lantai dan menghapus papan tulis. Tiba-tiba, Dito berlari masuk dengan napas tersengal-sengal.
+
+**Dito**: "Maaf teman-teman, aku terlambat datang piket! Ban sepeda ibuku bocor di jalan tadi, jadi kami harus menuntunnya ke bengkel dulu."
+**Rafi**: "Tidak apa-apa, Dito. Yang penting kamu selamat sampai sekolah. Sekarang bantu aku merapikan meja guru, ya."
+**Nisa**: "Betul, Dito. Aku hampir selesai menyapu. Setelah ini tinggal membuang sampah ke tempat sampah luar dan menyiram tanaman di depan kelas."
+**Dito**: "Terima kasih banyak, Nisa dan Rafi! Biar aku saja yang membuang sampah dan menyiram tanaman supaya kalian bisa segera beristirahat sebelum bel berbunyi."
+SOAL:
+Apa penyebab Dito datang terlambat melaksanakan tugas piket kelas?
+A: Dito bangun kesiangan karena lupa menyalakan alarm.
+B: Dito lupa bahwa hari itu adalah jadwal piket kelasnya.
+C: Ban sepeda ibunya bocor di jalan sehingga harus dituntun ke bengkel.
+D: Hujan deras membuat Dito harus berteduh lama di dekat gerbang sekolah.
+KUNCI: C
+PEMBAHASAN:
+Pada dialog pertama, Dito menjelaskan secara langsung bahwa ban sepeda ibunya bocor di jalan sehingga mereka harus menuntunnya ke bengkel terlebih dahulu.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan percakapan tersebut, pilih semua sikap terpuji yang ditunjukkan para tokoh dalam menghadapi keterlambatan Dito!
+A: Dito jujur menyampaikan alasan keterlambatannya dan langsung meminta maaf.
+B: Rafi memarahi Dito di depan kelas agar tidak mengulangi kesalahannya.
+C: Nisa dan Rafi menunjukkan sikap pengertian serta tetap mengajak Dito bekerja sama.
+D: Dito bertanggung jawab dengan menawarkan diri menyelesaikan sisa tugas piket.
+KUNCI: A, C, D
+PEMBAHASAN:
+Dito jujur meminta maaf (A benar) dan tetap bertanggung jawab menyelesaikan sisa tugas (D benar), sedangkan Rafi dan Nisa bersikap pengertian dan kolaboratif (C benar). Rafi sama sekali tidak memarahi Dito (B salah).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+SOAL:
+Tentukan kesesuaian setiap tanggapan berikut terhadap isi dan konflik dalam drama singkat tersebut!
+P1: Cara penyelesaian masalah dalam dialog tersebut layak ditiru karena mengutamakan komunikasi yang baik daripada saling menyalahkan.
+P2: Sikap Dito yang menawarkan diri mengerjakan sisa tugas menunjukkan bahwa ia tetap menghargai usaha teman-temannya.
+P3: Seharusnya Nisa dan Rafi membiarkan kelas tetap kotor sampai Dito datang agar adil.
+KUNCI: P1=Sesuai, P2=Sesuai, P3=Tidak Sesuai
+PEMBAHASAN:
+Komunikasi yang baik tanpa saling menyalahkan layak ditiru (P1 sesuai), dan inisiatif Dito mengerjakan sisa tugas merupakan bentuk tanggung jawab serta penghargaan atas kerja teman-temannya (P2 sesuai). Membiarkan kelas kotor demi menunggu satu orang bukan sikap kerja sama yang baik (P3 tidak sesuai).
