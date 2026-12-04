@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kejar TKA — Simulasi Tes Kemampuan Akademik SD &amp; SMP</title>
+  <title>Kejar TKA — Try Out Tes Kemampuan Akademik SD &amp; SMP</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- KaTeX untuk rendering rumus matematika tajam & cepat -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
@@ -29,7 +29,7 @@
       font-variant-numeric: tabular-nums;
     }
 
-    /* Ukuran font dinamis bergaya Simulasi TKA Pusmendik */
+    /* Ukuran font dinamis bergaya Try Out TKA Pusmendik */
     .exam-font-sm { font-size: 0.92rem; }
     .exam-font-md { font-size: 1.03rem; }
     .exam-font-lg { font-size: 1.18rem; }
@@ -111,6 +111,7 @@
       overflow-x: auto;
     }
     .visual-box svg {
+      display: block;
       max-width: 100%;
       height: auto;
     }
@@ -145,18 +146,15 @@
     <!-- Navbar Beranda -->
     <nav class="sticky top-0 z-30 bg-[#0b3d91] text-white shadow-md">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-        <a href="#mulai-simulasi" class="flex items-center gap-3 min-w-0">
-          <div class="w-10 h-10 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center font-extrabold text-sm tracking-tight shrink-0">
-            KT
-          </div>
+        <a href="#mulai-tryout" class="flex items-center gap-3 min-w-0">
           <div class="min-w-0">
             <div class="font-extrabold text-base sm:text-lg leading-tight truncate">Kejar TKA</div>
-            <div class="text-[11px] text-blue-100 truncate">Simulasi TKA SD/MI &amp; SMP/MTs</div>
+            <div class="text-[11px] text-blue-100 truncate">Try Out TKA SD/MI &amp; SMP/MTs</div>
           </div>
         </a>
 
         <div class="hidden sm:flex items-center gap-1 text-sm font-medium">
-          <a href="#mulai-simulasi" class="px-3.5 py-2 rounded-lg hover:bg-white/10 transition">Mulai Simulasi</a>
+          <a href="#mulai-tryout" class="px-3.5 py-2 rounded-lg hover:bg-white/10 transition">Mulai Try Out</a>
           <a href="#akses-paket" class="px-3.5 py-2 rounded-lg hover:bg-white/10 transition">Akses Paket</a>
           <a href="#kisi-kisi" class="px-3.5 py-2 rounded-lg hover:bg-white/10 transition">Kisi-Kisi TKA</a>
         </div>
@@ -167,8 +165,8 @@
       </div>
     </nav>
 
-    <!-- Bagian 1: Hero & Form Masuk Simulasi -->
-    <div id="mulai-simulasi" class="bg-gradient-to-b from-[#0b3d91] via-[#134fb5] to-slate-100 pt-8 pb-12 px-4 sm:px-6">
+    <!-- Bagian 1: Hero & Form Masuk Try Out -->
+    <div id="mulai-tryout" class="bg-gradient-to-b from-[#0b3d91] via-[#134fb5] to-slate-100 pt-8 pb-12 px-4 sm:px-6">
       <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         <!-- Kolom Kiri: Pengenalan Platform -->
         <div class="lg:col-span-7 text-white space-y-5 pt-1">
@@ -178,7 +176,7 @@
           </div>
 
           <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight tracking-tight">
-            Latihan Simulasi TKA SD &amp; SMP Bergaya Asesmen Pusmendik
+            Latihan Try Out TKA SD &amp; SMP Bergaya Asesmen Pusmendik
           </h1>
 
           <p class="text-sm sm:text-base text-blue-100 leading-relaxed max-w-2xl">
@@ -221,8 +219,8 @@
           <div class="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
             <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex items-center justify-between">
               <div>
-                <h2 class="text-base sm:text-lg font-extrabold text-slate-800">Masuk Ruang Simulasi</h2>
-                <p class="text-xs text-slate-500 mt-0.5">Isi identitas peserta dan token paket soal</p>
+                <h2 class="text-base sm:text-lg font-extrabold text-slate-800">Masuk Ruang Try Out</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Isi identitas peserta, mata pelajaran, dan token paket soal</p>
               </div>
               <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-blue-100 text-[#0b3d91]">SD • SMP</span>
             </div>
@@ -235,14 +233,14 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
                   </svg>
                   <div class="text-sm text-amber-950">
-                    <p class="font-bold">Sesi simulasi sebelumnya belum selesai</p>
+                    <p class="font-bold">Sesi Try Out sebelumnya belum selesai</p>
                     <p id="resume-info" class="text-xs text-amber-800 mt-0.5"></p>
                   </div>
                 </div>
                 <div class="flex flex-col sm:flex-row gap-2">
                   <button id="btn-resume" type="button"
                     class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs sm:text-sm font-bold py-2 px-3 rounded-lg transition">
-                    Lanjutkan Simulasi
+                    Lanjutkan Try Out
                   </button>
                   <button id="btn-reset-session" type="button"
                     class="bg-white hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs sm:text-sm font-semibold py-2 px-3 rounded-lg transition">
@@ -269,17 +267,37 @@
                 </div>
 
                 <div>
+                  <label class="block text-sm font-semibold text-slate-700 mb-1.5">Mata Pelajaran</label>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <label class="cursor-pointer">
+                      <input type="radio" name="input-mapel" value="Literasi" required class="peer sr-only" />
+                      <div class="rounded-xl border-2 border-slate-200 bg-white px-3.5 py-2.5 text-center transition peer-checked:border-[#0b3d91] peer-checked:bg-blue-50 peer-checked:text-[#0b3d91] hover:border-slate-300">
+                        <div class="text-sm font-bold">Literasi</div>
+                        <div class="text-[11px] text-slate-500">Bahasa Indonesia</div>
+                      </div>
+                    </label>
+                    <label class="cursor-pointer">
+                      <input type="radio" name="input-mapel" value="Numerasi" required class="peer sr-only" />
+                      <div class="rounded-xl border-2 border-slate-200 bg-white px-3.5 py-2.5 text-center transition peer-checked:border-[#0b3d91] peer-checked:bg-blue-50 peer-checked:text-[#0b3d91] hover:border-slate-300">
+                        <div class="text-sm font-bold">Numerasi</div>
+                        <div class="text-[11px] text-slate-500">Matematika</div>
+                      </div>
+                    </label>
+                  </div>
+                </div>
+
+                <div>
                   <div class="flex items-center justify-between mb-1">
                     <label for="input-token" class="block text-sm font-semibold text-slate-700">Token Paket Soal</label>
                     <a href="#akses-paket" class="text-xs font-semibold text-[#0b3d91] hover:underline">Lihat daftar token</a>
                   </div>
-                  <input id="input-token" type="text" required placeholder="Contoh: TKASD1 atau TKASMP1"
-                    class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm uppercase font-mono tracking-wider focus:outline-none focus:ring-2 focus:ring-[#0b3d91] focus:border-[#0b3d91]" />
+                  <input id="input-token" type="text" required placeholder="Contoh: TKASDLiterasi atau TKASDNumerasi"
+                    class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono tracking-wide focus:outline-none focus:ring-2 focus:ring-[#0b3d91] focus:border-[#0b3d91]" />
                 </div>
 
                 <button id="btn-start" type="submit"
                   class="w-full bg-[#0b3d91] hover:bg-[#082d6b] text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm disabled:opacity-60">
-                  <span id="btn-start-text">Mulai Simulasi TKA</span>
+                  <span id="btn-start-text">Mulai Try Out TKA</span>
                 </button>
               </form>
 
@@ -293,10 +311,10 @@
       </div>
     </div>
 
-    <!-- Bagian 2: Akses Paket Simulasi (3 Kartu Utama) -->
+    <!-- Bagian 2: Akses Paket Try Out (3 Kartu Utama) -->
     <div id="akses-paket" class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 space-y-6">
       <div class="text-center max-w-2xl mx-auto space-y-2">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#0b3d91] bg-blue-100 px-3 py-1 rounded-full">Akses Paket Simulasi</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0b3d91] bg-blue-100 px-3 py-1 rounded-full">Akses Paket Try Out</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Pilih Jenjang Paket Soal TKA</h2>
         <p class="text-sm text-slate-600">
           Klik kartu jenjang SD atau SMP untuk menampilkan daftar kode token siap salin sekaligus akses langganan seri paket lengkap.
@@ -313,19 +331,19 @@
                 Jenjang SD / MI
               </span>
               <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
-                5 Token Tersedia
+                2 Token Tersedia
               </span>
             </div>
             <div>
               <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-[#0b3d91] transition">Paket TKA SD/MI</h3>
               <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                Latihan terstruktur Matematika &amp; Bahasa Indonesia kelas 6 SD/MI sesuai kerangka asesmen resmi.
+                Latihan terstruktur Literasi &amp; Numerasi kelas 6 SD/MI sesuai kerangka asesmen resmi.
               </p>
             </div>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
               <li class="flex items-start gap-2">
                 <span class="text-emerald-600 font-bold mt-0.5">✓</span>
-                <span>Kode token siap salin (<code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASD1</code> – <code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASD5</code>)</span>
+                <span>Kode token siap salin (<code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASDLiterasi</code> &amp; <code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASDNumerasi</code>)</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-emerald-600 font-bold mt-0.5">✓</span>
@@ -361,13 +379,13 @@
             <div>
               <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-indigo-700 transition">Paket TKA SMP/MTs</h3>
               <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                Simulasi penalaran Matematika &amp; Bahasa Indonesia kelas 9 SMP/MTs mencakup aljabar, geometri, hingga evaluasi teks.
+                Try Out penalaran Literasi &amp; Numerasi kelas 9 SMP/MTs mencakup aljabar, geometri, hingga evaluasi teks.
               </p>
             </div>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
               <li class="flex items-start gap-2">
                 <span class="text-emerald-600 font-bold mt-0.5">✓</span>
-                <span>Kode token siap salin (<code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASMP1</code> – <code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASMP2</code>)</span>
+                <span>Kode token siap salin (<code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASMPLiterasi</code> &amp; <code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">TKASMPNumerasi</code>)</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-emerald-600 font-bold mt-0.5">✓</span>
@@ -400,7 +418,7 @@
             <div>
               <h3 class="text-xl font-extrabold text-white">Kolaborasi Buat Paket Soal Sendiri</h3>
               <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
-                Ingin mengadakan simulasi TKA mandiri untuk kelas, sekolah, atau bimbel dengan bank soal dan rekap nilai milik sendiri?
+                Ingin mengadakan Try Out TKA mandiri untuk kelas, sekolah, atau bimbel dengan bank soal dan rekap nilai milik sendiri?
               </p>
             </div>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-200">
@@ -414,7 +432,7 @@
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-amber-400 font-bold mt-0.5">✓</span>
-                <span>Diskusi langsung kebutuhan simulasi bersama Pak Fahri</span>
+                <span>Kolaborasi langsung penyusunan paket Try Out bersama Pak Fahri</span>
               </li>
             </ul>
           </div>
@@ -439,7 +457,7 @@
             </span>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Kisi-Kisi &amp; Indikator TKA SD dan SMP</h2>
             <p class="text-sm text-slate-600">
-              Acuan elemen materi, sub-elemen, kompetensi yang diukur, dan level kognitif pada setiap paket simulasi.
+              Acuan elemen materi, sub-elemen, kompetensi yang diukur, dan level kognitif pada setiap paket Try Out.
             </p>
           </div>
 
@@ -489,21 +507,18 @@
     <!-- Footer -->
     <footer class="bg-slate-900 text-slate-400 text-xs py-6 px-4 sm:px-6 mt-auto">
       <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-        <div class="font-semibold text-slate-200">Kejar TKA — Simulasi Tes Kemampuan Akademik SD &amp; SMP</div>
+        <div class="font-semibold text-slate-200">Kejar TKA — Try Out Tes Kemampuan Akademik SD &amp; SMP</div>
         <div>Disusun mengacu Kerangka Asesmen TKA (Perka BSKAP No. 047/H/AN/2025)</div>
       </div>
     </footer>
   </section>
 
-  <!-- ==================== 2. HALAMAN UJIAN (GAYA SIMULASI TKA PUSMENDIK) ==================== -->
+  <!-- ==================== 2. HALAMAN UJIAN (GAYA TRY OUT TKA PUSMENDIK) ==================== -->
   <section id="view-exam" class="hidden flex-1 flex flex-col min-h-screen bg-slate-100">
     <!-- Top Header Institusional -->
     <header class="bg-[#0b3d91] text-white shadow-sm">
       <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-3">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div class="w-8 h-8 rounded-lg bg-white/15 border border-white/25 flex items-center justify-center font-extrabold text-xs shrink-0">
-            KT
-          </div>
           <div class="min-w-0">
             <h2 id="exam-title" class="text-sm sm:text-base font-bold truncate">Kejar TKA</h2>
             <p id="exam-user-info" class="text-[11px] sm:text-xs text-blue-100 truncate">Peserta</p>
@@ -517,7 +532,7 @@
       </div>
     </header>
 
-    <!-- Sub-Toolbar Khas Simulasi Pusmendik -->
+    <!-- Sub-Toolbar Khas Try Out Pusmendik -->
     <div class="sticky top-0 z-20 bg-white border-b border-slate-200 shadow-sm">
       <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
         <!-- Kiri: Nomor Soal, Mapel, Tipe, Kontrol Ukuran Huruf -->
@@ -617,7 +632,7 @@
       </div>
     </main>
 
-    <!-- Footer Navigasi 3 Tombol Ala Simulasi TKA Pusmendik -->
+    <!-- Footer Navigasi 3 Tombol Ala Try Out TKA Pusmendik -->
     <footer class="fixed bottom-0 inset-x-0 z-20 bg-white border-t border-slate-200 shadow-[0_-4px_12px_rgba(15,23,42,0.06)]">
       <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-4">
         <!-- Tombol Kiri: Soal Sebelumnya -->
@@ -659,7 +674,7 @@
       <!-- Header Hasil -->
       <div class="bg-[#0b3d91] text-white px-6 py-5 flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="text-xs uppercase tracking-wider text-blue-200 font-semibold">Laporan Hasil Simulasi Kejar TKA</p>
+          <p class="text-xs uppercase tracking-wider text-blue-200 font-semibold">Laporan Hasil Try Out Kejar TKA</p>
           <h2 id="res-title" class="text-lg sm:text-2xl font-extrabold mt-0.5">Paket Soal</h2>
           <p id="res-user" class="text-xs sm:text-sm text-blue-100 mt-1"></p>
         </div>
@@ -926,7 +941,7 @@
 
       <div class="p-5 overflow-y-auto custom-scroll space-y-4">
         <p id="modal-paket-desc" class="text-xs sm:text-sm text-slate-600">
-          Pilih salah satu kode token di bawah ini untuk disalin atau langsung dipakai pada formulir simulasi:
+          Pilih salah satu kode token di bawah ini untuk disalin atau langsung dipakai pada formulir Try Out:
         </p>
 
         <!-- Daftar Token Siap Salin -->
@@ -1047,7 +1062,7 @@
     const APP_CONFIG = {
       PLATFORM_NAME: 'Kejar TKA',
       WA_NUMBER: '6281929200509',
-      WA_KOLABORASI_TEXT: 'Halo Pak Fahri, saya tertarik berkolaborasi membuat paket soal simulasi TKA sendiri di Kejar TKA untuk sekolah/kelas saya.',
+      WA_KOLABORASI_TEXT: 'Halo Pak Fahri, saya tertarik berkolaborasi membuat paket soal Try Out TKA sendiri di Kejar TKA untuk sekolah/kelas saya.',
       LINK_LANGGANAN_SD: 'https://lynk.id/pakfahri/ez3w7663kxgz',
       LINK_LANGGANAN_SMP: 'https://lynk.id/pakfahri/ez3w7663kxgz'
     };
@@ -1059,11 +1074,8 @@
         langgananUrl: APP_CONFIG.LINK_LANGGANAN_SD,
         langgananLabel: 'Langganan Paket SD/MI',
         tokens: [
-          { code: 'TKASD1', label: 'TKA SD/MI — Paket 1' },
-          { code: 'TKASD2', label: 'TKA SD/MI — Paket 2' },
-          { code: 'TKASD3', label: 'TKA SD/MI — Paket 3' },
-          { code: 'TKASD4', label: 'TKA SD/MI — Paket 4' },
-          { code: 'TKASD5', label: 'TKA SD/MI — Paket 5' }
+          { code: 'TKASDLiterasi', label: 'TKA SD/MI — Literasi (Bahasa Indonesia)', mapel: 'Literasi' },
+          { code: 'TKASDNumerasi', label: 'TKA SD/MI — Numerasi (Matematika)', mapel: 'Numerasi' }
         ]
       },
       SMP: {
@@ -1072,8 +1084,8 @@
         langgananUrl: APP_CONFIG.LINK_LANGGANAN_SMP,
         langgananLabel: 'Langganan Paket SMP/MTs',
         tokens: [
-          { code: 'TKASMP1', label: 'TKA SMP/MTs — Paket 1' },
-          { code: 'TKASMP2', label: 'TKA SMP/MTs — Paket 2' }
+          { code: 'TKASMPLiterasi', label: 'TKA SMP/MTs — Literasi (Bahasa Indonesia)', mapel: 'Literasi' },
+          { code: 'TKASMPNumerasi', label: 'TKA SMP/MTs — Numerasi (Matematika)', mapel: 'Numerasi' }
         ]
       }
     };
@@ -1380,30 +1392,64 @@
         .replace(/'/g, '&#39;');
     }
 
+    function getSelectedMapel() {
+      const checked = document.querySelector('input[name="input-mapel"]:checked');
+      return checked ? checked.value : '';
+    }
+
+    function setSelectedMapel(val) {
+      document.querySelectorAll('input[name="input-mapel"]').forEach((el) => {
+        el.checked = el.value === val;
+      });
+    }
+
     /* =========================================================================
        5. MESIN VISUAL TANPA UPLOAD GAMBAR (GRAFIK, PECAHAN, JAM, GARIS, SVG)
        ========================================================================= */
     function sanitizeSvg(rawSvg) {
       try {
+        const cleaned = String(rawSvg || '').trim();
         const parser = new DOMParser();
-        const doc = parser.parseFromString(rawSvg.trim(), 'image/svg+xml');
+        // Gunakan 'text/html' agar <svg> tanpa xmlns tetap diparse sebagai SVGSVGElement asli
+        const doc = parser.parseFromString(cleaned, 'text/html');
         const svgEl = doc.querySelector('svg');
-        if (!svgEl || doc.querySelector('parsererror')) {
+        if (!svgEl) {
           return `<div class="text-xs text-rose-600 bg-rose-50 border border-rose-200 rounded-lg p-2">Format SVG tidak valid.</div>`;
         }
-        const forbidden = svgEl.querySelectorAll('script, foreignObject, iframe, object, embed, link');
+
+        // Pastikan atribut xmlns terpasang
+        if (!svgEl.getAttribute('xmlns')) {
+          svgEl.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+        }
+
+        // Hapus elemen berbahaya
+        const forbidden = svgEl.querySelectorAll('script, foreignObject, foreignobject, iframe, object, embed, link');
         forbidden.forEach((n) => n.remove());
 
+        // Bersihkan event handler (on*) dan skema javascript:
         const allNodes = [svgEl, ...svgEl.querySelectorAll('*')];
         allNodes.forEach((el) => {
           [...el.attributes].forEach((attr) => {
             const name = attr.name.toLowerCase();
-            const val = attr.value.trim().toLowerCase();
+            const val = attr.value.replace(/[\u0000-\u0020]+/g, '').toLowerCase();
             if (name.startsWith('on') || val.startsWith('javascript:')) {
               el.removeAttribute(attr.name);
             }
           });
         });
+
+        // Cegah SVG menyusut jadi 0px di dalam flex container jika hanya punya viewBox
+        if (!svgEl.getAttribute('width')) {
+          const vb = svgEl.getAttribute('viewBox');
+          if (vb) {
+            const parts = vb.trim().split(/[\s,]+/).map(Number);
+            if (parts.length === 4 && parts[2] > 0) {
+              svgEl.setAttribute('width', String(parts[2]));
+            }
+          } else {
+            svgEl.setAttribute('width', '100%');
+          }
+        }
 
         svgEl.style.maxWidth = '100%';
         svgEl.style.height = 'auto';
@@ -1813,13 +1859,7 @@
         return `@@RICHTOKEN${idx}@@`;
       };
 
-      // 1. Protect escaped dollar
-      text = text.replace(/\\\$/g, () => addToken('$'));
-
-      // 2. Inline SVG blocks: [SVG]...[/SVG]
-      text = text.replace(/\[SVG\]([\s\S]*?)\[\/SVG\]/gi, (_, svgBody) => addToken(sanitizeSvg(svgBody)));
-
-      // 3. Kartu Konteks / Infografis: [KARTU: Judul]...[/KARTU]
+      // 1. Proses [KARTU] LEBIH DULU agar [SVG] atau \$ di dalamnya tidak hilang saat rekursif
       text = text.replace(/\[KARTU(?:\s*:\s*([^\]]*))?\]([\s\S]*?)\[\/KARTU\]/gi, (_, title, body) => {
         const cleanTitle = (title || 'Informasi').trim();
         const innerHtml = renderRichText(body);
@@ -1827,6 +1867,17 @@
           `<div class="rich-card"><div class="rich-card-header">${escapeHtml(cleanTitle)}</div><div class="rich-card-body">${innerHtml}</div></div>`
         );
       });
+
+      // 2. Protect escaped dollar
+      text = text.replace(/\\\$/g, () => addToken('$'));
+
+      // 3. Inline SVG blocks: [SVG]...[/SVG] maupun tag <svg>...</svg> langsung
+      text = text.replace(/\[SVG(?:\s*:\s*[^\]]*)?\s*\]([\s\S]*?)\[\/SVG\s*\]/gi, (_, svgBody) =>
+        addToken(sanitizeSvg(svgBody))
+      );
+      text = text.replace(/<svg\b[^>]*>[\s\S]*?<\/svg>/gi, (rawSvg) =>
+        addToken(sanitizeSvg(rawSvg))
+      );
 
       // 4. Shortcode Visual Otomatis (tanpa upload gambar)
       text = text.replace(/\[GRAFIK:\s*([^\]]+?)\s*\]/gi, (_, spec) => addToken(renderChartSvg(spec)));
@@ -1962,13 +2013,24 @@
     /* =========================================================================
        8. FETCH & PARSER BANK SOAL (.TXT) TKA (PG, PGK_MCMA, PGK_KATEGORI)
        ========================================================================= */
+    function getKnownTokens() {
+      return [...PAKET_CONFIG.SD.tokens, ...PAKET_CONFIG.SMP.tokens];
+    }
+
     async function fetchPaketFile(tokenInput) {
       const cleanToken = tokenInput.trim();
-      const candidates = [cleanToken];
-      if (cleanToken.toUpperCase() !== cleanToken) candidates.push(cleanToken.toUpperCase());
+      const matchedKnown = getKnownTokens().find(
+        (t) => t.code.toLowerCase() === cleanToken.toLowerCase()
+      );
+
+      const candidateSet = new Set();
+      if (matchedKnown) candidateSet.add(matchedKnown.code);
+      candidateSet.add(cleanToken);
+      candidateSet.add(cleanToken.toUpperCase());
+      candidateSet.add(cleanToken.toLowerCase());
 
       let lastStatus = 0;
-      for (const tok of candidates) {
+      for (const tok of candidateSet) {
         try {
           const bust = `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
           const res = await fetch(`paket/${encodeURIComponent(tok)}.txt?v=${bust}`, {
@@ -1991,7 +2053,7 @@
       }
 
       throw new Error(
-        `Paket dengan token "${cleanToken}" belum tersedia (paket/${cleanToken}.txt - HTTP ${lastStatus || 404}). Pastikan kode token sesuai daftar.`
+        `Paket dengan token "${cleanToken}" belum tersedia (paket/${matchedKnown ? matchedKnown.code : cleanToken}.txt - HTTP ${lastStatus || 404}). Pastikan kode token sesuai daftar.`
       );
     }
 
@@ -2008,10 +2070,16 @@
       }
 
       const inferredJenjang = /SMP/i.test(resolvedToken) ? 'SMP' : 'SD';
+      const inferredMapel = /LITERASI/i.test(resolvedToken)
+        ? 'Bahasa Indonesia'
+        : /NUMERASI/i.test(resolvedToken)
+        ? 'Matematika'
+        : 'Gabungan';
+
       const header = {
-        judul: `Simulasi Kejar TKA (${resolvedToken || 'Paket'})`,
+        judul: `Try Out Kejar TKA (${resolvedToken || 'Paket'})`,
         jenjang: inferredJenjang,
-        mapel: 'Gabungan',
+        mapel: inferredMapel,
         durasi: 60,
         izinkanReview: true,
         skemaPgk: 'PARSIAL'
@@ -2038,14 +2106,28 @@
         const lines = blocks[i].split('\n');
         const fields = {};
         let activeKey = null;
+        let svgTagMode = null; // 'shortcode' | 'raw' | null
 
         for (const line of lines) {
+          if (svgTagMode) {
+            if (activeKey) fields[activeKey] += '\n' + line;
+            if (svgTagMode === 'shortcode' && /\[\/SVG\s*\]/i.test(line)) svgTagMode = null;
+            else if (svgTagMode === 'raw' && /<\/svg>/i.test(line)) svgTagMode = null;
+            continue;
+          }
+
           const m = line.match(keyRegex);
           if (m) {
             activeKey = m[1].toUpperCase();
             fields[activeKey] = m[2];
           } else if (activeKey) {
             fields[activeKey] += '\n' + line;
+          }
+
+          if (/\[SVG\b/i.test(line) && !/\[\/SVG\s*\]/i.test(line)) {
+            svgTagMode = 'shortcode';
+          } else if (/<svg\b/i.test(line) && !/<\/svg>/i.test(line)) {
+            svgTagMode = 'raw';
           }
         }
 
@@ -2151,6 +2233,31 @@
       return { ...header, soal: soalList };
     }
 
+    function applySelectedMapelToPaket(parsedPaket, mapelPilihan, resolvedToken) {
+      if (!mapelPilihan) return parsedPaket;
+      const targetMapel = mapelPilihan === 'Literasi' ? 'Bahasa Indonesia' : 'Matematika';
+      const filtered = parsedPaket.soal.filter((q) => q.mapel === targetMapel);
+
+      if (filtered.length === 0) {
+        const paketMapelAktual = parsedPaket.soal[0]?.mapel === 'Bahasa Indonesia'
+          ? 'Literasi (Bahasa Indonesia)'
+          : 'Numerasi (Matematika)';
+        throw new Error(
+          `Token "${resolvedToken}" berisi soal ${paketMapelAktual}, bukan ${mapelPilihan} (${targetMapel}). Silakan sesuaikan pilihan Mata Pelajaran atau ganti token.`
+        );
+      }
+
+      if (filtered.length < parsedPaket.soal.length) {
+        return {
+          ...parsedPaket,
+          mapel: targetMapel,
+          soal: filtered.map((q, idx) => ({ ...q, nomor: idx + 1 }))
+        };
+      }
+
+      return parsedPaket;
+    }
+
     /* =========================================================================
        9. HALAMAN DEPAN: KISI-KISI, MODAL TOKEN, & LOGIN
        ========================================================================= */
@@ -2198,6 +2305,13 @@
       renderKisiKisiTable();
     });
 
+    // Sinkronisasi otomatis pilihan Mata Pelajaran saat mengetik token
+    $('input-token').addEventListener('input', (e) => {
+      const val = e.target.value.trim().toLowerCase();
+      if (val.includes('literasi')) setSelectedMapel('Literasi');
+      else if (val.includes('numerasi')) setSelectedMapel('Numerasi');
+    });
+
     // Setup Link WA Kolaborasi
     $('btn-kolaborasi-wa').href = `https://wa.me/${APP_CONFIG.WA_NUMBER}?text=${encodeURIComponent(APP_CONFIG.WA_KOLABORASI_TEXT)}`;
 
@@ -2232,7 +2346,7 @@
                     ${statusBadge}
                   </div>
                   <div class="mt-1 inline-flex items-center gap-2">
-                    <code class="font-mono font-extrabold text-sm text-[#0b3d91] bg-white border border-slate-200 px-2.5 py-0.5 rounded-lg tracking-wider">${escapeHtml(t.code)}</code>
+                    <code class="font-mono font-extrabold text-sm text-[#0b3d91] bg-white border border-slate-200 px-2.5 py-0.5 rounded-lg tracking-wide">${escapeHtml(t.code)}</code>
                   </div>
                 </div>
                 <div class="flex items-center gap-2 shrink-0">
@@ -2240,7 +2354,7 @@
                     class="btn-copy-token bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs font-bold px-3 py-2 rounded-lg transition">
                     Salin
                   </button>
-                  <button type="button" data-use-token="${escapeHtml(t.code)}"
+                  <button type="button" data-use-token="${escapeHtml(t.code)}" data-use-mapel="${escapeHtml(t.mapel || '')}"
                     class="btn-use-token bg-[#0b3d91] hover:bg-[#082d6b] text-white text-xs font-bold px-3 py-2 rounded-lg transition">
                     Pakai
                   </button>
@@ -2276,9 +2390,11 @@
         listEl.querySelectorAll('.btn-use-token').forEach((btn) => {
           btn.addEventListener('click', () => {
             const code = btn.getAttribute('data-use-token');
+            const mapel = btn.getAttribute('data-use-mapel');
             $('input-token').value = code;
+            if (mapel) setSelectedMapel(mapel);
             closePaketModal();
-            $('mulai-simulasi').scrollIntoView({ behavior: 'smooth' });
+            $('mulai-tryout').scrollIntoView({ behavior: 'smooth' });
             setTimeout(() => {
               if (!$('input-nama').value.trim()) $('input-nama').focus();
               else if (!$('input-sekolah').value.trim()) $('input-sekolah').focus();
@@ -2346,7 +2462,8 @@
         }).length;
         const sisaMs = saved.waktuSelesaiTimestamp - Date.now();
         const statusWaktu = sisaMs > 0 ? `Sisa waktu ± ${formatTimer(sisaMs)}` : 'Waktu telah habis';
-        $('resume-info').textContent = `${saved.nama} (${saved.sekolah}) • Token: ${saved.token} • ${answeredCount} soal terisi • ${statusWaktu}`;
+        const mapelTag = saved.mapel ? ` • ${saved.mapel}` : '';
+        $('resume-info').textContent = `${saved.nama} (${saved.sekolah})${mapelTag} • Token: ${saved.token} • ${answeredCount} soal terisi • ${statusWaktu}`;
         banner.classList.remove('hidden');
       } else {
         banner.classList.add('hidden');
@@ -2371,10 +2488,11 @@
 
       const nama = $('input-nama').value.trim();
       const sekolah = $('input-sekolah').value.trim();
-      const token = $('input-token').value.trim().toUpperCase();
+      const mapel = getSelectedMapel();
+      const token = $('input-token').value.trim();
 
-      if (!nama || !sekolah || !token) {
-        showLoginError('Harap lengkapi Nama Lengkap, Asal Sekolah, dan Token Paket Soal.');
+      if (!nama || !sekolah || !mapel || !token) {
+        showLoginError('Harap lengkapi Nama Lengkap, Asal Sekolah, Mata Pelajaran (Literasi/Numerasi), dan Token Paket Soal.');
         return;
       }
 
@@ -2385,11 +2503,13 @@
       try {
         clearSavedSession();
         const { text, resolvedToken } = await fetchPaketFile(token);
-        paketData = parsePaketTxt(text, resolvedToken);
+        const parsed = parsePaketTxt(text, resolvedToken);
+        paketData = applySelectedMapelToPaket(parsed, mapel, resolvedToken);
 
         sessionState = {
           nama,
           sekolah,
+          mapel,
           token: resolvedToken,
           jawaban: {},
           raguRagu: {},
@@ -2404,7 +2524,7 @@
         showLoginError(err.message);
       } finally {
         btn.disabled = false;
-        $('btn-start-text').textContent = 'Mulai Simulasi TKA';
+        $('btn-start-text').textContent = 'Mulai Try Out TKA';
       }
     });
 
@@ -2419,7 +2539,8 @@
 
       try {
         const { text, resolvedToken } = await fetchPaketFile(saved.token);
-        paketData = parsePaketTxt(text, resolvedToken);
+        const parsed = parsePaketTxt(text, resolvedToken);
+        paketData = applySelectedMapelToPaket(parsed, saved.mapel || '', resolvedToken);
         sessionState = { raguRagu: {}, ...saved };
 
         if (sessionState.waktuSelesaiTimestamp <= Date.now()) {
@@ -2433,7 +2554,7 @@
         showLoginError(err.message);
       } finally {
         btn.disabled = false;
-        btn.textContent = 'Lanjutkan Simulasi';
+        btn.textContent = 'Lanjutkan Try Out';
       }
     });
 
@@ -2447,7 +2568,7 @@
     });
 
     /* =========================================================================
-       10. HALAMAN UJIAN (GAYA SIMULASI TKA PUSMENDIK)
+       10. HALAMAN UJIAN (GAYA TRY OUT TKA PUSMENDIK)
        ========================================================================= */
     function getAnswerStatus(q, idx) {
       const ans = sessionState.jawaban[idx];
@@ -2498,7 +2619,8 @@
 
     function startExamUI() {
       $('exam-title').textContent = paketData.judul;
-      $('exam-user-info').textContent = `${sessionState.nama} • ${sessionState.sekolah} • Jenjang ${paketData.jenjang} • Token: ${sessionState.token}`;
+      const mapelTag = sessionState.mapel ? ` • ${sessionState.mapel}` : '';
+      $('exam-user-info').textContent = `${sessionState.nama} • ${sessionState.sekolah} • Jenjang ${paketData.jenjang}${mapelTag} • Token: ${sessionState.token}`;
 
       if (typeof sessionState.currentIndex !== 'number' || sessionState.currentIndex >= paketData.soal.length) {
         sessionState.currentIndex = 0;
@@ -3358,7 +3480,8 @@
 
     function renderResultView(scores) {
       $('res-title').textContent = paketData.judul;
-      $('res-user').textContent = `${sessionState.nama} • ${sessionState.sekolah} • Token: ${sessionState.token}`;
+      const mapelTag = sessionState.mapel ? ` • ${sessionState.mapel}` : '';
+      $('res-user').textContent = `${sessionState.nama} • ${sessionState.sekolah}${mapelTag} • Token: ${sessionState.token}`;
       $('res-jenjang-pill').textContent = `Jenjang ${paketData.jenjang}`;
 
       const badge = $('res-capaian-badge');
@@ -3427,7 +3550,7 @@
     }
 
     async function submitScoresToGoogleForm(scores, useJitter = false) {
-      setSubmitStatusUI('loading', 'Mengirim rekap hasil simulasi...');
+      setSubmitStatusUI('loading', 'Mengirim rekap hasil Try Out...');
 
       if (useJitter) {
         const delayMs = Math.floor(Math.random() * 3500) + 800;
@@ -3442,7 +3565,10 @@
       const formData = new FormData();
       formData.append(GFORM_CONFIG.ENTRIES.NAMA, sessionState.nama);
       formData.append(GFORM_CONFIG.ENTRIES.SEKOLAH, sessionState.sekolah);
-      formData.append(GFORM_CONFIG.ENTRIES.TOKEN, `${sessionState.token} - ${paketData.judul}`);
+      formData.append(
+        GFORM_CONFIG.ENTRIES.TOKEN,
+        `${sessionState.token}${sessionState.mapel ? ` (${sessionState.mapel})` : ''} - ${paketData.judul}`
+      );
       formData.append(GFORM_CONFIG.ENTRIES.JENJANG, paketData.jenjang);
       formData.append(GFORM_CONFIG.ENTRIES.SKOR_AKHIR, String(scores.skorAkhir));
       formData.append(GFORM_CONFIG.ENTRIES.KATEGORI_CAPAIAN, scores.capaian.label);
