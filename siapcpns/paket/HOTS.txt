@@ -1159,7 +1159,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan pasangan gambar berikut untuk menentukan pola transformasi dari gambar pertama ke gambar kedua, lalu terapkan pola yang sama pada gambar ketiga:
 
-[GAMBAR: /img/HOTS/tiu_figural_analogi_26.webp]
+[GAMBAR: img/HOTS/tiu_figural_analogi_26.webp]
 
 Gambar yang **paling tepat** untuk mengisi tanda tanya adalah....
 A: gambar A
@@ -1180,7 +1180,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan transformasi antar-pasangan gambar berikut:
 
-[GAMBAR: /img/HOTS/tiu_figural_analogi_27.webp]
+[GAMBAR: img/HOTS/tiu_figural_analogi_27.webp]
 
 Gambar yang **paling tepat** untuk melengkapi pasangan kedua adalah....
 A: gambar A
@@ -1200,7 +1200,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan pasangan bentuk geometris berikut dan temukan pola perubahannya:
 
-[GAMBAR: /img/HOTS/tiu_figural_analogi_28.webp]
+[GAMBAR: img/HOTS/tiu_figural_analogi_28.webp]
 
 Gambar yang **paling tepat** untuk menggantikan tanda tanya adalah....
 A: gambar A
@@ -1220,7 +1220,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan urutan empat gambar berikut yang membentuk pola perubahan beraturan:
 
-[GAMBAR: /img/HOTS/tiu_figural_serial_29.webp]
+[GAMBAR: img/HOTS/tiu_figural_serial_29.webp]
 
 Gambar kelima yang **paling tepat** untuk melanjutkan serial tersebut adalah....
 A: gambar A
@@ -1240,7 +1240,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian perubahan gambar berikut dari kiri ke kanan:
 
-[GAMBAR: /img/HOTS/tiu_figural_serial_30.webp]
+[GAMBAR: img/HOTS/tiu_figural_serial_30.webp]
 
 Gambar yang **paling tepat** untuk melengkapi urutan berikutnya adalah....
 A: gambar A
@@ -1260,7 +1260,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan deret gambar berikut dan tentukan pola pergerakannya:
 
-[GAMBAR: /img/HOTS/tiu_figural_serial_31.webp]
+[GAMBAR: img/HOTS/tiu_figural_serial_31.webp]
 
 Gambar selanjutnya yang **paling tepat** adalah....
 A: gambar A
@@ -1280,7 +1280,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan matriks gambar $3 \times 3$ berikut:
 
-[GAMBAR: /img/HOTS/tiu_figural_matriks_32.webp]
+[GAMBAR: img/HOTS/tiu_figural_matriks_32.webp]
 
 Gambar yang **paling tepat** untuk mengisi kotak kosong di pojok kanan bawah adalah....
 A: gambar A
@@ -1300,7 +1300,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan matriks $3 \times 3$ berikut yang memiliki pola konsisten secara mendatar dan menurun:
 
-[GAMBAR: /img/HOTS/tiu_figural_matriks_33.webp]
+[GAMBAR: img/HOTS/tiu_figural_matriks_33.webp]
 
 Gambar yang **paling tepat** untuk melengkapi kotak yang kosong adalah....
 A: gambar A
@@ -1320,7 +1320,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan matriks simbol $3 \times 3$ berikut:
 
-[GAMBAR: /img/HOTS/tiu_figural_matriks_34.webp]
+[GAMBAR: img/HOTS/tiu_figural_matriks_34.webp]
 
 Gambar yang **paling tepat** untuk mengisi kotak kosong di pojok kanan bawah adalah....
 A: gambar A
@@ -1340,7 +1340,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
 SOAL: Perhatikan matriks pola $3 \times 3$ berikut:
 
-[GAMBAR: /img/HOTS/tiu_figural_matriks_35.webp]
+[GAMBAR: img/HOTS/tiu_figural_matriks_35.webp]
 
 Gambar yang **paling tepat** untuk melengkapi bagian yang kosong adalah....
 A: gambar A
