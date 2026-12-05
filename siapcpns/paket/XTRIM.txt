@@ -1,0 +1,571 @@
+===
+KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
+SOAL: Pemerintah kabupaten di wilayah penghasil komoditas kakao unggulan berencana memacu pertumbuhan ekonomi daerah melalui pembangunan kawasan industri hilir. Seorang investor asing menawarkan skema pendanaan penuh dengan syarat seluruh tenaga ahli manajerial didatangkan dari negaranya, bahan baku dipasok eksklusif untuk pabrik mereka dengan harga kontrak tetap selama dua puluh tahun, serta penggunaan merek dagang luar negeri tanpa mencantumkan identitas asal daerah. Sementara itu, konsorsium koperasi petani dan politeknik lokal mengajukan proposal kemitraan bertahap dengan kapasitas produksi awal lebih kecil, tetapi menjamin alih teknologi dan penguatan nilai tambah merek nasional. Tindakan kepala daerah yang **paling mencerminkan** semangat nasionalisme ekonomi adalah....
+A: menerima penuh tawaran investor asing demi mempercepat penyerapan tenaga kerja kasar di wilayah kabupaten
+B: menolak seluruh bentuk investasi luar negeri agar kedaulatan komoditas lokal tetap terjaga secara mutlak
+C: menyerahkan sepenuhnya mekanisme kontrak ekspor kakao kepada hukum pasar bebas tanpa intervensi daerah
+D: memprioritaskan kemitraan lokal sambil membuka investasi asing bersyarat alih teknologi dan perlindungan petani
+E: menyetujui kontrak eksklusif dua puluh tahun dengan syarat sebagian kecil keuntungan disumbangkan untuk desa
+KUNCI: D
+PEMBAHASAN: Nasionalisme ekonomi bukan berarti menutup diri secara isolasionis (chauvinisme ekonomi), melainkan mengelola sumber daya nasional untuk sebesar-besarnya kemakmuran rakyat serta menjaga kemandirian bangsa di tengah kerja sama global.
+
+- Opsi A dan E menjebak daerah dalam ketergantungan jangka panjang serta menghilangkan nilai tambah identitas produk nasional.
+- Opsi B mencerminkan sikap isolasionis yang menghambat akselerasi inovasi dan modal.
+- Opsi C mengabaikan peran negara dalam melindungi kepentingan petani lokal dari ketimpangan posisi tawar.
+- Opsi D memadukan keberpihakan pada kemandirian bangsa dengan keterbukaan yang terukur dan berdaulat.
+
+Jadi, tindakan yang paling mencerminkan semangat nasionalisme ekonomi adalah **opsi D**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Integritas
+SOAL: Raka menjabat sebagai ketua tim verifikasi teknis pengadaan sistem keamanan jaringan di sebuah kementerian strategis. Tiga hari sebelum penetapan pemenang tender, Raka menemukan bahwa salah satu perusahaan peserta yang lolos evaluasi administrasi dan menawarkan harga paling efisien ternyata dimiliki secara tidak langsung oleh kakak iparnya melalui perusahaan cangkang. Secara teknis, spesifikasi produk perusahaan tersebut memenuhi seluruh standar minimum, dan tidak ada satu pun anggota panitia lain yang mengetahui hubungan kekerabatan tersebut karena perbedaan nama keluarga. Apabila Raka mendiamkan temuan ini, proses pengadaan akan selesai tepat waktu dan menghemat anggaran negara. Langkah yang **paling tepat** dilakukan Raka berdasarkan prinsip integritas adalah....
+A: tetap meloloskan perusahaan tersebut selama seluruh spesifikasi teknis dan efisiensi anggaran dapat dipertanggungjawabkan
+B: mengundurkan diri dari tim verifikasi disertai deklarasi tertulis mengenai potensi benturan kepentingan kepada pimpinan
+C: meminta perusahaan milik kerabatnya mengundurkan diri secara diam-diam agar nama baik instansi tidak tercoreng
+D: mengalihkan penilaian dokumen perusahaan kerabatnya kepada anggota tim lain tanpa menjelaskan alasan sebenarnya
+E: memperketat standar penilaian khusus bagi perusahaan kerabatnya agar terlihat objektif di hadapan panitia tender
+KUNCI: B
+PEMBAHASAN: Integritas ASN menuntut kejujuran, transparansi, dan pencegahan benturan kepentingan (*conflict of interest*) secara prosedural, bukan sekadar niat baik atau penilaian subjektif pribadi.
+
+- Opsi A mengabaikan asas objektivitas dan membuka celah cacat hukum di kemudian hari meskipun spesifikasi terpenuhi.
+- Opsi C dan D menyembunyikan fakta material dari mekanisme pengawasan resmi instansi.
+- Opsi E justru menciptakan perlakuan tidak setara dalam proses pengadaan barang dan jasa pemerintah.
+- Opsi B menegakkan transparansi akuntabel sekaligus menjaga marwah serta keabsahan proses pengadaan.
+
+Jadi, langkah yang paling tepat dilakukan Raka adalah **opsi B**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
+SOAL: Menjelang pelaksanaan pemilihan kepala daerah serentak, sebuah serangan siber terkoordinasi menyasar portal layanan kesehatan dan sistem informasi kependudukan di beberapa provinsi. Pada saat bersamaan, beredar ribuan akun anonim yang menyebarkan narasi bahwa infrastruktur digital negara telah lumpuh total sehingga masyarakat diminta menarik seluruh dana dari bank nasional dan memboikot tahapan pemilu. Sebagai seorang analis sistem informasi pada instansi pemerintah daerah yang tidak terdampak langsung serangan tersebut, wujud kesadaran bela negara yang **paling relevan** dengan kapasitas profesi Anda adalah....
+A: menyebarkan imbauan tandingan di media sosial pribadi agar masyarakat tidak terprovokasi isu penarikan dana
+B: mengajukan diri menjadi sukarelawan keamanan fisik di kantor cabang bank nasional dan kantor penyelenggara pemilu
+C: melaporkan seluruh akun penyebar rumor kepada aparat penegak hukum tanpa melakukan audit pada sistem internal
+D: menghentikan sementara seluruh layanan publik daring di instansi sendiri untuk mencegah risiko peretasan serupa
+E: melakukan audit kerentanan sistem instansi secara proaktif sekaligus membantu pemulihan layanan teknis lintas unit
+KUNCI: E
+PEMBAHASAN: Bela negara dalam konteks ancaman nirmiliter modern diwujudkan melalui pengabdian sesuai profesi untuk menjaga kedaulatan dan ketahanan fungsi pelayanan negara.
+
+- Opsi A dan B bersifat reaktif di luar kompetensi utama sebagai analis sistem informasi.
+- Opsi C mengabaikan mitigasi teknis pada infrastruktur digital yang menjadi tanggung jawab profesionalnya.
+- Opsi D justru melumpuhkan pelayanan publik dan secara tidak langsung memenuhi tujuan pelaku serangan siber.
+- Opsi E menunjukkan kesiapsiagaan bela negara berbasis keahlian teknis untuk menjaga keberlangsungan layanan negara.
+
+Jadi, wujud kesadaran bela negara yang paling relevan adalah **opsi E**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
+SOAL: Pemerintah kota merancang pembangunan ruang terbuka hijau terpadu di kawasan padat penduduk yang dihuni warga dari beragam latar belakang sosial ekonomi. Dalam draf awal perencanaan, fasilitas olahraga modern, lintasan lari berstandar nasional, dan taman tematik ditempatkan di zona depan yang berbatasan langsung dengan kompleks perumahan elite, sedangkan zona belakang yang berbatasan dengan permukiman padat warga prasejahtera hanya dialokasikan sebagai area parkir dan tempat penampungan sampah sementara. Sejumlah tokoh masyarakat memprotes rancangan tersebut karena dinilai menciptakan ketimpangan akses ruang publik. Kebijakan revisi tata ruang yang **paling sesuai** dengan pengamalan nilai-nilai Pancasila adalah....
+A: menata ulang zonasi agar seluruh fasilitas publik terintegrasi dan dapat diakses setara oleh semua lapisan warga
+B: memindahkan seluruh fasilitas olahraga ke kawasan permukiman prasejahtera sebagai bentuk kompensasi sosial
+C: membangun pagar pembatas di antara kedua zona agar pengelolaan kebersihan dan keamanan taman lebih terkendali
+D: mempertahankan rancangan awal dengan memberikan kuota jam kunjungan khusus bagi warga permukiman padat
+E: menyerahkan pengelolaan taman kepada pihak swasta komersial agar seluruh warga dikenakan tarif masuk yang sama
+KUNCI: A
+PEMBAHASAN: Rancangan awal menciptakan diskriminasi spasial yang bertentangan dengan sila kelima Pancasila (*Keadilan Sosial bagi Seluruh Rakyat Indonesia*) dan sila kedua (*Kemanusiaan yang Adil dan Beradab*).
+
+- Opsi B membalik ketimpangan tanpa mewujudkan ruang interaksi sosial yang inklusif.
+- Opsi C dan D justru melembagakan segregasi sosial antara warga mampu dan prasejahtera.
+- Opsi E mengubah ruang publik yang seharusnya menjadi hak seluruh warga menjadi komoditas berbayar.
+- Opsi A menjamin keadilan distributif sekaligus memperkuat kohesi sosial antarwarga tanpa diskriminasi.
+
+Jadi, kebijakan revisi tata ruang yang paling sesuai adalah **opsi A**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
+SOAL: Cermati kalimat berikut dengan saksama!
+
+"Melalui integrasi basis data kependudukan lintas kementerian yang dirancang sejak awal tahun anggaran ini, pemerintah pusat berupaya memangkas tumpang tindih penyaluran bantuan sosial bagi kelompok masyarakat rentan di wilayah tertinggal secara berkelanjutan."
+
+Inti kalimat di atas adalah....
+A: integrasi basis data kependudukan dirancang sejak awal tahun anggaran
+B: pemerintah pusat berupaya memangkas tumpang tindih penyaluran bantuan sosial
+C: bantuan sosial disalurkan bagi kelompok masyarakat rentan di wilayah tertinggal
+D: basis data kependudukan lintas kementerian terintegrasi secara berkelanjutan
+E: tumpang tindih penyaluran bantuan sosial terjadi di wilayah tertinggal
+KUNCI: B
+PEMBAHASAN: Inti kalimat diperoleh dengan mengambil unsur inti subjek (S) dan predikat (P), serta objek (O) atau pelengkap (Pel) bila predikatnya transitif, lalu menanggalkan seluruh keterangan dan perluasan pewatas.
+
+- Keterangan cara/alat: *Melalui integrasi basis data kependudukan lintas kementerian yang dirancang sejak awal tahun anggaran ini*
+- Subjek (S): *pemerintah pusat*
+- Predikat (P): *berupaya memangkas*
+- Objek (O): *tumpang tindih penyaluran bantuan sosial*
+- Keterangan tujuan & cara: *bagi kelompok masyarakat rentan di wilayah tertinggal secara berkelanjutan*
+
+Dengan demikian, inti kalimat tersebut adalah **pemerintah pusat berupaya memangkas tumpang tindih penyaluran bantuan sosial**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
+SOAL: Berdirinya organisasi Budi Utomo pada tahun 1908 menandai pergeseran strategi perjuangan bangsa Indonesia dari perlawanan fisik yang bersifat kedaerahan menuju gerakan modern berbasis pendidikan, kesadaran kolektif, dan pengorganisasian terstruktur. Dalam konteks tantangan kebangsaan masa kini, ruang digital kerap diwarnai polarisasi opini, rendahnya literasi verifikasi informasi, serta menguatnya sentimen identitas sempit yang mengancam persatuan nasional. Bentuk aktualisasi nilai historis pergerakan kebangsaan 1908 yang **paling substantif** bagi aparatur sipil negara dalam menghadapi fenomena tersebut adalah....
+A: menyelenggarakan upacara peringatan hari kebangkitan nasional setiap tahun secara seremonial di seluruh unit kerja
+B: membatasi akses diskusi publik di platform digital instansi agar tidak muncul perbedaan pandangan di masyarakat
+C: mewajibkan seluruh pegawai mengunggah kutipan sejarah perjuangan bangsa pada akun media sosial masing-masing
+D: mengutamakan rekrutmen tenaga ahli yang berasal dari daerah yang sama agar koordinasi internal lebih harmonis
+E: membangun ekosistem literasi publik berbasis data objektif untuk menjembatani dialog lintas kelompok masyarakat
+KUNCI: E
+PEMBAHASAN: Esensi historis kebangkitan nasional 1908 adalah pencerdasan kehidupan bangsa dan penggalangan persatuan melampaui sekat primordial melalui organisasi modern.
+
+- Opsi A dan C berhenti pada simbolisme seremonial tanpa menyentuh akar persoalan polarisasi.
+- Opsi B bertentangan dengan prinsip demokrasi dan keterbukaan informasi publik.
+- Opsi D justru menyuburkan primordialisme kedaerahan yang ditinggalkan oleh semangat 1908.
+- Opsi E menerjemahkan semangat pencerdasan dan persatuan ke dalam solusi konkret literasi publik modern.
+
+Jadi, bentuk aktualisasi yang paling substantif adalah **opsi E**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Integritas
+SOAL: Dinas sosial di sebuah kabupaten menerima alokasi dana darurat untuk pemulihan rumah warga yang rusak akibat banjir bandang. Pada saat verifikasi lapangan, seorang kepala bidang menemukan bahwa sepuluh keluarga yang rumahnya mengalami kerusakan berat tidak tercantum dalam daftar penerima karena mereka belum memperbarui kartu keluarga setelah pindah domisili administratif. Atasan langsung kepala bidang tersebut menyarankan agar pencairan dana tetap dilakukan sesuai daftar lama supaya laporan serapan anggaran selesai sebelum tenggat audit akhir pekan ini, sementara sepuluh keluarga tersebut dijanjikan bantuan pada anggaran tahun berikutnya. Keputusan yang **paling mencerminkan** integritas pelayanan publik adalah....
+A: mengajukan permohonan diskresi tertulis kepada pimpinan puncak disertai berita acara verifikasi faktual lapangan
+B: mengikuti arahan atasan langsung agar laporan serapan anggaran tepat waktu dan terhindar dari temuan audit
+C: memotong sebagian dana penerima yang terdaftar untuk dibagikan secara informal kepada sepuluh keluarga tersebut
+D: menunda seluruh pencairan dana bantuan kabupaten hingga proses pembaruan administrasi kependudukan selesai
+E: menyalurkan dana kepada sepuluh keluarga tersebut dengan menggunakan nama warga lain yang tidak terdampak banjir
+KUNCI: A
+PEMBAHASAN: Integritas publik memadukan keteguhan pada keadilan substantif (hak warga terdampak nyata) dengan akuntabilitas prosedural yang sah.
+
+- Opsi B mengorbankan hak mendesak korban bencana demi kenyamanan administratif semata.
+- Opsi C dan E melanggar aturan pertanggungjawaban keuangan negara dan berpotensi menjadi tindak pidana maladministrasi.
+- Opsi D menghambat hak seluruh korban lain yang datanya sudah valid.
+- Opsi A menempuh jalur akuntabel melalui diskresi resmi berbasis bukti faktual sehingga hak korban terpenuhi tanpa melanggar hukum.
+
+Jadi, keputusan yang paling mencerminkan integritas pelayanan publik adalah **opsi A**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
+SOAL: Wilayah pesisir sebuah kabupaten mengalami abrasi parah akibat alih fungsi hutan mangrove menjadi tambak intensif tanpa izin lingkungan dalam lima tahun terakhir. Kondisi ini mengancam permukiman nelayan, merusak ekosistem pemijahan ikan, dan menurunkan ketahanan pangan masyarakat pesisir secara drastis. Sebagian warga menolak program rehabilitasi mangrove karena khawatir kehilangan penghasilan jangka pendek dari tambak ilegal tersebut. Sebagai penyuluh perikanan dan kelautan yang bertugas di wilayah itu, tindakan yang **paling mencerminkan** nilai kerelaan berkorban dan kemampuan awal bela negara adalah....
+A: melaporkan seluruh pemilik tambak ilegal kepada aparat penegak hukum agar segera dilakukan pembongkaran paksa
+B: mendampingi warga menerapkan wanamina berkelanjutan sambil meluangkan waktu melatih kelompok pemuda pesisir
+C: membiarkan aktivitas tambak berjalan sementara waktu hingga warga menyadari sendiri dampak kerusakan lingkungan
+D: mengusulkan pemindahan seluruh permukiman nelayan ke wilayah daratan tinggi agar terhindar dari risiko abrasi
+E: memfokuskan penyuluhan hanya kepada kelompok nelayan tangkap yang sudah mendukung program rehabilitasi pantai
+KUNCI: B
+PEMBAHASAN: Bela negara mencakup perlindungan ruang hidup, ketahanan pangan, dan kelestarian lingkungan melalui pendekatan yang solutif serta melibatkan pengorbanan waktu dan tenaga untuk kepentingan bangsa.
+
+- Opsi A bersifat represif semata dan berisiko memicu konflik horizontal tanpa solusi ekonomi bagi warga.
+- Opsi C dan E membiarkan kerusakan ekologis dan ancaman ketahanan pangan terus meluas.
+- Opsi D tidak menyelesaikan akar kerusakan ekosistem pesisir sebagai sumber penghidupan masyarakat.
+- Opsi B memadukan pemulihan ekologis, transisi ekonomi berkelanjutan (*silvofishery*/wanamina), dan pengabdian nyata melampaui jam kerja rutin.
+
+Jadi, tindakan yang paling mencerminkan nilai bela negara adalah **opsi B**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
+SOAL: Pemerintah pusat menetapkan kebijakan strategis nasional pembangunan jaringan kereta logistik lintas provinsi untuk menurunkan biaya distribusi bahan pokok antarwilayah. Namun, pemerintah salah satu provinsi yang dilalui jalur tersebut menerbitkan peraturan daerah yang mewajibkan seluruh proyek infrastruktur nasional di wilayahnya menyetor pungutan tambahan ke kas daerah serta membatasi penggunaan tenaga teknis dari luar provinsi. Kebijakan daerah tersebut menghambat jadwal konstruksi nasional dan menimbulkan ketidakpastian hukum bagi pelaksana proyek. Berdasarkan prinsip Negara Kesatuan Republik Indonesia dan konstitusionalisme UUD NRI Tahun 1945, sikap yang **paling tepat** diambil pemerintah pusat adalah....
+A: membekukan seluruh transfer dana alokasi umum provinsi tersebut hingga peraturan daerah dicabut secara sepihak
+B: mengevaluasi dan membatalkan peraturan daerah bermasalah melalui mekanisme hukum disertai koordinasi pembangunan
+C: membiarkan peraturan daerah tersebut berlaku agar prinsip otonomi daerah seluas-luasnya tetap dihormati sepenuhnya
+D: mengalihkan rute proyek strategis nasional ke provinsi lain tanpa melakukan dialog dengan pemerintah daerah setempat
+E: memerintahkan kontraktor proyek mengabaikan peraturan daerah tersebut karena proyek dibiayai anggaran pusat
+KUNCI: B
+PEMBAHASAN: Dalam sistem Negara Kesatuan Republik Indonesia dengan otonomi daerah berdasarkan UUD NRI Tahun 1945, pemerintah daerah memiliki kewenangan mengatur urusan rumah tangganya, tetapi tidak boleh bertentangan dengan peraturan perundang-undangan yang lebih tinggi dan kepentingan umum nasional.
+
+- Opsi A dan D merupakan langkah ekstrem yang merugikan pelayanan dasar masyarakat dan konektivitas nasional.
+- Opsi C keliru karena otonomi daerah di Indonesia bersifat luas dan bertanggung jawab dalam bingkai negara kesatuan, bukan negara federal.
+- Opsi E mengabaikan asas tertib hukum dan koordinasi antarpemerintahan.
+- Opsi B menegakkan hierarki peraturan perundang-undangan secara konstitusional sekaligus menjaga sinergi pusat dan daerah.
+
+Jadi, sikap yang paling tepat diambil pemerintah pusat adalah **opsi B**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
+SOAL: Bacalah kutipan laporan kajian kebijakan berikut dengan cermat!
+
+"Transformasi sistem logistik pelabuhan nasional menuntut pemutakhiran *manifest* muatan secara waktu nyata agar risiko kongesti peti kemas dapat ditekan. Selain itu, standardisasi prosedur pemeriksaan karantina harus diterapkan secara konsisten di seluruh pelabuhan utama supaya tidak terjadi disparitas waktu tunggu kapal."
+
+Penulisan kata serapan dan fungsi kata bercetak miring dalam kutipan di atas yang **paling tepat** sesuai kaidah EYD V adalah....
+A: kata *standardisasi* sudah baku, sedangkan kata *manifest* seharusnya ditulis *manifes* tanpa huruf miring
+B: kata *standardisasi* seharusnya ditulis *standarisasi*, sedangkan kata *manifest* sudah tepat dicetak miring
+C: kata *kongesti* seharusnya dicetak miring, sedangkan kata *disparitas* seharusnya ditulis *dispariti* tanpa miring
+D: kata *manifest* sudah baku dalam bahasa Indonesia, sedangkan kata *standardisasi* harus dicetak miring
+E: kata *kongesti* dan *disparitas* merupakan istilah asing sehingga keduanya wajib dicetak miring dalam teks
+KUNCI: A
+PEMBAHASAN: Berdasarkan Pedoman Umum Ejaan Bahasa Indonesia yang Disempurnakan Edisi V (EYD V) dan Kamus Besar Bahasa Indonesia (KBBI):
+
+- Bentuk baku dari serapan *standardization* adalah **standardisasi** (berasal dari kata dasar *standard* + sufiks *-isasi*), sehingga penulisannya pada teks sudah tepat dan tidak perlu dimiringkan.
+- Kata *manifest* telah diserap resmi ke dalam bahasa Indonesia menjadi **manifes** (penghilangan konsonan ganda di akhir kata), sehingga harus ditulis tegak sebagai **manifes**, bukan dicetak miring sebagai kata asing *manifest*.
+- Kata *kongesti* dan *disparitas* sudah menjadi kosakata serapan baku bahasa Indonesia sehingga ditulis tegak.
+
+Jadi, analisis yang paling tepat sesuai kaidah EYD V adalah **opsi A**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
+SOAL: Di sebuah kecamatan kepulauan terluar yang berbatasan langsung dengan negara tetangga, akses siaran televisi nasional dan jaringan internet domestik sering terputus akibat keterbatasan menara pemancar. Kondisi ini membuat masyarakat setempat lebih akrab menggunakan mata uang negara tetangga dalam transaksi harian serta mengonsumsi konten berita dan budaya asing dibandingkan informasi nasional. Sebagai camat yang baru ditugaskan di wilayah tersebut, strategi jangka menengah yang **paling efektif** untuk memperkokoh kesadaran berbangsa dan bernegara masyarakat perbatasan adalah....
+A: merazia seluruh peredaran mata uang asing di pasar tradisional dan memberikan sanksi denda kepada pedagang lokal
+B: mengintegrasikan penguatan layanan transaksi rupiah, pemerataan akses informasi nasional, dan festival budaya lokal
+C: mewajibkan seluruh warga mengikuti apel kebangsaan setiap pekan sebelum mengakses layanan administrasi kecamatan
+D: membatasi aktivitas pelayaran perdagangan tradisional warga menuju pulau-pulau terdekat di wilayah negara tetangga
+E: mengusulkan pemindahan pusat pemerintahan kecamatan ke pulau induk yang memiliki jaringan komunikasi lebih stabil
+KUNCI: B
+PEMBAHASAN: Kesadaran berbangsa dan bernegara di wilayah perbatasan tumbuh kuat apabila negara hadir memenuhi kebutuhan dasar ekonomi, informasi, dan kebudayaan warga secara berkelanjutan, bukan semata-mata melalui pendekatan koersif.
+
+- Opsi A dan D justru mematikan mata pencaharian warga ketika infrastruktur transaksi rupiah dan logistik belum memadai.
+- Opsi C menjadikan kewajiban administratif sebagai alat pemaksaan simbolik yang kontraproduktif.
+- Opsi E menjauhkan kehadiran negara dari masyarakat perbatasan yang paling membutuhkan pelayanan.
+- Opsi B membangun kedaulatan ekonomi (rupiah), kedaulatan informasi, dan kebanggaan identitas secara terpadu.
+
+Jadi, strategi jangka menengah yang paling efektif adalah **opsi B**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Integritas
+SOAL: Sebuah lembaga akreditasi pendidikan tinggi tengah memproses penilaian ulang program studi di salah satu universitas negeri terkemuka. Menjelang rapat pleno penetapan peringkat, seorang guru besar senior yang pernah menjadi pembimbing disertasi ketua tim asesor menghubungi ketua tim tersebut secara pribadi. Ia menyampaikan bahwa penurunan peringkat akreditasi akan menggagalkan kerja sama riset internasional bernilai besar yang sedang dirintis universitas, lalu meminta agar beberapa temuan kekurangan dokumen mutu diberi kelonggaran penilaian. Sikap ketua tim asesor yang **paling berintegritas** adalah....
+A: menerima permintaan tersebut dengan syarat universitas melengkapi seluruh dokumen mutu dalam waktu enam bulan
+B: menolak permintaan secara santun, mencatat upaya intervensi dalam berita acara, dan menilai sesuai rubrik objektif
+C: menyerahkan keputusan akhir sepenuhnya kepada anggota tim lain tanpa melaporkan adanya komunikasi dari guru besar
+D: memberikan peringkat sementara sesuai harapan universitas sambil menyusun rekomendasi perbaikan internal secara rahasia
+E: mengundurkan diri mendadak tepat saat rapat pleno berlangsung agar tidak perlu mengambil keputusan yang dilematis
+KUNCI: B
+PEMBAHASAN: Integritas profesional menuntut keteguhan memegang standar objektif meskipun menghadapi tekanan relasi personal, otoritas akademik, maupun dalih kepentingan institusional.
+
+- Opsi A dan D memanipulasi hasil penilaian objektif demi kompromi di luar prosedur.
+- Opsi C dan E menghindari tanggung jawab akuntabilitas dan tidak mencatat potensi pelanggaran kode etik penilaian.
+- Opsi B menjaga independensi penilaian, menghormati relasi secara etis, dan mendokumentasikan integritas proses secara transparan.
+
+Jadi, sikap ketua tim asesor yang paling berintegritas adalah **opsi B**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
+SOAL: Sebuah organisasi kemasyarakatan baru di tingkat kabupaten aktif mengadakan kegiatan bantuan modal usaha tanpa bunga bagi pelaku usaha mikro yang terdampak krisis ekonomi. Namun, di balik program sosial tersebut, pengurus inti organisasi secara sistematis menyisipkan doktrin bahwa konstitusi negara dan sistem pemerintahan demokrasi merupakan produk gagal yang harus diganti dengan tatanan ideologi transnasional. Sebagian warga mulai terpengaruh karena merasa terbantu secara ekonomi. Langkah strategis aparatur pemerintah daerah yang **paling tepat** dalam mewujudkan kesetiaan pada Pancasila sebagai ideologi negara adalah....
+A: membiarkan kegiatan organisasi tersebut berjalan karena program bantuan modal terbukti meringankan beban warga
+B: membubarkan kegiatan sosial warga secara langsung di lapangan tanpa berkoordinasi dengan aparat berwenang
+C: menghentikan bantuan sosial pemerintah kepada warga yang terbukti pernah menerima pinjaman dari organisasi tersebut
+D: merazia seluruh rumah warga untuk menyita bahan bacaan dan memutus akses komunikasi pengurus organisasi itu
+E: memetakan jejaring organisasi bersama aparat terkait sembari menghadirkan skema pemberdayaan ekonomi inklusif
+KUNCI: E
+PEMBAHASAN: Kesetiaan pada Pancasila sebagai ideologi negara menuntut kewaspadaan terhadap infiltrasi ideologi anti-Pancasila sekaligus penyelesaian akar kerentanan sosial ekonomi yang dimanfaatkan untuk perekrutan.
+
+- Opsi A lalai terhadap ancaman ideologis yang merongrong dasar negara.
+- Opsi B dan D melanggar prosedur penegakan hukum dan berpotensi memicu resistensi sosial.
+- Opsi C justru mendorong warga semakin bergantung pada kelompok radikal tersebut.
+- Opsi E menggabungkan penegakan ketertiban sesuai kewenangan lintas instansi dengan solusi pemberdayaan ekonomi negara.
+
+Jadi, langkah strategis yang paling tepat adalah **opsi E**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
+SOAL: Pemerintah kabupaten berencana menetapkan regulasi seragam identitas daerah bagi seluruh aparatur sipil negara dan pelajar sebagai upaya pelestarian budaya lokal mayoritas. Rancangan peraturan tersebut mewajibkan penggunaan atribut adat tertentu setiap hari kerja dan hari sekolah tanpa pengecualian. Sejumlah komunitas masyarakat adat minoritas serta kelompok keagamaan tertentu menyampaikan keberatan karena sebagian atribut tersebut memiliki makna ritual khusus yang bertentangan dengan keyakinan dan tradisi leluhur mereka. Prinsip penerapan Bhinneka Tunggal Ika yang **paling tepat** dijadikan dasar penyelesaian kebijakan tersebut adalah....
+A: mewajibkan seluruh warga mematuhi atribut budaya mayoritas demi menciptakan keseragaman identitas daerah
+B: membatalkan seluruh program pelestarian budaya daerah agar tidak menimbulkan gesekan di ruang publik
+C: merancang kebijakan ekspresi budaya daerah yang inklusif dengan menghormati keragaman tradisi dan keyakinan
+D: mengecualikan kelompok minoritas dari seluruh kegiatan kebudayaan daerah agar masing-masing berjalan terpisah
+E: menyerahkan keputusan penerapan atribut adat kepada pemungutan suara terbanyak di tingkat kabupaten
+KUNCI: C
+PEMBAHASAN: Semboyan *Bhinneka Tunggal Ika* menegaskan bahwa persatuan dibangun di atas pengakuan dan penghormatan terhadap keberagaman, bukan melalui penyeragaman paksa (*asimilasi*) maupun pemisahan kelompok (*segregasi*).
+
+- Opsi A dan E memaksakan kehendak mayoritas atas identitas kultural dan keyakinan minoritas.
+- Opsi B mengabaikan kewajiban konstitusional memajukan kebudayaan nasional di tengah peradaban dunia.
+- Opsi D menciptakan segregasi sosial yang menjauhkan kelompok masyarakat dari ruang bersama.
+- Opsi C mengakomodasi pelestarian budaya lokal secara inklusif tanpa mencederai kebebasan keyakinan dan identitas kelompok lain.
+
+Jadi, prinsip yang paling tepat dijadikan dasar penyelesaian adalah **opsi C**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
+SOAL: Bacalah paragraf berikut dengan saksama!
+
+"Peningkatan anggaran penelitian di perguruan tinggi selama lima tahun terakhir belum berbanding lurus dengan jumlah paten komersial yang dimanfaatkan industri domestik. Sebagian besar luaran riset masih berhenti pada publikasi jurnal ilmiah karena minimnya skema pendanaan purwarupa skala industri dan lemahnya kemitraan antara kampus dengan pelaku usaha. Di sisi lain, industri nasional cenderung mengimpor lisensi teknologi siap pakai dari luar negeri yang dianggap lebih cepat menghasilkan keuntungan daripada membiayai riset jangka panjang di dalam negeri. Akibatnya, ekosistem inovasi nasional masih menghadapi kesenjangan antara produksi pengetahuan akademik dan hilirisasi ekonomi."
+
+Simpulan yang **paling sahih** berdasarkan keseluruhan isi paragraf di atas adalah....
+A: rendahnya komersialisasi riset perguruan tinggi disebabkan oleh keterbatasan anggaran penelitian dari pemerintah
+B: lemahnya hilirisasi riset dan preferensi impor teknologi industri menyebabkan kesenjangan inovasi nasional
+C: pelaku usaha domestik menolak seluruh hasil penelitian perguruan tinggi karena kualitas akademiknya rendah
+D: publikasi jurnal ilmiah merupakan satu-satunya penghambat utama kemajuan ekosistem inovasi di dalam negeri
+E: impor lisensi teknologi asing telah berhasil mempercepat kemandirian riset jangka panjang industri nasional
+KUNCI: B
+PEMBAHASAN: Paragraf tersebut berpola deduktif–induktif (campuran) yang menguraikan dua faktor penyebab utama kesenjangan ekosistem inovasi nasional: minimnya dukungan hilirisasi/purwarupa dari sisi kampus dan kecenderungan industri mengimpor lisensi teknologi siap pakai.
+
+- Opsi A bertentangan dengan kalimat pertama yang menyatakan anggaran penelitian justru meningkat.
+- Opsi C dan D memuat generalisasi ekstrem ("menolak seluruh", "satu-satunya") yang tidak didukung teks.
+- Opsi E bertentangan dengan isi paragraf yang menunjukkan lemahnya riset jangka panjang akibat impor teknologi.
+- Opsi B merangkum secara utuh hubungan sebab akibat dari seluruh gagasan penjelas menuju simpulan akhir paragraf.
+
+Jadi, simpulan yang paling sahih berdasarkan paragraf tersebut adalah **opsi B**.
+===
+===
+KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
+SOAL: Sebuah badan usaha milik negara di sektor farmasi berhasil mengembangkan formula vaksin berbasis bioteknologi lokal yang telah lulus uji klinis tahap akhir. Di tengah persiapan produksi massal, sebuah perusahaan multinasional menawarkan pembelian hak paten eksklusif dengan nilai kompensasi sangat tinggi yang mampu menutup seluruh defisit operasional perusahaan selama sepuluh tahun. Namun, klausul perjanjian mensyaratkan penghentian riset lanjutan di dalam negeri serta penentuan harga jual komersial sepenuhnya oleh pihak pembeli. Di sisi lain, apabila paten dipertahankan, perusahaan harus menempuh skema pembiayaan bertahap bersama konsorsium riset nasional dengan margin keuntungan awal yang jauh lebih rendah. Keputusan direksi yang **paling mencerminkan** semangat nasionalisme berwawasan global adalah....
+A: menjual seluruh hak paten eksklusif agar perusahaan segera memperoleh stabilitas keuangan jangka panjang
+B: menghentikan kerja sama internasional di bidang riset kesehatan demi menjaga kerahasiaan teknologi nasional
+C: mempertahankan kepemilikan paten strategis sambil membuka lisensi produksi terbatas dengan kewajiban alih teknologi
+D: menyerahkan penetapan harga vaksin domestik kepada mekanisme pasar global agar sesuai standar industri internasional
+E: mengalihkan seluruh anggaran riset vaksin baru menjadi dana promosi ekspor produk obat generik berbiaya murah
+KUNCI: C
+PEMBAHASAN: Nasionalisme di era globalisasi menuntut kemandirian strategis dalam penguasaan ilmu pengetahuan dan teknologi sekaligus kemampuan menjalin kemitraan internasional yang bermartabat tanpa menggadaikan kedaulatan produk bangsa.
+
+- Opsi A dan D menyerahkan kendali harga dan penguasaan teknologi strategis nasional kepada pihak asing demi keuntungan finansial sesaat.
+- Opsi B mencerminkan sikap tertutup (chauvinisme) yang justru menghambat akselerasi inovasi dan jejaring ilmiah global.
+- Opsi E mengorbankan kapasitas riset strategis jangka panjang demi orientasi komersial jangka pendek.
+- Opsi C menjaga kedaulatan atas hak kekayaan intelektual bangsa sekaligus memanfaatkan kerja sama global untuk memperluas akses dan alih teknologi.
+
+Jadi, keputusan direksi yang paling mencerminkan semangat nasionalisme berwawasan global adalah **opsi C**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Integritas
+SOAL: Dalam proses pemeriksaan kepatuhan pajak terhadap sebuah perusahaan manufaktur besar, seorang ketua tim pemeriksa menemukan selisih pencatatan transaksi ekspor bernilai puluhan miliar rupiah yang berpotensi menjadi temuan kurang bayar signifikan. Sebelum berita acara hasil pemeriksaan ditandatangani, perwakilan direksi perusahaan mengundang ketua tim tersebut dalam forum seminar industri di luar kota dengan menanggung seluruh akomodasi hotel berbintang dan menawarkan posisi komisaris independen bagi anggota keluarganya di anak perusahaan lain. Tidak ada permintaan eksplisit untuk menghapus temuan pajak dalam percakapan tersebut, melainkan sekadar ajakan mempererat komunikasi profesional. Sikap ketua tim pemeriksa yang **paling berintegritas** adalah....
+A: menerima fasilitas akomodasi seminar karena berkaitan dengan tugas kedinasan sambil tetap mencatat temuan pajak
+B: menolak tawaran komisaris keluarga namun menerima pembiayaan akomodasi agar hubungan baik dengan wajib pajak terjaga
+C: mengalihkan penandatanganan berita acara kepada anggota tim lain tanpa melaporkan adanya pendekatan dari wajib pajak
+D: menolak seluruh fasilitas dan tawaran tersebut secara tegas serta melaporkannya kepada unit pengendali gratifikasi
+E: menunda penerbitan berita acara pemeriksaan hingga masa jabatan ketua tim berakhir untuk menghindari dugaan konflik
+KUNCI: D
+PEMBAHASAN: Integritas aparatur pengawas menuntut kepekaan terhadap bentuk gratifikasi terselubung dan benturan kepentingan potensial yang dapat memengaruhi objektivitas keputusan, meskipun tidak disertai kesepakatan transaksional secara langsung.
+
+- Opsi A dan B tetap membuka celah ketergantungan moral dan melanggar larangan penerimaan fasilitas dari pihak yang sedang diperiksa.
+- Opsi C menghindar dari kewajiban pelaporan resmi atas upaya pendekatan tidak patut dari objek pemeriksaan.
+- Opsi E mengorbankan kepastian hukum dan penerimaan negara demi menghindari risiko pribadi.
+- Opsi D menerapkan prinsip *zero tolerance* terhadap gratifikasi sekaligus menempuh mekanisme pelaporan akuntabel.
+
+Jadi, sikap ketua tim pemeriksa yang paling berintegritas adalah **opsi D**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
+SOAL: Kawasan lumbung pangan nasional di sebuah kabupaten mengalami penurunan produktivitas padi secara tajam akibat alih fungsi lahan sawah beririgasi teknis menjadi kawasan pergudangan dan permukiman komersial tanpa kendali tata ruang. Banyak petani muda memilih meninggalkan sektor pertanian karena tingginya biaya produksi dan ketidakpastian harga panen, sehingga ketahanan pangan wilayah mulai bergantung pada pasokan luar daerah. Sebagai pejabat fungsional perencana pembangunan daerah, wujud aktualisasi kesadaran bela negara yang **paling berdampak** dalam mengatasi ancaman nonmiliter tersebut adalah....
+A: merancang kebijakan perlindungan lahan pertanian pangan berkelanjutan yang terintegrasi dengan insentif agribisnis lokal
+B: mengimbau masyarakat melalui kampanye media sosial agar kembali mengonsumsi pangan lokal tanpa mengubah tata ruang
+C: mengusulkan larangan mutlak terhadap seluruh pembangunan infrastruktur ekonomi di sekitar kawasan persawahan daerah
+D: mengalokasikan seluruh anggaran pembangunan desa untuk membeli beras impor sebagai cadangan logistik darurat daerah
+E: memfokuskan perencanaan pembangunan pada sektor jasa pergudangan karena memberikan kontribusi pajak lebih cepat
+KUNCI: A
+PEMBAHASAN: Ketahanan pangan merupakan komponen vital pertahanan nirmiliter negara karena menyangkut kelangsungan hidup dan kemandirian bangsa dari kerentanan krisis pasokan.
+
+- Opsi B hanya menyentuh tataran imbauan moral tanpa menyelesaikan persoalan struktural alih fungsi lahan dan kesejahteraan petani.
+- Opsi C bersifat kaku dan menghambat pembangunan infrastruktur pendukung pertanian itu sendiri.
+- Opsi D dan E justru memperparah ketergantungan pangan serta melemahkan basis produksi nasional.
+- Opsi A menghadirkan solusi sistemik melalui kepastian hukum tata ruang sekaligus penguatan ekosistem ekonomi petani.
+
+Jadi, wujud aktualisasi kesadaran bela negara yang paling berdampak adalah **opsi A**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
+SOAL: Sebuah perguruan tinggi negeri menerima hibah pembangunan gedung pusat riset dari lembaga filantropi luar negeri. Dalam proses perumusan tata kelola pusat riset tersebut, pihak donor mengusulkan agar arah penelitian prioritas, publikasi data strategis sumber daya alam, serta pemilihan peneliti utama harus memperoleh persetujuan dewan pengawas yang mayoritas anggotanya ditunjuk oleh donor. Apabila persyaratan tersebut disetujui, kampus akan memperoleh dukungan dana operasional selama lima belas tahun penuh. Berdasarkan prinsip kedaulatan negara dalam Pembukaan dan batang tubuh UUD NRI Tahun 1945, sikap pimpinan perguruan tinggi yang **paling konstitusional** adalah....
+A: menyetujui seluruh klausul tata kelola demi mempercepat peningkatan peringkat publikasi ilmiah internasional kampus
+B: menyerahkan pengelolaan data sumber daya alam kepada donor sepanjang hasil penelitian diterbitkan dalam jurnal terbuka
+C: menerima hibah secara bersyarat dengan mengecualikan data strategis nasional dari kendali pihak luar negeri
+D: menolak seluruh bentuk kerja sama riset internasional agar kemandirian akademik perguruan tinggi tidak terintervensi
+E: menegosiasikan ulang perjanjian agar kendali tata kelola dan kedaulatan data tetap berada di tangan institusi nasional
+KUNCI: E
+PEMBAHASAN: Amanat konstitusional UUD NRI Tahun 1945 menegaskan bahwa bumi, air, dan kekayaan alam dikuasai oleh negara untuk sebesar-besarnya kemakmuran rakyat, serta tujuan negara adalah melindungi segenap bangsa dan mencerdaskan kehidupan bangsa secara berdaulat.
+
+- Opsi A dan B melepaskan kendali kedaulatan atas data strategis sumber daya alam dan arah kebijakan riset nasional kepada pihak asing.
+- Opsi C masih berisiko karena hanya mengecualikan aspek data tanpa mengoreksi struktur dewan pengawas yang didominasi pihak luar.
+- Opsi D bersifat isolasionis dan menutup peluang kerja sama ilmiah yang sah secara konstitusional.
+- Opsi E menempatkan kerja sama internasional secara sejajar tanpa mengorbankan kedaulatan institusi dan kepentingan nasional.
+
+Jadi, sikap pimpinan perguruan tinggi yang paling konstitusional adalah **opsi E**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
+SOAL: Bacalah paragraf berikut dengan saksama!
+
+"(1) Pemanfaatan kecerdasan artifisial dalam layanan peradilan administrasi di sejumlah negara mulai diuji coba untuk mempercepat penelusuran yurisprudensi dan penyusunan ringkasan berkas perkara. (2) Teknologi ini mampu memindai ribuan dokumen putusan terdahulu dalam hitungan detik sehingga beban administratif aparatur peradilan berkurang secara drastis. (3) Namun, algoritma pemrosesan bahasa alami tetap memiliki keterbatasan dalam menafsirkan konteks keadilan substantif, nilai kemanusiaan, dan nuansa sosiologis yang melekat pada setiap sengketa warga. (4) Oleh karena itu, instrumen digital tersebut hanya layak diposisikan sebagai alat bantu analisis awal, bukan pengganti pertimbangan nurani dan tanggung jawab hukum hakim."
+
+Pola pengembangan paragraf dan gagasan utama yang **paling tepat** menggambarkan teks di atas adalah....
+A: paragraf deduktif dengan gagasan utama mengenai kemampuan teknologi kecerdasan artifisial menggantikan peran hakim
+B: paragraf induktif dengan gagasan utama mengenai keterbatasan algoritma dalam memahami nuansa sosiologis sengketa
+C: paragraf campuran dengan gagasan utama bahwa kecerdasan artifisial berperan sebagai alat bantu peradilan, bukan pengganti hakim
+D: paragraf deskriptif dengan gagasan utama mengenai efisiensi waktu penelusuran yurisprudensi oleh aparatur peradilan
+E: paragraf naratif dengan gagasan utama mengenai sejarah uji coba teknologi digital di berbagai lembaga peradilan negara
+KUNCI: C
+PEMBAHASAN: Kalimat (1) memperkenalkan topik pemanfaatan kecerdasan artifisial dalam layanan peradilan, kalimat (2) dan (3) menguraikan keunggulan sekaligus keterbatasannya secara kontras, lalu kalimat (4) menyimpulkan posisi proporsional teknologi tersebut sebagai alat bantu analisis awal, bukan pengganti hakim.
+
+- Opsi A keliru karena bertentangan dengan kalimat (4) yang menegaskan teknologi bukan pengganti hakim.
+- Opsi B keliru karena kalimat (3) hanya merupakan gagasan penjelas mengenai keterbatasan algoritma, bukan simpulan menyeluruh.
+- Opsi D dan E keliru mengidentifikasi jenis pola pengembangan paragraf maupun cakupan gagasan utamanya.
+- Opsi C tepat mengidentifikasi pola campuran (deduktif–induktif) sekaligus merumuskan inti gagasan paragraf secara utuh.
+
+Jadi, analisis yang paling tepat menggambarkan teks di atas adalah **opsi C**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
+SOAL: Dalam kurun waktu dua tahun terakhir, fenomena migrasi tenaga kerja terampil (*brain drain*) di sektor rekayasa perangkat lunak dan riset medis meningkat tajam karena penawaran gaji serta fasilitas laboratorium di luar negeri jauh lebih kompetitif. Sebagian kalangan menilai fenomena ini sebagai bentuk lunturnya rasa cinta tanah air generasi muda, sementara kelompok lain memandangnya sebagai konsekuensi wajar pasar tenaga kerja global. Sebagai perumus kebijakan pengembangan talenta nasional, langkah strategis yang **paling tepat** untuk menyikapi fenomena tersebut dalam kerangka nasionalisme konstruktif adalah....
+A: mewajibkan seluruh lulusan perguruan tinggi negeri menandatangani larangan bekerja di luar negeri selama sepuluh tahun
+B: mencabut status kewarganegaraan bagi tenaga ahli Indonesia yang menerima kontrak kerja tetap pada institusi riset asing
+C: membiarkan arus migrasi berjalan tanpa intervensi negara karena remitansi pekerja migran selalu menguntungkan ekonomi
+D: membangun jejaring kolaborasi diaspora ilmiah sekaligus memperbaiki ekosistem riset dan insentif talenta di dalam negeri
+E: membatasi pemberian beasiswa pendidikan tinggi pada bidang teknologi strategis agar lulusannya tidak diminati luar negeri
+KUNCI: D
+PEMBAHASAN: Nasionalisme konstruktif tidak memandang mobilitas global secara sempit atau represif, melainkan mengupayakan ekosistem nasional yang kondusif agar putra-putri terbaik bangsa dapat berkontribusi bagi kemajuan tanah air, baik dari dalam maupun melalui jejaring diaspora.
+
+- Opsi A dan E bersifat koersif dan kontraproduktif karena membatasi hak pengembangan diri warga negara serta menghambat peningkatan kualitas SDM.
+- Opsi B melanggar hak konstitusional warga negara secara ekstrem.
+- Opsi C mengabaikan tanggung jawab negara dalam menjaga daya saing inovasi domestik.
+- Opsi D menjawab akar persoalan melalui perbaikan ekosistem dalam negeri sekaligus menjadikan diaspora sebagai aset jaringan pengetahuan bangsa.
+
+Jadi, langkah strategis yang paling tepat adalah **opsi D**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Integritas
+SOAL: Seorang pejabat pembuat komitmen pada proyek rehabilitasi gedung sekolah dasar menemukan bahwa kontraktor pelaksana menggunakan mutu baja tulangan yang sedikit di bawah spesifikasi kontrak pada dua ruang kelas yang belum dicor. Saat ditegur, kontraktor mengakui kesulitan pasokan material akibat gangguan distribusi, lalu berjanji akan menambah ketebalan lapisan beton dan memberikan bonus pembangunan taman sekolah tanpa biaya tambahan agar total nilai pekerjaan tetap seimbang. Apabila proyek dibongkar sebagian, penyelesaian pekerjaan akan melewati akhir tahun anggaran dan berpotensi menyebabkan sisa anggaran hangus. Tindakan pejabat pembuat komitmen yang **paling mencerminkan** integritas adalah....
+A: menerima kompensasi pembangunan taman sekolah sepanjang kontraktor membuat surat pernyataan jaminan kekuatan bangunan
+B: menyetujui penambahan ketebalan beton sebagai pengganti spesifikasi baja agar gedung sekolah dapat segera digunakan siswa
+C: menolak kompensasi di luar kontrak dan memerintahkan penggantian material sesuai spesifikasi teknis meski berisiko adendum waktu
+D: merahasiakan perubahan spesifikasi tersebut dalam berita acara serah terima agar serapan anggaran dinas mencapai target penuh
+E: meminta konsultan pengawas menurunkan standar pengujian laboratorium khusus untuk dua ruang kelas yang bermasalah tersebut
+KUNCI: C
+PEMBAHASAN: Integritas dalam pengelolaan proyek publik menuntut kepatuhan mutlak terhadap standar keselamatan dan kontrak hukum, serta menolak segala bentuk barter atau kompensasi informal yang mengorbankan mutu konstruksi.
+
+- Opsi A dan B menukar keselamatan jangka panjang bangunan sekolah dengan imbalan tidak sah yang menyimpang dari spesifikasi teknis.
+- Opsi D dan E merupakan bentuk pemalsuan dokumen dan manipulasi pengujian mutu yang melanggar hukum.
+- Opsi C menempatkan keselamatan peserta didik, kepatuhan kontrak, dan akuntabilitas prosedur di atas tekanan target serapan anggaran semata.
+
+Jadi, tindakan yang paling mencerminkan integritas adalah **opsi C**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
+SOAL: Di tengah meningkatnya ketegangan geopolitik kawasan dan gangguan rantai pasok energi dunia, pemerintah mendorong percepatan transisi menuju energi baru terbarukan berbasis potensi lokal. Namun, rencana pembangunan pembangkit listrik tenaga mikrohidro dan surya komunal di sebuah kabupaten terpencil menghadapi penolakan warga akibat beredarnya rumor bahwa instalasi tersebut akan merusak kesuburan tanah pertanian dan menyebabkan tarif listrik melonjak tajam. Sebagai koordinator lapangan program transisi energi daerah, langkah yang **paling mencerminkan** pengamalan nilai rela berkorban dan kesadaran bela negara adalah....
+A: memindahkan lokasi proyek ke wilayah perkotaan yang masyarakatnya lebih terbuka terhadap teknologi energi terbarukan
+B: memaksa pemasangan instalasi dengan pengawalan ketat aparat keamanan agar target bauran energi nasional segera tercapai
+C: menghentikan sementara seluruh sosialisasi program hingga masyarakat mengajukan permohonan pemasangan secara mandiri
+D: menaikkan subsidi tarif listrik fosil di daerah tersebut agar warga tetap merasa nyaman tanpa perlu melakukan transisi energi
+E: melakukan pendampingan dialogis di lapangan dengan demonstrasi teknis transparan bersama tokoh tani dan pemuda desa
+KUNCI: E
+PEMBAHASAN: Kemandirian energi merupakan pilar strategis ketahanan nasional. Mewujudkannya membutuhkan kesiapan aparatur untuk turun langsung membangun kepercayaan publik melalui edukasi faktual dan keterlibatan partisipatif warga.
+
+- Opsi A dan C menghindari tantangan pemberdayaan masyarakat dan menunda pencapaian kemandirian energi wilayah terpencil.
+- Opsi B menggunakan pendekatan pemaksaan yang berisiko memicu konflik sosial berkepanjangan.
+- Opsi D justru melanggengkan ketergantungan pada energi fosil yang rentan terhadap gejolak pasokan global.
+- Opsi E memadukan ketangguhan pengabdian lapangan, transparansi ilmiah, dan pelibatan komunitas lokal untuk memperkuat ketahanan energi bangsa.
+
+Jadi, langkah yang paling mencerminkan pengamalan nilai bela negara adalah **opsi E**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
+SOAL: Dalam rapat musyawarah perencanaan pembangunan desa, terjadi perdebatan tajam antara kelompok warga yang menginginkan seluruh dana desa dialokasikan untuk pembangunan jalan akses menuju kawasan wisata komersial dan kelompok warga dusun terpencil yang menuntut pembangunan jembatan penghubung serta sarana air bersih dasar. Kedua belah pihak bersikeras menolak kompromi dan mendesak kepala desa segera mengambil keputusan melalui pemungutan suara cepat karena jumlah penduduk di kawasan wisata jauh lebih banyak. Pendekatan pengambilan keputusan yang **paling selaras** dengan nilai kerakyatan dan keadilan sosial dalam Pancasila adalah....
+A: segera menggelar pemungutan suara terbanyak agar proses perencanaan selesai efisien tanpa memperpanjang perdebatan warga
+B: memutuskan sendiri alokasi anggaran secara tertutup berdasarkan pertimbangan potensi pendapatan asli desa terbesar
+C: menunda seluruh pencairan dana desa pada tahun berjalan hingga kedua kelompok warga mencapai kesepakatan tanpa fasilitasi
+D: memfasilitasi musyawarah berbasis skala prioritas kebutuhan dasar warga dengan skema pembangunan bertahap yang berkeadilan
+E: membagi anggaran secara numerik sama rata kepada setiap dusun tanpa mempertimbangkan tingkat urgensi infrastruktur dasar
+KUNCI: D
+PEMBAHASAN: Demokrasi Pancasila (sila keempat) mengutamakan musyawarah mufakat yang dipimpin oleh hikmat kebijaksanaan, bukan sekadar dominasi suara mayoritas (*majoritarianism*), serta bermuara pada perwujudan keadilan sosial bagi seluruh rakyat (sila kelima).
+
+- Opsi A mengabaikan hak kebutuhan dasar kelompok minoritas dusun terpencil hanya karena kalah jumlah suara.
+- Opsi B bertentangan dengan prinsip partisipasi musyawarah demokratis.
+- Opsi C merupakan bentuk pengabaian tanggung jawab kepemimpinan dalam memfasilitasi penyelesaian konflik.
+- Opsi E menerapkan pemerataan mekanis yang mengabaikan asas keadilan proporsional terhadap kebutuhan mendesak warga.
+- Opsi D mengintegrasikan musyawarah hikmat kebijaksanaan dengan prioritas keadilan sosial secara bertahap dan terukur.
+
+Jadi, pendekatan yang paling selaras dengan nilai Pancasila adalah **opsi D**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
+SOAL: Cermati susunan kalimat-kalimat berikut untuk membentuk paragraf eksposisi yang padu!
+
+1. Akibatnya, upaya mitigasi bencana hidrometeorologi kerap terlambat dilakukan karena peringatan dini tidak tersampaikan secara akurat kepada warga di zona rawan.
+2. Ketidakseragaman format pencatatan data curah hujan dan tinggi muka air antarinstansi daerah masih menjadi kendala utama dalam pengelolaan risiko bencana nasional.
+3. Oleh sebab itu, standardisasi protokol pertukaran data secara waktu nyata perlu segera diterapkan guna memperkuat ketangguhan daerah menghadapi cuaca ekstrem.
+4. Padahal, integrasi data lapangan dari berbagai stasiun pemantau merupakan prasyarat mutlak bagi pemodelan prediksi banjir yang presisi.
+5. Perbedaan sistem pelaporan tersebut menyebabkan proses kompilasi informasi membutuhkan verifikasi manual yang memakan waktu berhari-hari.
+
+Urutan kalimat yang **paling logis** dan kohesif untuk membentuk paragraf padu adalah....
+A: (2) - (5) - (4) - (1) - (3)
+B: (2) - (4) - (1) - (5) - (3)
+C: (4) - (2) - (5) - (1) - (3)
+D: (2) - (5) - (1) - (4) - (3)
+E: (5) - (2) - (4) - (1) - (3)
+KUNCI: A
+PEMBAHASAN: Penyusunan paragraf eksposisi yang padu mengikuti alur logika gagasan utama, penjabaran mekanisme masalah, penegasan kontras kebutuhan ideal, dampak lanjutan, dan simpulan solusi:
+
+1. **Kalimat (2)** membuka paragraf dengan pernyataan masalah utama: *ketidakseragaman format pencatatan data*.
+2. **Kalimat (5)** merujuk langsung pada kalimat (2) melalui frasa kohesif *perbedaan sistem pelaporan tersebut* yang memperlambat kompilasi informasi.
+3. **Kalimat (4)** mengontraskan kondisi lambat tersebut dengan kebutuhan ideal menggunakan konjungsi pertentangan *Padahal, integrasi data lapangan...*.
+4. **Kalimat (1)** menjelaskan dampak operasional dari belum terwujudnya integrasi data tersebut melalui konjungsi *Akibatnya...*.
+5. **Kalimat (3)** menutup paragraf dengan rekomendasi solusi melalui konjungsi penyimpul *Oleh sebab itu...*.
+
+Jadi, urutan kalimat yang paling logis dan kohesif adalah **(2) - (5) - (4) - (1) - (3)** pada **opsi A**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Nasionalisme
+SOAL: Perkembangan platform perdagangan digital lintas batas membuat produk kerajinan tekstil tradisional dari berbagai daerah di Indonesia mudah ditiru secara massal oleh pabrik luar negeri dengan harga jauh lebih murah. Sejumlah perajin lokal mulai beralih menjadi pengecer produk tiruan impor tersebut karena margin keuntungannya lebih pasti dibandingkan memproduksi kain tenun asli yang memakan waktu berminggu-minggu. Jika kondisi ini dibiarkan, regenerasi penenun tradisional dan identitas warisan budaya daerah terancam punah dalam satu dekade mendatang. Kebijakan terpadu pemerintah daerah yang **paling mencerminkan** semangat nasionalisme kultural dan ekonomi adalah....
+A: melarang masyarakat membeli seluruh produk tekstil modern agar permintaan terhadap kain tenun tradisional meningkat tajam
+B: mewajibkan wisatawan yang berkunjung ke daerah tersebut membeli kain tenun tradisional sebagai syarat masuk kawasan wisata
+C: menyerahkan perlindungan motif tenun tradisional sepenuhnya kepada kesadaran moral pembeli di pasar daring internasional
+D: memfasilitasi pendaftaran indikasi geografis, inovasi pemasaran digital, serta pendampingan regenerasi perajin muda lokal
+E: memberikan bantuan tunai bulanan kepada perajin yang berhenti menenun agar beralih profesi ke sektor perdagangan umum
+KUNCI: D
+PEMBAHASAN: Nasionalisme kultural dan ekonomi diwujudkan melalui perlindungan hukum atas warisan budaya bangsa, peningkatan daya saing ekonomi pelaku kreatif lokal, dan pelestarian regenerasi lintas generasi.
+
+- Opsi A dan B menggunakan paksaan yang melanggar kebebasan konsumen serta tidak meningkatkan daya saing produk lokal.
+- Opsi C mengabaikan tanggung jawab perlindungan hukum negara atas kekayaan intelektual komunal.
+- Opsi E justru mempercepat punahnya tradisi menenun dan kemandirian ekonomi kreatif daerah.
+- Opsi D menggabungkan perlindungan hukum (*indikasi geografis*), adaptasi ekosistem digital, dan keberlanjutan regenerasi perajin.
+
+Jadi, kebijakan terpadu yang paling mencerminkan semangat nasionalisme adalah **opsi D**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Integritas
+SOAL: Sebuah lembaga penelitian pemerintah menyusun kajian evaluasi dampak lingkungan atas rencana pembukaan kawasan industri baru di wilayah penyangga hutan lindung. Data hasil pengujian laboratorium tim peneliti menunjukkan bahwa proyeksi limbah cair industri tersebut melampaui ambang batas baku mutu ekosistem perairan setempat. Menjelang penyerahan laporan akhir, seorang pejabat struktural meminta ketua tim peneliti mengubah redaksi kesimpulan laporan menjadi "layak dengan catatan teknis ringan" agar tidak menghambat realisasi investasi daerah yang sudah diumumkan kepada publik. Sikap ketua tim peneliti yang **paling berintegritas** adalah....
+A: menyesuaikan redaksi kesimpulan sesuai arahan pejabat struktural sambil menyimpan data laboratorium asli sebagai arsip pribadi
+B: menghapus data pengujian air yang melampaui baku mutu agar laporan terlihat konsisten dengan rekomendasi kelayakan investasi
+C: mempertahankan integritas data ilmiah dan kesimpulan objektif dalam laporan resmi meskipun berisiko menunda persetujuan proyek
+D: menyerahkan penyusunan bab kesimpulan sepenuhnya kepada pejabat struktural agar tanggung jawab ilmiah tim peneliti terlepas
+E: menyetujui perubahan kesimpulan laporan dengan syarat investor memberikan komitmen lisan untuk membangun instalasi pengolahan limbah
+KUNCI: C
+PEMBAHASAN: Integritas ilmiah dan profesional menuntut kejujuran terhadap fakta empiris dan objektivitas pelaporan tanpa tunduk pada tekanan politis maupun kepentingan ekonomi jangka pendek.
+
+- Opsi A dan E memanipulasi kesimpulan publik secara menyesatkan meskipun menyimpan data atau mengandalkan janji lisan.
+- Opsi B merupakan fabrikasi dan penghilangan data ilmiah yang melanggar etika penelitian dan hukum lingkungan.
+- Opsi D melepaskan tanggung jawab profesional peneliti atas validitas karya ilmiah yang disusunnya.
+- Opsi C menjaga kebenaran data dan kejujuran kesimpulan demi perlindungan lingkungan dan keselamatan publik.
+
+Jadi, sikap ketua tim peneliti yang paling berintegritas adalah **opsi C**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bela Negara
+SOAL: Pada masa darurat kekeringan panjang, sebuah daerah aliran sungai lintas kabupaten mengalami penyusutan debit air ekstrem sehingga memicu ketegangan antarwarga di wilayah hulu dan hilir terkait pembagian jadwal irigasi pertanian. Sejumlah oknum tidak bertanggung jawab memanfaatkan situasi ini untuk menyebarkan provokasi bernuansa sentimen kesukuan melalui pesan berantai guna memecah belah kerukunan warga. Sebagai aparatur sipil negara yang bertugas di balai pengelolaan sumber daya air wilayah tersebut, tindakan yang **paling mencerminkan** kesiapsiagaan bela negara adalah....
+A: memutus sementara aliran irigasi ke seluruh wilayah hilir agar warga hulu tidak melakukan aksi penutupan pintu air secara sepihak
+B: menyerahkan sepenuhnya penyelesaian sengketa air kepada mekanisme hukum pidana tanpa melakukan pengaturan teknis lapangan
+C: mengimbau warga melalui siaran radio lokal agar bersabar menunggu musim hujan tiba tanpa mengubah pola distribusi air
+D: mengutamakan pasokan air bagi kelompok tani yang memiliki luas lahan terbesar agar target produksi pangan kabupaten tetap aman
+E: membangun forum pengaturan debit air berbasis data transparan bersama perwakilan hulu-hilir sekaligus meredam provokasi SARA
+KUNCI: E
+PEMBAHASAN: Kesiapsiagaan bela negara mencakup kemampuan mengelola potensi konflik sosial berbasis sumber daya alam secara adil, transparan, dan berorientasi pada keutuhan persatuan bangsa.
+
+- Opsi A dan D memicu ketidakadilan distribusi yang justru memperbesar eskalasi konflik horizontal.
+- Opsi B bersifat legalistik sempit tanpa menyelesaikan akar teknis pembagian sumber daya air.
+- Opsi C bersikap pasif di tengah krisis kebutuhan dasar masyarakat.
+- Opsi E menggabungkan tata kelola teknis yang adil dan akuntabel dengan pencegahan disinformasi pemecah belah persatuan.
+
+Jadi, tindakan yang paling mencerminkan kesiapsiagaan bela negara adalah **opsi E**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Empat Konsensus Kebangsaan
+SOAL: Sebuah pemerintah daerah merancang peraturan tentang penataan kawasan pusat kota yang mewajibkan seluruh bangunan pertokoan di sepanjang jalan protokol mengadopsi ornamen arsitektur khas kelompok budaya mayoritas setempat. Kebijakan ini diklaim bertujuan memperkuat identitas pariwisata daerah. Namun, sejumlah pemilik bangunan bersejarah milik komunitas peranakan dan warga dari latar belakang budaya lain menilai kewajiban penyeragaman fasad bangunan tersebut menghapus jejak akulturasi sejarah kota yang telah terjalin harmonis selama ratusan tahun. Solusi kebijakan yang **paling mencerminkan** pengamalan Bhinneka Tunggal Ika dalam bingkai NKRI adalah....
+A: menerapkan penyeragaman arsitektur secara bertahap dengan memberikan subsidi biaya renovasi bagi pemilik bangunan minoritas
+B: membatalkan seluruh penataan kawasan kota dan membiarkan bangunan komersial berkembang tanpa pedoman estetika ruang
+C: menetapkan kawasan zona khusus terpisah bagi setiap kelompok budaya agar masing-masing dapat menampilkan identitasnya sendiri
+D: merumuskan pedoman tata ruang yang menonjolkan ciri khas daerah sekaligus melestarikan warisan arsitektur multikultural kota
+E: memberlakukan kewajiban ornamen tunggal hanya pada gedung milik pemerintah dan membebaskan bangunan swasta tanpa aturan
+KUNCI: D
+PEMBAHASAN: Bhinneka Tunggal Ika memandang keragaman historis dan kultural sebagai kekayaan bersama yang membentuk identitas nasional dan daerah secara organik, bukan sesuatu yang harus diseragamkan atau dipisahkan secara eksklusif.
+
+- Opsi A tetap memaksakan penyeragaman budaya (*asimilasi*) meskipun disertai kompensasi finansial.
+- Opsi B dan E mengabaikan fungsi penataan ruang publik yang harmonis dan terencana.
+- Opsi C menciptakan pengotakan ruang berbasis identitas (*segregasi*) yang bertentangan dengan semangat integrasi kebangsaan.
+- Opsi D merawat identitas lokal sekaligus menghormati jejak akulturasi multikultural sebagai bagian utuh sejarah kota.
+
+Jadi, solusi kebijakan yang paling mencerminkan pengamalan Bhinneka Tunggal Ika adalah **opsi D**.
+===
+KATEGORI: TWK
+SUB_KATEGORI: Bahasa Indonesia
+SOAL: Bacalah kutipan artikel ilmiah populer berikut dengan cermat!
+
+"Upaya dekarbonisasi sektor transportasi perkotaan tidak cukup hanya bertumpu pada pemberian subsidi pembelian kendaraan listrik pribadi. Tanpa pembenahan menyeluruh terhadap jaringan angkutan massal terintegrasi, peralihan jenis energi kendaraan justru berpotensi mempertahankan kemacetan lalu lintas serta meningkatkan beban limbah baterai pada masa depan. Lebih jauh lagi, keterbatasan akses transportasi publik yang terjangkau akan terus memperlebar kesenjangan mobilitas antara kelompok masyarakat berpenghasilan tinggi dan pekerja komuter harian."
+
+Pernyataan yang **paling sesuai** sebagai implikasi logis dari isi kutipan di atas adalah....
+A: subsidi kendaraan listrik pribadi terbukti telah berhasil mengatasi kemacetan lalu lintas di kawasan perkotaan
+B: pengembangan angkutan massal terintegrasi perlu menjadi prioritas utama dalam strategi dekarbonisasi transportasi kota
+C: penggunaan kendaraan listrik pribadi tidak menimbulkan dampak lingkungan apa pun karena bebas emisi gas buang
+D: pekerja komuter harian merupakan kelompok yang paling diuntungkan oleh kebijakan subsidi kendaraan listrik pribadi
+E: jaringan angkutan massal perkotaan hanya diperlukan apabila cadangan energi listrik nasional mengalami kelangkaan
+KUNCI: B
+PEMBAHASAN: Teks tersebut menegaskan bahwa subsidi kendaraan listrik pribadi saja tidak memadai untuk menyelesaikan persoalan transportasi perkotaan karena tetap menyisakan masalah kemacetan, limbah baterai, dan ketimpangan akses mobilitas tanpa dukungan jaringan angkutan massal terintegrasi.
+
+- Opsi A bertentangan langsung dengan pernyataan teks bahwa peralihan energi tanpa pembenahan angkutan massal justru mempertahankan kemacetan.
+- Opsi C keliru karena teks secara eksplisit menyinggung potensi peningkatan beban limbah baterai pada masa depan.
+- Opsi D bertentangan dengan kalimat terakhir yang menyatakan kesenjangan mobilitas justru melebar bagi pekerja komuter harian.
+- Opsi E menyimpangkan hubungan syarat yang dijelaskan dalam paragraf.
+- Opsi B merupakan implikasi logis yang selaras dengan keseluruhan argumen penulis.
+
+Jadi, pernyataan yang paling sesuai adalah **opsi B**.
+===
