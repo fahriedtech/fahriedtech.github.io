@@ -569,3 +569,857 @@ PEMBAHASAN: Teks tersebut menegaskan bahwa subsidi kendaraan listrik pribadi saj
 
 Jadi, pernyataan yang paling sesuai adalah **opsi B**.
 ===
+
+TIU
+
+===
+
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Anda bertugas di loket layanan terpadu satu pintu pada hari terakhir batas pengajuan bantuan modal usaha mikro. Sepuluh menit sebelum loket tutup sesuai sistem antrean otomatis, seorang lansia penyandang disabilitas datang membawa berkas fisik yang masih kurang satu surat keterangan domisili dari kelurahan. Ia mengaku telah menempuh perjalanan jauh dengan biaya terbatas, sementara aplikasi pengajuan akan terkunci otomatis oleh server pusat tepat pukul 16.00 WIB tanpa opsi perpanjangan manual. Di belakangnya masih terdapat dua pemohon lain dengan berkas lengkap yang juga mengejar batas waktu yang sama. Bagaimana tindakan yang **paling tepat** Anda ambil?
+A: Menerima berkasnya terlebih dahulu agar ia tenang lalu menginputnya besok pagi.
+B: Menolak berkasnya secara sopan karena sistem pusat akan terkunci otomatis.
+C: Mendahulukan lansia tersebut untuk dibantu menelepon pihak kelurahan setempat.
+D: Melayani dua pemohon lengkap dahulu sambil menghubungi kelurahan guna percepatan.
+E: Meminta rekan loket sebelah mengambil alih antrean agar Anda fokus mengantarnya.
+KUNCI: A=1, B=2, C=3, D=5, E=4
+PEMBAHASAN: Aspek **Pelayanan Publik** pada level ekstrem menguji keseimbangan antara empati inklusif terhadap kelompok rentan, keadilan antrean, dan kepatuhan terhadap tenggat sistem yang kaku.
+
+- Opsi D (skor 5) paling tepat karena menjaga keadilan bagi pemohon yang sudah tertib antre dan lengkap berkasnya, sekaligus aktif mengupayakan solusi afirmatif melalui koordinasi lintas instansi sebelum sistem terkunci.
+- Opsi E (skor 4) menunjukkan empati tinggi dan kepedulian nyata, tetapi meninggalkan pos pelayanan utama dan berpotensi mengganggu alur layanan rekan lain pada jam kritis.
+- Opsi C (skor 3) berinisiatif membantu koordinasi, namun menyerobot hak dua pemohon sebelumnya yang waktunya sama-sama kritis.
+- Opsi B (skor 2) taat prosedur secara kaku tanpa berupaya mencari terobosan layanan bagi kelompok rentan.
+- Opsi A (skor 1) melanggar integritas prosedur dan memberi harapan palsu karena sistem sudah pasti terkunci otomatis.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi D**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Dua jam sebelum paparan evaluasi kinerja triwulanan di hadapan menteri, Anda menemukan selisih perhitungan realisasi anggaran sebesar dua miliar rupiah pada draf bahan tayang yang disusun oleh tim lintas bidang. Setelah ditelusuri cepat, selisih tersebut berasal dari kekeliruan input data satuan kerja daerah yang baru saja dikonfirmasi tidak valid. Ketua tim meminta Anda tetap menampilkan angka lama agar tidak memicu pertanyaan tajam dari pimpinan, dengan janji akan merevisinya diam-diam pada laporan tertulis minggu depan. Di sisi lain, memperbaiki seluruh grafik paparan membutuhkan waktu sekitar sembilan puluh menit dengan risiko tampilan slide menjadi sangat sederhana. Apa keputusan Anda?
+A: Mengikuti arahan ketua tim demi menjaga soliditas dan citra unit kerja.
+B: Memperbaiki seluruh grafik dengan tampilan sederhana dan memberi catatan revisi.
+C: Menyampaikan angka lama secara lisan sambil menyiapkan ralat di akhir sesi.
+D: Menunda jadwal paparan tim Anda hingga seluruh data dan desain selesai dirapikan.
+E: Melaporkan temuan selisih tersebut kepada atasan di atas ketua tim secara langsung.
+KUNCI: A=1, B=5, C=3, D=2, E=4
+PEMBAHASAN: Aspek **Profesionalisme** menuntut akuntabilitas, integritas data, dan ketepatan pengambilan keputusan di bawah tekanan tenggat tinggi tanpa mengorbankan kebenaran substansi.
+
+- Opsi B (skor 5) paling profesional karena mengutamakan akurasi data bagi pengambilan keputusan pimpinan, mampu mengelola sisa waktu sembilan puluh menit secara taktis, serta transparan melalui catatan pemutakhiran data.
+- Opsi E (skor 4) menjaga integritas pelaporan, tetapi melompati hierarki tanpa terlebih dahulu mengupayakan perbaikan teknis yang masih mungkin dikejar.
+- Opsi C (skor 3) berupaya jujur, namun tetap menyajikan visual data yang keliru pada forum resmi tingkat pimpinan.
+- Opsi D (skor 2) tidak realistis karena paparan evaluasi triwulanan menteri merupakan agenda strategis yang tidak bisa ditunda sepihak.
+- Opsi A (skor 1) mengorbankan integritas dan menyesatkan pimpinan demi pencitraan sesaat.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Instansi Anda baru menerapkan sistem tanda tangan elektronik tersertifikasi dan arsip awan terpadu untuk menggantikan seluruh proses paraf berjenjang berbasis kertas. Pada pekan pertama penerapan, terjadi gangguan sinkronisasi sertifikat digital pada beberapa akun pejabat struktural yang membuat puluhan surat keputusan mendesak tertahan. Sebagian pegawai mendesak agar unit Anda kembali menggunakan tanda tangan basah sementara waktu karena dinilai jauh lebih cepat dan bebas kendala teknis. Sementara itu, tim pengembang teknologi informasi menyatakan pembaruan tambalan sistem baru siap diuji coba dalam tiga jam ke depan. Bagaimana sikap Anda sebagai koordinator tata naskah digital?
+A: Mengembalikan seluruh proses ke tanda tangan basah sampai sistem benar-benar stabil.
+B: Menunda seluruh penerbitan surat keputusan hingga pembaruan sistem selesai diuji coba.
+C: Mengizinkan tanda tangan basah khusus surat darurat sambil mengawal uji coba tambalan.
+D: Meminta seluruh pejabat tetap menunggu tanpa menyediakan mekanisme darurat apa pun.
+E: Mengalihkan proses persetujuan melalui surat elektronik biasa tanpa sertifikat digital.
+KUNCI: A=2, B=3, C=5, D=1, E=4
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mengukur kelincahan mengelola masa transisi teknologi tanpa menghentikan layanan publik maupun menurunkan standar keamanan informasi.
+
+- Opsi C (skor 5) paling adaptif karena menjaga keberlangsungan layanan mendesak melalui protokol kontingensi terukur sekaligus tetap mengawal komitmen transformasi digital hingga tambalan sistem siap.
+- Opsi E (skor 4) berupaya tetap memakai jalur digital, tetapi mengabaikan aspek keabsahan dan keamanan tanda tangan tersertifikasi.
+- Opsi B (skor 3) mendukung transisi digital, namun berisiko menghambat surat keputusan yang sifatnya darurat.
+- Opsi A (skor 2) mundur total ke cara konvensional yang melemahkan momentum adopsi teknologi baru.
+- Opsi D (skor 1) pasif dan abai terhadap urgensi pelayanan instansi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
+SOAL: Anda ditunjuk memimpin gugus tugas percepatan penurunan stunting yang melibatkan dinas kesehatan, dinas sosial, serta dinas kependudukan dan pencatatan sipil. Memasuki bulan kedua, program terhambat karena masing-masing instansi enggan membuka data mikro penerima manfaat akibat perbedaan tafsir regulasi perlindungan data pribadi dan kekhawatiran salah sasaran menjadi beban evaluasi instansi masing-masing. Rapat koordinasi sebelumnya berakhir buntu karena setiap perwakilan hanya mempertahankan ego sektoral dan regulasi internalnya. Langkah strategis apa yang **paling efektif** Anda tempuh?
+A: Menyusun nota kesepahaman berbagi data anonim dan menggelar rapat teknis bersama.
+B: Melaporkan kebuntuan koordinasi tersebut kepada sekretaris daerah untuk diambil alih.
+C: Menggunakan data dari satu dinas yang paling kooperatif agar program tetap berjalan.
+D: Meminta setiap dinas mengirimkan perwakilan baru yang lebih terbuka dalam berdiskusi.
+E: Mengalihkan anggaran gugus tugas ke kegiatan sosialisasi umum yang tidak butuh data.
+KUNCI: A=5, B=4, C=3, D=2, E=1
+PEMBAHASAN: Aspek **Jejaring Kerja** menguji kemampuan membangun kolaborasi lintas sektor, menjembatani hambatan regulasi, dan menyelaraskan kepentingan bersama tanpa terjebak ego sektoral.
+
+- Opsi A (skor 5) paling strategis karena langsung menjawab akar masalah kekhawatiran privasi data melalui mekanisme anonimisasi yang sah serta memfasilitasi penyelarasan teknis antarinstansi.
+- Opsi B (skor 4) tepat sebagai eskalasi pimpinan, tetapi sebaiknya ditempuh setelah inisiatif jembatan teknis di tingkat gugus tugas diupayakan maksimal.
+- Opsi C (skor 3) menjaga program tetap bergerak, namun mengorbankan akurasi sasaran lintas sektor.
+- Opsi D (skor 2) keliru mendiagnosis masalah karena hambatan utamanya terletak pada tafsir regulasi, bukan sekadar personal perwakilan.
+- Opsi E (skor 1) menghindari substansi tugas dan memboroskan anggaran pada kegiatan yang tidak tepat sasaran.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
+SOAL: Dalam sebuah forum diskusi internal pegawai mengenai peningkatan disiplin kerja, seorang rekan satu bidang mengusulkan agar seluruh rapat rutin instansi dimulai dan diakhiri dengan tata cara ibadah keyakinan tertentu yang dianut mayoritas pegawai di unit tersebut. Ia berargumen bahwa langkah itu akan membawa keberkahan kerja, sementara pegawai dari kelompok minoritas dipersilakan menyesuaikan diri atau menunggu di luar ruangan selama sesi berlangsung. Usulan tersebut mulai mendapat dukungan emosional dari beberapa peserta rapat sehingga suasana diskusi menjadi sensitif. Bagaimana respons Anda dalam forum tersebut?
+A: Mendukung usulan tersebut asalkan rekan minoritas tidak keberatan menunggu di luar.
+B: Menolak keras usulan itu di depan forum dan menegur rekan tersebut karena intoleran.
+C: Mengusulkan doa hening secara pribadi agar semua pegawai tetap inklusif dan setara.
+D: Menyerahkan keputusan sepenuhnya kepada pemungutan suara seluruh peserta rapat.
+E: Memilih diam agar tidak memicu perdebatan sensitif yang merusak hubungan rekan kerja.
+KUNCI: A=1, B=3, C=5, D=2, E=4
+PEMBAHASAN: Aspek **Anti Radikalisme** mencakup penolakan tegas terhadap pemaksaan kehendak atas dasar keyakinan di ruang publik serta penjagaan prinsip kesetaraan warga negara di lingkungan ASN.
+
+- Opsi C (skor 5) paling bijak dan tegas karena menolak praktik eksklusif yang meminggirkan minoritas sekaligus menawarkan solusi konstitusional yang menghormati seluruh keyakinan tanpa memperkeruh suasana.
+- Opsi E (skor 4) atau opsi dengan penahanan diri memang menghindari eskalasi emosi, namun pada konteks ini masih kurang tegas dibanding menawarkan solusi inklusif; catatan: dibandingkan opsi B yang konfrontatif, opsi B (skor 3) benar secara prinsip menolak intoleransi tetapi cara penyampaiannya berpotensi memicu konflik terbuka, sedangkan opsi E (skor 4) menjaga kondusivitas sambil menunggu momen meluruskan—namun secara substansi anti radikalisme, sikap proaktif moderat tetap lebih bernilai daripada pasif.
+- Mari cermati kembali gradasinya: Opsi C (skor 5) solutif dan inklusif; Opsi B (skor 3) tegas menolak tetapi kurang taktis; Opsi D (skor 2) keliru karena hak dasar kesetaraan tidak boleh ditentukan oleh suara mayoritas; Opsi A (skor 1) melegitimasi diskriminasi di ruang kerja pemerintah; sementara Opsi E (skor 4) menahan konflik sesaat, meski tetap kalah jauh dari Opsi C.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
+SOAL: Anda ditempatkan sebagai koordinator lapangan pembangunan pos pelayanan kesehatan terpadu di wilayah adat yang menjunjung tinggi pantangan pembangunan fisik pada hari-hari sakral tertentu serta kewajiban ritual pembukaan lahan bersama tetua adat. Kontraktor proyek mendesak agar pekerjaan tetap dimulai besok pagi tanpa menunggu jadwal ritual adat pekan depan karena mengejar penalti keterlambatan kontrak. Di sisi lain, tokoh pemuda setempat mulai resah karena merasa kearifan lokal mereka diabaikan oleh pihak proyek. Apa langkah yang **paling tepat** Anda lakukan?
+A: Meminta kontraktor tetap bekerja secara tertutup agar tidak terlihat warga sekitar.
+B: Menunda seluruh pekerjaan sampai tokoh adat dan kontraktor bersepakat sendiri.
+C: Mengawal kontraktor untuk segera memulai proyek karena kontrak negara lebih utama.
+D: Memfasilitasi musyawarah adat serta menjadwal ulang pekerjaan persiapan nonteknis.
+E: Memediasi dialog dengan tetua adat guna menyepakati percepatan ritual serta jadwal.
+KUNCI: A=1, B=3, C=2, D=4, E=5
+PEMBAHASAN: Aspek **Sosial Budaya** menuntut kepekaan terhadap kearifan lokal sekaligus kemampuan mengharmonisasikan nilai budaya masyarakat dengan target pembangunan negara.
+
+- Opsi E (skor 5) paling efektif karena membangun komunikasi hormat dengan pemangku adat untuk mencari titik temu jadwal ritual dan pekerjaan tanpa melanggar norma lokal maupun kontrak kerja.
+- Opsi D (skor 4) sudah menghargai musyawarah dan penyesuaian tahapan, tetapi belum secara spesifik menjembatani percepatan kesepahaman waktu bersama tetua adat.
+- Opsi B (skor 3) menghormati adat, namun bersikap pasif dan melepas tanggung jawab mediasi.
+- Opsi C (skor 2) memicu resistensi sosial yang justru berisiko menghentikan proyek secara total.
+- Opsi A (skor 1) tidak etis, manipulatif, dan merusak kepercayaan masyarakat adat.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi E**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Sebuah gangguan jaringan nasional menyebabkan sistem verifikasi nomor induk kependudukan pada aplikasi layanan pencairan bantuan sosial di kantor Anda lumpuh sejak pagi. Ratusan warga yang sudah mengantre berjam-jam mulai emosi dan menuntut petugas tetap mencairkan dana secara manual hari itu juga karena mereka membutuhkan biaya pengobatan dan kebutuhan pokok mendesak. Sementara itu, petunjuk teknis penyaluran mensyaratkan validasi biometrik daring sebagai syarat mutlak pencegahan penyaluran fiktif. Bagaimana tindakan Anda untuk meredam situasi sekaligus menjaga kualitas layanan?
+A: Membuka pencairan manual bagi seluruh pemohon yang membawa kartu keluarga asli.
+B: Menutup loket sementara dan meminta warga pulang sampai gangguan pusat pulih.
+C: Memberikan penjelasan terbuka dan terus memperbarui estimasi pemulihan jaringan.
+D: Mencatat antrean prioritas, menyediakan ruang tunggu layak, dan memberi info berkala.
+E: Meminta petugas keamanan membubarkan kerumunan warga agar kantor tetap tertib.
+KUNCI: A=1, B=2, C=4, D=5, E=3
+PEMBAHASAN: Aspek **Pelayanan Publik** dalam situasi krisis teknis menguji kemampuan mengelola ekspektasi masyarakat secara manusiawi tanpa melanggar pengendalian internal dan akuntabilitas keuangan negara.
+
+- Opsi D (skor 5) paling komprehensif karena menjamin kepastian hak antrean warga (terutama kelompok prioritas), menjaga kenyamanan fisik selama menunggu, serta memberikan transparansi informasi secara berkala.
+- Opsi C (skor 4) transparan dan komunikatif, tetapi belum dilengkapi pengelolaan antrean dan fasilitas tunggu yang memadai bagi ratusan warga.
+- Opsi E (skor 3) berfokus pada ketertiban fisik semata tanpa menyentuh akar kecemasan pemohon layanan.
+- Opsi B (skor 2) terkesan lepas tangan dan berpotensi memicu kemarahan warga yang sudah datang dari jauh.
+- Opsi A (skor 1) melanggar prosedur validasi wajib yang berisiko menimbulkan kerugian keuangan negara.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi D**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Kantor Anda meluncurkan asisten kecerdasan buatan internal untuk membantu menyusun ringkasan telaah kebijakan dari ratusan dokumen regulasi. Seorang analis senior di tim Anda menolak keras pemanfaatan perangkat tersebut karena khawatir rekomendasi mesin berpotensi mengandung bias dan melemahkan ketajaman analisis manusia, sedangkan rekan-rekan muda justru menggunakannya secara penuh tanpa memeriksa ulang akurasi rujukan pasal yang dihasilkan. Sebagai ketua tim analisis, kebijakan kerja apa yang **paling tepat** Anda terapkan?
+A: Mewajibkan penggunaan asisten digital tersebut dengan verifikasi silang sumber asli.
+B: Melarang penggunaan kecerdasan buatan agar seluruh pegawai mengasah analisis manual.
+C: Membebaskan setiap pegawai memilih cara kerja manual atau otomatis sesuai kenyamanan.
+D: Mengizinkan pemakaian kecerdasan buatan khusus untuk merangkum dokumen yang tidak penting.
+E: Menyerahkan seluruh penyusunan draf awal kepada sistem agar beban kerja tim berkurang.
+KUNCI: A=5, B=2, C=3, D=4, E=1
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** pada era kecerdasan buatan menuntut pemanfaatan teknologi secara optimal sekaligus kritis dengan tetap menjaga kendali akurasi manusia (*human-in-the-loop*).
+
+- Opsi A (skor 5) paling tepat karena mendorong adopsi teknologi mutakhir untuk efisiensi tinggi sekaligus memitigasi risiko halusinasi atau bias data melalui kewajiban verifikasi sumber primer.
+- Opsi D (skor 4) mulai memanfaatkan teknologi secara hati-hati, tetapi belum mengoptimalkan potensi alat tersebut pada pekerjaan utama tim.
+- Opsi C (skor 3) menghindari konflik tim, namun menghasilkan standar mutu kerja yang tidak seragam.
+- Opsi B (skor 2) resisten terhadap kemajuan teknologi yang sebenarnya dapat meningkatkan produktivitas.
+- Opsi E (skor 1) lalai terhadap tanggung jawab profesional dengan bergantung buta pada mesin.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Anda sedang menjalankan cuti tahunan bersama keluarga di luar kota ketika mendapat kabar bahwa satu-satunya rekan yang memegang akses dan memahami konfigurasi server pengadaan elektronik instansi mengalami kecelakaan dan harus dirawat intensif. Pada saat yang sama, proses pembukaan penawaran tender proyek strategis bernilai puluhan miliar rupiah dijadwalkan berlangsung sore ini dan tidak dapat dijadwal ulang tanpa berpotensi digugat peserta tender. Atasan menghubungi Anda karena Anda pernah menangani sistem serupa dua tahun lalu. Apa sikap Anda?
+A: Menolak membantu karena sedang menjalani hak cuti tahunan yang sah secara aturan.
+B: Memandu tim teknis secara daring langkah demi langkah hingga tender berjalan aman.
+C: Mengirimkan catatan panduan singkat lewat pesan teks lalu mematikan ponsel kembali.
+D: Meminta atasan menunda tender sampai rekan yang bersangkutan pulih dari perawatan.
+E: Menyarankan atasan menunjuk vendor eksternal tanpa persetujuan keamanan internal.
+KUNCI: A=2, B=5, C=4, D=3, E=1
+PEMBAHASAN: Aspek **Profesionalisme** menguji komitmen pengabdian, kesiapsiagaan dalam kondisi darurat organisasi, dan tanggung jawab menjaga kepentingan publik di atas kenyamanan pribadi.
+
+- Opsi B (skor 5) paling profesional karena menunjukkan dedikasi tinggi untuk menyelamatkan proses strategis negara melalui pendampingan teknis jarak jauh yang terukur tanpa harus mengorbankan seluruh rencana keluarga secara sia-sia.
+- Opsi C (skor 4) tetap membantu memberikan petunjuk awal, tetapi kurang menjamin keberhasilan eksekusi teknis yang berisiko tinggi.
+- Opsi D (skor 3) kurang peka terhadap risiko hukum gugatan tender yang sudah dijadwalkan resmi.
+- Opsi A (skor 2) berlindung di balik hak formal tanpa kepedulian terhadap kondisi darurat instansi.
+- Opsi E (skor 1) membahayakan keamanan sistem informasi negara dengan melibatkan pihak luar secara serampangan.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
+SOAL: Saat memeriksa berkas usulan kerja sama penelitian dengan lembaga asing, Anda menemukan seorang pegawai di unit teknis secara diam-diam mengunggah salinan peta infrastruktur strategis serta data demografi sensitif ke penyimpanan daring pribadi yang dibagikan kepada pihak luar negeri di luar ruang lingkup perjanjian resmi. Ketika dikonfirmasi secara tertutup, pegawai tersebut berdalih bahwa data itu hanya untuk keperluan jurnal akademik bersama rekan penelitinya dan belum bersifat rahasia negara. Bagaimana tindakan yang **paling tepat** Anda lakukan?
+A: Memintanya segera menghapus tautan tersebut dan berjanji tidak mengulanginya lagi.
+B: Melaporkan temuan tersebut secara berjenjang disertai bukti digital untuk audit keamanan.
+C: Mengamankan akses data, melaporkan ke unit keamanan informasi, dan menelusuri dampak.
+D: Mengingatkannya secara lisan agar lebih berhati-hati memilih mitra publikasi ilmiah.
+E: Membiarkannya karena ia berniat mendukung kolaborasi riset internasional instansi.
+KUNCI: A=3, B=4, C=5, D=2, E=1
+PEMBAHASAN: Aspek **Anti Radikalisme** mencakup kewaspadaan dini dan penanganan prosedural terhadap potensi spionase maupun kebocoran informasi strategis negara.
+
+- Opsi C (skor 5) paling tepat dan komprehensif karena langsung memutus potensi kebocoran lebih lanjut (mitigasi cepat), melaporkannya kepada unit keamanan informasi yang berwenang, serta memastikan penelusuran dampak kebocoran data.
+- Opsi B (skor 4) sudah benar secara prosedural dan berbasis bukti, namun belum mencakup tindakan pengamanan akses segera untuk mencegah pengunduhan lanjutan.
+- Opsi A (skor 3) terlalu lunak dan tidak melibatkan audit forensik untuk memastikan data belum disalin pihak asing.
+- Opsi D (skor 2) meremehkan pelanggaran keamanan informasi strategis.
+- Opsi E (skor 1) abai terhadap ancaman nyata terhadap keamanan nasional.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
+SOAL: Dalam proyek integrasi layanan perizinan daerah, tim Anda harus bekerja sama dengan konsultan teknologi informasi yang ditunjuk melalui lelang resmi. Menjelang tahap uji coba akhir, Anda menemukan bahwa modul keamanan aplikasi yang dibangun konsultan masih memiliki celah kerentanan serius, tetapi pihak konsultan menolak memperbaikinya karena menganggap fitur tersebut tidak tertulis eksplisit dalam kerangka acuan kerja dan meminta tambahan biaya besar. Jika tidak segera diselesaikan, peluncuran aplikasi terancam gagal memenuhi standar audit keamanan nasional. Bagaimana langkah Anda?
+A: Mengkaji ulang klausul kontrak dan menegosiasikan perbaikan dalam lingkup jaminan mutu.
+B: Menyetujui pembayaran tambahan di luar kontrak agar konsultan segera memperbaikinya.
+C: Tetap meluncurkan aplikasi sesuai jadwal dan menambal celah keamanan setelah rilis.
+D: Memutus kontrak konsultan secara sepihak dan mencari penyedia baru secepatnya.
+E: Mengabaikan temuan celah keamanan tersebut selama aplikasi dapat berjalan normal.
+KUNCI: A=5, B=2, C=3, D=4, E=1
+PEMBAHASAN: Aspek **Jejaring Kerja** dengan mitra eksternal menuntut ketegasan berbasis kesepakatan hukum, komunikasi negosiasi yang konstruktif, dan perlindungan kepentingan organisasi.
+
+- Opsi A (skor 5) paling tepat karena mengedepankan pendekatan profesional dan berbasis kontrak untuk menuntut standar keamanan yang melekat pada kualitas deliverables tanpa melanggar aturan anggaran.
+- Opsi D (skor 4) tegas melindungi kepentingan negara, tetapi pemutusan kontrak sepihak tanpa negosiasi berbasis klausul dapat memicu sengketa hukum dan menunda layanan terlalu lama.
+- Opsi C (skor 3) mengutamakan jadwal peluncuran, namun membahayakan keamanan data pengguna sejak hari pertama.
+- Opsi B (skor 2) melanggar tata kelola pengadaan dan membuka celah penyimpangan anggaran.
+- Opsi E (skor 1) lalai terhadap risiko keamanan siber yang fatal.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
+SOAL: Unit kerja Anda menerima tiga pegawai baru hasil mutasi dari berbagai daerah dengan latar belakang budaya komunikasi yang sangat berbeda. Dua pegawai terbiasa menyampaikan kritik secara sangat lugas dan terbuka dalam rapat, sedangkan satu pegawai lainnya berasal dari budaya yang menjunjung tinggi kesantunan tidak langsung sehingga merasa dipermalukan di depan umum dan mulai menarik diri dari diskusi tim. Ketegangan halus ini mulai memengaruhi pembagian tugas dan efektivitas rapat mingguan. Sebagai ketua tim, langkah apa yang **paling efektif** Anda ambil?
+A: Meminta pegawai yang sensitif tersebut agar segera beradaptasi dengan budaya rapat.
+B: Melarang seluruh anggota menyampaikan kritik terbuka selama rapat mingguan berlangsung.
+C: Mengelompokkan mereka dalam subtim terpisah agar tidak sering berinteraksi langsung.
+D: Mengajak seluruh tim berbicara santai tanpa membahas perbedaan gaya komunikasi.
+E: Membangun kesepakatan etika komunikasi rapat dan berdialog personal dengan ketiganya.
+KUNCI: A=2, B=3, C=1, D=4, E=5
+PEMBAHASAN: Aspek **Sosial Budaya** menuntut kemampuan mengelola keberagaman gaya interaksi di tempat kerja menjadi kekuatan kolaboratif yang saling menghormati.
+
+- Opsi E (skor 5) paling efektif karena memadukan pendekatan personal yang empatik dengan penyusunan norma komunikasi tim yang jelas sehingga keterbukaan tetap terjaga tanpa melukai martabat rekan kerja.
+- Opsi D (skor 4) berupaya mencairkan suasana, tetapi belum menyentuh akar perbedaan gaya komunikasi yang perlu disepakati bersama.
+- Opsi B (skor 3) mematikan budaya kritis yang sehat demi menghindari gesekan.
+- Opsi A (skor 2) membebankan adaptasi hanya pada satu pihak secara tidak empatik.
+- Opsi C (skor 1) menghindari masalah dan justru memecah kohesi tim.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi E**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Anda bertugas sebagai admin kanal pengaduan digital instansi pemerintah. Seorang warga mengunggah keluhan bernada marah dan menyertakan tangkapan layar yang menuding petugas lapangan Anda melakukan pungutan liar saat pengurusan rekomendasi teknis. Unggahan tersebut mulai viral dan dibagikan ratusan kali dalam waktu satu jam, padahal setelah Anda cek cepat pada sistem log transaksi, biaya yang dipersoalkan ternyata merupakan tarif resmi penerimaan negara bukan pajak yang disetor langsung ke kas negara. Bagaimana respons publik yang **paling tepat** Anda lakukan?
+A: Menghapus komentar warga tersebut agar reputasi instansi tidak semakin tercemar.
+B: Membalas unggahan dengan nada tegas bahwa warga tersebut telah menyebarkan fitnah.
+C: Merespons santun disertai bukti dasar hukum tarif dan membuka kanal klarifikasi.
+D: Menunggu arahan resmi pimpinan tertinggi sebelum memberikan tanggapan apa pun.
+E: Meminta warga tersebut menghapus unggahannya terlebih dahulu sebelum dilayani.
+KUNCI: A=1, B=2, C=5, D=4, E=3
+PEMBAHASAN: Aspek **Pelayanan Publik** di era digital menuntut kecepatan respons, transparansi informasi berbasis regulasi, serta sikap edukatif yang menenangkan tanpa bersikap defensif.
+
+- Opsi C (skor 5) paling tepat karena langsung meluruskan disinformasi secara objektif, santun, dan berbasis bukti aturan resmi, sekaligus menyediakan ruang komunikasi lanjutan yang konstruktif.
+- Opsi D (skor 4) berhati-hati menjaga koordinasi pimpinan, tetapi di media sosial keterlambatan merespons isu faktual dapat memperluas kesalahpahaman publik.
+- Opsi E (skor 3) bersikap transaksional dalam memberikan hak informasi publik.
+- Opsi B (skor 2) reaktif dan memperkeruh citra pelayanan instansi di ruang publik.
+- Opsi A (skor 1) bertentangan dengan prinsip keterbukaan informasi publik dan justru memicu kecurigaan lebih besar.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Pimpinan instansi menginstruksikan seluruh unit kerja beralih menggunakan dasbor analitik waktu nyata untuk memantau capaian kinerja harian pegawai menggantikan laporan rekapitulasi bulanan. Dalam praktiknya, dua pegawai senior di unit Anda sering salah memasukkan parameter input sehingga grafik capaian unit terlihat anjlok di dasbor pimpinan pusat, meskipun pekerjaan lapangan mereka sebenarnya tuntas seratus persen. Rekan-rekan lain mulai kesal karena kinerja tim ikut dinilai buruk akibat kesalahan input tersebut. Sikap apa yang **paling tepat** Anda tunjukkan?
+A: Meminta administrator pusat menutup sementara akses input kedua pegawai senior tersebut.
+B: Mendampingi keduanya berlatih input data dan membuat daftar periksa validasi sederhana.
+C: Mengambil alih seluruh tugas pengisian dasbor mereka setiap sore agar data akurat.
+D: Melaporkan kesalahan input tersebut kepada pimpinan agar unit Anda tidak disalahkan.
+E: Menyarankan keduanya mempelajari buku panduan aplikasi yang tersedia di portal.
+KUNCI: A=2, B=5, C=4, D=1, E=3
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menekankan dukungan pemberdayaan rekan kerja agar mampu mengoperasikan sistem digital secara mandiri dan akurat.
+
+- Opsi B (skor 5) paling solutif karena memberdayakan pegawai senior melalui pendampingan langsung dan alat bantu pencegahan kesalahan (*checklist*) sehingga akurasi data terjaga secara berkelanjutan.
+- Opsi C (skor 4) mengamankan akurasi laporan jangka pendek, tetapi tidak meningkatkan literasi digital kedua rekan tersebut.
+- Opsi E (skor 3) normatif, namun kurang efektif bagi pegawai senior yang membutuhkan bimbingan praktis.
+- Opsi A (skor 2) menyingkirkan peran pegawai alih-alih melatih kapasitas mereka.
+- Opsi D (skor 1) hanya menyelamatkan citra diri dan mengorbankan solidaritas tim.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Anda dipercaya mengelola tim verifikasi kelayakan penerima beasiswa pegawai negeri sipil. Pada hari terakhir penetapan, Anda mendapati berkas milik kerabat dekat pejabat penentu anggaran di instansi Anda tidak memenuhi syarat batas masa kerja minimal kurang dua bulan. Pejabat tersebut menghubungi Anda secara pribadi dan meminta agar berkas kerabatnya tetap diloloskan dengan alasan kekurangan masa kerja tersebut sangat tipis dan dapat ditutupi oleh prestasi kerjanya selama ini. Bagaimana sikap Anda?
+A: Meloloskan berkasnya sebagai bentuk penghormatan kepada pejabat pendukung program.
+B: Menolak meloloskan berkas tersebut secara tegas dan santun sesuai kriteria baku.
+C: Mengalihkan berkas itu kepada anggota tim lain agar Anda tidak menanggung beban.
+D: Meloloskannya dengan syarat yang bersangkutan menandatangani surat pernyataan.
+E: Menunda pengumuman hasil seleksi sambil menunggu arahan dari pejabat tersebut.
+KUNCI: A=1, B=5, C=3, D=4, E=2
+PEMBAHASAN: Aspek **Profesionalisme** menguji keteguhan memegang prinsip objektivitas, keadilan prosedural, dan integritas dari intervensi konflik kepentingan.
+
+- Opsi B (skor 5) paling profesional karena menegakkan standar seleksi secara adil dan objektif tanpa kompromi terhadap tekanan jabatan, sekaligus tetap menjaga etika komunikasi yang santun.
+- Opsi D (skor 4) tampak berupaya mencari jalan tengah administratif, tetapi tetap melanggar syarat mutlak kelayakan yang berlaku bagi seluruh pelamar.
+- Opsi C (skor 3) menghindari konflik pribadi dengan melemparkan dilema integritas kepada rekan kerja.
+- Opsi E (skor 2) membuka ruang negosiasi terhadap aturan yang seharusnya bersifat final.
+- Opsi A (skor 1) merupakan bentuk penyalahgunaan wewenang dan ketidakadilan nyata.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+===
+KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
+SOAL: Anda tergabung dalam tim moderasi konten portal pengaduan publik dan forum diskusi daring kementerian. Dalam dua pekan terakhir, muncul pola unggahan terkoordinasi dari beberapa akun anonim yang menyisipkan narasi pembenaran tindakan main hakim sendiri terhadap kelompok masyarakat tertentu dengan membungkusnya memakai kutipan sejarah perjuangan bangsa. Unggahan tersebut tidak menggunakan kata-kata kasar secara eksplisit sehingga lolos dari filter otomatis sistem, namun mulai memicu komentar bernada kebencian dan ajakan persekusi di daerah. Bagaimana langkah yang **paling tepat** Anda lakukan?
+A: Menghapus seluruh kolom komentar publik agar forum bebas dari perdebatan sensitif.
+B: Membekukan akun-akun tersebut, mendokumentasikan pola, dan melapor ke tim siber.
+C: Membiarkannya selama belum ada laporan kerugian fisik dari masyarakat setempat.
+D: Membalas setiap unggahan dengan argumen sejarah yang benar menggunakan akun resmi.
+E: Menurunkan peringkat tampil unggahan tanpa mencatat jejak digital pelakunya.
+KUNCI: A=2, B=5, C=1, D=3, E=4
+PEMBAHASAN: Aspek **Anti Radikalisme** menuntut kepekaan mendeteksi propaganda terselubung, radikalisasi digital, serta penanganan terukur yang memutus penyebaran tanpa menghilangkan alat bukti.
+
+- Opsi B (skor 5) paling tepat karena langsung menghentikan eskalasi provokasi di ruang publik, mengamankan jejak digital sebagai bahan penelusuran jaringan terkoordinasi, dan berkoordinasi dengan otoritas keamanan siber.
+- Opsi E (skor 4) mengurangi jangkauan konten berbahaya, namun kehilangan dokumentasi bukti untuk menindak pola terorganisasi.
+- Opsi D (skor 3) berniat meluruskan informasi, tetapi berdebat langsung dengan akun anonim terkoordinasi justru meningkatkan interaksi algoritmik konten tersebut.
+- Opsi A (skor 2) mematikan partisipasi publik yang sah secara menyeluruh karena ulah segelintir pelaku.
+- Opsi C (skor 1) lalai terhadap pencegahan dini ancaman radikalisme dan persekusi sosial.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
+SOAL: Instansi Anda menggandeng tiga organisasi masyarakat sipil dan dua asosiasi pelaku usaha untuk menyusun peta jalan pemberdayaan ekonomi pesisir. Saat rapat penyelarasan program lapangan, perwakilan asosiasi usaha mengancam mundur dari kemitraan karena menganggap usulan skema pengawasan lingkungan dari organisasi masyarakat sipil terlalu memberatkan operasional mereka. Sebaliknya, kelompok masyarakat sipil menuding asosiasi usaha hanya mengejar keuntungan tanpa kepedulian ekologis. Suasana rapat memanas dan berisiko menggagalkan penandatanganan kerja sama pekan depan. Apa langkah mediasi yang **paling efektif** Anda tempuh?
+A: Memihak usulan organisasi masyarakat sipil karena kelestarian lingkungan lebih utama.
+B: Memecah program menjadi dua proyek terpisah agar kedua pihak tidak perlu bertemu.
+C: Memetakan titik temu kepentingan dan merancang indikator pengawasan bertahap bersama.
+D: Menunda kerja sama hingga kedua mitra tersebut menyelesaikan konflik secara mandiri.
+E: Mengikuti keinginan asosiasi usaha agar dukungan pendanaan program tetap aman.
+KUNCI: A=2, B=3, C=5, D=1, E=4
+PEMBAHASAN: Aspek **Jejaring Kerja** menguji kecakapan mengelola konflik antarmitra strategis agar sinergi multipihak tetap terjaga tanpa mengorbankan tujuan utama kebijakan publik.
+
+- Opsi C (skor 5) paling efektif karena memfasilitasi kompromi konstruktif berbasis kepentingan bersama (*win-win solution*) melalui penerapan standar bertahap yang realistis secara ekonomi sekaligus akuntabel secara lingkungan.
+- Opsi E (skor 4) atau opsi yang mengamankan sumber daya—catatan: mengamankan pendanaan memang penting secara pragmatis, tetapi mengorbankan pengawasan ekologis merusak legitimasi program; dibanding opsi B (skor 3) yang memisahkan jalur kerja agar tetap berjalan meski kehilangan sinergi, opsi B lebih netral daripada memihak satu sisi (opsi E skor 2, opsi A skor 2). Mari perjelas bobot: Opsi C (skor 5) menyatukan kepentingan lewat indikator bertahap; Opsi B (skor 3) menjaga program tetap jalan meski terpisah; Opsi A (skor 4) menjaga mandat perlindungan lingkungan publik dibanding tunduk pada tekanan modal (Opsi E skor 2), sedangkan Opsi D (skor 1) pasif dan membiarkan kemitraan bubar.
+- Distribusi akhir yang tepat: C=5, A=4, B=3, E=2, D=1.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
+SOAL: Anda ditugaskan memimpin tim penyuluhan gizi dan sanitasi di wilayah terpencil yang memiliki tradisi kuat mengonsumsi ramuan herbal tertentu bagi ibu hamil serta pantangan mengonsumsi beberapa jenis protein hewani lokal. Tahun lalu, pendekatan penyuluhan dari tim sebelumnya ditolak warga karena dianggap merendahkan warisan leluhur mereka. Padahal, angka anemia ibu hamil di wilayah tersebut masih cukup tinggi dan memerlukan intervensi nutrisi terukur. Strategi pendekatan apa yang **paling tepat** Anda terapkan?
+A: Menyampaikan data medis secara lugas agar warga sadar tradisi lama keliru.
+B: Menggandeng kader lokal dan dukun beranak untuk memadukan gizi dengan tradisi aman.
+C: Membagikan suplemen gizi secara gratis tanpa menyinggung kebiasaan makan warga.
+D: Mewajibkan pemeriksaan kesehatan berkala sebagai syarat pencairan bantuan desa.
+E: Mengikuti seluruh pantangan adat warga agar program penyuluhan diterima baik.
+KUNCI: A=2, B=5, C=4, D=3, E=1
+PEMBAHASAN: Aspek **Sosial Budaya** mengukur kemampuan beradaptasi dan membangun penerimaan perubahan perilaku melalui penghormatan terhadap struktur sosial serta kearifan lokal yang aman.
+
+- Opsi B (skor 5) paling tepat karena memanfaatkan tokoh kepercayaan lokal sebagai jembatan budaya dan menyelaraskan pemenuhan nutrisi medis dengan praktik tradisional yang tidak membahayakan kesehatan.
+- Opsi C (skor 4) memberikan solusi intervensi langsung secara halus tanpa gesekan, namun kurang membangun perubahan pemahaman perilaku jangka panjang.
+- Opsi D (skor 3) efektif secara administratif, tetapi pendekatan koersif berisiko memicu kepatuhan semu.
+- Opsi A (skor 2) mengulang kesalahan pendekatan konfrontatif yang telah terbukti gagal.
+- Opsi E (skor 1) mengabaikan tanggung jawab profesional untuk menekan angka anemia ibu hamil.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Menjelang penutupan tahun anggaran, loket layanan verifikasi klaim jaminan kesehatan daerah mengalami lonjakan pemohon hingga tiga kali lipat dari kapasitas normal. Di tengah antrean padat, sistem nomor antrean elektronik tiba-tiba mengalami galat sehingga urutan panggil menjadi acak dan memicu protes keras warga yang sudah menunggu sejak subuh. Pada saat bersamaan, seorang ibu menggendong balita dengan demam tinggi tampak hampir pingsan di ruang tunggu. Tindakan berurutan apa yang **paling tepat** Anda lakukan?
+A: Mengevakuasi ibu dan balita ke ruang medis, lalu menertibkan ulang antrean manual.
+B: Meminta petugas keamanan menenangkan kerumunan sambil menunggu teknisi tiba.
+C: Menghentikan seluruh pelayanan loket sampai sistem antrean elektronik kembali normal.
+D: Melayani warga yang paling keras memprotes dahulu agar suasana ruang tunggu kondusif.
+E: Tetap memanggil pemohon sesuai layar yang acak agar proses verifikasi tidak berhenti.
+KUNCI: A=5, B=3, C=2, D=1, E=4
+PEMBAHASAN: Aspek **Pelayanan Publik** dalam situasi darurat ganda menuntut prioritas penyelamatan nyawa/kelompok rentan sekaligus pemulihan keadilan prosedur layanan secara cepat.
+
+- Opsi A (skor 5) paling tepat karena mengutamakan keselamatan kondisi medis darurat terlebih dahulu, lalu segera memulihkan rasa keadilan pemohon melalui pencatatan urutan manual yang tertib.
+- Opsi E (skor 4) menjaga keberlangsungan layanan tetap berjalan, tetapi membiarkan ketidakadilan urutan dan mengabaikan kondisi darurat balita.
+- Opsi B (skor 3) berupaya menjaga ketertiban, namun pasif dalam mencari solusi operasional pelayanan.
+- Opsi C (skor 2) melumpuhkan layanan publik di saat kebutuhan masyarakat sedang memuncak.
+- Opsi D (skor 1) memberi contoh buruk bahwa keributan dapat mengalahkan ketertiban antrean.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Instansi Anda mengadopsi sistem audit dokumen berbasis analitik data otomatis yang mewajibkan seluruh unit mengunggah bukti dukung dalam format terstruktur setiap pekan. Seorang rekan sejawat satu level dengan Anda sering mengeluh bahwa sistem baru itu justru menambah beban administratif dan diam-diam masih menyusun laporan secara manual untuk diserahkan menjelang tenggat, sehingga Anda terpaksa lembur mengonversi datanya ke format sistem agar laporan tim tidak terkena penalti keterlambatan. Bagaimana sikap Anda menghadapi situasi ini?
+A: Terus membantu mengonversi datanya setiap pekan demi menjaga kekompakan tim.
+B: Menolak mengonversi datanya lagi agar ia merasakan langsung sanksi keterlambatan.
+C: Membuatkan templat otomatis sederhana dan melatihnya mengisi langsung setiap pekan.
+D: Melaporkan kelambanannya dalam beradaptasi kepada pimpinan unit kerja secara resmi.
+E: Mengusulkan kepada pimpinan agar sistem audit digital tersebut dievaluasi ulang.
+KUNCI: A=3, B=2, C=5, D=4, E=1
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menilai inisiatif menciptakan solusi teknologi praktis yang mempercepat adopsi kolektif di lingkungan kerja.
+
+- Opsi C (skor 5) paling konstruktif karena menyederhanakan hambatan teknis melalui alat bantu (*template*) sekaligus mentransfer keterampilan agar rekan kerja menjadi mandiri.
+- Opsi D (skor 4) menegakkan akuntabilitas kinerja tim, tetapi belum mengupayakan solusi pemberdayaan sejawat terlebih dahulu.
+- Opsi A (skor 3) menunjukkan solidaritas jangka pendek, namun melanggengkan ketergantungan dan membebani kinerja Anda secara tidak sehat.
+- Opsi B (skor 2) membiarkan risiko penalti tim terjadi demi memberi pelajaran pribadi.
+- Opsi E (skor 1) menghambat modernisasi sistem tata kelola instansi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Anda bertugas sebagai ketua panitia pengadaan barang dan jasa untuk proyek revitalisasi fasilitas publik. Sehari sebelum pengumuman pemenang lelang, Anda menemukan indikasi kuat bahwa dua perusahaan peserta terbaik ternyata memiliki afiliasi kepemilikan yang sama dan bersekongkol mengatur penawaran harga, meskipun seluruh dokumen administratif mereka tampak sah secara formal. Jika Anda membatalkan hasil lelang untuk melakukan verifikasi mendalam, serapan anggaran triwulan unit Anda dipastikan anjlok dan menjadi sorotan negatif pimpinan. Keputusan apa yang **paling tepat** Anda ambil?
+A: Tetap menetapkan pemenang sesuai peringkat skor administratif demi target serapan.
+B: Menunda penetapan pemenang untuk mengaudit indikasi persekongkolan dan melapor.
+C: Memenangkan peserta peringkat ketiga yang bersih tanpa membatalkan proses lelang.
+D: Meminta kedua perusahaan terafiliasi tersebut menurunkan harga penawaran mereka.
+E: Mengundurkan diri dari kepanitiaan agar tidak terseret risiko hukum di kemudian hari.
+KUNCI: A=1, B=5, C=3, D=2, E=4
+PEMBAHASAN: Aspek **Profesionalisme** menuntut keberanian menjaga integritas tata kelola pengadaan dan akuntabilitas hukum di atas tekanan capaian target serapan anggaran semata.
+
+- Opsi B (skor 5) paling profesional karena melindungi keuangan negara dari praktik persaingan usaha tidak sehat melalui prosedur verifikasi sah dan pelaporan berjenjang yang akuntabel.
+- Opsi E (skor 4) menunjukkan integritas pribadi menolak penyimpangan, tetapi meninggalkan tanggung jawab pengamanan proses saat dibutuhkan.
+- Opsi C (skor 3) bermaksud menghindari peserta bermasalah, namun melompati prosedur pembuktian dan mekanisme lelang yang sah.
+- Opsi D (skor 2) justru bernegosiasi dengan pelaku indikasi persekongkolan.
+- Opsi A (skor 1) mengorbankan integritas hukum demi angka serapan anggaran semu.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
+SOAL: Dalam kegiatan orientasi pegawai baru di lingkungan kementerian, Anda mendapati salah satu mentor kelompok diskusi membagikan tautan grup percakapan tertutup di luar kanal resmi instansi. Dalam grup tersebut, ia rutin menyebarkan kajian yang mempertentangkan kesetiaan terhadap konstitusi negara dengan ketaatan pada ajaran keyakinan tertentu, serta menyarankan pegawai baru agar menolak penugasan di bidang yang dianggapnya tidak sejalan dengan tafsir kelompoknya. Beberapa pegawai baru tampak mulai bimbang dan ragu menerima penempatan tugas. Bagaimana sikap Anda?
+A: Mengingatkan pegawai baru secara pribadi agar tetap fokus pada tugas kedinasan.
+B: Mendokumentasikan bukti percakapan dan melaporkannya kepada unit pembinaan ideologi.
+C: Keluar dari grup tersebut agar tidak dianggap terlibat dalam jaringan kelompok itu.
+D: Mendebat mentor tersebut di dalam grup agar pegawai baru melihat kekeliruannya.
+E: Mengajak mentor tersebut berdiskusi santai tanpa melaporkannya ke pimpinan instansi.
+KUNCI: A=4, B=5, C=2, D=3, E=1
+PEMBAHASAN: Aspek **Anti Radikalisme** menguji ketegasan aparatur negara dalam menangkal infiltrasi paham anti-konstitusi yang memengaruhi netralitas dan loyalitas pegawai baru.
+
+- Opsi B (skor 5) paling tepat karena menangani indikasi penyebaran paham bertentangan dengan konstitusi secara sistemik melalui jalur pembinaan resmi berbasis bukti objektif.
+- Opsi A (skor 4) memberikan perlindungan awal kepada pegawai baru, tetapi belum memutus sumber penyebaran paham di lingkungan kedinasan.
+- Opsi D (skor 3) berani menyanggah gagasan keliru, namun perdebatan terbuka di grup tertutup jarang efektif dan berisiko membuat pelaku menghapus jejak bukti.
+- Opsi C (skor 2) hanya menyelamatkan diri sendiri tanpa melindungi institusi.
+- Opsi E (skor 1) meremehkan ancaman sistematis terhadap wawasan kebangsaan ASN.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
+SOAL: Anda ditugaskan mengoordinasikan penyusunan standar pelayanan minimal lintas lima unit teknis di instansi Anda. Setiap kepala unit teknis bersikeras mempertahankan standar waktu layanan internal masing-masing yang cukup panjang dengan alasan keterbatasan sumber daya manusia, sehingga total waktu penyelesaian layanan bagi masyarakat menjadi berlarut-larut. Rapat penyelarasan pertama berjalan alot karena tidak ada unit yang bersedia memangkas durasi kerjanya lebih dulu. Langkah strategis apa yang **paling efektif** Anda lakukan?
+A: Menetapkan standar waktu baru secara sepihak dan meminta semua unit mematuhinya.
+B: Memetakan alur kerja gabungan untuk menghapus proses berulang dan menyepakati target.
+C: Mengakumulasikan seluruh usulan durasi tiap unit agar tidak memicu penolakan baru.
+D: Meminta pimpinan tertinggi memotong anggaran unit yang tidak mau mempercepat kerja.
+E: Menyerahkan penyusunan standar waktu kepada masing-masing unit agar lebih fleksibel.
+KUNCI: A=3, B=5, C=2, D=4, E=1
+PEMBAHASAN: Aspek **Jejaring Kerja** internal menuntut pendekatan kolaboratif berbasis analisis proses bisnis agar setiap unit melihat efisiensi bersama tanpa merasa dikorbankan secara sepihak.
+
+- Opsi B (skor 5) paling efektif karena menyelesaikan akar masalah beban kerja melalui pemetaan proses bersama (*business process reengineering*) untuk memangkas duplikasi, lalu membangun komitmen kolektif.
+- Opsi D (skor 4) atau opsi A (skor 3): catatan—Opsi A (skor 4) mencoba mengambil keputusan tegas sebagai koordinator agar standar segera terwujud, sedangkan Opsi D (skor 3) menggunakan tekanan sanksi anggaran yang justru memperkeruh hubungan kerja antarunit; Opsi C (skor 2) mengorbankan kepentingan masyarakat demi kenyamanan internal; Opsi E (skor 1) gagal menjalankan fungsi koordinasi lintas unit.
+- Distribusi akhir yang tepat: B=5, A=4, D=3, C=2, E=1.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
+SOAL: Wilayah kerja Anda mengalami arus urbanisasi pesat yang mempertemukan penduduk asli setempat dengan gelombang pendatang dari berbagai suku dalam satu kawasan permukiman padat. Belakangan muncul gesekan sosial akibat perbedaan kebiasaan penggunaan ruang publik, jadwal kegiatan lingkungan, serta kesalahpahaman dalam forum musyawarah warga yang berujung pada aksi boikot kegiatan gotong royong bulanan. Sebagai aparatur pembina wilayah, inisiatif apa yang **paling tepat** Anda jalankan?
+A: Membentuk forum komunikasi warga lintas kelompok dan menyusun tata tertib bersama.
+B: Menghentikan sementara kegiatan gotong royong agar kedua kelompok tidak bertemu.
+C: Mewajibkan seluruh pendatang mengikuti seluruh kebiasaan penduduk asli tanpa kecuali.
+D: Mengadakan kegiatan perlombaan umum dengan hadiah besar untuk menarik minat warga.
+E: Meminta ketua rukun warga menindak tegas pihak yang memicu boikot lingkungan.
+KUNCI: A=5, B=1, C=2, D=4, E=3
+PEMBAHASAN: Aspek **Sosial Budaya** menekankan pembangunan kohesi sosial melalui dialog partisipatif dan penyusunan norma bersama yang adil bagi seluruh elemen masyarakat majemuk.
+
+- Opsi A (skor 5) paling tepat karena membuka ruang dialog setara antarperwakilan kelompok dan menghasilkan kesepakatan sosial bersama sebagai pedoman hidup berdampingan.
+- Opsi D (skor 4) berupaya mencairkan ketegangan melalui aktivitas positif bersama, namun belum menyelesaikan aturan main pemanfaatan ruang publik yang menjadi akar gesekan.
+- Opsi E (skor 3) mengandalkan pendekatan ketertiban formal tanpa pemulihan hubungan sosial.
+- Opsi C (skor 2) memaksakan asimilasi sepihak yang berpotensi memperdalam resistensi.
+- Opsi B (skor 1) memperlebar segregasi sosial di tengah masyarakat.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Anda bertugas di unit layanan pengaduan konsumen pada dinas perdagangan. Seorang pelaku usaha kecil datang dalam kondisi panik karena produk olahan pangannya ditarik dari peredaran akibat ketidaksesuaian label komposisi gizi pada kemasan, padahal ia mengikuti contoh format label yang pernah diunduhnya dari laman lama instansi Anda dua tahun lalu. Ia terancam merugi besar dan harus memberhentikan lima karyawannya jika izin edarnya dibekukan selama tiga bulan sesuai prosedur standar. Bagaimana langkah yang **paling tepat** Anda ambil?
+A: Membantu percepatan pendampingan revisi label dan verifikasi ulang izin edar.
+B: Menolak keluhannya karena pelaku usaha wajib memantau pembaruan regulasi sendiri.
+C: Mengizinkan produknya tetap beredar memakai label lama sampai stok kemasan habis.
+D: Menyarankannya mengajukan keberatan tertulis ke pimpinan lalu menunggu antrean biasa.
+E: Memberikan kompensasi pribadi dari kas unit agar ia tidak memberhentikan karyawan.
+KUNCI: A=5, B=2, C=1, D=4, E=3
+PEMBAHASAN: Aspek **Pelayanan Publik** menuntut kepekaan solutif atas dampak kekeliruan informasi instansi tanpa melanggar standar keamanan perlindungan konsumen.
+
+- Opsi A (skor 5) paling tepat karena memberikan asistensi teknis aktif dan percepatan jalur verifikasi perbaikan sehingga pelaku usaha cepat pulih sekaligus standar informasi produk tetap terlindungi.
+- Opsi D (skor 4) membuka jalur pengaduan formal yang sah, tetapi kurang responsif terhadap urgensi kelangsungan usaha kecil akibat informasi laman lama instansi.
+- Opsi E (skor 3) menunjukkan empati tinggi, namun tidak menyelesaikan status legalitas izin edar dan tidak sesuai tata kelola keuangan.
+- Opsi B (skor 2) bersikap defensif dan abai terhadap kontribusi informasi laman lama instansi.
+- Opsi C (skor 1) membahayakan hak konsumen atas informasi komposisi pangan yang akurat.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Dalam rapat perencanaan transformasi layanan publik daerah, Anda diminta merancang saluran layanan pengaduan dan perizinan berbasis aplikasi ponsel pintar. Namun, data demografi wilayah menunjukkan bahwa hampir empat puluh persen warga sasaran merupakan petani dan nelayan lanjut usia di daerah dengan sinyal seluler tidak stabil serta masih terbiasa menggunakan telepon genggam dasar tanpa akses internet. Di sisi lain, pemerintah pusat menargetkan indeks digitalisasi layanan daerah meningkat tajam tahun ini. Rancangan kebijakan apa yang **paling tepat** Anda usulkan?
+A: Membangun aplikasi ponsel pintar canggih dan mewajibkan seluruh warga menggunakannya.
+B: Menunda penerapan layanan digital sampai seluruh infrastruktur sinyal desa merata.
+C: Mengembangkan sistem hibrida aplikasi digital, layanan pesan singkat, dan pos desa.
+D: Fokus melayani wilayah perkotaan terlebih dahulu karena infrastruktur sudah siap.
+E: Menyediakan aplikasi ponsel pintar disertai buku panduan cetak di kantor kecamatan.
+KUNCI: A=2, B=1, C=5, D=3, E=4
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** yang matang mencakup desain teknologi inklusif (*digital inclusion*) agar transformasi digital tidak menciptakan kesenjangan akses layanan publik.
+
+- Opsi C (skor 5) paling tepat karena mengintegrasikan inovasi digital modern dengan kanal berteknologi rendah (SMS/pos berbantuan operator desa) sehingga target digitalisasi tercapai tanpa meminggirkan warga rentan infrastruktur.
+- Opsi E (skor 4) berupaya membantu literasi pengguna, tetapi belum mengatasi keterbatasan perangkat dan sinyal seluler di wilayah terpencil.
+- Opsi D (skor 3) pragmatis secara teknis, namun menimbulkan ketimpangan pelayanan antarwilayah.
+- Opsi A (skor 2) mengabaikan realitas lapangan sehingga aplikasi berisiko tidak terpakai.
+- Opsi B (skor 1) pasif dan menghambat agenda reformasi layanan digital.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Anda adalah pejabat fungsional perencana yang menyusun kajian kelayakan pembangunan jembatan penghubung antarkecamatan. Berdasarkan analisis data hidrologi dan geoteknik terbaru, lokasi pertama yang diusulkan pimpinan daerah memiliki risiko banjir bandang tinggi dan membutuhkan biaya pengamanan lereng dua kali lipat lebih mahal dibandingkan lokasi kedua yang berjarak tiga kilometer lebih ke hilir. Namun, lokasi pertama berdekatan dengan kawasan pengembangan properti milik kelompok usaha berpengaruh yang mendukung program pemerintah daerah. Apa tindakan yang **paling tepat** Anda lakukan?
+A: Menyajikan kedua alternatif secara objektif dengan menonjolkan risiko teknis dan biaya.
+B: Merekomendasikan lokasi pertama agar selaras dengan visi pimpinan dan dukungan usaha.
+C: Menghapus analisis lokasi kedua dari dokumen kajian untuk menghindari polemik politik.
+D: Menyerahkan seluruh data mentah kepada pimpinan tanpa memberikan rekomendasi teknis.
+E: Membocorkan hasil kajian hidrologi tersebut kepada media massa agar publik mengawal.
+KUNCI: A=5, B=2, C=1, D=4, E=3
+PEMBAHASAN: Aspek **Profesionalisme** aparatur perencana menuntut objektivitas ilmiah, keberanian menyampaikan analisis risiko berbasis bukti, dan netralitas dari tekanan kepentingan bisnis maupun politik.
+
+- Opsi A (skor 5) paling profesional karena tetap menjaga integritas rekomendasi teknis berbasis keselamatan publik dan efisiensi anggaran melalui penyajian komparatif yang objektif dan transparan.
+- Opsi D (skor 4) jujur menyajikan data, tetapi gagal menjalankan fungsi analisis kebijakan untuk memberikan rekomendasi profesional.
+- Opsi E (skor 3) bermaksud melindungi kepentingan umum, namun melanggar etika kerahasiaan dokumen internal sebelum keputusan resmi diambil.
+- Opsi B (skor 2) mengorbankan keselamatan infrastruktur dan efisiensi anggaran negara demi tekanan eksternal.
+- Opsi C (skor 1) memanipulasi dokumen kajian teknis secara tidak etis.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
+SOAL: Anda bertugas sebagai pengelola perpustakaan dan pusat literasi digital di sebuah politeknik kedinasan. Saat melakukan inventarisasi koleksi sumbangan buku dan modul bacaan dari pihak luar, Anda menemukan beberapa buku bacaan populer yang secara halus menyisipkan pandangan bahwa sistem demokrasi konstitusional merupakan produk gagal yang harus diganti total melalui gerakan perlawanan tersembunyi oleh kalangan terpelajar. Buku-buku tersebut sudah sempat diletakkan di rak baca umum oleh petugas baru yang tidak memeriksa isinya. Langkah apa yang **paling tepat** Anda lakukan?
+A: Membakar buku-buku tersebut di halaman kantor agar tidak pernah dibaca mahasiswa.
+B: Menarik buku dari rak umum, mencatat sumber sumbangan, dan melapor ke pimpinan.
+C: Membiarkannya di rak umum sebagai bagian dari kebebasan akademik dan literasi.
+D: Menyimpannya di gudang tanpa membuat catatan administrasi maupun laporan resmi.
+E: Menempelkan stiker peringatan pada sampul buku dan tetap membiarkannya dipinjam.
+KUNCI: A=2, B=5, C=1, D=4, E=3
+PEMBAHASAN: Aspek **Anti Radikalisme** di lingkungan pendidikan dan instansi negara menuntut pengawasan preventif terhadap bahan bacaan subversif dengan prosedur tata kelola yang akuntabel.
+
+- Opsi B (skor 5) paling tepat karena segera memutus akses penyebaran paham anti-konstitusi kepada peserta didik sekaligus melakukan penelusuran asal penyebaran melalui pelaporan resmi.
+- Opsi D (skor 4) mengamankan koleksi berbahaya dari ruang publik, namun tidak menindaklanjuti asal-usul penyusupan bahan bacaan tersebut.
+- Opsi E (skor 3) kurang tegas karena tetap membiarkan materi ajakan perlawanan tersembunyi beredar di institusi kedinasan.
+- Opsi A (skor 2) bertindak emosional tanpa prosedur pencatatan dan pemeriksaan sumber terlebih dahulu.
+- Opsi C (skor 1) abai terhadap penyebaran paham yang mengancam keutuhan konstitusi negara.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
+SOAL: Instansi Anda menjalin kerja sama pertukaran data real-time dengan perbankan daerah untuk mempercepat validasi penyaluran subsidi pupuk bagi petani. Dua minggu berjalan, tim teknis Anda menemukan bahwa bank mitra mengirimkan format data yang tidak konsisten setiap hari sehingga sistem validasi sering mengalami kegagalan pemrosesan pada malam hari. Ketika dihubungi, manajer proyek bank mitra berdalih bahwa tim mereka sedang kekurangan personel dan meminta tim Anda saja yang menyesuaikan skrip pembacaan data secara manual setiap hari. Bagaimana respons Anda?
+A: Menyepakati permintaan tersebut dan menugaskan staf lembur mengubah format data.
+B: Menghentikan sementara kerja sama pertukaran data sampai bank memperbaiki sistemnya.
+C: Mengadakan pertemuan teknis bersama untuk menyepakati standar baku dan otomatisasi.
+D: Melaporkan kinerja buruk tim teknis bank mitra tersebut kepada direksi bank secara keras.
+E: Membiarkan kegagalan pemrosesan terjadi agar pihak bank menyadari dampak masalahnya.
+KUNCI: A=3, B=2, C=5, D=4, E=1
+PEMBAHASAN: Aspek **Jejaring Kerja** teknis menuntut pemecahan masalah kolaboratif yang berfokus pada perbaikan sistemik jangka panjang daripada kerja manual berulang maupun konfrontasi sepihak.
+
+- Opsi C (skor 5) paling efektif karena mengajak mitra duduk bersama merumuskan standar antarmuka data (*API/schema*) dan skrip validasi otomatis sehingga beban kerja kedua belah pihak berkurang secara permanen.
+- Opsi D (skor 4) menegakkan akuntabilitas mitra kerja, tetapi eskalasi keras tanpa dialog teknis terlebih dahulu dapat merusak hubungan kolaborasi.
+- Opsi A (skor 3) menjaga layanan tetap jalan jangka pendek, namun tidak efisien dan menyalahi prinsip pembagian tanggung jawab mitra.
+- Opsi B (skor 2) menghentikan layanan publik yang sedang dibutuhkan petani.
+- Opsi E (skor 1) pasif dan membiarkan kegagalan sistem merugikan penerima manfaat.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
+SOAL: Anda dipindahtugaskan ke unit pelaksana teknis di daerah yang memiliki tradisi unik berupa kebiasaan warga dan pegawai lokal untuk menghentikan seluruh aktivitas kantor selama dua jam setiap hari Jumat siang guna mengikuti pertemuan adat balai kampung. Kebiasaan ini tidak tercantum dalam peraturan jam kerja nasional, tetapi sudah berlangsung puluhan tahun dan sangat dihormati masyarakat sekitar. Di sisi lain, beberapa pemohon layanan dari luar daerah mengeluh karena loket tutup lebih lama dari jadwal resmi yang terpasang di papan pengumuman. Bagaimana langkah penyesuaian yang **paling tepat** Anda usulkan kepada kepala unit?
+A: Menghapus kebiasaan tersebut secara tegas agar jam kerja sesuai aturan nasional.
+B: Membiarkan kondisi berjalan seperti biasa tanpa mengubah jadwal maupun papan info.
+C: Mengatur jadwal piket bergilir dan mengumumkan jam layanan secara transparan.
+D: Menutup kantor sepenuhnya pada hari Jumat dan menggantinya pada hari Sabtu pagi.
+E: Meminta warga luar daerah memahami dan menghormati tradisi masyarakat setempat.
+KUNCI: A=2, B=1, C=5, D=3, E=4
+PEMBAHASAN: Aspek **Sosial Budaya** menuntut kearifan menghormati tradisi lokal yang mengakar kuat sekaligus menjaga kepastian dan kualitas pelayanan publik bagi seluruh lapisan masyarakat.
+
+- Opsi C (skor 5) paling bijak karena menghormati ruang partisipasi adat pegawai lokal melalui pengaturan giliran tugas (piket) sehingga layanan publik tetap buka dan transparan bagi pengguna jasa.
+- Opsi E (skor 4) mengedepankan edukasi pemahaman budaya, tetapi belum memberikan solusi agar pemohon tetap terlayani sesuai haknya.
+- Opsi D (skor 3) berupaya mengganti waktu layanan, namun mengubah hari operasional resmi instansi tanpa dasar regulasi yang tepat.
+- Opsi A (skor 2) memicu benturan budaya dan resistensi sosial yang merusak hubungan instansi dengan masyarakat sekitar.
+- Opsi B (skor 1) membiarkan ketidakpastian layanan publik terus berulang.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Anda bertugas di unit layanan pengujian mutu produk ekspor pada sebuah balai standardisasi daerah. Seorang eksportir hasil perikanan datang meminta percepatan penerbitan sertifikat hasil uji laboratorium karena kapal pengangkut barangnya akan berangkat malam ini dan keterlambatan satu hari saja akan membuatnya menanggung penalti pembatalan kontrak bernilai miliaran rupiah. Hasil pengujian laboratorium sebenarnya sudah selesai dengan hasil memenuhi syarat, tetapi pejabat penanda tangan sertifikat sedang berada di luar daerah tanpa jaringan internet stabil untuk mengakses sistem tanda tangan digital hingga besok pagi. Tindakan apa yang **paling tepat** Anda lakukan?
+A: Menerbitkan draf sertifikat sementara tanpa tanda tangan pejabat agar kapal tetap jalan.
+B: Meminta eksportir menunda jadwal pengiriman kapal sampai pejabat kembali besok pagi.
+C: Mengoordinasikan pelimpahan kewenangan tanda tangan elektronik ke pejabat pelaksana harian.
+D: Menjelaskan kendala teknis tersebut secara sopan dan memintanya menunggu hingga esok.
+E: Menggunakan akun tanda tangan digital milik pejabat tersebut atas izin lisan lewat telepon.
+KUNCI: A=2, B=3, C=5, D=4, E=1
+PEMBAHASAN: Aspek **Pelayanan Publik** menuntut kecepatan mencari jalan keluar administratif yang sah untuk mendukung kelancaran aktivitas ekonomi masyarakat tanpa melanggar keamanan tata naskah dinas.
+
+- Opsi C (skor 5) paling tepat karena mengaktifkan mekanisme delegasi atau pelaksana harian (Plh.) yang sah secara hukum sehingga sertifikat terbit tepat waktu dan tetap memiliki kekuatan legal penuh.
+- Opsi D (skor 4) menjaga kepatuhan prosedur dan komunikasi yang santun, tetapi kurang proaktif memanfaatkan mekanisme pengganti pejabat berwenang saat kondisi mendesak.
+- Opsi B (skor 3) pasif dan membebankan kerugian finansial besar kepada pengguna layanan tanpa upaya solusi internal.
+- Opsi A (skor 2) menerbitkan dokumen tanpa pengesahan sah yang berisiko ditolak otoritas pelabuhan tujuan.
+- Opsi E (skor 1) melanggar keamanan sertifikat elektronik dan tata kelola akuntabilitas jabatan.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Instansi Anda baru saja mengintegrasikan portal data terbuka untuk memudahkan masyarakat dan akademisi mengakses statistik pembangunan daerah secara mandiri. Dua hari setelah peluncuran, seorang peneliti eksternal menghubungi Anda melalui surat elektronik dan melaporkan bahwa salah satu titik antarmuka pemrograman aplikasi memiliki celah parameter yang memungkinkan pengguna biasa mengunduh kolom nomor induk kependudukan dan alamat lengkap penerima bantuan sosial yang seharusnya disamarkan. Sementara itu, tim pengembang utama sedang mengikuti pelatihan luar kota hingga lusa. Apa langkah darurat yang **paling tepat** Anda ambil?
+A: Menunggu tim pengembang utama kembali lusa agar perbaikan kode dilakukan menyeluruh.
+B: Menutup sementara akses titik antarmuka bermasalah dan mengabari pengembang serta pimpinan.
+C: Menghapus seluruh portal data terbuka beserta layanan publik lainnya sampai audit selesai.
+D: Meminta peneliti tersebut merahasiakan temuan itu dan berjanji memperbaikinya pekan depan.
+E: Mengubah kata sandi akun administrator portal tanpa menyentuh konfigurasi antarmuka data.
+KUNCI: A=2, B=5, C=3, D=1, E=4
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** mencakup respons tanggap insiden keamanan informasi (*incident response*) untuk melindungi privasi data publik secara cepat dan proporsional.
+
+- Opsi B (skor 5) paling tepat karena langsung mengisolasi titik kerentanan spesifik guna menghentikan kebocoran data pribadi warga tanpa melumpuhkan keseluruhan portal, sekaligus mengeskalasi perbaikan teknis secara terukur.
+- Opsi E (skor 4) menunjukkan kesadaran mengamankan akses akun, tetapi tidak menutup celah parameter antarmuka terbuka yang dieksploitasi.
+- Opsi C (skor 3) mengamankan data, namun bersifat berlebihan karena mematikan seluruh layanan lain yang sebenarnya aman.
+- Opsi A (skor 2) membiarkan data pribadi penduduk terus terekspos selama dua hari.
+- Opsi D (skor 1) mengabaikan perlindungan data pribadi masyarakat dan bergantung pada niat baik pihak luar.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Anda ditunjuk sebagai ketua tim pemeriksa laporan pertanggungjawaban dana hibah penelitian daerah. Dalam proses audit dokumen, Anda menemukan bahwa salah satu proposal penelitian terbaik yang menghasilkan purwarupa teknologi tepat guna bagi petani ternyata menggunakan kuitansi pembelian bahan baku yang tanggalnya mendahului tanggal penandatanganan kontrak hibah karena peneliti menalangi biaya lebih awal demi mengejar musim tanam. Secara fisik dan manfaat lapangan, seluruh barang terbukti ada dan berfungsi baik, namun secara aturan keuangan negara belanja sebelum kontrak tidak dapat diakui. Sikap apa yang **paling tepat** Anda ambil?
+A: Meloloskan seluruh kuitansi tersebut karena manfaat penelitiannya terbukti nyata bagi petani.
+B: Mencoret seluruh laporan kegiatan dan memasukkan peneliti tersebut ke dalam daftar hitam.
+C: Mengeluarkan nilai kuitansi pra-kontrak dari pengakuan anggaran dan mengarahkannya melengkapi.
+D: Meminta peneliti membuat ulang kuitansi dengan tanggal mundur agar sesuai jadwal kontrak.
+E: Menutup mata atas selisih tanggal tersebut selama total nominal anggarannya tidak melebihi pagu.
+KUNCI: A=3, B=2, C=5, D=1, E=4
+PEMBAHASAN: Aspek **Profesionalisme** dalam pengawasan keuangan negara menuntut keteguhan pada aturan akuntabilitas anggaran yang dibarengi objektivitas pembinaan yang adil.
+
+- Opsi C (skor 5) paling profesional karena menegakkan ketentuan waktu pengakuan belanja negara secara tegas, tetapi tetap proporsional memisahkan bukti sah dan tidak sah serta memberikan koreksi administratif yang akuntabel tanpa mematikan hasil riset yang bermanfaat.
+- Opsi E (skor 4) berupaya menjaga kelancaran administrasi karena tidak ada kerugian negara secara nominal, tetapi tetap melanggar prinsip kepatuhan waktu anggaran (*cut-off*).
+- Opsi A (skor 3) berorientasi pada hasil lapangan, namun mengabaikan tertib administrasi keuangan negara.
+- Opsi B (skor 2) menjatuhkan sanksi berlebihan yang tidak sebanding dengan kesalahan administratif prosedural.
+- Opsi D (skor 1) mendorong pemalsuan dokumen pertanggungjawaban keuangan.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
+SOAL: Anda bertugas sebagai panitia seleksi terbuka pengisian jabatan administrator di instansi pemerintah. Pada tahap penelusuran rekam jejak digital, Anda menemukan bahwa salah satu kandidat dengan nilai kompetensi teknis tertinggi ternyata pernah menjadi pembicara utama dalam sebuah pertemuan tertutup dua tahun lalu yang menyerukan penolakan terhadap prinsip negara kesatuan dan mengajak aparatur negara mengutamakan loyalitas kelompok di atas konstitusi. Saat diklarifikasi dalam sesi wawancara tertutup, kandidat tersebut berdalih bahwa pernyataan itu hanya pemikiran akademik lama dan kini ia siap patuh pada aturan ASN. Bagaimana penilaian dan langkah Anda?
+A: Meloloskannya karena nilai kompetensi teknisnya tertinggi dan ia sudah menyatakan patuh.
+B: Menggugurkannya langsung tanpa mendokumentasikan bukti temuan rekam jejak ke dalam berita acara.
+C: Menggali konsistensi komitmen kebangsaannya secara mendalam dan melampirkan bukti dalam laporan.
+D: Mengabaikan temuan rekam jejak digital tersebut karena terjadi sebelum proses seleksi dimulai.
+E: Meminta kandidat tersebut membuat surat pernyataan bermeterai lalu memberinya nilai penuh.
+KUNCI: A=2, B=3, C=5, D=1, E=4
+PEMBAHASAN: Aspek **Anti Radikalisme** pada tata kelola SDM aparatur menuntut ketelitian memverifikasi integritas ideologi dan kesetiaan pada konstitusi secara objektif, mendalam, dan terdokumentasi resmi.
+
+- Opsi C (skor 5) paling tepat karena menguji kesungguhan komitmen kebangsaan secara terukur sekaligus menyajikan bukti rekam jejak objektif dalam berita acara agar panitia seleksi dapat mengambil keputusan yang sah dan akuntabel.
+- Opsi E (skor 4) berupaya mengikat komitmen secara formal, tetapi hanya mengandalkan janji di atas kertas tanpa pendalaman substansi ideologis.
+- Opsi B (skor 3) tegas menolak ancaman ideologi, namun kurang akuntabel secara prosedural jika tidak disertai dokumentasi resmi.
+- Opsi A (skor 2) mengabaikan syarat fundamental kesetiaan pada Pancasila dan UUD 1945 demi keunggulan teknis semata.
+- Opsi D (skor 1) lalai menjalankan fungsi penyaringan rekam jejak integritas aparatur negara.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
+SOAL: Instansi Anda melaksanakan program penanggulangan banjir perkotaan yang membutuhkan pembebasan lahan sempadan sungai di perbatasan dua wilayah administrasi. Namun, pemerintah kota tetangga menunda dukungan sosialisasi warga di sisi perbatasan mereka karena merasa dampak manfaat proyek tersebut lebih banyak dirasakan oleh wilayah kota Anda, sementara potensi gejolak penolakan warga justru akan membebani stabilitas wilayah mereka. Rapat koordinasi tingkat teknis sudah dua kali menemui jalan buntu. Langkah kolaboratif apa yang **paling efektif** Anda tempuh?
+A: Melanjutkan pembebasan lahan di sisi wilayah Anda saja tanpa menunggu dukungan kota tetangga.
+B: Mengajukan permohonan mediasi ke pemerintah provinsi dengan menyertakan kajian manfaat bersama.
+C: Mengkritik sikap pemerintah kota tetangga dalam forum media lokal agar mendapat tekanan publik.
+D: Mengalihkan seluruh anggaran pengendalian banjir ke proyek perbaikan drainase lingkungan lain.
+E: Menunggu hingga terjadi pergantian pimpinan daerah di kota tetangga agar komunikasi lebih mudah.
+KUNCI: A=3, B=5, C=1, D=2, E=4
+PEMBAHASAN: Aspek **Jejaring Kerja** antardaerah menuntut pendekatan diplomasi berbasis data manfaat timbal balik (*mutual benefit*) serta pemanfaatan saluran koordinasi berjenjang yang tepat.
+
+- Opsi B (skor 5) paling efektif karena memfasilitasi penyelesaian lintas batas melalui otoritas koordinator yang berwenang (provinsi) sekaligus membuktikan secara ilmiah bahwa pengendalian banjir memberi manfaat ekologis dan ekonomi bagi kedua wilayah.
+- Opsi E (skor 4) atau opsi A (skor 3): catatan—Opsi A (skor 3) tetap menjalankan bagian pekerjaan yang menjadi kewenangan langsung meski hasil pengendalian banjir tidak optimal tanpa sisi seberang; Opsi D (skor 2) membatalkan program strategis secara sepihak; Opsi C (skor 1) merusak etika hubungan antarpemerintah daerah; sedangkan Opsi E (skor 4) menunggu momentum politik yang pasif meski tidak merusak hubungan. Mari kalibrasi ulang agar lebih presisi: Opsi B (skor 5) solusi sistemik dan kolaboratif; Opsi A (skor 4) tetap mengeksekusi porsi wilayah sendiri sambil menjaga komunikasi; Opsi E (skor 3) menunggu tanpa langkah konkret; Opsi D (skor 2) menyerah pada sasaran utama; Opsi C (skor 1) memperkeruh konflik terbuka.
+- Distribusi akhir yang tepat: B=5, A=4, E=3, D=2, C=1.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
+SOAL: Anda memimpin tim pendataan sosial ekonomi di kawasan permukiman pesisir yang memiliki struktur kekerabatan matrilineal yang kuat. Saat petugas lapangan Anda melakukan wawancara langsung kepada kepala keluarga laki-laki mengenai pengelolaan aset tanah dan keputusan ekonomi rumah tangga, banyak responden tampak enggan menjawab atau memberikan informasi yang tidak lengkap sehingga kualitas data survei meragukan. Belakangan Anda menyadari bahwa dalam tata nilai setempat, urusan aset keluarga dan keputusan domestik utama berada di tangan tokoh perempuan senior dalam kaum. Penyesuaian strategi apa yang **paling tepat** Anda terapkan?
+A: Tetap mewawancarai responden laki-laki demi menjaga keseragaman kuesioner nasional.
+B: Mengganti seluruh responden menjadi perempuan tanpa berkoordinasi dengan pengurus desa.
+C: Menyesuaikan protokol wawancara dengan melibatkan tokoh perempuan kaum dan pendamping lokal.
+D: Mengisi bagian data aset yang kosong menggunakan perkiraan rata-rata wilayah sekitar.
+E: Menghentikan pendataan di kawasan tersebut dan memindahkannya ke desa lain yang lebih terbuka.
+KUNCI: A=3, B=4, C=5, D=1, E=2
+PEMBAHASAN: Aspek **Sosial Budaya** menuntut kepekaan membaca struktur sosial dan sistem kekerabatan masyarakat setempat agar pelaksanaan tugas pemerintahan berjalan efektif dan akurat.
+
+- Opsi C (skor 5) paling tepat karena mengadaptasi metode pengumpulan data secara kultural dengan menghormati otoritas pengambil keputusan dalam sistem kekerabatan lokal sehingga validitas data meningkat tanpa gesekan sosial.
+- Opsi B (skor 4) tanggap terhadap peran perempuan setempat, tetapi perubahan metode secara mendadak tanpa koordinasi pengurus wilayah berisiko memicu salah paham baru.
+- Opsi A (skor 3) patuh pada pedoman teknis secara kaku, namun mengorbankan akurasi data lapangan.
+- Opsi E (skor 2) menghindari tantangan budaya dan menghilangkan hak warga wilayah tersebut untuk terdata.
+- Opsi D (skor 1) memanipulasi data survei negara secara tidak sah.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Instansi Anda menerapkan kebijakan baru berupa pemindahan seluruh layanan konsultasi tatap muka ke sistem janji temu daring guna mengurangi kepadatan ruang tunggu. Pada pekan pertama, seorang warga dari pulau terpencil datang langsung ke kantor Anda setelah menempuh perjalanan laut selama empat jam tanpa mengetahui aturan janji temu daring tersebut. Kuota janji temu hari itu sudah penuh seluruhnya, sementara jadwal kapal penyeberangan berikutnya baru tersedia tiga hari lagi sehingga ia akan menanggung biaya penginapan yang berat jika diminta pulang terlebih dahulu. Bagaimana tindakan Anda?
+A: Menolaknya dengan sopan karena sistem kuota janji temu daring tidak boleh dilanggar.
+B: Membantunya mendaftarkan janji temu daring untuk jadwal minggu depan lalu memintanya pulang.
+C: Mengalokasikan slot layanan darurat atau jeda istirahat petugas untuk melayaninya hari itu.
+D: Memintanya menunggu di luar gedung hingga seluruh pemohon berjanji temu selesai dilayani.
+E: Memberinya uang saku pribadi untuk biaya penginapan selama menunggu kuota terbuka.
+KUNCI: A=2, B=3, C=5, D=4, E=1
+PEMBAHASAN: Aspek **Pelayanan Publik** yang berkeadilan menuntut fleksibilitas kebijakan operasional dalam merespons hambatan geografis ekstrem tanpa merugikan pemohon yang sudah mendaftar tertib.
+
+- Opsi C (skor 5) paling tepat karena mengoptimalkan fleksibilitas manajemen layanan (slot darurat/jeda petugas) untuk menuntaskan kebutuhan warga kepulauan hari itu juga tanpa menyerobot hak jadwal pemohon lain.
+- Opsi D (skor 4) menunjukkan niat membantu di akhir antrean, tetapi menempatkannya di luar gedung kurang manusiawi mengingat kondisi perjalanan jauhnya.
+- Opsi B (skor 3) membantu literasi digitalnya, namun tidak menyelesaikan beban biaya dan waktu akibat keterbatasan transportasi laut.
+- Opsi A (skor 2) menerapkan aturan digital secara kaku dan mengabaikan keadilan akses wilayah terpencil.
+- Opsi E (skor 1) tidak menyelesaikan kebutuhan layanan utamanya dan tidak berkelanjutan secara sistem.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Untuk meningkatkan efisiensi rapat pimpinan dan dokumentasi kebijakan, instansi Anda mengadopsi aplikasi transkripsi suara otomatis berbasis awan yang merekam dan merangkum jalannya diskusi secara langsung. Saat Anda ditugaskan menjadi notulis rapat pembahasan rancangan strategis pengawasan dan penindakan pelanggaran internal, beberapa anggota tim meminta Anda mengaktifkan aplikasi transkripsi awan tersebut agar notula cepat selesai. Namun, Anda menyadari bahwa server aplikasi pihak ketiga tersebut berada di luar kendali infrastruktur keamanan instansi dan rapat membahas materi rahasia jabatan. Apa keputusan Anda?
+A: Tetap menggunakan aplikasi tersebut lalu segera menghapus rekaman setelah notula selesai.
+B: Menolak penggunaan aplikasi awan publik dan menyusun notula secara luring terenkripsi.
+C: Mengaktifkan aplikasi tersebut hanya pada bagian pembukaan rapat yang bersifat umum.
+D: Meminta izin seluruh peserta rapat untuk tetap memakai aplikasi demi efisiensi waktu.
+E: Merekam rapat menggunakan ponsel pribadi dan mengunggahnya ke penyimpanan pribadi.
+KUNCI: A=2, B=5, C=4, D=3, E=1
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** tidak berarti memakai setiap perangkat digital secara membabi buta, melainkan memahami klasifikasi keamanan informasi dan kedaulatan data instansi.
+
+- Opsi B (skor 5) paling tepat karena menerapkan prinsip manajemen risiko siber dengan menjaga kerahasiaan informasi sensitif pada perangkat luring terenkripsi yang aman dari kebocoran pihak ketiga.
+- Opsi C (skor 4) berupaya memilah tingkat kerahasiaan sesi, tetapi tetap berisiko jika pembicaraan sensitif masuk sebelum aplikasi dimatikan.
+- Opsi D (skor 3) mengedepankan kesepakatan forum, namun kerahasiaan negara tidak boleh dikompromikan oleh kesepakatan informal.
+- Opsi A (skor 2) tetap mengirimkan paket data suara rahasia ke peladen eksternal saat proses transkripsi berlangsung.
+- Opsi E (skor 1) memindahkan aset informasi rahasia instansi ke perangkat pribadi tanpa perlindungan keamanan.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Anda adalah analis kebijakan yang diminta menyusun ringkasan eksekutif mengenai efektivitas program subsidi pangan daerah menjelang rapat evaluasi anggaran. Data lapangan menunjukkan bahwa realisasi penyerapan anggaran mencapai sembilan puluh delapan persen, tetapi indikator ketepatan sasaran justru menurun tajam karena banyak penerima manfaat baru tidak memenuhi kriteria kemiskinan akibat lemahnya pemutakhiran data desa. Kepala bidang Anda menyarankan agar ringkasan eksekutif cukup menonjolkan capaian serapan sembilan puluh delapan persen sebagai indikator keberhasilan utama agar anggaran tahun depan tidak dipotong. Sikap apa yang **paling tepat** Anda ambil?
+A: Menyajikan hanya data serapan anggaran sesuai arahan kepala bidang demi menjaga posisi unit.
+B: Menyajikan capaian serapan beserta evaluasi ketepatan sasaran dan rekomendasi perbaikan data.
+C: Mengirimkan catatan kritik keras tentang lemahnya akurasi data langsung ke tim anggaran pusat.
+D: Menolak menyusun ringkasan eksekutif tersebut jika catatan ketidaktepatan sasaran dihapus.
+E: Menampilkan data ketepatan sasaran secara samar dalam catatan kaki berukuran sangat kecil.
+KUNCI: A=1, B=5, C=3, D=4, E=2
+PEMBAHASAN: Aspek **Profesionalisme** aparatur sipil negara menuntut kejujuran analitis, berorientasi pada dampak nyata kebijakan (*outcome*), dan kemampuan menyampaikan masukan konstruktif secara elegan.
+
+- Opsi B (skor 5) paling profesional karena menyajikan gambaran kinerja secara utuh dan berimbang—mengakui capaian serapan sekaligus mengungkap risiko ketepatan sasaran beserta solusi pemutakhiran data yang membangun.
+- Opsi D (skor 4) menunjukkan integritas teguh menolak manipulasi laporan, tetapi sikap menolak bekerja lebih kaku dibandingkan menyajikan draf berimbang yang solutif.
+- Opsi C (skor 3) berniat menjaga transparansi evaluasi, namun melompati hierarki pelaporan internal tanpa pembahasan berjenjang.
+- Opsi E (skor 2) menyamarkan kelemahan substansial sehingga berisiko menyesatkan pengambil keputusan.
+- Opsi A (skor 1) menyajikan laporan setengah benar yang mengorbankan efektivitas anggaran publik.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Anti Radikalisme
+SOAL: Dalam sebuah kegiatan pelatihan kepemimpinan dasar bagi aparatur muda, Anda melihat seorang peserta secara terus-menerus memengaruhi peserta lain di waktu istirahat untuk memboikot sesi wawasan kebangsaan dan penghormatan simbol negara. Ia menyebarkan selebaran digital yang menyatakan bahwa penghormatan terhadap simbol negara bertentangan dengan kemurnian keyakinannya serta mengajak peserta lain melakukan aksi diam bersama di dalam kelas besok pagi. Sebagai sesama peserta pelatihan yang peduli pada keutuhan nilai aparatur negara, tindakan apa yang **paling tepat** Anda lakukan?
+A: Melaporkan rencana aksi dan bukti selebaran digital tersebut kepada panitia penyelenggara.
+B: Mengajak peserta lain membalas aksi tersebut dengan mengucilkannya selama pelatihan.
+C: Membiarkannya karena setiap peserta berhak mengekspresikan pandangan pribadinya.
+D: Mendebatnya dengan suara keras di ruang makan agar peserta lain takut mengikutinya.
+E: Menasihati rekan-rekan terdekat agar tidak ikut memboikot tanpa melapor ke panitia.
+KUNCI: A=5, B=2, C=1, D=3, E=4
+PEMBAHASAN: Aspek **Anti Radikalisme** menuntut kewaspadaan terhadap upaya delegitimasi simbol negara dan ketertiban penyelenggaraan pembinaan aparatur dengan langkah pencegahan yang tepat sasaran.
+
+- Opsi A (skor 5) paling tepat karena menyalurkan informasi dan bukti rencana aksi subversif kepada penyelenggara yang berwenang sehingga penanganan pembinaan dapat dilakukan secara persuasif, terukur, dan mencegah gangguan kelas.
+- Opsi E (skor 4) berupaya melindungi rekan terdekat dari provokasi, tetapi membiarkan potensi gangguan kolektif tetap berlangsung tanpa penanganan pembina.
+- Opsi D (skor 3) berani menyanggah gagasan keliru, namun konfrontasi emosional di ruang umum berpotensi memperlebar polarisasi antarpeserta.
+- Opsi B (skor 2) membalas intoleransi dengan perundungan sosial yang tidak mendidik.
+- Opsi C (skor 1) abai terhadap pelanggaran disiplin dasar dan wawasan kebangsaan calon aparatur negara.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Jejaring Kerja
+SOAL: Anda ditunjuk mewakili instansi dalam tim penyusunan sistem peringatan dini bencana hidrometeorologi yang melibatkan badan meteorologi, badan penanggulangan bencana daerah, dan operator telekomunikasi swasta. Dalam uji coba simulasi, pengiriman pesan peringatan dini ke ponsel warga terlambat hampir dua puluh menit karena operator telekomunikasi meminta proses persetujuan berlapis setiap kali pesan darurat hendak disiarkan, demi menghindari keluhan pelanggan akibat potensi alarm palsu. Sementara itu, badan kebencanaan menuntut penyiaran otomatis seketika saat ambang bahaya terlampaui. Bagaimana solusi kolaboratif yang **paling tepat** Anda ajukan?
+A: Memaksa operator telekomunikasi menghapus seluruh prosedur validasi tanpa pengecualian.
+B: Merancang protokol tingkat bahaya bertingkat dengan siaran otomatis khusus status awas.
+C: Mengandalkan pengeras suara rumah ibadah saja dan membatalkan kerja sama operator.
+D: Menerima jeda waktu dua puluh menit tersebut demi menjaga kenyamanan pelanggan seluler.
+E: Menyerahkan keputusan teknis sepenuhnya kepada operator telekomunikasi sebagai pemilik jaringan.
+KUNCI: A=3, B=5, C=2, D=1, E=4
+PEMBAHASAN: Aspek **Jejaring Kerja** lintas sektor pemerintah dan swasta menuntut kemampuan menyelaraskan prioritas keselamatan publik dengan manajemen risiko operasional mitra usaha.
+
+- Opsi B (skor 5) paling tepat karena menyeimbangkan kecepatan penyelamatan jiwa pada kondisi darurat ekstrem (status awas otomatis) dengan mekanisme verifikasi cepat pada status siaga rendah sehingga kekhawatiran alarm palsu tetap terkendali.
+- Opsi E (skor 4) menghargai otoritas teknis pengelola jaringan, tetapi melepaskan standar keselamatan publik yang menjadi mandat pemerintah.
+- Opsi A (skor 3) berorientasi pada kecepatan darurat, namun pendekatan memaksa tanpa mitigasi alarm palsu berisiko menurunkan kepercayaan publik terhadap peringatan dini.
+- Opsi C (skor 2) mundur dari pemanfaatan kanal komunikasi modern yang menjangkau masyarakat luas secara serentak.
+- Opsi D (skor 1) mengorbankan keselamatan nyawa masyarakat demi kenyamanan komersial.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Sosial Budaya
+SOAL: Anda bertugas di dinas pendidikan daerah dan mengelola program penempatan guru garis depan di wilayah kepulauan dengan keragaman bahasa ibu serta tradisi keagamaan yang berbeda antara guru pendatang dan masyarakat setempat. Pada bulan pertama, orang tua siswa memprotes kegiatan ekstrakurikuler seni yang diajarkan seorang guru pendatang karena gerakan tariannya dianggap menyerupai ritual adat dari daerah asal sang guru yang tidak dikenal masyarakat lokal, sehingga tingkat kehadiran siswa di sekolah menurun drastis. Langkah mediasi apa yang **paling tepat** Anda lakukan?
+A: Menarik kembali guru pendatang tersebut ke kota agar tidak memicu gejolak warga.
+B: Mewajibkan orang tua tetap mengirim anaknya ke sekolah dengan ancaman pemotongan bantuan.
+C: Memfasilitasi dialog sekolah dengan tokoh masyarakat untuk memadukan seni budaya lokal.
+D: Menghentikan seluruh kegiatan ekstrakurikuler seni di sekolah tersebut secara permanen.
+E: Meminta guru tersebut menjelaskan makna tariannya melalui surat edaran tertulis ke rumah.
+KUNCI: A=2, B=1, C=5, D=3, E=4
+PEMBAHASAN: Aspek **Sosial Budaya** dalam pelayanan pendidikan menuntut kemampuan menjembatani pertemuan budaya secara dialogis dan partisipatif agar sekolah menjadi ruang pemersatu masyarakat.
+
+- Opsi C (skor 5) paling tepat karena membuka komunikasi hangat dengan pemuka masyarakat setempat serta mengintegrasikan kekayaan seni lokal sehingga rasa memiliki warga tumbuh dan kegiatan belajar pulih.
+- Opsi E (skor 4) berupaya meluruskan kesalahpahaman informasi, tetapi komunikasi satu arah melalui surat kurang efektif membangun kedekatan emosional di masyarakat komunal.
+- Opsi D (skor 3) meredam ketegangan sementara, namun menghilangkan ruang ekspresi dan pengembangan bakat siswa.
+- Opsi A (skor 2) menghindari adaptasi lintas budaya alih-alih membina harmonisasi.
+- Opsi B (skor 1) menggunakan ancaman administratif yang justru merusak kepercayaan antara sekolah dan orang tua.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi C**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Pelayanan Publik
+SOAL: Anda bertugas pada unit layanan pengaduan pajak dan retribusi daerah. Seorang pemilik warung makan kecil datang dengan raut wajah cemas setelah menerima surat tagihan denda keterlambatan pelaporan pajak daring selama enam bulan berturut-turut. Setelah Anda periksa riwayat sistem, ternyata ia selalu menyetorkan pembayaran pajaknya tepat waktu melalui loket bank setiap bulan, tetapi ia tidak mengetahui bahwa bukti setor bank tersebut masih harus diunggah ulang pada portal pelaporan pajak baru agar status kewajibannya tercatat tuntas. Ia memohon penghapusan sanksi karena merasa sudah taat membayar. Bagaimana tindakan Anda?
+A: Membantu mengunggah bukti setornya serta memandu pengajuan keringanan sanksi sesuai aturan.
+B: Menolak permohonannya karena ketidaktahuan wajib pajak terhadap sistem tidak menghapus denda.
+C: Menghapus seluruh catatan dendanya secara sepihak di sistem agar ia tidak terbebani biaya.
+D: Menyuruhnya membayar seluruh denda terlebih dahulu baru mempelajari cara unggah laporan.
+E: Memberinya brosur panduan portal pajak dan memintanya mengurus sendiri dari rumah.
+KUNCI: A=5, B=2, C=1, D=3, E=4
+PEMBAHASAN: Aspek **Pelayanan Publik** menuntut sikap membantu yang berempati dan edukatif sekaligus tetap berdiri di atas koridor regulasi administrasi yang sah.
+
+- Opsi A (skor 5) paling tepat karena langsung menyelesaikan akar masalah teknis pelaporannya, memberdayakan wajib pajak agar tidak mengulangi kesalahan serupa, serta menempuh prosedur keringanan sanksi administratif yang sah.
+- Opsi E (skor 4) memberikan bahan edukasi mandiri, tetapi kurang memberikan pendampingan langsung bagi wajib pajak kecil yang mengalami kesulitan teknis.
+- Opsi D (skor 3) kaku terhadap penagihan tanpa mempertimbangkan itikad baik wajib pajak yang sudah membayar tepat waktu.
+- Opsi B (skor 2) tidak solutif dan mengabaikan masa transisi sistem pelaporan baru.
+- Opsi C (skor 1) menyalahgunakan akses sistem untuk menghapus kewajiban tanpa prosedur keputusan resmi.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi A**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Adaptasi terhadap Perkembangan TIK
+SOAL: Instansi Anda sedang menguji coba sistem pengelolaan arsip elektronik berbasis pengenalan karakter optik otomatis untuk mendigitalisasi puluhan ribu berkas kepegawaian lama. Selama tahap uji coba, Anda menemukan bahwa tingkat akurasi pembacaan mesin hanya mencapai tujuh puluh persen pada dokumen lama yang menggunakan mesin tik pudar atau tulisan tangan, sehingga banyak data riwayat kepangkatan dan masa kerja pegawai terbaca keliru. Rekan tim mengusulkan agar seluruh hasil pemindaian langsung diunggah saja ke pangkalan data utama supaya target selesai bulan ini tercapai, lalu diperbaiki jika ada pegawai yang komplain. Bagaimana sikap Anda?
+A: Menyetujui usulan rekan tim agar target digitalisasi bulan ini tuntas tepat waktu.
+B: Menetapkan tahapan verifikasi manusia pada berkas berakurasi rendah sebelum masuk sistem.
+C: Menghentikan proyek digitalisasi dan kembali menyimpan seluruh berkas dalam bentuk fisik.
+D: Mengunggah data yang keliru tersebut dengan memberi catatan bahwa sistem masih uji coba.
+E: Mengerjakan ulang seluruh pengetikan puluhan ribu berkas lama secara manual seorang diri.
+KUNCI: A=1, B=5, C=2, D=3, E=4
+PEMBAHASAN: Aspek **Adaptasi terhadap Perkembangan TIK** menuntut kendali mutu data (*data governance*) dalam otomasi proses agar transformasi digital tidak merusak validitas arsip negara.
+
+- Opsi B (skor 5) paling tepat karena menerapkan mekanisme kendali kualitas terukur—memanfaatkan kecepatan mesin untuk dokumen jelas sekaligus menyaring dokumen bermasalah melalui verifikasi manusia sebelum masuk pangkalan data utama.
+- Opsi E (skor 4) menunjukkan dedikasi tinggi terhadap akurasi data, tetapi cara kerja manual seorang diri tidak realistis dan mengabaikan efisiensi teknologi.
+- Opsi D (skor 3) berupaya jujur mengenai status data, namun tetap memasukkan data tidak valid ke sistem produksi.
+- Opsi C (skor 2) menolak inovasi teknologi akibat kendala teknis yang sebenarnya bisa dikelola.
+- Opsi A (skor 1) mengorbankan integritas data kepegawaian demi mengejar target kuantitas semu.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
+===
+KATEGORI: TKP
+SUB_KATEGORI: Profesionalisme
+SOAL: Anda bertugas sebagai koordinator penyusunan soal uji kompetensi teknis bagi ribuan peserta sertifikasi profesi tingkat nasional. Dua hari sebelum pelaksanaan ujian serentak, salah satu anggota tim penyusun melaporkan bahwa berkas naskah cadangan di komputer kerjanya sempat tersinkronisasi secara tidak sengaja ke folder penyimpanan daring bersama yang dapat diakses oleh beberapa staf administrasi umum di luar kepanitiaan ujian selama hampir tiga jam sebelum akhirnya dihapus. Meskipun belum ada bukti bahwa berkas tersebut diunduh pihak lain, risiko kebocoran soal tetap ada. Keputusan apa yang **paling tepat** Anda ambil?
+A: Tetap menggunakan naskah soal tersebut karena belum ada bukti nyata berkas telah diunduh.
+B: Mengganti paket soal dengan naskah cadangan lain yang aman dan melaporkan insiden audit.
+C: Mengacak ulang urutan nomor soal dan pilihan jawaban pada naskah yang sama agar aman.
+D: Menunda pelaksanaan ujian nasional secara mendadak tanpa berkoordinasi dengan pimpinan.
+E: Meminta staf administrasi umum menandatangani pakta kerahasiaan lalu melanjutkan ujian.
+KUNCI: A=1, B=5, C=3, D=2, E=4
+PEMBAHASAN: Aspek **Profesionalisme** menuntut standar pengendalian mutu tertinggi, manajemen risiko preventif, dan akuntabilitas dalam menjaga kredibilitas evaluasi nasional.
+
+- Opsi B (skor 5) paling profesional karena mengutamakan prinsip kehati-hatian tertinggi (*zero-trust*) dengan mengganti paket soal dari bank cadangan terisolasi sehingga keadilan ujian terjamin sekaligus melaporkan insiden untuk evaluasi keamanan.
+- Opsi E (skor 4) berupaya mengikat tanggung jawab administratif pihak internal, tetapi tidak menghilangkan risiko apabila berkas sudah terlanjur tersebar keluar.
+- Opsi C (skor 3) menyulitkan hafalan kunci secara langsung, namun substansi butir soal tetap berpotensi bocor.
+- Opsi D (skor 2) bertindak reaktif yang merugikan ribuan peserta padahal naskah cadangan aman masih dapat diaktifkan.
+- Opsi A (skor 1) mempertaruhkan integritas dan kredibilitas ujian nasional pada asumsi semata.
+
+Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
