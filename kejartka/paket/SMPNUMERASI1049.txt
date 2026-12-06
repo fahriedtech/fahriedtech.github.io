@@ -1,0 +1,546 @@
+JUDUL: Simulasi TKA SMP/MTs Matematika (HOTS Ekstrem) - Paket 02
+JENJANG: SMP
+MAPEL: Matematika
+DURASI: 75
+IZINKAN_REVIEW: true
+SKEMA_PGK: PARSIAL
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+STIMULUS:
+[KARTU: Skema Tarif Air Bersih Progresif PDAM Tirta]
+Setiap pelanggan rumah tangga dikenakan **biaya pemeliharaan meteran tetap sebesar Rp15.000,00 per bulan** ditambah biaya pemakaian air berdasarkan blok progresif berikut:
+- **Blok I ($0 - 10\text{ m}^3$):** Rp3.000,00 per $\text{m}^3$
+- **Blok II ($11 - 20\text{ m}^3$):** Rp4.500,00 per $\text{m}^3$
+- **Blok III (lebih dari $20\text{ m}^3$):** Rp6.000,00 per $\text{m}^3$
+[/KARTU]
+SOAL:
+Pada bulan ini, keluarga Pak Hendra menerima tagihan PDAM sebesar Rp150.000,00. Volume air yang digunakan oleh keluarga Pak Hendra pada bulan ini adalah ....
+A: $25\text{ m}^3$
+B: $28\text{ m}^3$
+C: $30\text{ m}^3$
+D: $32\text{ m}^3$
+KUNCI: C
+PEMBAHASAN:
+Biaya pemakaian air (tanpa biaya meteran) $= 150.000 - 15.000 = \text{Rp135.000,00}$.
+- Blok I ($10\text{ m}^3$): $10 \times 3.000 = \text{Rp30.000,00}$. Sisa $= \text{Rp105.000,00}$.
+- Blok II ($10\text{ m}^3$): $10 \times 4.500 = \text{Rp45.000,00}$. Sisa $= \text{Rp60.000,00}$.
+- Blok III: $\frac{60.000}{6.000} = 10\text{ m}^3$.
+Total volume air $= 10 + 10 + 10 = 30\text{ m}^3$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang benar terkait perhitungan tagihan PDAM Tirta tersebut!
+A: Jika sebuah rumah menggunakan $18\text{ m}^3$ air, total tagihannya adalah Rp81.000,00
+B: Rata-rata biaya total per $\text{m}^3$ (termasuk biaya meteran) untuk pemakaian $30\text{ m}^3$ adalah Rp5.000,00
+C: Mengurangi pemakaian air dari $25\text{ m}^3$ menjadi $20\text{ m}^3$ akan menghemat tagihan sebesar Rp30.000,00
+D: Jika sebuah rumah kosong selama satu bulan penuh ($0\text{ m}^3$), pemilik rumah tidak perlu membayar tagihan sama sekali
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: $15.000 + (10 \times 3.000) + (8 \times 4.500) = 15.000 + 30.000 + 36.000 = \text{Rp81.000,00}$.
+- B benar: $\frac{150.000}{30} = \text{Rp5.000,00}/\text{m}^3$.
+- C benar: pengurangan $5\text{ m}^3$ berada di Blok III, sehingga penghematan $= 5 \times 6.000 = \text{Rp30.000,00}$.
+- D salah: meskipun pemakaian $0\text{ m}^3$, pelanggan tetap wajib membayar biaya pemeliharaan meteran sebesar Rp15.000,00.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap analisis lanjutan mengenai skema tarif PDAM Tirta berikut!
+P1: Selisih tagihan antara pemakaian $22\text{ m}^3$ dan $18\text{ m}^3$ adalah Rp21.000,00.
+P2: Jika total tagihan bulan depan naik $20\%$ dari Rp150.000,00, berarti pemakaian air bertambah tepat $5\text{ m}^3$.
+P3: Untuk pemakaian di atas $20\text{ m}^3$, setiap penambahan pemakaian $1\text{ m}^3$ akan selalu menaikkan rata-rata biaya total per $\text{m}^3$.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: selisih $4\text{ m}^3$ terdiri atas $2\text{ m}^3$ di Blok II ($2 \times 4.500 = 9.000$) dan $2\text{ m}^3$ di Blok III ($2 \times 6.000 = 12.000$), total Rp21.000,00.
+- P2 Benar: kenaikan $20\% \times 150.000 = \text{Rp30.000,00}$; di Blok III setara $\frac{30.000}{6.000} = 5\text{ m}^3$.
+- P3 Benar: pada $20\text{ m}^3$, tagihan $= \text{Rp90.000,00}$ (rata-rata Rp4.500,00/$\text{m}^3$). Karena tarif tambahan di Blok III (Rp6.000,00) selalu lebih tinggi daripada rata-rata saat itu, rata-rata biaya total per $\text{m}^3$ akan terus naik mendekati Rp6.000,00.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+STIMULUS:
+Sebuah kultur bakteri jenis X membelah diri menjadi $2$ setiap $20$ menit. Pada pukul 08.00 WIB, peneliti menempatkan $500$ bakteri di dalam cawan petri. Tepat pada pukul 09.00 WIB, peneliti meneteskan antibiotik yang seketika membunuh $40\%$ bakteri yang ada saat itu. Sisa bakteri yang bertahan hidup tetap membelah diri menjadi $2$ setiap $20$ menit.
+SOAL:
+Banyak bakteri jenis X di dalam cawan petri tersebut pada pukul 10.00 WIB adalah ....
+A: $9.600$ bakteri
+B: $12.800$ bakteri
+C: $19.200$ bakteri
+D: $32.000$ bakteri
+KUNCI: C
+PEMBAHASAN:
+- Pukul 08.00 ke 09.00 (60 menit $= 3$ kali pembelahan): $500 \times 2^3 = 4.000$ bakteri.
+- Setelah antibiotik membunuh $40\%$, sisa bakteri $= 60\% \times 4.000 = 2.400$ bakteri.
+- Pukul 09.00 ke 10.00 (60 menit $= 3$ kali pembelahan): $2.400 \times 2^3 = 2.400 \times 8 = 19.200$ bakteri.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan berikut berdasarkan skenario pertumbuhan bakteri tersebut!
+P1: Tanpa pemberian antibiotik, banyak bakteri pada pukul 10.00 WIB adalah $32.000$ bakteri.
+P2: Selisih banyak bakteri pada pukul 10.00 WIB antara perlakuan dengan antibiotik dan tanpa antibiotik adalah $12.800$ bakteri.
+P3: Jika antibiotik pada pukul 09.00 WIB membunuh $50\%$ bakteri, banyak bakteri pada pukul 10.00 WIB akan tepat sama dengan banyak bakteri tanpa antibiotik pada pukul 09.40 WIB.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: pukul 08.00 ke 10.00 (120 menit $= 6$ kali pembelahan): $500 \times 2^6 = 500 \times 64 = 32.000$.
+- P2 Benar: $32.000 - 19.200 = 12.800$ bakteri.
+- P3 Benar: sisa $50\% \times 4.000 = 2.000 \Rightarrow$ pukul 10.00 menjadi $2.000 \times 2^3 = 16.000$. Tanpa antibiotik pukul 09.40 ($5$ kali pembelahan) $= 500 \times 2^5 = 16.000$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+STIMULUS:
+Sebuah pabrik tas kulit memproduksi $x$ lusin tas per hari dengan fungsi biaya produksi total $B(x) = x^2 + 20x + 100$ (dalam ratusan ribu rupiah). Seluruh tas yang diproduksi habis terjual dengan harga jual Rp5.000.000,00 per lusin (setara dengan $50$ dalam ratusan ribu rupiah).
+SOAL:
+Banyak tas yang harus diproduksi per hari agar pabrik memperoleh keuntungan maksimum adalah ....
+A: $10$ lusin
+B: $15$ lusin
+C: $20$ lusin
+D: $25$ lusin
+KUNCI: B
+PEMBAHASAN:
+Fungsi pendapatan $R(x) = 50x$.
+Fungsi keuntungan $U(x) = R(x) - B(x) = 50x - (x^2 + 20x + 100) = -x^2 + 30x - 100$.
+Nilai $x$ untuk keuntungan maksimum (sumbu simetri):
+$x = -\frac{b}{2a} = -\frac{30}{2(-1)} = 15$ lusin.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan model biaya dan keuntungan pabrik tas kulit tersebut, pilih semua pernyataan yang benar!
+A: Keuntungan maksimum yang dapat dicapai pabrik adalah Rp12.500.000,00 per hari
+B: Jika pabrik memproduksi $10$ lusin tas per hari, keuntungan yang diperoleh adalah Rp10.000.000,00
+C: Total biaya produksi saat keuntungan maksimum dicapai adalah Rp62.500.000,00
+D: Pabrik akan mengalami kerugian apabila memproduksi tepat $25$ lusin tas per hari
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: $U(15) = -(15)^2 + 30(15) - 100 = -225 + 450 - 100 = 125$ (ratusan ribu) $= \text{Rp12.500.000,00}$.
+- B benar: $U(10) = -100 + 300 - 100 = 100$ (ratusan ribu) $= \text{Rp10.000.000,00}$.
+- C benar: $B(15) = 225 + 300 + 100 = 625$ (ratusan ribu) $= \text{Rp62.500.000,00}$.
+- D salah: $U(25) = -625 + 750 - 100 = 25$ (masih untung Rp2.500.000,00).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan berikut mengenai sifat fungsi keuntungan $U(x)$ dan biaya $B(x)$ pabrik tersebut!
+P1: Keuntungan saat memproduksi $10$ lusin tas sama besar dengan keuntungan saat memproduksi $20$ lusin tas.
+P2: Biaya tetap harian pabrik (saat tidak ada produksi sama sekali) adalah Rp10.000.000,00.
+P3: Jika pabrik memproduksi $30$ lusin tas per hari, pabrik mengalami kerugian sebesar Rp10.000.000,00.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: karena parabola simetris terhadap $x = 15$, maka $U(10) = U(20) = 100$ (Rp10.000.000,00).
+- P2 Benar: $B(0) = 100$ ratusan ribu $= \text{Rp10.000.000,00}$.
+- P3 Benar: $U(30) = -900 + 900 - 100 = -100$ ratusan ribu (rugi Rp10.000.000,00).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+STIMULUS:
+Tiga orang pekerja—Ardi, Bima, dan Candra—ditugaskan mengecat dinding gedung sekolah. Jika Ardi dan Bima bekerja bersama, pekerjaan selesai dalam $12$ hari. Jika Bima dan Candra bekerja bersama, pekerjaan selesai dalam $20$ hari. Jika Ardi dan Candra bekerja bersama, pekerjaan selesai dalam $15$ hari.
+SOAL:
+Jika Ardi, Bima, dan Candra bekerja bersama-sama sejak awal, pekerjaan pengecatan tersebut akan selesai dalam waktu ....
+A: $8$ hari
+B: $9$ hari
+C: $10$ hari
+D: $11$ hari
+KUNCI: C
+PEMBAHASAN:
+Misalkan kecepatan kerja masing-masing adalah $a, b, c$ (bagian pekerjaan per hari).
+$a + b = \frac{1}{12}$, $b + c = \frac{1}{20}$, $a + c = \frac{1}{15}$.
+Jumlahkan ketiganya:
+$2(a + b + c) = \frac{1}{12} + \frac{1}{20} + \frac{1}{15} = \frac{5 + 3 + 4}{60} = \frac{12}{60} = \frac{1}{5}$.
+Maka $a + b + c = \frac{1}{10}$.
+Jadi, jika bekerja bersama-sama, pekerjaan selesai dalam $10$ hari.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang benar mengenai kecepatan kerja individu Ardi, Bima, dan Candra!
+A: Jika Ardi bekerja seorang diri, ia membutuhkan waktu $20$ hari untuk menyelesaikan seluruh pengecatan
+B: Kecepatan kerja Ardi tepat $3$ kali kecepatan kerja Candra
+C: Jika Bima bekerja seorang diri, ia membutuhkan waktu $30$ hari
+D: Jika ketiganya bekerja bersama selama $5$ hari lalu Ardi berhenti, Bima dan Candra memerlukan waktu $8$ hari lagi untuk menyelesaikan sisanya
+KUNCI: A, B, C
+PEMBAHASAN:
+Dari $a + b + c = \frac{1}{10} = \frac{6}{60}$:
+- $a = \frac{6}{60} - \frac{3}{60} = \frac{3}{60} = \frac{1}{20}$ (Ardi $= 20$ hari) $\Rightarrow$ A benar.
+- $b = \frac{6}{60} - \frac{4}{60} = \frac{2}{60} = \frac{1}{30}$ (Bima $= 30$ hari) $\Rightarrow$ C benar.
+- $c = \frac{6}{60} - \frac{5}{60} = \frac{1}{60}$ (Candra $= 60$ hari). Rasio $a : c = \frac{3}{60} : \frac{1}{60} = 3 : 1$ $\Rightarrow$ B benar.
+- D salah: dalam 5 hari bersama, selesai $\frac{5}{10} = \frac{1}{2}$ bagian. Sisa $\frac{1}{2}$ dikerjakan Bima & Candra ($b+c = \frac{1}{20}$) memerlukan $\frac{1/2}{1/20} = 10$ hari (bukan 8 hari).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+SOAL:
+Seutas tali dipotong menjadi $6$ bagian yang panjangnya membentuk barisan geometri. Jika potongan terpendek adalah $4\text{ cm}$ dan potongan terpanjang adalah $128\text{ cm}$, panjang tali mula-mula sebelum dipotong adalah ....
+A: $248\text{ cm}$
+B: $252\text{ cm}$
+C: $256\text{ cm}$
+D: $508\text{ cm}$
+KUNCI: B
+PEMBAHASAN:
+$U_1 = a = 4$ dan $U_6 = a r^5 = 128 \Rightarrow 4 r^5 = 128 \Rightarrow r^5 = 32 \Rightarrow r = 2$.
+Panjang total $S_6 = \frac{a(r^6 - 1)}{r - 1} = \frac{4(64 - 1)}{1} = 4 \times 63 = 252\text{ cm}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+SOAL:
+Diketahui bilangan real $x \neq 0$ memenuhi persamaan $x + \frac{1}{x} = 5$. Nilai dari $x^2 + \frac{1}{x^2}$ adalah ....
+A: $21$
+B: $23$
+C: $25$
+D: $27$
+KUNCI: B
+PEMBAHASAN:
+Kuadratkan kedua ruas:
+$\left(x + \frac{1}{x}\right)^2 = 5^2 \Rightarrow x^2 + 2(x)\left(\frac{1}{x}\right) + \frac{1}{x^2} = 25 \Rightarrow x^2 + 2 + \frac{1}{x^2} = 25 \Rightarrow x^2 + \frac{1}{x^2} = 23$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS:
+Tiga buah pipa paralon identik berdiameter $14\text{ cm}$ disusun rapat dan diikat erat menggunakan tali seperti tampak pada sketsa penampang berikut ($\pi = \frac{22}{7}$):
+
+[SVG]
+<svg viewBox="0 0 200 185" width="200" height="185">
+  <circle cx="100" cy="58" r="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <circle cx="66" cy="117" r="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <circle cx="134" cy="117" r="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <path d="M 70.5 41 L 36.5 100 A 34 34 0 0 0 66 151 L 134 151 A 34 34 0 0 0 163.5 100 L 129.5 41 A 34 34 0 0 0 70.5 41 Z" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="100,58 66,117 134,117" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,3"/>
+</svg>
+[/SVG]
+SOAL:
+Panjang tali minimal yang dibutuhkan untuk satu kali lilitan (tanpa simpul) mengikat ketiga pipa tersebut adalah ....
+A: $65\text{ cm}$
+B: $72\text{ cm}$
+C: $86\text{ cm}$
+D: $100\text{ cm}$
+KUNCI: C
+PEMBAHASAN:
+Panjang tali minimal terdiri atas 3 ruas garis lurus (masing-masing sepanjang $d = 14\text{ cm}$) dan 3 busur lengkung yang jika digabung membentuk 1 keliling lingkaran penuh ($\pi d$).
+$L = 3d + \pi d = 3(14) + \frac{22}{7}(14) = 42 + 44 = 86\text{ cm}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan geometris yang benar terkait susunan dan pengikatan pipa paralon tersebut!
+A: Jarak antara titik pusat dua pipa yang saling bersinggungan adalah $14\text{ cm}$
+B: Total panjang bagian tali yang melengkung (menempel pada permukaan pipa) tepat sama dengan keliling satu buah pipa
+C: Jika diameter setiap pipa diperbesar menjadi $21\text{ cm}$, panjang tali minimal satu kali lilitan menjadi $129\text{ cm}$
+D: Jika $4$ pipa identik berdiameter $14\text{ cm}$ disusun membentuk persegi dan diikat satu kali lilitan, panjang tali minimalnya adalah $114\text{ cm}$
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: jarak pusat $= r + r = d = 14\text{ cm}$.
+- B benar: tiga busur masing-masing bersudut $120^\circ$, jumlahnya $360^\circ$ (satu keliling lingkaran).
+- C benar: $3(21) + \frac{22}{7}(21) = 63 + 66 = 129\text{ cm}$.
+- D salah: untuk 4 pipa membentuk persegi, panjang tali $= 4d + \pi d = 4(14) + 44 = 56 + 44 = 100\text{ cm}$ (bukan 114 cm).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan berikut berdasarkan sketsa penampang tiga pipa tersebut!
+P1: Segitiga putus-putus yang menghubungkan ketiga titik pusat pipa adalah segitiga sama sisi dengan keliling $42\text{ cm}$.
+P2: Besar sudut pusat setiap busur tali yang menempel pada masing-masing pipa adalah $120^\circ$.
+P3: Jika tali dililitkan sebanyak $3$ kali putaran penuh (tanpa simpul), panjang tali minimal yang diperlukan adalah $258\text{ cm}$.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: setiap sisi $= d = 14\text{ cm}$, keliling $= 3 \times 14 = 42\text{ cm}$.
+- P2 Benar: $360^\circ - (60^\circ + 90^\circ + 90^\circ) = 120^\circ$.
+- P3 Benar: $3 \times 86 = 258\text{ cm}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS:
+Sebuah foto berukuran lebar $30\text{ cm}$ dan tinggi $40\text{ cm}$ ditempel pada selembar karton. Di sebelah kiri, kanan, dan atas foto masih tersisa karton selebar $3\text{ cm}$. Diketahui bahwa foto dan karton tersebut sebangun.
+SOAL:
+Lebar karton yang tersisa di bagian bawah foto adalah ....
+A: $3\text{ cm}$
+B: $4\text{ cm}$
+C: $5\text{ cm}$
+D: $6\text{ cm}$
+KUNCI: C
+PEMBAHASAN:
+Lebar karton $= 30 + 3 + 3 = 36\text{ cm}$.
+Karena sebangun: $\frac{\text{lebar foto}}{\text{lebar karton}} = \frac{\text{tinggi foto}}{\text{tinggi karton}} \Rightarrow \frac{30}{36} = \frac{40}{t_k} \Rightarrow t_k = \frac{40 \times 36}{30} = 48\text{ cm}$.
+Sisa karton di bawah $= 48 - 40 - 3 = 5\text{ cm}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang benar mengenai ukuran foto dan karton tersebut!
+A: Tinggi total karton adalah $48\text{ cm}$
+B: Luas bagian karton yang tidak tertutup foto adalah $528\text{ cm}^2$
+C: Perbandingan luas foto terhadap luas karton adalah $25 : 36$
+D: Jika foto dipasang mendatar (lebar $40\text{ cm}$, tinggi $30\text{ cm}$) dengan sisa kiri, kanan, dan atas tetap $3\text{ cm}$ serta tetap sebangun, sisa bagian bawah menjadi $5\text{ cm}$
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: $t_k = 48\text{ cm}$.
+- B benar: Luas karton $= 36 \times 48 = 1.728\text{ cm}^2$, luas foto $= 30 \times 40 = 1.200\text{ cm}^2$, selisih $= 528\text{ cm}^2$.
+- C benar: rasio sisi $= 30 : 36 = 5 : 6$, maka rasio luas $= 5^2 : 6^2 = 25 : 36$.
+- D salah: jika mendatar, lebar karton $= 46\text{ cm}$, $t_k = \frac{30 \times 46}{40} = 34,5\text{ cm}$, sehingga sisa bawah $= 34,5 - 30 - 3 = 1,5\text{ cm}$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan berikut mengenai sifat kesebangunan foto dan karton!
+P1: Perbandingan keliling foto terhadap keliling karton adalah $5 : 6$.
+P2: Luas bagian karton yang tidak tertutup foto kurang dari setengah luas foto.
+P3: Jika sisa karton di sisi kiri, kanan, atas, dan bawah semuanya dibuat sama yaitu $3\text{ cm}$, maka foto dan karton tetap sebangun.
+KUNCI: P1=Benar, P2=Benar, P3=Salah
+PEMBAHASAN:
+- P1 Benar: rasio keliling sama dengan rasio sisi, yaitu $30 : 36 = 5 : 6$.
+- P2 Benar: $528\text{ cm}^2 < 600\text{ cm}^2$ (setengah luas foto).
+- P3 Salah: rasio lebar $= \frac{36}{30} = 1,2$, sedangkan rasio tinggi $= \frac{46}{40} = 1,15$ (tidak sama, sehingga tidak sebangun).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS:
+Sebuah wadah berbentuk tabung berdiameter $20\text{ cm}$ berisi air setinggi $18\text{ cm}$. Ke dalam wadah tersebut dimasukkan $3$ buah bola besi pejal identik berjari-jari $5\text{ cm}$ hingga seluruh bola tenggelam sempurna dan tidak ada air yang tumpah.
+SOAL:
+Tinggi permukaan air di dalam tabung setelah ketiga bola besi dimasukkan adalah ....
+A: $20\text{ cm}$
+B: $22\text{ cm}$
+C: $23\text{ cm}$
+D: $25\text{ cm}$
+KUNCI: C
+PEMBAHASAN:
+Jari-jari tabung $R = 10\text{ cm}$ dan jari-jari bola $r = 5\text{ cm}$.
+Volume 3 bola $= 3 \times \frac{4}{3}\pi r^3 = 4\pi(5^3) = 500\pi\text{ cm}^3$.
+Kenaikan tinggi air $\Delta t = \frac{V_{\text{3 bola}}}{\pi R^2} = \frac{500\pi}{\pi(10^2)} = \frac{500}{100} = 5\text{ cm}$.
+Tinggi air sekarang $= 18 + 5 = 23\text{ cm}$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan berikut terkait kondisi air dan bola besi di dalam tabung tersebut!
+P1: Kenaikan tinggi permukaan air akibat masuknya ketiga bola besi adalah $5\text{ cm}$.
+P2: Jika tinggi tabung sebenarnya adalah $25\text{ cm}$, masih dapat dimasukkan $1$ bola besi lagi tanpa membuat air tumpah.
+P3: Nilai kenaikan tinggi air tidak bergantung pada pendekatan nilai $\pi$ yang digunakan.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: $\Delta t = 5\text{ cm}$.
+- P2 Benar: $1$ bola menaikkan air sebesar $\frac{5}{3} \approx 1,67\text{ cm}$; tinggi menjadi $23 + 1,67 = 24,67\text{ cm} < 25\text{ cm}$ (tidak tumpah).
+- P3 Benar: faktor $\pi$ pada pembilang dan penyebut saling menghilangkan.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+SOAL:
+Sebuah balok kayu $ABCD.EFGH$ memiliki ukuran panjang $AB = 12\text{ cm}$, lebar $BC = 9\text{ cm}$, dan tinggi $CG = 8\text{ cm}$. Panjang diagonal ruang $AG$ balok tersebut adalah ....
+A: $15\text{ cm}$
+B: $16\text{ cm}$
+C: $17\text{ cm}$
+D: $19\text{ cm}$
+KUNCI: C
+PEMBAHASAN:
+Panjang diagonal ruang $AG = \sqrt{p^2 + l^2 + t^2} = \sqrt{12^2 + 9^2 + 8^2} = \sqrt{144 + 81 + 64} = \sqrt{289} = 17\text{ cm}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+SOAL:
+Titik $P(-4, 6)$ dicerminkan terhadap garis $y = x$, kemudian bayangannya dirotasikan sebesar $90^\circ$ berlawanan arah jarum jam dengan pusat $O(0, 0)$. Koordinat bayangan akhir titik $P$ adalah ....
+A: $(-6, -4)$
+B: $(-4, -6)$
+C: $(4, 6)$
+D: $(6, 4)$
+KUNCI: C
+PEMBAHASAN:
+- Pencerminan terhadap $y = x$: $(x, y) \to (y, x)$, sehingga $P(-4, 6) \to P'(6, -4)$.
+- Rotasi $+90^\circ$ pusat $O(0, 0)$: $(x, y) \to (-y, x)$, sehingga $P'(6, -4) \to P''(4, 6)$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS:
+Rata-rata nilai ujian Matematika suatu kelas yang terdiri atas $30$ siswa adalah $75$. Setelah diteliti, ternyata ada $2$ siswa susulan yang nilainya belum dimasukkan ke dalam perhitungan. Rata-rata nilai kedua siswa susulan tersebut adalah $91$.
+SOAL:
+Rata-rata nilai ujian Matematika kelas tersebut setelah nilai kedua siswa susulan dimasukkan adalah ....
+A: $75,5$
+B: $76,0$
+C: $76,5$
+D: $77,0$
+KUNCI: B
+PEMBAHASAN:
+Jumlah nilai awal $= 30 \times 75 = 2.250$.
+Jumlah nilai 2 siswa susulan $= 2 \times 91 = 182$.
+Rata-rata baru $= \frac{2.250 + 182}{30 + 2} = \frac{2.432}{32} = 76,0$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang benar berdasarkan data nilai ujian Matematika kelas tersebut!
+A: Jumlah seluruh nilai dari $30$ siswa mula-mula adalah $2.250$
+B: Jika salah satu dari kedua siswa susulan mendapat nilai $96$, siswa susulan lainnya mendapat nilai $86$
+C: Jika $30$ siswa mula-mula terdiri atas $18$ siswi dengan rata-rata $78$ dan $12$ siswa laki-laki, maka rata-rata nilai $12$ siswa laki-laki tersebut adalah $70,5$
+D: Jika seluruh nilai dari $32$ siswa ditambah $5$ poin, jangkauan (range) data nilai kelas tersebut juga bertambah $5$ poin
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: $30 \times 75 = 2.250$.
+- B benar: $182 - 96 = 86$.
+- C benar: jumlah nilai siswi $= 18 \times 78 = 1.404$; jumlah nilai siswa laki-laki $= 2.250 - 1.404 = 846$; rata-rata $= \frac{846}{12} = 70,5$.
+- D salah: menambahkan konstanta yang sama pada semua data tidak mengubah jangkauan (ukuran penyebaran).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan statistik berikut!
+P1: Penambahan $2$ siswa susulan tersebut menaikkan rata-rata kelas tepat sebesar $1$ poin.
+P2: Jika nilai kedua siswa susulan tersebut masing-masing adalah $75$, rata-rata kelas tidak akan berubah.
+P3: Median kelas pasti ikut naik tepat sebesar $1$ poin setelah nilai kedua siswa susulan dimasukkan.
+KUNCI: P1=Benar, P2=Benar, P3=Salah
+PEMBAHASAN:
+- P1 Benar: naik dari $75$ menjadi $76$ (tepat $1$ poin).
+- P2 Benar: menambahkan data yang nilainya sama dengan rata-rata tidak mengubah rata-rata.
+- P3 Salah: median hanya bergantung pada nilai data di posisi tengah setelah diurutkan, sehingga tidak selalu naik tepat 1 poin.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penerapan
+STIMULUS:
+Data keikutsertaan $240$ siswa SMP Merdeka pada lima cabang ekstrakurikuler wajib disajikan pada diagram batang berikut:
+
+[GRAFIK: batang | Judul: Jumlah Peserta Ekstrakurikuler SMP Merdeka (Siswa) | Pramuka:72, Basket:48, Robotika:36, Paduan Suara:60, Tari:24]
+SOAL:
+Jika data tersebut disajikan dalam bentuk diagram lingkaran, besar sudut pusat juring untuk ekstrakurikuler Robotika adalah ....
+A: $36^\circ$
+B: $45^\circ$
+C: $54^\circ$
+D: $72^\circ$
+KUNCI: C
+PEMBAHASAN:
+Besar sudut pusat Robotika $= \frac{36}{240} \times 360^\circ = \frac{3}{20} \times 360^\circ = 54^\circ$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang benar berdasarkan diagram peserta ekstrakurikuler SMP Merdeka tersebut!
+A: Persentase siswa yang mengikuti ekstrakurikuler Pramuka adalah $30\%$
+B: Besar sudut pusat juring Paduan Suara pada diagram lingkaran adalah $90^\circ$
+C: Rasio jumlah peserta Basket terhadap peserta Tari adalah $2 : 1$
+D: Jika dipilih satu siswa secara acak, peluang terpilihnya siswa dari ekstrakurikuler seni (Paduan Suara atau Tari) adalah $0,30$
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: $\frac{72}{240} \times 100\% = 30\%$.
+- B benar: $\frac{60}{240} \times 360^\circ = 90^\circ$.
+- C benar: $48 : 24 = 2 : 1$.
+- D salah: peserta seni $= 60 + 24 = 84$; peluang $= \frac{84}{240} = 0,35$ (bukan $0,30$).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap analisis berikut berdasarkan data ekstrakurikuler SMP Merdeka!
+P1: Rata-rata jumlah peserta per cabang ekstrakurikuler adalah $48$ siswa.
+P2: Selisih jumlah peserta ekstrakurikuler terbanyak dan tersedikit adalah $48$ siswa.
+P3: Jika $12$ siswa berpindah dari Pramuka ke Robotika, jumlah peserta Basket dan Robotika akan menjadi sama banyak.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: $\frac{240}{5} = 48$ siswa.
+- P2 Benar: $72 - 24 = 48$ siswa.
+- P3 Benar: peserta Robotika menjadi $36 + 12 = 48$ siswa, sama dengan Basket ($48$ siswa).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS:
+Sebuah kantong tertutup berisi $6$ kelereng merah dan $4$ kelereng putih yang berukuran identik. Seorang siswa mengambil $2$ kelereng sekaligus secara acak dari dalam kantong tersebut.
+SOAL:
+Peluang terambilnya $1$ kelereng merah dan $1$ kelereng putih adalah ....
+A: $\frac{2}{15}$
+B: $\frac{1}{3}$
+C: $\frac{7}{15}$
+D: $\frac{8}{15}$
+KUNCI: D
+PEMBAHASAN:
+Banyak cara mengambil 2 kelereng dari 10 kelereng: $C(10, 2) = \frac{10 \times 9}{2} = 45$.
+Banyak cara mengambil 1 merah dan 1 putih: $C(6, 1) \times C(4, 1) = 6 \times 4 = 24$.
+Peluang $= \frac{24}{45} = \frac{8}{15}$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan peluang berikut berdasarkan pengambilan $2$ kelereng sekaligus tersebut!
+P1: Peluang terambilnya kedua kelereng berwarna merah adalah $\frac{1}{3}$.
+P2: Peluang terambilnya kedua kelereng berwarna putih adalah $\frac{2}{15}$.
+P3: Peluang terambilnya kedua kelereng berwarna sama lebih besar daripada peluang terambilnya kedua kelereng berbeda warna.
+KUNCI: P1=Benar, P2=Benar, P3=Salah
+PEMBAHASAN:
+- P1 Benar: $C(6, 2) = 15$, peluang $= \frac{15}{45} = \frac{1}{3}$.
+- P2 Benar: $C(4, 2) = 6$, peluang $= \frac{6}{45} = \frac{2}{15}$.
+- P3 Salah: peluang warna sama $= \frac{15 + 6}{45} = \frac{7}{15}$, lebih kecil daripada peluang berbeda warna ($\frac{8}{15}$).
