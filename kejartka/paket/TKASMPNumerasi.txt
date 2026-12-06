@@ -1,0 +1,576 @@
+JUDUL: Simulasi TKA SMP/MTs Matematika (HOTS Numerasi) - Paket 01
+JENJANG: SMP
+MAPEL: Matematika
+DURASI: 75
+IZINKAN_REVIEW: true
+SKEMA_PGK: PARSIAL
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+STIMULUS:
+[KARTU: Promo Akhir Tahun Toko Olahraga Prima]
+Daftar harga normal:
+- **Sepatu Lari:** Rp400.000,00
+- **Tas Olahraga:** Rp250.000,00
+- **Kaus Olahraga:** Rp150.000,00
+
+Pembeli hanya dapat memilih **satu** jenis promo berikut dalam satu transaksi:
+1. **Promo A:** Diskon ganda $20\% + 10\%$ untuk total belanja semua barang.
+2. **Promo B:** Potongan langsung Rp100.000,00 dengan syarat minimal total belanja Rp500.000,00.
+3. **Promo C:** Beli 2 barang (boleh berbeda jenis), barang dengan harga termurah mendapat diskon $50\%$.
+[/KARTU]
+SOAL:
+Andi ingin membeli 1 pasang sepatu lari dan 1 kaus olahraga. Jika Andi memilih promo yang paling menguntungkan, jumlah uang yang harus ia bayar adalah ....
+A: Rp385.000,00
+B: Rp396.000,00
+C: Rp450.000,00
+D: Rp475.000,00
+KUNCI: B
+PEMBAHASAN:
+Total harga normal $= 400.000 + 150.000 = \text{Rp550.000,00}$.
+- Promo A: $550.000 \times (1 - 0,2) \times (1 - 0,1) = 550.000 \times 0,72 = \text{Rp396.000,00}$.
+- Promo B: $550.000 - 100.000 = \text{Rp450.000,00}$.
+- Promo C: $400.000 + (50\% \times 150.000) = 400.000 + 75.000 = \text{Rp475.000,00}$.
+Harga termurah adalah Rp396.000,00 menggunakan Promo A.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang benar terkait skema promo di Toko Olahraga Prima tersebut!
+A: Persentase diskon efektif pada Promo A adalah $28\%$, bukan $30\%$
+B: Jika Budi membeli 1 sepatu lari dan 1 tas olahraga, Promo A tetap lebih murah daripada Promo B dan Promo C
+C: Jika Citra membeli 2 buah tas olahraga, Promo C memberikan potongan harga yang lebih besar daripada Promo A
+D: Pembeli yang hanya membeli 1 kaus olahraga dan 1 tas olahraga tetap dapat menggunakan Promo B
+KUNCI: A, B
+PEMBAHASAN:
+- A benar: faktor bayar Promo A $= 0,8 \times 0,9 = 0,72$, sehingga diskon efektif $= 100\% - 72\% = 28\%$.
+- B benar: total normal $= \text{Rp650.000,00}$. Promo A $= 650.000 \times 0,72 = \text{Rp468.000,00}$; Promo B $= \text{Rp550.000,00}$; Promo C $= 400.000 + 125.000 = \text{Rp525.000,00}$.
+- C salah: 2 tas $= \text{Rp500.000,00}$. Potongan Promo C $= 50\% \times 250.000 = \text{Rp125.000,00}$, sedangkan potongan Promo A $= 28\% \times 500.000 = \text{Rp140.000,00}$.
+- D salah: 1 kaus + 1 tas $= \text{Rp400.000,00}$ (kurang dari syarat minimal Rp500.000,00).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penerapan
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan berikut berdasarkan daftar harga dan aturan promo tersebut!
+P1: Selisih harga bayar antara Promo B dan Promo C untuk pembelian 1 sepatu lari dan 1 tas olahraga adalah Rp25.000,00.
+P2: Promo C akan memberikan persentase diskon total terbesar ($25\%$) apabila kedua barang yang dibeli memiliki harga normal yang sama.
+P3: Dengan uang Rp300.000,00, seorang pembeli cukup untuk membeli 1 tas olahraga dan 1 kaus olahraga menggunakan Promo A.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: Promo B $= \text{Rp550.000,00}$, Promo C $= \text{Rp525.000,00}$, selisih $= \text{Rp25.000,00}$.
+- P2 Benar: jika harga kedua barang sama ($x$), total normal $2x$ dan diskon $0,5x$, maka persentase diskon $= \frac{0,5x}{2x} = 25\%$.
+- P3 Benar: total normal $= \text{Rp400.000,00}$; dengan Promo A bayar $= 400.000 \times 0,72 = \text{Rp288.000,00} \le \text{Rp300.000,00}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+STIMULUS:
+Sebuah proyek perbaikan jalan desa direncanakan selesai dalam waktu $30$ hari dengan mempekerjakan $24$ orang pekerja yang memiliki kecepatan kerja sama. Setelah proyek berjalan selama $10$ hari, hujan deras melanda desa sehingga pekerjaan terpaksa dihentikan total selama $4$ hari.
+SOAL:
+Agar proyek perbaikan jalan tersebut tetap selesai tepat sesuai jadwal semula, banyak pekerja tambahan yang harus didatangkan adalah ....
+A: 4 orang
+B: 6 orang
+C: 8 orang
+D: 30 orang
+KUNCI: B
+PEMBAHASAN:
+Sisa beban pekerjaan setelah 10 hari $= (30 - 10) \times 24 = 20 \times 24 = 480$ orang-hari.
+Sisa waktu efektif setelah terhenti 4 hari $= 20 - 4 = 16$ hari.
+Banyak pekerja yang dibutuhkan $= \frac{480}{16} = 30$ orang.
+Jadi, pekerja tambahan $= 30 - 24 = 6$ orang.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Bilangan
+LEVEL: Penalaran
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS: @SAMA
+SOAL:
+Kontraktor mempertimbangkan beberapa skenario alternatif setelah pekerjaan terhenti selama 4 hari. Tentukan kesesuaian setiap skenario berikut!
+P1: Jika kontraktor tidak menambah pekerja sama sekali, proyek akan terlambat tepat 4 hari dari jadwal semula.
+P2: Jika kontraktor hanya mampu mendatangkan 4 pekerja tambahan, proyek tetap dapat selesai tepat waktu.
+P3: Total beban kerja keseluruhan proyek sejak hari pertama adalah $720$ orang-hari.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+PEMBAHASAN:
+- P1 Sesuai: tanpa tambahan pekerja, sisa pekerjaan tetap memerlukan 20 hari, sehingga total waktu menjadi $10 + 4 + 20 = 34$ hari (terlambat 4 hari).
+- P2 Tidak Sesuai: dibutuhkan minimal 6 pekerja tambahan agar selesai dalam 16 hari.
+- P3 Sesuai: beban total $= 30 \times 24 = 720$ orang-hari.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penerapan
+STIMULUS:
+Dua layanan ojek daring di sebuah kota menetapkan struktur tarif perjalanan berdasarkan jarak tempuh $x$ (dalam kilometer) sebagai berikut:
+- **CepatGo:** Biaya awal Rp8.000,00 ditambah Rp2.500,00 per kilometer.
+- **HematRide:** Biaya awal Rp5.000,00 ditambah Rp3.000,00 per kilometer.
+SOAL:
+Pada jarak tempuh berapakah tarif perjalanan CepatGo dan HematRide bernilai tepat sama?
+A: $4\text{ km}$
+B: $5\text{ km}$
+C: $6\text{ km}$
+D: $8\text{ km}$
+KUNCI: C
+PEMBAHASAN:
+Model fungsi tarif:
+$f(x) = 8.000 + 2.500x$ dan $g(x) = 5.000 + 3.000x$.
+Agar sama: $8.000 + 2.500x = 5.000 + 3.000x \Rightarrow 3.000 = 500x \Rightarrow x = 6\text{ km}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang benar mengenai perbandingan tarif kedua layanan ojek daring tersebut!
+A: Untuk perjalanan sejauh $4\text{ km}$, HematRide lebih hemat Rp1.000,00 dibandingkan CepatGo
+B: Untuk perjalanan sejauh $10\text{ km}$, CepatGo lebih hemat Rp2.000,00 dibandingkan HematRide
+C: Tarif kedua layanan saat jarak tempuh $6\text{ km}$ masing-masing adalah Rp23.000,00
+D: Untuk setiap jarak tempuh lebih dari $6\text{ km}$, HematRide selalu lebih murah daripada CepatGo
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: pada $x=4$, CepatGo $= 8.000 + 10.000 = 18.000$; HematRide $= 5.000 + 12.000 = 17.000$ (selisih Rp1.000,00).
+- B benar: pada $x=10$, CepatGo $= 8.000 + 25.000 = 33.000$; HematRide $= 5.000 + 30.000 = 35.000$ (CepatGo lebih hemat Rp2.000,00).
+- C benar: pada $x=6$, tarif $= 8.000 + 2.500(6) = \text{Rp23.000,00}$.
+- D salah: untuk $x > 6\text{ km}$, CepatGo justru lebih murah karena tarif per km lebih rendah.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Dina memiliki saldo dompet digital sebesar Rp30.500,00 untuk melakukan satu kali perjalanan. Tentukan kebenaran setiap pernyataan berikut!
+P1: Dengan CepatGo, jarak tempuh maksimal yang dapat dijangkau Dina adalah $9\text{ km}$.
+P2: Dengan HematRide, Dina dapat menempuh jarak $9\text{ km}$ dan masih memiliki sisa saldo.
+P3: Jika Dina hendak pergi ke stasiun sejauh $8\text{ km}$, saldo Dina cukup untuk menggunakan salah satu dari kedua layanan tersebut.
+KUNCI: P1=Benar, P2=Salah, P3=Benar
+PEMBAHASAN:
+- P1 Benar: $8.000 + 2.500x \le 30.500 \Rightarrow 2.500x \le 22.500 \Rightarrow x \le 9\text{ km}$.
+- P2 Salah: HematRide $9\text{ km} = 5.000 + 3.000(9) = \text{Rp32.000,00} > \text{Rp30.500,00}$.
+- P3 Benar: untuk $8\text{ km}$, CepatGo $= \text{Rp28.000,00}$ dan HematRide $= \text{Rp29.000,00}$; keduanya $\le \text{Rp30.500,00}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penerapan
+STIMULUS:
+Sebuah gedung teater sekolah memiliki $12$ baris kursi yang disusun melengkung menghadap panggung. Baris paling depan (baris ke-1) terdiri atas $18$ kursi. Setiap baris di belakangnya selalu bertambah $4$ kursi dari baris tepat di depannya.
+SOAL:
+Kapasitas total seluruh kursi di gedung teater sekolah tersebut adalah ....
+A: 456 kursi
+B: 480 kursi
+C: 504 kursi
+D: 528 kursi
+KUNCI: B
+PEMBAHASAN:
+Barisan aritmetika dengan $a = 18$, $b = 4$, dan $n = 12$.
+$U_{12} = 18 + (12 - 1) \times 4 = 18 + 44 = 62$ kursi.
+Jumlah total $S_{12} = \frac{12}{2}(18 + 62) = 6 \times 80 = 480$ kursi.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Panitia pentas seni menetapkan harga tiket untuk 4 baris terdepan (baris 1 sampai 4) sebesar Rp50.000,00 per kursi, sedangkan baris 5 sampai 12 sebesar Rp30.000,00 per kursi. Jika seluruh kursi terisi penuh, pilih semua pernyataan yang benar!
+A: Banyak kursi pada 4 baris terdepan adalah $96$ kursi
+B: Banyak kursi pada baris ke-8 adalah $46$ kursi
+C: Total pendapatan dari 4 baris terdepan adalah Rp4.800.000,00
+D: Total pendapatan seluruh tiket pada malam pentas seni adalah Rp16.320.000,00
+KUNCI: A, B, C, D
+PEMBAHASAN:
+- A benar: $S_4 = \frac{4}{2}(2(18) + 3(4)) = 2(36 + 12) = 96$ kursi.
+- B benar: $U_8 = 18 + 7(4) = 46$ kursi.
+- C benar: $96 \times 50.000 = \text{Rp4.800.000,00}$.
+- D benar: sisa kursi $= 480 - 96 = 384$ kursi; pendapatan baris 5-12 $= 384 \times 30.000 = \text{Rp11.520.000,00}$. Total $= 4.800.000 + 11.520.000 = \text{Rp16.320.000,00}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penerapan
+SOAL:
+Sebuah lift barang di gudang buku memiliki batas beban maksimal $600\text{ kg}$. Seorang petugas gudang dengan berat badan $70\text{ kg}$ akan mengangkut sejumlah kotak buku yang masing-masing memiliki berat $25\text{ kg}$ dalam satu kali angkut bersama dirinya di dalam lift. Banyak kotak buku terbanyak yang dapat diangkut dalam satu kali perjalanan adalah ....
+A: 20 kotak
+B: 21 kotak
+C: 22 kotak
+D: 24 kotak
+KUNCI: B
+PEMBAHASAN:
+Model pertidaksamaan: $70 + 25x \le 600 \Rightarrow 25x \le 530 \Rightarrow x \le 21,2$.
+Karena banyak kotak harus bilangan bulat dan tidak boleh melebihi batas, maksimal adalah $21$ kotak.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Aljabar
+LEVEL: Penalaran
+SOAL:
+Di sebuah museum sains, harga $3$ tiket dewasa dan $2$ tiket anak-anak adalah Rp170.000,00, sedangkan harga $2$ tiket dewasa dan $3$ tiket anak-anak adalah Rp155.000,00. Jika rombongan keluarga Pak Arif membeli $4$ tiket dewasa dan $5$ tiket anak-anak, jumlah uang yang harus dibayar adalah ....
+A: Rp275.000,00
+B: Rp285.000,00
+C: Rp295.000,00
+D: Rp310.000,00
+KUNCI: B
+PEMBAHASAN:
+Misal dewasa $= d$, anak $= a$.
+$3d + 2a = 170.000$ dan $2d + 3a = 155.000$.
+Jumlahkan: $5d + 5a = 325.000 \Rightarrow d + a = 65.000$.
+Kurangkan: $d - a = 15.000$.
+Diperoleh $2d = 80.000 \Rightarrow d = 40.000$ dan $a = 25.000$.
+Maka $4d + 5a = 4(40.000) + 5(25.000) = 160.000 + 125.000 = \text{Rp285.000,00}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS:
+Sebidang lahan taman kota berbentuk trapesium siku-siku $ABCD$ dengan ukuran seperti tampak pada sketsa berikut:
+
+[SVG]
+<svg viewBox="0 0 260 150" width="260" height="150">
+  <polygon points="35,120 215,120 143,40 35,40" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <rect x="35" y="106" width="14" height="14" fill="none" stroke="#15803d" stroke-width="1.8"/>
+  <line x1="143" y1="40" x2="143" y2="120" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="25" y="36" font-size="12" fill="#0f172a" font-weight="bold">A</text>
+  <text x="145" y="34" font-size="12" fill="#0f172a" font-weight="bold">B</text>
+  <text x="220" y="124" font-size="12" fill="#0f172a" font-weight="bold">C</text>
+  <text x="24" y="124" font-size="12" fill="#0f172a" font-weight="bold">D</text>
+  <text x="89" y="32" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">12 m</text>
+  <text x="125" y="138" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">20 m</text>
+  <text x="18" y="84" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">6 m</text>
+</svg>
+[/SVG]
+
+Pengelola taman berencana memasang pagar kawat di seluruh tepi taman (dengan menyisakan $2\text{ m}$ di sisi $DC$ untuk pintu gerbang) dan menanam rumput gajah di seluruh permukaan lahan.
+SOAL:
+Panjang pagar kawat yang dibutuhkan untuk mengelilingi taman tersebut adalah ....
+A: $46\text{ m}$
+B: $48\text{ m}$
+C: $50\text{ m}$
+D: $52\text{ m}$
+KUNCI: A
+PEMBAHASAN:
+Panjang sisi miring $BC$ dicari dengan teorema Pythagoras:
+Alas segitiga siku-siku $= 20 - 12 = 8\text{ m}$, tinggi $= 6\text{ m}$.
+$BC = \sqrt{8^2 + 6^2} = \sqrt{64 + 36} = \sqrt{100} = 10\text{ m}$.
+Keliling trapesium $= 12 + 10 + 20 + 6 = 48\text{ m}$.
+Karena disisakan $2\text{ m}$ untuk pintu gerbang, panjang pagar $= 48 - 2 = 46\text{ m}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Diketahui biaya pemasangan pagar kawat adalah Rp75.000,00 per meter dan biaya penanaman rumput gajah adalah Rp40.000,00 per $\text{m}^2$. Pilih semua pernyataan yang benar!
+A: Luas seluruh lahan taman yang akan ditanami rumput gajah adalah $96\text{ m}^2$
+B: Biaya yang dibutuhkan untuk menanam rumput gajah adalah Rp3.840.000,00
+C: Biaya yang dibutuhkan untuk memasang pagar kawat sepanjang $46\text{ m}$ adalah Rp3.450.000,00
+D: Total anggaran pagar dan rumput melebihi Rp7.500.000,00
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: Luas $= \frac{12 + 20}{2} \times 6 = 16 \times 6 = 96\text{ m}^2$.
+- B benar: Biaya rumput $= 96 \times 40.000 = \text{Rp3.840.000,00}$.
+- C benar: Biaya pagar $= 46 \times 75.000 = \text{Rp3.450.000,00}$.
+- D salah: Total anggaran $= 3.840.000 + 3.450.000 = \text{Rp7.290.000,00}$ (kurang dari Rp7.500.000,00).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penerapan
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan geometris berikut berdasarkan sketsa taman $ABCD$!
+P1: Luas bagian segitiga siku-siku di sisi kanan garis putus-putus adalah $24\text{ m}^2$.
+P2: Jika seluruh ukuran sisi taman diperbesar $2$ kali lipat, luas taman menjadi $2$ kali lipat luas semula.
+P3: Panjang diagonal $AC$ taman lebih panjang daripada sisi miring $BC$.
+KUNCI: P1=Benar, P2=Salah, P3=Benar
+PEMBAHASAN:
+- P1 Benar: Luas segitiga $= \frac{1}{2} \times 8 \times 6 = 24\text{ m}^2$.
+- P2 Salah: Jika panjang sisi diperbesar $k$ kali, luas menjadi $k^2 = 2^2 = 4$ kali semula.
+- P3 Benar: $AC = \sqrt{20^2 + 6^2} = \sqrt{436} \approx 20,88\text{ m} > 10\text{ m}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penerapan
+STIMULUS:
+Pada suatu sore yang cerah, siswa kelas IX melakukan praktikum pengukuran tinggi menara pemancar tanpa memanjatnya menggunakan konsep kesebangunan. Sebatang tongkat setinggi $2\text{ m}$ diletakkan tegak lurus di atas tanah datar dan menghasilkan bayangan sepanjang $1,5\text{ m}$. Pada waktu yang sama, bayangan menara pemancar di dekatnya tercatat sepanjang $13,5\text{ m}$.
+SOAL:
+Tinggi menara pemancar tersebut adalah ....
+A: $15\text{ m}$
+B: $16\text{ m}$
+C: $18\text{ m}$
+D: $20\text{ m}$
+KUNCI: C
+PEMBAHASAN:
+Perbandingan kesebangunan:
+$\frac{\text{Tinggi menara}}{\text{Tinggi tongkat}} = \frac{\text{Bayangan menara}}{\text{Bayangan tongkat}} \Rightarrow \frac{t}{2} = \frac{13,5}{1,5} \Rightarrow \frac{t}{2} = 9 \Rightarrow t = 18\text{ m}$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+LABEL_KOLOM: Valid | Tidak Valid
+STIMULUS: @SAMA
+SOAL:
+Tentukan kevalidan setiap pernyataan lanjutan terkait praktikum kesebangunan tersebut!
+P1: Jika seorang siswa dengan tinggi $1,6\text{ m}$ berdiri tegak di lokasi dan waktu yang sama, panjang bayangannya adalah $1,2\text{ m}$.
+P2: Dua jam kemudian saat matahari semakin rendah, perbandingan antara tinggi benda dan panjang bayangannya akan tetap sama persis yaitu $4 : 3$.
+P3: Metode pengukuran bayangan ini hanya akurat apabila tanah tempat tongkat dan menara berdiri relatif datar.
+KUNCI: P1=Valid, P2=Tidak Valid, P3=Valid
+PEMBAHASAN:
+- P1 Valid: $\frac{1,6}{b} = \frac{2}{1,5} \Rightarrow b = \frac{1,6 \times 1,5}{2} = 1,2\text{ m}$.
+- P2 Tidak Valid: sudut elevasi sinar matahari berubah seiring waktu sehingga rasio tinggi terhadap bayangan ikut berubah.
+- P3 Valid: permukaan miring akan mengubah sudut segitiga sehingga tidak lagi sebangun.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penerapan
+STIMULUS:
+Sebuah tandon air di asrama sekolah berbentuk tabung dengan diameter alas $140\text{ cm}$ dan tinggi $100\text{ cm}$ ($\pi = \frac{22}{7}$). Saat ini, tandon tersebut terisi air sebanyak $\frac{3}{4}$ dari kapasitas penuhnya.
+SOAL:
+Volume air yang ada di dalam tandon saat ini adalah ....
+A: $1.155\text{ liter}$
+B: $1.232\text{ liter}$
+C: $1.540\text{ liter}$
+D: $4.620\text{ liter}$
+KUNCI: A
+PEMBAHASAN:
+Jari-jari $r = 70\text{ cm} = 7\text{ dm}$ dan tinggi $t = 100\text{ cm} = 10\text{ dm}$.
+Volume penuh $= \frac{22}{7} \times 7^2 \times 10 = 1.540\text{ dm}^3 = 1.540\text{ liter}$.
+Volume $\frac{3}{4}$ bagian $= \frac{3}{4} \times 1.540 = 1.155\text{ liter}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Air di dalam tandon tersebut digunakan untuk keperluan asrama dengan laju pemakaian rata-rata $15\text{ liter}$ per menit, sementara pompa pengisi dimatikan. Pilih semua pernyataan yang benar!
+A: Air yang tersisa di dalam tandon akan habis dalam waktu $77$ menit
+B: Jika tandon kosong ingin diisi penuh dari awal menggunakan pompa berdebit $22\text{ liter/menit}$, waktu yang diperlukan adalah $70$ menit
+C: Untuk mengisi sisa ruang kosong tandon dari kondisi $\frac{3}{4}$ menjadi penuh dibutuhkan tambahan air sebanyak $385\text{ liter}$
+D: Setelah air digunakan selama $30$ menit dengan laju $15\text{ liter/menit}$, sisa air di dalam tandon masih lebih dari setengah kapasitas penuhnya
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: waktu habis $= \frac{1.155}{15} = 77$ menit.
+- B benar: waktu isi penuh $= \frac{1.540}{22} = 70$ menit.
+- C benar: ruang kosong $= 1.540 - 1.155 = 385\text{ liter}$.
+- D salah: air terpakai $= 30 \times 15 = 450\text{ liter}$; sisa $= 1.155 - 450 = 705\text{ liter}$, sedangkan setengah kapasitas penuh adalah $770\text{ liter}$ ($705 < 770$).
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+SOAL:
+Sebuah bandul logam padat dibuat dengan menggabungkan setengah bola di bagian bawah dan kerucut di bagian atas yang memiliki alas berimpit. Jika jari-jari alas $r = 7\text{ cm}$ dan tinggi kerucut $t = 24\text{ cm}$ ($\pi = \frac{22}{7}$), luas seluruh permukaan bandul tersebut adalah ....
+A: $550\text{ cm}^2$
+B: $704\text{ cm}^2$
+C: $858\text{ cm}^2$
+D: $1.012\text{ cm}^2$
+KUNCI: C
+PEMBAHASAN:
+Garis pelukis kerucut $s = \sqrt{r^2 + t^2} = \sqrt{7^2 + 24^2} = \sqrt{49 + 576} = 25\text{ cm}$.
+Luas selimut kerucut $= \pi r s = \frac{22}{7} \times 7 \times 25 = 550\text{ cm}^2$.
+Luas permukaan setengah bola $= 2 \pi r^2 = 2 \times \frac{22}{7} \times 7 \times 7 = 308\text{ cm}^2$.
+Luas total $= 550 + 308 = 858\text{ cm}^2$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penalaran
+STIMULUS:
+Sebuah taman bunga berbentuk lingkaran berjari-jari $14\text{ m}$. Di sekeliling luar taman bunga tersebut dibangun jalan setapak melingkar dengan lebar seragam $7\text{ m}$ menggunakan batu alam ($\pi = \frac{22}{7}$).
+SOAL:
+Luas permukaan jalan setapak batu alam tersebut adalah ....
+A: $616\text{ m}^2$
+B: $770\text{ m}^2$
+C: $1.078\text{ m}^2$
+D: $1.386\text{ m}^2$
+KUNCI: B
+PEMBAHASAN:
+Jari-jari dalam $r = 14\text{ m}$, jari-jari luar $R = 14 + 7 = 21\text{ m}$.
+Luas jalan $= \pi(R^2 - r^2) = \frac{22}{7}(21^2 - 14^2) = \frac{22}{7}(441 - 196) = \frac{22}{7} \times 245 = 22 \times 35 = 770\text{ m}^2$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Geometri dan Pengukuran
+LEVEL: Penerapan
+SOAL:
+Perhatikan gambar juring lingkaran berikut!
+
+[SVG]
+<svg viewBox="0 0 200 140" width="200" height="140">
+  <path d="M 100 110 L 170 110 A 70 70 0 0 0 65 49.4 Z" fill="#fef08a" stroke="#ca8a04" stroke-width="2.5"/>
+  <circle cx="100" cy="110" r="3" fill="#0f172a"/>
+  <text x="108" y="92" font-size="12" fill="#0f172a" font-weight="bold">120°</text>
+  <text x="135" y="126" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">21 cm</text>
+</svg>
+[/SVG]
+
+Jika $\pi = \frac{22}{7}$, keliling juring lingkaran pada gambar di atas adalah ....
+A: $44\text{ cm}$
+B: $65\text{ cm}$
+C: $86\text{ cm}$
+D: $92\text{ cm}$
+KUNCI: C
+PEMBAHASAN:
+Panjang busur $= \frac{120^\circ}{360^\circ} \times 2 \times \frac{22}{7} \times 21 = \frac{1}{3} \times 132 = 44\text{ cm}$.
+Keliling juring $= \text{panjang busur} + 2r = 44 + 2(21) = 44 + 42 = 86\text{ cm}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penerapan
+STIMULUS:
+Hasil nilai ulangan harian Matematika $20$ siswa kelas IX-A disajikan pada diagram batang berikut:
+
+[GRAFIK: batang | Judul: Distribusi Nilai Ulangan Matematika Kelas IX-A (Siswa) | Nilai 60:3, Nilai 70:5, Nilai 80:6, Nilai 90:4, Nilai 100:2]
+SOAL:
+Rata-rata (mean) nilai ulangan Matematika kelas IX-A tersebut adalah ....
+A: $77,5$
+B: $78,0$
+C: $78,5$
+D: $80,0$
+KUNCI: C
+PEMBAHASAN:
+Jumlah seluruh nilai $= (60 \times 3) + (70 \times 5) + (80 \times 6) + (90 \times 4) + (100 \times 2) = 180 + 350 + 480 + 360 + 200 = 1.570$.
+Rata-rata $= \frac{1.570}{20} = 78,5$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan diagram batang tersebut, pilih semua pernyataan yang benar!
+A: Median dan modus data nilai ulangan kelas IX-A bernilai sama, yaitu $80$
+B: Persentase siswa yang memperoleh nilai di atas rata-rata kelas adalah $60\%$
+C: Jika $2$ siswa susulan masing-masing mendapat nilai $90$, rata-rata kelas akan naik melebihi $80$
+D: Jangkauan (selisih nilai tertinggi dan terendah) data tersebut adalah $40$
+KUNCI: A, B, D
+PEMBAHASAN:
+- A benar: data ke-10 dan ke-11 berada pada nilai $80$ (median $= 80$), dan frekuensi tertinggi adalah nilai $80$ sebanyak $6$ siswa (modus $= 80$).
+- B benar: nilai di atas $78,5$ adalah $80, 90, 100$ berjumlah $6 + 4 + 2 = 12$ siswa; $\frac{12}{20} \times 100\% = 60\%$.
+- C salah: rata-rata baru $= \frac{1.570 + 180}{22} = \frac{1.750}{22} \approx 79,55$ (belum melebihi $80$).
+- D benar: jangkauan $= 100 - 60 = 40$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Guru menetapkan bahwa siswa yang memperoleh nilai kurang dari $75$ wajib mengikuti program remedial. Tentukan kebenaran setiap pernyataan berikut!
+P1: Terdapat $40\%$ siswa kelas IX-A yang wajib mengikuti program remedial.
+P2: Jika seluruh siswa yang remedial berhasil menaikkan nilainya tepat $10$ poin, rata-rata kelas akan meningkat sebesar $4$ poin.
+P3: Banyak siswa yang tidak mengikuti remedial adalah $12$ orang.
+KUNCI: P1=Benar, P2=Benar, P3=Benar
+PEMBAHASAN:
+- P1 Benar: siswa nilai $< 75$ adalah nilai 60 (3) + nilai 70 (5) $= 8$ siswa; $\frac{8}{20} \times 100\% = 40\%$.
+- P2 Benar: tambahan total nilai $= 8 \times 10 = 80$; kenaikan rata-rata $= \frac{80}{20} = 4$ poin.
+- P3 Benar: $20 - 8 = 12$ orang.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penerapan
+STIMULUS:
+Dalam sebuah kotak undian bazar sekolah terdapat $10$ bola identik yang terdiri atas $5$ bola merah, $3$ bola biru, dan $2$ bola hijau. Panitia mengambil satu bola secara acak.
+SOAL:
+Jika pada pengambilan pertama terambil $1$ bola merah dan **tidak dikembalikan** ke dalam kotak, peluang terambilnya bola biru pada pengambilan kedua adalah ....
+A: $\frac{3}{10}$
+B: $\frac{1}{3}$
+C: $\frac{4}{9}$
+D: $\frac{5}{9}$
+KUNCI: B
+PEMBAHASAN:
+Setelah 1 bola merah diambil tanpa pengembalian, sisa bola $= 9$ buah (4 merah, 3 biru, 2 hijau).
+Peluang terambil bola biru $= \frac{3}{9} = \frac{1}{3}$.
+===
+TIPE: PGK_MCMA
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Sebelum pengambilan pertama dilakukan (kondisi awal: 5 merah, 3 biru, 2 hijau), pilih semua pernyataan peluang yang benar!
+A: Peluang terambilnya bola berwarna bukan merah adalah $0,5$
+B: Peluang terambilnya bola hijau adalah $20\%$
+C: Jika panitia menambahkan $2$ bola hijau baru ke dalam kotak, peluang terambilnya bola hijau menjadi $\frac{1}{3}$
+D: Peluang terambilnya bola biru lebih besar daripada peluang terambilnya bola hijau sebesar $0,2$
+KUNCI: A, B, C
+PEMBAHASAN:
+- A benar: bukan merah $= 3 + 2 = 5$, peluang $= \frac{5}{10} = 0,5$.
+- B benar: peluang hijau $= \frac{2}{10} = 20\%$.
+- C benar: setelah ditambah 2 hijau, total bola $= 12$ dan hijau $= 4$; peluang $= \frac{4}{12} = \frac{1}{3}$.
+- D salah: selisih peluang biru dan hijau $= 0,3 - 0,2 = 0,1$ (bukan $0,2$).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS:
+Dua buah dadu bermata enam yang setimbang dilempar secara bersamaan satu kali dalam sebuah permainan papan.
+SOAL:
+Tentukan kesesuaian setiap pernyataan peluang berikut berdasarkan percobaan pelemparan dua dadu tersebut!
+P1: Peluang munculnya kedua mata dadu berjumlah $7$ adalah $\frac{1}{6}$.
+P2: Peluang munculnya kedua mata dadu berjumlah $12$ sama besar dengan peluang munculnya kedua mata dadu berjumlah $2$.
+P3: Jika percobaan tersebut diulang sebanyak $180$ kali, frekuensi harapan munculnya kedua mata dadu kembar (angka sama) adalah $25$ kali.
+KUNCI: P1=Sesuai, P2=Sesuai, P3=Tidak Sesuai
+PEMBAHASAN:
+Ruang sampel $n(S) = 36$.
+- P1 Sesuai: jumlah 7 ada 6 pasangan $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$, peluang $= \frac{6}{36} = \frac{1}{6}$.
+- P2 Sesuai: jumlah 12 hanya $(6,6)$ dan jumlah 2 hanya $(1,1)$, masing-masing peluangnya $\frac{1}{36}$.
+- P3 Tidak Sesuai: mata dadu kembar ada 6 pasangan, peluang $= \frac{6}{36} = \frac{1}{6}$; frekuensi harapan $= \frac{1}{6} \times 180 = 30$ kali.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS:
+Grafik garis berikut menunjukkan jarak tempuh (dalam km) sebuah mobil yang melaju dari Kota P menuju Kota Q selama 4 jam perjalanan:
+
+[GRAFIK: garis | Judul: Jarak Tempuh Mobil dari Kota P (km) | Jam 0:0, Jam 1:60, Jam 2:140, Jam 3:140, Jam 4:220]
+SOAL:
+Kecepatan rata-rata mobil selama keseluruhan 4 jam perjalanan (termasuk waktu berhenti) adalah ....
+A: $50\text{ km/jam}$
+B: $55\text{ km/jam}$
+C: $60\text{ km/jam}$
+D: $73,3\text{ km/jam}$
+KUNCI: B
+PEMBAHASAN:
+Total jarak tempuh $= 220\text{ km}$ dalam total waktu $= 4\text{ jam}$.
+Kecepatan rata-rata $= \frac{220}{4} = 55\text{ km/jam}$.
+===
+TIPE: PG
+MAPEL: Matematika
+ELEMEN: Data dan Peluang
+LEVEL: Penalaran
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan grafik perjalanan mobil tersebut, interpretasi yang paling tepat adalah ....
+A: mobil melaju paling cepat pada selang waktu jam ke-0 hingga jam ke-1
+B: mobil berhenti beristirahat selama 1 jam penuh pada selang waktu jam ke-2 hingga jam ke-3
+C: mobil berbalik arah menuju Kota P pada selang waktu jam ke-3 hingga jam ke-4
+D: kecepatan mobil pada jam ke-3 hingga jam ke-4 lebih lambat daripada kecepatan pada jam ke-0 hingga jam ke-1
+KUNCI: B
+PEMBAHASAN:
+Pada jam ke-2 hingga jam ke-3, jarak tetap di $140\text{ km}$ (tidak bertambah), yang berarti mobil berhenti selama 1 jam. Kecepatan pada jam 0-1 adalah $60\text{ km/jam}$, sedangkan pada jam 1-2 dan 3-4 masing-masing $80\text{ km/jam}$.
