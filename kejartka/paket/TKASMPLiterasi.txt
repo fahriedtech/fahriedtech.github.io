@@ -1,0 +1,574 @@
+JUDUL: Simulasi TKA SMP/MTs Bahasa Indonesia (HOTS Literasi) - Paket 01
+JENJANG: SMP
+MAPEL: Bahasa Indonesia
+DURASI: 75
+IZINKAN_REVIEW: true
+SKEMA_PGK: PARSIAL
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+Sungai Kali Brantas Hilir dulunya menjadi sumber air bersih bagi ribuan warga. Namun, selama lima tahun terakhir, tim peneliti lingkungan menemukan peningkatan drastis partikel mikroplastik pada sedimen sungai tersebut. Mikroplastik berukuran kurang dari $5\text{ mm}$ ini tidak berasal dari pembuangan limbah pabrik besar semata, melainkan sebagian besar terbentuk dari fragmentasi sampah plastik rumah tangga yang terpapar sinar ultraviolet dan arus air terus-menerus.
+
+Berdasarkan audit sampah sepanjang $10\text{ km}$ aliran sungai pada tahun 2025, tim peneliti mencatat komposisi sampah dominan dalam satuan kilogram per hari sebagai berikut:
+
+[GRAFIK: batang | Judul: Audit Sampah Harian Sungai Kali Brantas Hilir (kg) | Kemasan Saset:420, Kantong Kresek:310, Botol Plastik:180, Popok Sekali Pakai:260, Tekstil Sintetis:90]
+
+Peneliti menegaskan bahwa pembersihan sungai menggunakan jaring apung hanya efektif menangkap sampah berukuran besar, sedangkan serat sintetis dan serpihan saset yang sudah lapuk tetap lolos menuju muara dan masuk ke rantai makanan ikan.
+SOAL:
+Berdasarkan teks dan grafik tersebut, simpulan paling tepat mengenai tantangan utama penanganan pencemaran Sungai Kali Brantas Hilir adalah ....
+A: limbah pabrik kimia menjadi penyumbang tunggal rusaknya ekosistem ikan di muara sungai
+B: penanganan di hilir dengan jaring apung tidak cukup karena sumber mikroplastik terbesar berasal dari kemasan tipis yang mudah terurai menjadi serpihan halus
+C: pelarangan penggunaan botol plastik akan langsung menurunkan lebih dari separuh total sampah harian di sungai
+D: sampah tekstil sintetis tidak perlu diperhatikan karena volumenya paling kecil dibandingkan jenis sampah lain
+KUNCI: B
+PEMBAHASAN:
+Grafik menunjukkan kemasan saset ($420\text{ kg}$) dan kantong kresek ($310\text{ kg}$) mendominasi sampah harian. Teks menjelaskan bahwa jaring apung hanya menangkap sampah besar, sementara serpihan saset yang lapuk tetap lolos menjadi mikroplastik. Maka, penanganan di hilir saja tidak memadai.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pemerintah kota berencana meluncurkan kebijakan untuk menekan pencemaran mikroplastik di Sungai Kali Brantas Hilir. Pilih semua rekomendasi kebijakan yang paling selaras dengan data pada stimulus tersebut!
+A: Mewajibkan sistem isi ulang produk kebutuhan harian guna mengurangi peredaran kemasan saset sekali pakai
+B: Menambah jumlah jaring apung di muara sungai sebagai satu-satunya solusi jangka panjang
+C: Menyediakan fasilitas pengolahan sampah khusus popok sekali pakai di permukiman bantaran sungai
+D: Melakukan edukasi pemilahan sampah rumah tangga sebelum sampah terpapar sinar matahari dan arus sungai
+KUNCI: A, C, D
+PEMBAHASAN:
+Opsi A tepat karena kemasan saset merupakan penyumbang sampah terbesar ($420\text{ kg}$). Opsi C tepat karena popok sekali pakai menempati urutan ketiga ($260\text{ kg}$). Opsi D tepat karena mikroplastik terbentuk dari fragmentasi sampah rumah tangga yang terpapar sinar ultraviolet dan arus air. Opsi B keliru karena teks secara eksplisit menyebut jaring apung tidak efektif menangkap partikel halus.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+LABEL_KOLOM: Benar | Salah
+STIMULUS: @SAMA
+SOAL:
+Tentukan kebenaran setiap pernyataan berikut berdasarkan informasi teks dan grafik di atas!
+P1: Total berat harian sampah kemasan saset dan botol plastik lebih besar daripada gabungan berat sampah kantong kresek, popok sekali pakai, dan tekstil sintetis.
+P2: Sinar ultraviolet dan arus air berperan dalam memecah sampah plastik rumah tangga menjadi partikel mikroplastik.
+P3: Seluruh jenis sampah plastik yang masuk ke sungai dapat dicegah masuk ke rantai makanan ikan asalkan jaring apung dipasang di beberapa titik.
+KUNCI: P1=Salah, P2=Benar, P3=Salah
+PEMBAHASAN:
+P1 Salah karena kemasan saset + botol plastik $= 420 + 180 = 600\text{ kg}$, sedangkan kantong kresek + popok + tekstil $= 310 + 260 + 90 = 660\text{ kg}$. P2 Benar sesuai paragraf pertama. P3 Salah karena jaring apung tidak mampu menahan serat sintetis dan serpihan lapuk.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+Angin barat menggoyang pelita di buritan perahu kayu milik Kakek Hasan. Di dalam lambung perahu yang telah disulap menjadi rak buku itu, Raka duduk memandangi amplop surat beasiswa pembinaan olimpiade sains di kota kabupaten. Pelatihan itu berlangsung selama tiga bulan penuh, tepat saat musim ombak tenang ketika anak-anak pulau tetangga paling ramai menunggu kedatangan Perahu Baca.
+
+"Pergilah, Ka," ujar Kakek Hasan sambil menambal layar yang robek. Napasnya terdengar lebih pendek daripada tahun lalu. "Buku-buku ini tidak akan ke mana-mana. Kakek masih kuat mendayung sampai Pulau Karang."
+
+Raka melirik jemari kakeknya yang gemetar memegang jarum layar. Ia tahu betul, di balik kalimat tenang itu, kakeknya sedang menyembunyikan nyeri di bahu kanan yang kerap kambuh saat malam turun. Raka melipat surat itu pelan, lalu menatap rak berisi buku cerita bergambar yang sudut-sudutnya sudah melengkung karena sering dibaca tangan-tangan kecil. Di luar, lampu mercusuar berkedip lambat, seolah menunggu keputusan yang tak mudah diucapkan.
+SOAL:
+Konflik batin utama yang dialami tokoh Raka dalam kutipan cerpen tersebut adalah ....
+A: ketakutan Raka bahwa dirinya tidak mampu bersaing dengan peserta olimpiade dari kota kabupaten
+B: kekecewaan Raka karena Kakek Hasan melarangnya mengikuti pembinaan olimpiade sains
+C: kebimbangan Raka antara mengejar kesempatan pengembangan diri di kota atau bertahan membantu kakeknya menjaga keberlangsungan Perahu Baca
+D: keraguan Raka terhadap manfaat buku cerita bergambar bagi anak-anak di Pulau Karang
+KUNCI: C
+PEMBAHASAN:
+Raka dihadapkan pada dua hal penting yang datang bersamaan: beasiswa pembinaan olimpiade selama tiga bulan di kota dan kondisi fisik kakeknya yang melemah saat musim ombak tenang ketika anak-anak pulau menantikan Perahu Baca.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang secara akurat menggambarkan teknik pengarang dalam membangun suasana dan watak tokoh pada kutipan cerpen tersebut!
+A: Pengarang menggunakan detail fisik seperti napas pendek dan jemari gemetar untuk menunjukkan kasih sayang kakek yang rela berkorban tanpa mengeluh
+B: Pengarang menggambarkan sudut buku yang melengkung untuk menegaskan bahwa buku-buku di perahu tidak terawat dan jarang disentuh
+C: Pengarang memakai citra lampu mercusuar yang berkedip lambat sebagai simbol keraguan dan beban keputusan yang dihadapi Raka
+D: Pengarang menyampaikan watak Raka yang peka melalui caranya membaca tanda-tanda kelelahan di balik ucapan tenang kakeknya
+KUNCI: A, C, D
+PEMBAHASAN:
+Opsi A, C, dan D tepat menganalisis teknik penceritaan (show, don't tell dan simbolisme). Opsi B keliru karena sudut buku yang melengkung justru menandakan buku tersebut sangat sering dibaca anak-anak pulau.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS: @SAMA
+SOAL:
+Tentukan kesesuaian setiap simpulan tersirat berikut dengan isi kutipan cerpen!
+P1: Kakek Hasan sebenarnya menyadari bahwa kesehatannya menurun, tetapi ia tidak ingin menjadi penghalang cita-cita Raka.
+P2: Musim ombak tenang merupakan waktu yang paling tidak menguntungkan untuk mengoperasikan Perahu Baca ke pulau tetangga.
+P3: Raka sudah memutuskan secara final untuk menolak beasiswa olimpiade sains sebelum kakeknya selesai berbicara.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Tidak Sesuai
+PEMBAHASAN:
+P1 Sesuai karena Kakek menyembunyikan nyeri bahunya dan tetap menyuruh Raka pergi. P2 Tidak Sesuai karena musim ombak tenang justru saat anak-anak paling ramai menunggu Perahu Baca. P3 Tidak Sesuai karena di akhir kutipan Raka masih berada dalam kebimbangan ("menunggu keputusan yang tak mudah diucapkan").
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+[KARTU: Kebijakan Kantin Bebas Kemasan Sekali Pakai - SMP Harapan Bangsa]
+Mulai 1 Agustus 2026, seluruh warga sekolah wajib menerapkan aturan berikut:
+1. Pembelian makanan dan minuman di kantin wajib menggunakan **wadah guna ulang** milik pribadi atau wadah pinjaman koperasi dengan **uang jaminan Rp5.000,00** (dikembalikan utuh saat wadah dicuci dan dikembalikan pada hari yang sama sebelum pukul 15.00 WIB).
+2. Siswa yang membawa wadah pribadi minimal **4 hari berturut-turut** dalam seminggu berhak mendapat **1 cap hijau**. Lima cap hijau dapat ditukar dengan kupon potongan harga Rp5.000,00 di kantin.
+3. Penjual kantin yang masih menyediakan sedotan atau gelas plastik sekali pakai dikenakan peringatan tertulis pertama, dan bila diulangi pada bulan yang sama, izin berjualan dibekukan selama 3 hari sekolah.
+[/KARTU]
+
+Pada minggu pertama pelaksanaan, tercatat volume sampah kantin turun hingga $65\%$. Namun, sebagian siswa mengeluhkan antrean pencucian wadah pinjaman di wastafel koperasi pada jam istirahat kedua sehingga beberapa siswa terlambat mengembalikan wadah melewati pukul 15.00 WIB.
+SOAL:
+Berdasarkan kartu kebijakan dan laporan evaluasi tersebut, konsekuensi langsung yang dialami siswa jika mengembalikan wadah pinjaman koperasi pada pukul 15.15 WIB adalah ....
+A: kehilangan hak pengembalian uang jaminan sebesar Rp5.000,00 untuk peminjaman hari itu
+B: tidak diperbolehkan membeli makanan di kantin selama 3 hari sekolah
+C: mendapatkan peringatan tertulis pertama dari pihak koperasi sekolah
+D: seluruh cap hijau yang telah dikumpulkan pada minggu tersebut otomatis hangus
+KUNCI: A
+PEMBAHASAN:
+Aturan nomor 1 menyatakan uang jaminan Rp5.000,00 dikembalikan utuh apabila wadah dicuci dan dikembalikan pada hari yang sama sebelum pukul 15.00 WIB. Opsi B dan C adalah sanksi untuk penjual kantin, sedangkan opsi D tidak tercantum dalam aturan.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+LABEL_KOLOM: Valid | Tidak Valid
+STIMULUS: @SAMA
+SOAL:
+OSIS SMP Harapan Bangsa merumuskan beberapa evaluasi untuk menyempurnakan kebijakan kantin tersebut. Tentukan kevalidan setiap evaluasi berikut berdasarkan masalah yang muncul dalam stimulus!
+P1: Penambahan titik wastafel dan perpanjangan batas waktu pengembalian wadah pinjaman hingga pukul 15.30 WIB relevan untuk mengatasi keluhan siswa.
+P2: Kebijakan harus segera dibatalkan karena penurunan sampah sebesar $65\%$ dinilai gagal mencapai tujuan lingkungan.
+P3: Jika seorang siswa selalu membawa wadah pribadi setiap hari Senin sampai Kamis selama lima minggu berturut-turut, ia berhak memperoleh kupon potongan harga Rp5.000,00.
+KUNCI: P1=Valid, P2=Tidak Valid, P3=Valid
+PEMBAHASAN:
+P1 Valid karena keluhan utama adalah antrean wastafel dan keterlambatan lewat pukul 15.00 WIB. P2 Tidak Valid karena penurunan $65\%$ pada minggu pertama justru menunjukkan keberhasilan awal. P3 Valid karena membawa wadah 4 hari berturut-turut per minggu menghasilkan 1 cap hijau per minggu; dalam 5 minggu terkumpul 5 cap hijau yang dapat ditukar kupon Rp5.000,00.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Mengapa pihak sekolah menggabungkan skema uang jaminan (aturan 1) dengan skema cap hijau (aturan 2) dalam kebijakan tersebut?
+A: Agar koperasi memperoleh keuntungan tambahan dari denda keterlambatan siswa
+B: Untuk membatasi jumlah siswa yang berbelanja di kantin pada jam istirahat kedua
+C: Karena penjual kantin menolak menyediakan wadah makan bagi siswa
+D: Untuk membangun kebiasaan membawa wadah pribadi melalui dorongan penghargaan sekaligus memastikan wadah pinjaman dikembalikan tepat waktu
+KUNCI: D
+PEMBAHASAN:
+Kombinasi disinsentif/tanggung jawab (uang jaminan agar wadah pinjaman dirawat dan dikembalikan) serta insentif positif (cap hijau untuk wadah pribadi) bertujuan mengubah perilaku siswa secara berkelanjutan.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+**Elegi Kota yang Tak Pernah Tidur**
+
+Lampu-lampu kaca menjulang menantang bintang,
+memaksa malam menyembunyikan gelapnya di balik baliho.
+Langkah-langkah berpacu di atas trotoar yang memanas,
+menghitung detik seperti menghitung kepingan yang nyaris hilang.
+
+Di halte berpendingin udara, bahu saling bersentuhan,
+namun tatapan mengembara jauh ke dalam layar kaca sekepal tangan.
+Sapaan ramah tersangkut di kerongkongan yang tergesa,
+digantikan bunyi notifikasi yang lebih setia daripada suara tetangga.
+
+Hingga hujan jatuh mencuci debu di persimpangan,
+tak seorang pun berhenti menengadah melihat pelangi yang singgah sebentar.
+Kota ini tak pernah kekurangan cahaya,
+hanya terlalu miskin jeda untuk sekadar saling menyapa.
+SOAL:
+Makna tersirat dari dua larik terakhir puisi *"Kota ini tak pernah kekurangan cahaya, / hanya terlalu miskin jeda untuk sekadar saling menyapa"* adalah ....
+A: pembangunan listrik di kota sudah merata, tetapi jadwal transportasi umum terlalu padat
+B: kemajuan fisik dan gemerlap kehidupan modern di kota tidak diiringi kehangatan interaksi sosial antarwarganya
+C: penduduk kota lebih menyukai suasana malam yang terang daripada hujan di sore hari
+D: masyarakat kota kekurangan ruang publik yang memiliki penerangan memadai untuk berkumpul
+KUNCI: B
+PEMBAHASAN:
+"Cahaya" melambangkan gemerlap kemajuan dan modernitas kota, sedangkan "miskin jeda untuk saling menyapa" menyiratkan hilangnya kehangatan hubungan sosial karena kesibukan dan keterikatan pada gawai.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang tepat mengenai gaya bahasa dan kritik sosial dalam puisi tersebut!
+A: Larik *"memaksa malam menyembunyikan gelapnya di balik baliho"* menggunakan majas personifikasi untuk menggambarkan dominasi iklan dan polusi cahaya di kota
+B: Bait kedua mengkritik ironi kedekatan fisik masyarakat urban yang justru berbanding terbalik dengan jarak emosional akibat gawai
+C: Larik *"menghitung detik seperti menghitung kepingan yang nyaris hilang"* menggambarkan ketenangan warga kota dalam menikmati waktu luang
+D: Kata *"Elegi"* pada judul selaras dengan nada kesedihan dan keprihatinan penyair terhadap memudarnya sisi kemanusiaan di perkotaan
+KUNCI: A, B, D
+PEMBAHASAN:
+Opsi A tepat (malam dipersonifikasikan "menyembunyikan gelapnya"). Opsi B tepat (bahu bersentuhan tetapi tatapan ke layar kaca). Opsi D tepat (elegi adalah syair duka/keprihatinan). Opsi C salah karena larik tersebut justru menggambarkan ketergesaan dan tekanan waktu, bukan ketenangan.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Jika puisi tersebut hendak diadaptasi menjadi poster kampanye sosial bagi remaja SMP, pesan utama yang paling setia pada keseluruhan isi puisi adalah ....
+A: Matikan lampu kota setiap malam agar bintang dapat terlihat kembali dari atap gedung
+B: Hindari penggunaan transportasi umum saat hujan agar tidak melewatkan keindahan pelangi
+C: Luangkan waktu sejenak dari layar gawai dan kesibukan untuk kembali hadir dan menyapa orang-orang di sekitarmu
+D: Tinggalkan kehidupan perkotaan karena teknologi hanya membawa dampak buruk bagi masa depan remaja
+KUNCI: C
+PEMBAHASAN:
+Inti kritik puisi bukan menolak kota atau teknologi secara ekstrem (D), melainkan mengingatkan pentingnya memberi "jeda" dari layar dan ketergesaan demi interaksi manusiawi (C).
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+STIMULUS:
+Fenomena *Urban Heat Island* (UHI) atau Pulau Bahang Perkotaan terjadi ketika wilayah pusat kota memiliki suhu udara jauh lebih tinggi dibandingkan wilayah pinggiran atau pedesaan di sekitarnya. Penyebab utamanya adalah dominasi permukaan kedap air berbahan aspal dan beton yang menyerap radiasi matahari pada siang hari, lalu melepaskannya perlahan sebagai panas pada malam hari. Minimnya tajuk pohon juga mengurangi proses evapotranspirasi yang sejatinya berfungsi mendinginkan udara secara alami.
+
+Pengukuran suhu rata-rata harian (dalam derajat Celsius) di tiga zona berbeda pada sebuah kota metropolitan selama pukul 06.00 hingga 18.00 tercatat sebagai berikut:
+
+[GRAFIK: garis | Judul: Perbandingan Suhu Siang Hari Zona Pusat Kota (C) | 06.00:26, 09.00:30, 12.00:35, 15.00:37, 18.00:33]
+
+Pada jam yang sama, zona taman kota berhutan lebat mencatat suhu rata-rata $3,5^\circ\text{C}$ lebih rendah pada pukul 15.00, dan $4^\circ\text{C}$ lebih rendah pada pukul 18.00 dibandingkan zona pusat kota.
+SOAL:
+Berdasarkan teks dan grafik tersebut, suhu udara di zona taman kota pada pukul 15.00 dan pukul 18.00 berturut-turut adalah ....
+A: $33,5^\circ\text{C}$ dan $29^\circ\text{C}$
+B: $33,5^\circ\text{C}$ dan $30^\circ\text{C}$
+C: $31,5^\circ\text{C}$ dan $29^\circ\text{C}$
+D: $34^\circ\text{C}$ dan $29,5^\circ\text{C}$
+KUNCI: A
+PEMBAHASAN:
+Dari grafik, suhu pusat kota pukul 15.00 adalah $37^\circ\text{C}$ dan pukul 18.00 adalah $33^\circ\text{C}$. Maka suhu taman kota pukul 15.00 $= 37 - 3,5 = 33,5^\circ\text{C}$, dan pukul 18.00 $= 33 - 4 = 29^\circ\text{C}$.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+LABEL_KOLOM: Fakta | Opini
+STIMULUS: @SAMA
+SOAL:
+Perhatikan pernyataan-pernyataan berikut yang disusun dari topik *Urban Heat Island*. Tentukan apakah setiap pernyataan tergolong Fakta (didukung data/penjelasan ilmiah dalam teks) atau Opini!
+P1: Puncak suhu di zona pusat kota pada hasil pengukuran terjadi pada pukul 15.00, bukan tepat pada pukul 12.00 siang.
+P2: Pembangunan gedung pencakar langit di pusat kota sebaiknya dihentikan total selama sepuluh tahun agar warga merasa lebih nyaman.
+P3: Permukaan aspal dan beton melepaskan kembali panas yang diserapnya pada siang hari saat malam tiba.
+KUNCI: P1=Fakta, P2=Opini, P3=Fakta
+PEMBAHASAN:
+P1 adalah Fakta yang terbaca langsung pada grafik ($37^\circ\text{C}$ pada pukul 15.00 dibanding $35^\circ\text{C}$ pada pukul 12.00). P2 adalah Opini karena berupa saran subjektif ("sebaiknya") yang tidak tercantum sebagai data. P3 adalah Fakta ilmiah yang dijelaskan pada paragraf pertama.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Mengapa selisih suhu antara pusat kota dan taman kota justru melebar pada pukul 18.00 ($4^\circ\text{C}$) dibandingkan pukul 15.00 ($3,5^\circ\text{C}$), dan langkah mitigasi apa yang tepat berdasarkan teks? Pilih semua jawaban yang benar!
+A: Aspal dan beton di pusat kota menahan dan melepaskan panas secara lambat sehingga suhu pusat kota turun lebih lamban menjelang malam
+B: Taman kota lebih cepat mendingin karena vegetasi tidak menyimpan panas sekuat beton serta dibantu efek pendinginan alami
+C: Memperluas ruang terbuka hijau dan peneduh tajuk pohon di koridor jalan beraspal dapat menekan intensitas fenomena UHI
+D: Mengganti seluruh taman kota dengan lapangan parkir berbahan beton berwarna gelap akan mempercepat pendinginan malam hari
+KUNCI: A, B, C
+PEMBAHASAN:
+Opsi A dan B menjelaskan secara logis mengapa penurunan suhu pusat kota lebih lambat di sore/malam hari sesuai mekanisme pelepasan panas beton/aspal. Opsi C adalah mitigasi yang selaras dengan peran tajuk pohon dan evapotranspirasi. Opsi D bertentangan langsung dengan prinsip UHI.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+*(Ruang redaksi majalah dinding SMP Cendekia. Pukul 14.30. Dimas meletakkan draf artikel dengan judul tercetak tebal di atas meja Nadira.)*
+
+**Dimas:** *(bersemangat)* "Dir, ini berita pasti langsung ramai dibaca besok! Tadi aku dengar dari dua anak kelas delapan, katanya air galon isi ulang di koperasi pernah berbau aneh minggu lalu. Kalau kita pasang judul *'Koperasi Sekolah Diduga Jual Air Tak Layak Minum'*, mading kita bakal jadi pusat perhatian!"
+
+**Nadira:** *(membaca sekilas, lalu mengerutkan kening)* "Dim, kamu sudah konfirmasi ke pengelola koperasi atau petugas UKS?"
+
+**Dimas:** "Belum sempat. Kan sudah ada dua saksi mata, lagi pula kalau kita tunda sampai besok, isu ini keburu basi di grup obrolan siswa."
+
+**Nadira:** *(meletakkan pulpennya dengan tenang)* "Justru karena sedang ramai di grup obrolan, kita tidak boleh ikut menyiram bensin ke api. Tugas jurnalis sekolah bukan menjadi yang paling cepat menyebarkan rumor, melainkan yang paling bisa dipercaya. Kalau ternyata galon itu baru saja diganti atau bau itu berasal dari botol minum siswa sendiri, siapa yang menanggung kerugian nama baik koperasi?"
+
+**Dimas:** *(terdiam beberapa detik, bahunya perlahan turun)* "Berarti... artikelku harus ditarik dulu?"
+
+**Nadira:** "Bukan ditarik untuk dibuang. Kita tunda terbit dua hari. Besok pagi kita wawancara pembina koperasi, cek jadwal sterilisasi dispenser, dan tanya hasil pemantauan UKS. Berita yang utuh jauh lebih bernilai daripada judul yang sekadar menghebohkan."
+SOAL:
+Makna ungkapan *"menyiram bensin ke api"* yang diucapkan Nadira dalam dialog tersebut adalah ....
+A: membantu pengelola koperasi membersihkan seluruh dispenser air minum
+B: mempercepat proses penerbitan majalah dinding sebelum jam pulang sekolah
+C: memadamkan perdebatan di grup obrolan siswa dengan judul berita yang tegas
+D: memperkeruh situasi atau membesarkan kepanikan publik akibat informasi yang belum terverifikasi
+KUNCI: D
+PEMBAHASAN:
+Dalam konteks dialog, isu sudah ramai di grup obrolan tanpa bukti kuat. Jika mading ikut menerbitkan judul provokatif tanpa verifikasi, hal itu akan memperbesar keresahan dan memperkeruh keadaan.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan kutipan drama tersebut, pilih semua prinsip etika jurnalistik yang diperjuangkan oleh tokoh Nadira!
+A: Verifikasi dan uji silang informasi kepada pihak terkait sebelum berita dipublikasikan
+B: Mengutamakan kecepatan tayang di atas kebenaran fakta agar tidak kalah dari media sosial
+C: Menghindari judul sensasional yang berpotensi mencemarkan nama baik tanpa bukti memadai
+D: Menyajikan pemberitaan berimbang dengan melibatkan narasumber independen seperti UKS
+KUNCI: A, C, D
+PEMBAHASAN:
+Nadira menekankan konfirmasi ke pengelola koperasi dan UKS (A, D) serta menolak judul menghebohkan yang belum terbukti (C). Opsi B adalah sikap keliru yang semula dianut Dimas.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS: @SAMA
+SOAL:
+Tentukan kesesuaian setiap analisis karakter dan petunjuk lakuan (*kramagung*) berikut terhadap kutipan drama tersebut!
+P1: Petunjuk lakuan *"bahunya perlahan turun"* menggambarkan perubahan sikap Dimas dari antusiasme yang tergesa menjadi kesadaran reflektif.
+P2: Nadira menolak total topik keamanan air minum di sekolah karena ia takut ditegur oleh pengelola koperasi.
+P3: Cara Nadira menegur Dimas bersifat konstruktif karena ia tetap memberi solusi tindak lanjut peliputan, bukan sekadar membuang tulisan Dimas.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+PEMBAHASAN:
+P1 Sesuai karena gestur bahu turun menandakan ketegangan/ambisi sesaat Dimas mereda setelah mendengar argumen Nadira. P2 Tidak Sesuai karena Nadira tetap ingin meliput topik itu secara benar setelah verifikasi. P3 Sesuai karena Nadira berkata "Bukan ditarik untuk dibuang" dan merancang wawancara bersama.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+Pernahkah kamu merasa bahwa seluruh pengguna media sosial memiliki pendapat yang sama persis denganmu tentang suatu isu? Fenomena ini dikenal sebagai *echo chamber* atau ruang gema. Algoritma platform digital dirancang untuk mempertahankan durasi layar pengguna selama mungkin. Caranya adalah dengan terus menyodorkan konten yang selaras dengan riwayat klik, tanda suka, dan komentar pengguna sebelumnya.
+
+Akibatnya, pengguna jarang terpapar sudut pandang berbeda. Lama-kelamaan, opini yang terus-menerus diulang di beranda akan terasa seperti kebenaran mutlak, padahal informasi tersebut mungkin hanya mewakili sebagian kecil realitas atau bahkan bias.
+
+[KARTU: 3 Langkah Keluar dari Ruang Gema Digital]
+1. **Audit Beranda:** Sengaja ikuti akun edukasi, media arus utama kredibel, atau komunitas yang menyajikan analisis dari beragam sudut pandang.
+2. **Tunda Reaksi Emosional:** Konten yang memicu kemarahan instan sering kali diprioritaskan algoritma karena memancing banyak komentar.
+3. **Bandingkan Sumber:** Sebelum membagikan informasi, cari minimal dua sumber independen lain untuk memeriksa konteks utuhnya.
+[/KARTU]
+SOAL:
+Hubungan sebab-akibat yang paling tepat berdasarkan teks tersebut adalah ....
+A: semakin sering pengguna berinteraksi dengan satu jenis pandangan, semakin besar algoritma membatasi paparan sudut pandang alternatif di berandanya
+B: konten yang memicu kemarahan secara otomatis dihapus oleh algoritma karena dianggap mengganggu kenyamanan pengguna
+C: ruang gema hanya terjadi pada pengguna yang tidak memiliki akun media sosial lebih dari satu
+D: mengikuti media arus utama yang kredibel akan membuat durasi penggunaan gawai menjadi nol
+KUNCI: A
+PEMBAHASAN:
+Paragraf 1 menjelaskan algoritma menyodorkan konten sesuai riwayat klik/suka/komentar untuk menjaga durasi layar, sehingga pengguna semakin jarang melihat sudut pandang berbeda (ruang gema).
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Rafi menemukan video pendek di berandanya yang mengklaim bahwa "tugas rumah di seluruh dunia telah resmi dilarang mulai tahun ini". Video itu sudah disukai ribuan akun dan komentarnya seragam mendukung klaim tersebut. Jika Rafi menerapkan panduan pada kartu stimulus, tindakan apa saja yang paling tepat ia lakukan?
+A: Langsung membagikan video tersebut ke grup kelas karena ribuan tanda suka membuktikan kebenarannya
+B: Memeriksa apakah berita serupa dimuat oleh minimal dua media berita kredibel atau situs resmi kementerian pendidikan
+C: Menahan diri untuk tidak langsung berkomentar emosional agar tidak memperbesar jangkauan algoritma konten yang belum jelas
+D: Menelusuri konteks asli video untuk memastikan apakah kebijakan itu hanya berlaku di satu sekolah atau satu negara tertentu
+KUNCI: B, C, D
+PEMBAHASAN:
+Opsi B dan D mencerminkan langkah "Bandingkan Sumber" dan pemeriksaan konteks utuh. Opsi C mencerminkan langkah "Tunda Reaksi Emosional" agar tidak memancing algoritma. Opsi A justru merupakan jebakan ruang gema.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Mengapa penulis menyertakan kartu *"3 Langkah Keluar dari Ruang Gema Digital"* setelah dua paragraf penjelasan teoretis?
+A: Untuk memberi pembaca panduan praktis dan aplikatif agar tidak sekadar memahami konsep ruang gema, tetapi mampu mengatasinya dalam keseharian
+B: Untuk membantah pendapat pada paragraf pertama bahwa algoritma memengaruhi tampilan beranda pengguna
+C: Untuk menggantikan seluruh penjelasan tentang cara kerja algoritma karena terlalu sulit dipahami remaja
+D: Untuk mempromosikan platform media sosial tertentu yang bebas dari algoritma rekomendasi
+KUNCI: A
+PEMBAHASAN:
+Struktur teks bergerak dari pengenalan masalah dan mekanisme (paragraf 1-2) menuju solusi konkret yang mudah dipindai dan dipraktikkan pembaca melalui format kartu (opsi A).
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+Di tepi persawahan yang kian sempit terimpit kompleks pergudangan, sekelompok burung manyar kehilangan pohon palem tempat mereka biasa menggantungkan sarang. Para manyar muda segera menemukan tempat baru: palang besi menara sutet yang menjulang tinggi di pinggir jalan tol.
+
+"Lihat, Tetua!" seru Kiko, seekor manyar muda yang gesit. "Di menara besi ini tidak ada ular pohon yang sanggup memanjat, dan anginnya kencang sehingga sarang kita cepat kering sehabis hujan!"
+
+Tetua Manyar memandang menara logam itu dengan tatapan cemas. "Benar, Kiko, tak ada ular di sana. Namun, besi itu tidak punya akar yang menahan panas matahari, tidak pula punya daun yang menyaring petir. Ketika musim hujan membawa kilat, atau ketika para petugas berhelm kuning datang membawa galah pembersih, ke mana anak-anak kalian akan melompat?"
+
+Kiko tertawa kecil, menganggap kekhawatiran Tetua terlalu kuno. Ia tetap merajut rumput kering di celah kabel isolator. Sementara itu, Tetua Manyar memimpin sebagian kecil kawanan terbang lebih jauh ke bukit kapur di utara, menempuh perjalanan tiga kali lebih melelahkan demi menemukan rumpun bambu liar yang masih tersisa.
+SOAL:
+Nilai alegoris yang tersembunyi di balik pertentangan sikap Kiko dan Tetua Manyar dalam fabel tersebut adalah ....
+A: generasi muda selalu lebih cerdas memanfaatkan peluang daripada generasi tua yang lamban
+B: kemudahan dan rasa aman semu dari solusi instan sering kali menyimpan risiko besar yang luput dari pandangan jangka pendek
+C: kemajuan pembangunan pergudangan dan jalan tol tidak memengaruhi keberlangsungan satwa liar
+D: kerja keras yang melelahkan tidak pernah sebanding dengan hasil yang diperoleh secara cepat
+KUNCI: B
+PEMBAHASAN:
+Menara besi melambangkan solusi instan yang tampak aman dari bahaya lama (ular), tetapi menyimpan ancaman baru yang lebih fatal (petir, panas, pembersihan petugas). Tetua memilih jalur lebih sulit demi keamanan jangka panjang.
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+LABEL_KOLOM: Mendukung | Tidak Mendukung
+STIMULUS: @SAMA
+SOAL:
+Evaluasilah apakah setiap pernyataan berikut mendukung gagasan utama dan pesan cerita pada fabel *"Sarang Burung Manyar di Tiang Listrik"*!
+P1: Keputusan Kiko menunjukkan kecenderungan menilai keamanan hanya dari ancaman masa lalu tanpa memperhitungkan bahaya baru di lingkungan buatan.
+P2: Tetua Manyar menolak menara besi semata-mata karena ia tidak mampu terbang setinggi para manyar muda.
+P3: Latar persawahan yang terimpit pergudangan mempertegas bahwa krisis habitat merupakan pemicu awal dilema yang dihadapi kawanan burung.
+KUNCI: P1=Mendukung, P2=Tidak Mendukung, P3=Mendukung
+PEMBAHASAN:
+P1 Mendukung (Kiko hanya memikirkan ular pohon, lupa petir dan petugas). P2 Tidak Mendukung karena Tetua justru mampu terbang tiga kali lebih jauh ke bukit kapur. P3 Mendukung karena hilangnya pohon palem akibat pergudangan menjadi awal konflik cerita.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Jika cerita tersebut dilanjutkan menjadi paragraf penutup yang efektif untuk memperkuat amanat cerita tanpa terkesan menggurui secara berlebihan, peristiwa manakah yang paling tepat dipilih pengarang?
+A: Tetua Manyar kembali ke menara besi dan memarahi Kiko di depan seluruh kawanan burung
+B: Kiko tiba-tiba menemukan pohon palem baru tepat di sebelah jalan tol keesokan paginya
+C: Para petugas berhelm kuning memutuskan membongkar menara sutet demi menyelamatkan sarang Kiko
+D: Badai petir pertama pada awal musim hujan memaksa Kiko meninggalkan sarangnya yang hangus dan terbang menyusul kawanan ke arah bukit kapur
+KUNCI: D
+PEMBAHASAN:
+Opsi D menuntaskan petunjuk awal (*foreshadowing*) yang disampaikan Tetua Manyar secara alami melalui konsekuensi peristiwa, sehingga amanat tersampaikan kuat tanpa terkesan menggurui.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+**Teks A (Kajian Biologis):**
+Menurut penelitian kronobiologi remaja, hormon melatonin—yang memicu rasa kantuk—pada usia 12 hingga 18 tahun secara alami baru dilepaskan otak sekitar pukul 22.30 hingga 23.00 malam. Akibatnya, remaja membutuhkan durasi tidur $8\text{--}10\text{ jam}$ dan baru mencapai kesiapan kognitif optimal setelah pukul 07.30 pagi. Memulai jam pelajaran pertama pukul 06.30 terbukti menurunkan daya ingat jangka pendek dan meningkatkan risiko kecelakaan lalu lintas pada pelajar yang berangkat tergesa-gesa.
+
+**Teks B (Survei Kebiasaan Tidur 200 Siswa SMP Negeri 4):**
+Sebagian pihak berpendapat bahwa memundurkan jam masuk sekolah menjadi pukul 07.30 tidak otomatis membuat siswa lebih bugar jika tidak disertai disiplin tidur malam. Survei terhadap 200 siswa SMP Negeri 4 mengenai alasan utama tidur lewat pukul 23.00 menunjukkan proporsi berikut (dalam persen):
+
+[GRAFIK: lingkaran | Judul: Penyebab Utama Siswa Tidur Lewat Pukul 23.00 (%) | Bermain Gim/Media Sosial:45, Mengerjakan Tugas Sekolah:25, Menonton Video/Film:20, Membantu Pekerjaan Rumah:10]
+SOAL:
+Berdasarkan sintesis Teks A dan Teks B, simpulan yang paling objektif mengenai kebijakan jam masuk sekolah bagi siswa SMP adalah ....
+A: memundurkan jam masuk sekolah menjadi pukul 07.30 tidak ada gunanya sama sekali karena seluruh siswa tidur larut akibat bermain gim
+B: kebijakan memundurkan jam masuk sekolah ke pukul 07.30 perlu didukung edukasi manajemen waktu layar pada malam hari agar manfaat biologisnya tercapai maksimal
+C: jam masuk sekolah sebaiknya dimajukan ke pukul 06.00 agar siswa terpaksa berhenti menonton video dan bermain gim lebih awal
+D: penyebab utama kurang tidur pada remaja sepenuhnya berasal dari beban tugas sekolah yang terlalu berat
+KUNCI: B
+PEMBAHASAN:
+Teks A menunjukkan kebutuhan biologis remaja untuk masuk lebih siang (pukul 07.30), sementara Teks B dan grafik menunjukkan $65\%$ siswa ($45\%$ gim/medsos + $20\%$ video/film) tidur larut karena layar. Sintesis paling objektif adalah menggabungkan penyesuaian jam masuk dengan pengendalian waktu layar malam hari.
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Tekstual
+JENIS_TEKS: Informasi
+LEVEL: Pemahaman Tekstual
+STIMULUS: @SAMA
+SOAL:
+Berdasarkan data pada Teks B dan grafik lingkaran (total 200 siswa), pilih semua pernyataan kuantitatif yang benar!
+A: Sebanyak 90 siswa tidur lewat pukul 23.00 terutama karena bermain gim atau mengakses media sosial
+B: Jumlah siswa yang tidur larut karena mengerjakan tugas sekolah lebih banyak 10 orang dibandingkan siswa yang menonton video atau film
+C: Gabungan siswa yang tidur larut karena layar hiburan (gim/media sosial dan video/film) berjumlah 130 orang
+D: Kurang dari 15 siswa tidur larut karena membantu pekerjaan rumah
+KUNCI: A, B, C
+PEMBAHASAN:
+Dari 200 siswa: Bermain gim/medsos $= 45\% \times 200 = 90$ siswa (A benar). Tugas sekolah $= 25\% \times 200 = 50$ siswa; menonton video/film $= 20\% \times 200 = 40$ siswa; selisih $= 50 - 40 = 10$ orang (B benar). Gabungan layar hiburan $= 90 + 40 = 130$ orang (C benar). Membantu pekerjaan rumah $= 10\% \times 200 = 20$ siswa, bukan kurang dari 15 siswa (D salah).
+===
+TIPE: PGK_KATEGORI
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Informasi
+LEVEL: Evaluasi dan Apresiasi
+LABEL_KOLOM: Sesuai | Tidak Sesuai
+STIMULUS: @SAMA
+SOAL:
+Tentukan kesesuaian setiap penilaian terhadap hubungan antara Teks A dan Teks B berikut!
+P1: Teks B melengkapi Teks A dengan menambahkan perspektif perilaku/kebiasaan siswa di luar faktor biologis.
+P2: Teks A dan Teks B saling bertentangan secara mutlak sehingga salah satunya pasti berisi data palsu.
+P3: Informasi tentang pelepasan hormon melatonin pada Teks A membantu menjelaskan mengapa remaja secara alami sulit tertidur pada pukul 20.30 malam.
+KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+PEMBAHASAN:
+P1 Sesuai karena Teks A menyoroti aspek biologis sedangkan Teks B menyoroti aspek perilaku. P2 Tidak Sesuai karena keduanya saling melengkapi, bukan bertentangan dengan data palsu. P3 Sesuai karena melatonin baru dilepaskan sekitar pukul 22.30-23.00.
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS:
+Sepuluh menit sebelum aba-aba panggilan lomba lari 800 meter tingkat kabupaten, Lintang menemukan Bagas duduk membungkuk di bangku kayu belakang tribun. Sol kanan sepatu lari milik Bagas menganga lebar hampir separuh telapak. Bagas mencoba mengikatnya dengan tali rafia yang baru ia temukan di dekat tenda panitia, tetapi jemarinya gemetar menahan malu dan panik.
+
+Lintang menelan ludah. Bagas adalah sahabat sekaligus pesaing terberatnya; pada latihan pekan lalu, catatan waktu Bagas hanya terpaut setengah detik lebih lambat darinya. Di tas olahraga Lintang tersimpan sepatu cadangan berukuran 41—persis ukuran kaki Bagas—yang sengaja ia bawa kalau-kalau lintasan basah.
+
+"Kalau aku diam saja, piala itu hampir pasti di tanganku," bisik sebuah suara kecil di kepala Lintang.
+
+Namun, saat matanya menangkap bekas luka lama di tumit Bagas dan kerja keras sahabatnya yang selalu datang paling pagi ke lapangan sebelum matahari terbit, suara kecil itu mendadak terdengar murahan. Lintang menarik ritsleting tasnya, mengeluarkan sepatu cadangan biru tua itu, lalu meletakkannya tepat di depan kaki Bagas.
+
+"Pakai ini. Aku tidak mau menang hanya karena sol sepatumu rusak," kata Lintang singkat.
+SOAL:
+Alasan paling mendalam di balik keputusan Lintang meminjamkan sepatu cadangannya kepada Bagas adalah ....
+A: Lintang menginginkan kemenangan yang bermartabat melalui persaingan yang adil sekaligus menghargai perjuangan sahabatnya
+B: Lintang merasa sepatu cadangannya terlalu sempit sehingga tidak nyaman digunakan di lintasan basah
+C: Lintang yakin bahwa dirinya akan kalah jika tidak mendapat pujian dari panitia lomba
+D: Lintang takut persahabatannya dengan Bagas diketahui oleh pelatih jika ia tidak menolong
+KUNCI: A
+PEMBAHASAN:
+Lintang menolak godaan menang mudah karena ia menghargai kerja keras Bagas dan meyakini bahwa kemenangan sejati harus diraih secara sportif ("Aku tidak mau menang hanya karena sol sepatumu rusak").
+===
+TIPE: PGK_MCMA
+MAPEL: Bahasa Indonesia
+ELEMEN: Evaluasi dan Apresiasi
+JENIS_TEKS: Fiksi
+LEVEL: Evaluasi dan Apresiasi
+STIMULUS: @SAMA
+SOAL:
+Pilih semua pernyataan yang mencerminkan kualitas watak dan nilai moral yang tergambar dalam kutipan cerpen tersebut!
+A: Lintang menunjukkan integritas tinggi karena mampu mengalahkan ego pribadi saat peluang menang mudah ada di depan mata
+B: Bagas digambarkan sebagai pribadi yang cepat menyerah dan tidak memiliki semangat juang saat menghadapi kendala
+C: Kalimat *"suara kecil itu mendadak terdengar murahan"* efektif memperlihatkan kematangan moral tokoh Lintang dalam menilai arti sebuah piala
+D: Cerpen ini mengajarkan bahwa sportivitas dan empati dalam berkompetisi lebih berharga daripada sekadar gelar juara
+KUNCI: A, C, D
+PEMBAHASAN:
+Opsi A, C, dan D tepat menganalisis integritas Lintang dan pesan moral cerita. Opsi B salah karena Bagas justru gigih (berusaha mengikat sepatu dengan tali rafia dan selalu datang latihan paling pagi).
+===
+TIPE: PG
+MAPEL: Bahasa Indonesia
+ELEMEN: Pemahaman Inferensial
+JENIS_TEKS: Fiksi
+LEVEL: Pemahaman Inferensial
+STIMULUS: @SAMA
+SOAL:
+Dampak psikologis yang paling mungkin dialami Bagas setelah mendengar ucapan terakhir Lintang adalah ....
+A: merasa direndahkan karena Lintang memamerkan sepatu cadangan barunya di depan umum
+B: memutuskan mengundurkan diri dari lomba karena merasa berutang budi terlalu besar
+C: merasa terharu sekaligus termotivasi untuk berlari sebaik mungkin demi menghormati sportivitas sahabatnya
+D: menjadi lengah saat berlari karena mengira Lintang sengaja mengalah dalam perlombaan
+KUNCI: C
+PEMBAHASAN:
+Ucapan Lintang yang tegas dan setara ("Aku tidak mau menang hanya karena sol sepatumu rusak") tidak bernada merendahkan, melainkan mengakui Bagas sebagai pesaing sepadan sehingga memicu rasa haru dan semangat bertanding secara sportif.
