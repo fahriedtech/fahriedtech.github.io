@@ -1,3 +1,2 @@
-TKASDLiterasi
-TKASDNumerasi
-303FR
+SDLI303FR - Literasi SD
+SDNUM259FR - Numerasi SD
