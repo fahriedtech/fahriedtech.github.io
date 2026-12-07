@@ -573,10 +573,728 @@ PEMBAHASAN: Teks tersebut menegaskan bahwa subsidi kendaraan listrik pribadi saj
 Jadi, pernyataan yang paling sesuai adalah **opsi B**.
 ===
 
-TIU
-
 ===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan dua pernyataan berikut:
 
+- Semua analis kebijakan yang lolos verifikasi tahap akhir menguasai metode ekonometrika atau analisis spasial.
+- Tidak ada peserta dari Direktorat X yang menguasai analisis spasial, padahal sebagian peserta dari Direktorat X lolos verifikasi tahap akhir.
+
+Berdasarkan kedua premis tersebut, simpulan yang **sah** secara deduktif adalah....
+A: semua peserta dari Direktorat X menguasai metode ekonometrika
+B: sebagian peserta dari Direktorat X tidak lolos verifikasi tahap akhir
+C: tidak ada peserta dari Direktorat X yang menguasai metode ekonometrika
+D: sebagian peserta dari Direktorat X menguasai metode ekonometrika
+E: semua analis kebijakan yang menguasai metode ekonometrika berasal dari Direktorat X
+KUNCI: D
+PEMBAHASAN: Misalkan $P(x)$ adalah "$x$ lolos verifikasi tahap akhir", $E(x)$ adalah "$x$ menguasai metode ekonometrika", dan $S(x)$ adalah "$x$ menguasai analisis spasial".
+
+1. Dari premis pertama: jika $P(x)$ benar, maka $E(x) \lor S(x)$ benar.
+2. Dari premis kedua: ada sebagian peserta Direktorat X yang memenuhi $P(x)$, namun seluruh peserta Direktorat X memenuhi $\neg S(x)$.
+3. Dengan menerapkan silogisme disjungtif pada sebagian peserta Direktorat X yang lolos tahap akhir tersebut, karena $E(x) \lor S(x)$ benar dan $\neg S(x)$ benar, maka $E(x)$ pasti benar.
+
+- Opsi A dan E keliru karena melakukan generalisasi berlebih menjadi "semua".
+- Opsi B keliru karena "sebagian lolos" tidak secara logis menjamin "sebagian tidak lolos".
+- Opsi C bertentangan langsung dengan hasil penalaran.
+
+Jadi, simpulan yang sah adalah **sebagian peserta dari Direktorat X menguasai metode ekonometrika**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Cermati dua premis berikut:
+
+- Jika anggaran riset disetujui dan tim lapangan siap, maka survei nasional dilaksanakan pada kuartal pertama.
+- Survei nasional tidak dilaksanakan pada kuartal pertama, sedangkan anggaran riset telah disetujui.
+
+Simpulan yang **paling tepat** berdasarkan kedua premis di atas adalah....
+A: anggaran riset sebenarnya belum disetujui
+B: tim lapangan tidak siap
+C: survei nasional diundur ke kuartal kedua
+D: anggaran riset disetujui dan tim lapangan siap
+E: tim lapangan siap, tetapi survei nasional dibatalkan
+KUNCI: B
+PEMBAHASAN: Misalkan $A$ adalah "anggaran riset disetujui", $B$ adalah "tim lapangan siap", dan $C$ adalah "survei nasional dilaksanakan pada kuartal pertama".
+
+1. Premis pertama berbentuk implikasi $(A \land B) \to C$.
+2. Premis kedua menyatakan $\neg C$ dan $A$.
+3. Berdasarkan hukum *modus tollens*, karena $\neg C$ benar, maka $\neg(A \land B)$ benar. Menurut hukum De Morgan, $\neg(A \land B) \equiv \neg A \lor \neg B$.
+4. Karena diketahui $A$ bernilai benar, maka $\neg A$ bernilai salah sehingga $\neg B$ wajib bernilai benar.
+
+Jadi, simpulan yang paling tepat adalah **tim lapangan tidak siap**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Diketahui dua premis berikut:
+
+- Hanya pegawai yang memiliki sertifikat keamanan siber tingkat lanjut yang diizinkan mengakses peladen inti.
+- Sebagian anggota gugus tugas digital diizinkan mengakses peladen inti, dan seluruh anggota gugus tugas digital bekerja di bawah Deputi Bidang Transformasi.
+
+Simpulan yang **sah** dari kedua premis tersebut adalah....
+A: semua pegawai di bawah Deputi Bidang Transformasi memiliki sertifikat keamanan siber tingkat lanjut
+B: sebagian pegawai yang memiliki sertifikat keamanan siber tingkat lanjut bukan anggota gugus tugas digital
+C: semua anggota gugus tugas digital diizinkan mengakses peladen inti
+D: sebagian pegawai di bawah Deputi Bidang Transformasi tidak diizinkan mengakses peladen inti
+E: sebagian pegawai di bawah Deputi Bidang Transformasi memiliki sertifikat keamanan siber tingkat lanjut
+KUNCI: E
+PEMBAHASAN: Perhatikan struktur kuantor eksklusif "Hanya $P$ yang $Q$", yang secara logis ekuivalen dengan "Semua $Q$ adalah $P$".
+
+1. Premis pertama berarti: jika seorang pegawai diizinkan mengakses peladen inti, maka ia pasti memiliki sertifikat keamanan siber tingkat lanjut.
+2. Premis kedua menyatakan ada sebagian anggota gugus tugas digital yang diizinkan mengakses peladen inti. Artinya, sebagian anggota gugus tugas digital tersebut pasti memiliki sertifikat keamanan siber tingkat lanjut.
+3. Karena seluruh anggota gugus tugas digital bekerja di bawah Deputi Bidang Transformasi, maka sebagian pegawai di bawah Deputi Bidang Transformasi pasti memiliki sertifikat keamanan siber tingkat lanjut.
+
+Jadi, simpulan yang sah adalah **sebagian pegawai di bawah Deputi Bidang Transformasi memiliki sertifikat keamanan siber tingkat lanjut**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah lembaga pemantau infrastruktur mencatat pelaksanaan empat proyek kawasan hijau selama tiga tahun terakhir:
+
+- Proyek A melibatkan audit lingkungan independen dan forum warga lokal sejak tahap perencanaan; proyek selesai dengan keterlambatan $3\%$ dan efisiensi biaya $8\%$.
+- Proyek B melibatkan audit lingkungan independen tanpa forum warga lokal; proyek tertunda $28\%$ akibat penolakan masyarakat di lapangan.
+- Proyek C melibatkan audit lingkungan independen dan forum warga lokal sejak awal; proyek selesai dengan keterlambatan $4\%$ dan efisiensi biaya $6\%$.
+- Proyek D tidak melibatkan audit lingkungan independen maupun forum warga lokal; proyek tertunda $45\%$ dan mengalami pembengkakan biaya.
+
+Jika Proyek E akan dibangun dengan menerapkan audit lingkungan independen serta forum warga lokal sejak tahap perencanaan, simpulan yang **paling berpeluang benar** adalah....
+A: integrasi audit lingkungan independen dan forum warga lokal cenderung menekan risiko keterlambatan proyek
+B: Proyek E dipastikan selesai dengan keterlambatan tepat sebesar $3{,}5\%$
+C: audit lingkungan independen tidak memberikan pengaruh apa pun terhadap kelancaran proyek
+D: Proyek E pasti terbebas sepenuhnya dari segala bentuk pembengkakan biaya
+E: forum warga lokal hanya efektif diterapkan pada Proyek A dan Proyek C
+KUNCI: A
+PEMBAHASAN: Penalaran induktif mencari pola umum yang bersifat probabilistik dari serangkaian pengamatan empiris.
+
+- Pada Proyek A dan C, kombinasi audit lingkungan independen dan forum warga lokal secara konsisten berkorelasi dengan keterlambatan sangat rendah ($3\%$–$4\%$) dan efisiensi biaya.
+- Pada Proyek B dan D, ketiadaan forum warga lokal atau keduanya berkorelasi dengan keterlambatan tinggi ($28\%$–$45\%$).
+- Opsi B dan D keliru karena memuat klaim kepastian mutlak ("dipastikan tepat", "pasti terbebas sepenuhnya") yang melampaui sifat induktif.
+- Opsi C dan E bertentangan dengan pola data.
+
+Jadi, simpulan yang paling berpeluang benar adalah **integrasi audit lingkungan independen dan forum warga lokal cenderung menekan risiko keterlambatan proyek**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Dinas Kesehatan mengevaluasi waktu tunggu layanan rawat jalan di empat puskesmas selama enam bulan terakhir:
+
+- Puskesmas 1 menerapkan pendaftaran daring dan loket prioritas lansia; waktu tunggu rata-rata turun dari $65\text{ menit}$ menjadi $21\text{ menit}$.
+- Puskesmas 2 hanya menerapkan pendaftaran daring tanpa loket prioritas lansia; waktu tunggu rata-rata turun dari $64\text{ menit}$ menjadi $43\text{ menit}$.
+- Puskesmas 3 menerapkan pendaftaran daring dan loket prioritas lansia; waktu tunggu rata-rata turun dari $68\text{ menit}$ menjadi $24\text{ menit}$.
+- Puskesmas 4 tidak menerapkan keduanya; waktu tunggu rata-rata tetap berada di kisaran $66\text{ menit}$.
+
+Apabila Puskesmas 5 yang sebelumnya memiliki waktu tunggu rata-rata $65\text{ menit}$ mulai menerapkan pendaftaran daring sekaligus loket prioritas lansia, simpulan yang **paling berpeluang benar** adalah....
+A: waktu tunggu di Puskesmas 5 akan menjadi tepat $21\text{ menit}$
+B: jumlah pasien lansia di Puskesmas 5 dipastikan meningkat dua kali lipat
+C: waktu tunggu rata-rata di Puskesmas 5 berpeluang besar turun di bawah $30\text{ menit}$
+D: pendaftaran daring tidak berdampak pada penurunan waktu tunggu jika berdiri sendiri
+E: waktu tunggu di Puskesmas 5 tidak akan berubah signifikan selama enam bulan pertama
+KUNCI: C
+PEMBAHASAN: Berdasarkan data keempat puskesmas:
+
+- Kombinasi pendaftaran daring dan loket prioritas lansia (Puskesmas 1 dan 3) menurunkan waktu tunggu secara drastis dari kisaran $65$–$68\text{ menit}$ menjadi $21$–$24\text{ menit}$ (jauh di bawah $30\text{ menit}$).
+- Opsi A dan B keliru karena menyatakan kepastian angka mutlak atau variabel yang tidak diamati.
+- Opsi D keliru karena Puskesmas 2 tetap mengalami penurunan waktu tunggu dari $64\text{ menit}$ menjadi $43\text{ menit}$.
+- Opsi E bertentangan dengan tren konsisten pada data.
+
+Jadi, simpulan yang paling berpeluang benar adalah **waktu tunggu rata-rata di Puskesmas 5 berpeluang besar turun di bawah $30\text{ menit}$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Pusat Pelatihan ASN mencatat hasil uji kompetensi dari empat angkatan diklat dengan metode pembelajaran berbeda:
+
+- Angkatan I menggunakan metode ceramah satu arah; rata-rata skor pascauji meningkat $6\%$.
+- Angkatan II menggunakan bedah studi kasus dan simulasi terukur; rata-rata skor pascauji meningkat $31\%$.
+- Angkatan III menggunakan ceramah satu arah disertai ringkasan modul cetak; rata-rata skor pascauji meningkat $9\%$.
+- Angkatan IV menggunakan bedah studi kasus dan simulasi terukur; rata-rata skor pascauji meningkat $34\%$.
+
+Berdasarkan pola pengamatan tersebut, generalisasi yang **paling berpeluang benar** adalah....
+A: semua peserta Angkatan II dan IV memperoleh nilai sempurna pada pascauji
+B: metode ceramah satu arah pasti selalu gagal meningkatkan pemahaman peserta
+C: ringkasan modul cetak adalah faktor utama penyebab rendahnya skor Angkatan III
+D: seluruh diklat yang menggunakan simulasi terukur dipastikan naik skornya minimal $31\%$
+E: metode pembelajaran aktif berbasis studi kasus dan simulasi berpotensi lebih efektif dibanding ceramah satu arah
+KUNCI: E
+PEMBAHASAN: Perbandingan keempat angkatan menunjukkan bahwa metode aktif (bedah studi kasus dan simulasi terukur pada Angkatan II dan IV) menghasilkan peningkatan skor jauh lebih tinggi ($31\%$–$34\%$) dibandingkan metode pasif/ceramah satu arah ($6\%$–$9\%$).
+
+- Opsi A, B, dan D keliru karena menggunakan klaim absolut ("semua", "pasti selalu gagal", "dipastikan minimal").
+- Opsi C keliru karena penambahan modul cetak pada Angkatan III justru sedikit menaikkan peningkatan skor dari $6\%$ menjadi $9\%$.
+
+Jadi, generalisasi yang paling berpeluang benar adalah **metode pembelajaran aktif berbasis studi kasus dan simulasi berpotensi lebih efektif dibanding ceramah satu arah**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam orang auditor, yaitu A, B, C, D, E, dan F, duduk mengelilingi sebuah meja bundar yang memiliki enam kursi bernomor $1$ sampai $6$ secara berurutan searah jarum jam. Pengaturan tempat duduk mereka memenuhi ketentuan berikut:
+
+- A duduk berhadapan langsung dengan D.
+- F tidak duduk bersebelahan dengan D.
+- B duduk bersebelahan dengan A, tetapi tidak duduk bersebelahan dengan C.
+- E duduk bersebelahan dengan D.
+
+Berdasarkan seluruh ketentuan tersebut, auditor yang **pasti** duduk berhadapan langsung dengan E adalah....
+A: A
+B: B
+C: C
+D: F
+E: D
+KUNCI: D
+PEMBAHASAN: Tanpa mengurangi keumuman, tempatkan A di kursi $1$. Karena A berhadapan langsung dengan D pada meja 6 kursi, maka D berada di kursi $4$.
+
+1. F tidak bersebelahan dengan D ($4$), sehingga F bukan di kursi $3$ maupun $5$. Kemungkinan kursi untuk F hanyalah $2$ atau $6$.
+2. B bersebelahan dengan A ($1$), sehingga kemungkinan kursi untuk B juga hanyalah $2$ atau $6$. Akibatnya, pasangan $\{B, F\}$ pasti menempati kursi $\{2, 6\}$.
+3. Sisa kursi yang tersedia untuk C dan E adalah $\{3, 5\}$.
+4. Uji dua kemungkinan simetris:
+   - Jika B di kursi $2$ dan F di kursi $6$: karena B tidak bersebelahan dengan C, maka C tidak boleh di kursi $3$, sehingga C di kursi $5$ dan E di kursi $3$. Pasangan berhadapan: A($1$)–D($4$), B($2$)–C($5$), dan E($3$)–F($6$).
+   - Jika B di kursi $6$ dan F di kursi $2$: karena B tidak bersebelahan dengan C, maka C tidak boleh di kursi $5$, sehingga C di kursi $3$ dan E di kursi $5$. Pasangan berhadapan: A($1$)–D($4$), B($6$)–C($3$), dan E($5$)–F($2$).
+
+Pada kedua kemungkinan yang sah, E selalu berhadapan langsung dengan **F**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Sebuah kementerian menjadwalkan lima rapat strategis (P, Q, R, S, dan T) pada hari Senin hingga Jumat dengan tepat satu rapat setiap harinya. Penyusunan jadwal wajib mematuhi aturan berikut:
+
+- R dijadwalkan tepat dua hari setelah P.
+- Q tidak dijadwalkan pada hari Senin maupun Jumat, tetapi tepat sehari sebelum S.
+- T dijadwalkan sebelum S, namun tidak tepat berurutan dengan S.
+- S tidak dijadwalkan pada hari Rabu.
+- P tidak dijadwalkan pada hari Selasa.
+
+Rapat yang dijadwalkan pada hari Selasa dan Kamis secara berturut-turut adalah....
+A: T dan Q
+B: P dan Q
+C: T dan R
+D: Q dan S
+E: R dan T
+KUNCI: A
+PEMBAHASAN: Nyatakan hari Senin sampai Jumat sebagai angka $1$ sampai $5$.
+
+1. Dari syarat pertama ($R = P + 2$) dan syarat kelima ($P \neq 2$), kemungkinan pasangan $(P, R)$ hanyalah $(1, 3)$ atau $(3, 5)$.
+2. Uji kasus $P = 3$ dan $R = 5$: sisa hari adalah $\{1, 2, 4\}$. Karena Q tepat sehari sebelum S ($Q = S - 1$) dan $Q \neq 1$, tidak ada dua hari berurutan di $\{2, 4\}$ yang memenuhi. Maka kasus ini gugur.
+3. Uji kasus $P = 1$ dan $R = 3$: sisa hari adalah $\{2, 4, 5\}$. Karena $Q = S - 1$ dan $Q \in \{2, 3, 4\}$, satu-satunya pasangan berurutan yang tersedia adalah $Q = 4$ dan $S = 5$.
+4. Sisa hari adalah $2$ untuk T. Cek syarat: $T(2)$ sebelum $S(5)$ dan tidak berurutan (terpisah 2 hari), serta $S(5) \neq 3$. Seluruh syarat terpenuhi secara unik: Senin = P, Selasa = T, Rabu = R, Kamis = Q, Jumat = S.
+
+Jadi, rapat pada hari Selasa dan Kamis secara berturut-turut adalah **T dan Q**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Panitia seleksi akan membentuk sebuah tim kajian beranggotakan tepat $4$ orang dari $7$ kandidat yang terdiri atas empat ekonom ($\text{E}_1, \text{E}_2, \text{E}_3, \text{E}_4$) dan tiga ahli hukum ($\text{H}_1, \text{H}_2, \text{H}_3$). Pembentukan tim harus memenuhi ketentuan berikut:
+
+- Tim minimal terdiri atas $2$ ekonom dan minimal $1$ ahli hukum.
+- Jika $\text{E}_1$ terpilih, maka $\text{H}_2$ tidak boleh terpilih.
+- $\text{E}_2$ dan $\text{E}_3$ harus selalu bersama (keduanya terpilih atau keduanya tidak terpilih).
+- $\text{H}_1$ dan $\text{H}_3$ tidak boleh terpilih secara bersamaan.
+- Jika $\text{H}_2$ terpilih, maka $\text{E}_4$ wajib terpilih.
+
+Jika $\text{E}_1$ dan $\text{H}_1$ keduanya sudah dipastikan terpilih dalam tim, dua kandidat lain yang **pasti** terpilih adalah....
+A: $\text{E}_2$ dan $\text{E}_4$
+B: $\text{E}_2$ dan $\text{E}_3$
+C: $\text{E}_3$ dan $\text{E}_4$
+D: $\text{E}_4$ dan $\text{H}_3$
+E: $\text{E}_4$ dan $\text{H}_2$
+KUNCI: B
+PEMBAHASAN: Lakukan eliminasi bertahap dari kondisi awal $\text{E}_1$ dan $\text{H}_1$ terpilih:
+
+1. Karena $\text{E}_1$ terpilih, maka $\text{H}_2$ tidak boleh terpilih.
+2. Karena $\text{H}_1$ terpilih, maka $\text{H}_3$ tidak boleh terpilih.
+3. Seluruh kandidat ahli hukum lain ($\text{H}_2, \text{H}_3$) gugur, sehingga tersisa tepat $2$ kursi kosong yang harus diisi dari tiga kandidat ekonom tersisa, yaitu $\{\text{E}_2, \text{E}_3, \text{E}_4\}$.
+4. Jika $\text{E}_4$ dipilih, maka hanya tersisa $1$ kursi kosong sehingga pasangan wajib bersama $\{\text{E}_2, \text{E}_3\}$ tidak dapat masuk. Akibatnya, $\text{E}_4$ tidak mungkin dipilih.
+5. Oleh karena itu, dua kursi tersisa wajib diisi oleh $\text{E}_2$ dan $\text{E}_3$ (total $3$ ekonom dan $1$ ahli hukum, memenuhi syarat minimal).
+
+Jadi, dua kandidat lain yang pasti terpilih adalah **$\text{E}_2$ dan $\text{E}_3$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari bentuk pecahan berikut:
+
+$$ \dfrac{37{,}5\% \times 640 - 0{,}625 \times 192}{\dfrac{7}{12} \times 144 - \dfrac{5}{9} \times 108} $$
+
+adalah....
+A: $3$
+B: $4$
+C: $5$
+D: $6$
+E: $8$
+KUNCI: C
+PEMBAHASAN: Ubah persentase dan desimal ke bentuk pecahan istimewa untuk mempercepat perhitungan:
+$$ 37{,}5\% = \frac{3}{8}, \qquad 0{,}625 = \frac{5}{8} $$
+
+Hitung bagian pembilang:
+$$ \frac{3}{8} \times 640 - \frac{5}{8} \times 192 = (3 \times 80) - (5 \times 24) = 240 - 120 = 120 $$
+
+Hitung bagian penyebut:
+$$ \frac{7}{12} \times 144 - \frac{5}{9} \times 108 = (7 \times 12) - (5 \times 12) = (7 - 5) \times 12 = 24 $$
+
+Bagi pembilang dengan penyebut:
+$$ \frac{120}{24} = 5 $$
+
+Jadi, nilai dari bentuk pecahan tersebut adalah **$5$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari operasi penjumlahan beruntun berikut:
+
+$$ \dfrac{1}{2 \times 3} + \dfrac{1}{3 \times 4} + \dfrac{1}{4 \times 5} + \dots + \dfrac{1}{19 \times 20} + 0{,}55 $$
+
+adalah....
+A: $0{,}45$
+B: $0{,}50$
+C: $0{,}85$
+D: $0{,}95$
+E: $1{,}00$
+KUNCI: E
+PEMBAHASAN: Gunakan identitas pecahan teleskopik $\dfrac{1}{n(n+1)} = \dfrac{1}{n} - \dfrac{1}{n+1}$ untuk menyederhanakan deret:
+$$ \left(\frac{1}{2} - \frac{1}{3}\right) + \left(\frac{1}{3} - \frac{1}{4}\right) + \left(\frac{1}{4} - \frac{1}{5}\right) + \dots + \left(\frac{1}{19} - \frac{1}{20}\right) $$
+
+Suku-suku tengah saling meniadakan sehingga hanya tersisa suku pertama dan terakhir:
+$$ \frac{1}{2} - \frac{1}{20} = \frac{10 - 1}{20} = \frac{9}{20} = 0{,}45 $$
+
+Tambahkan dengan bilangan desimal di akhir:
+$$ 0{,}45 + 0{,}55 = 1{,}00 $$
+
+Jadi, hasil operasi tersebut adalah **$1{,}00$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari operasi hitung berikut:
+
+$$ \dfrac{125^2 - 75^2}{12{,}5\% \times 4.000} $$
+
+adalah....
+A: $20$
+B: $25$
+C: $30$
+D: $40$
+E: $50$
+KUNCI: A
+PEMBAHASAN: Gunakan identitas selisih dua kuadrat $a^2 - b^2 = (a - b)(a + b)$ pada pembilang dan pecahan istimewa $12{,}5\% = \dfrac{1}{8}$ pada penyebut:
+$$ \text{Pembilang} = (125 - 75)(125 + 75) = 50 \times 200 = 10.000 $$
+$$ \text{Penyebut} = \frac{1}{8} \times 4.000 = 500 $$
+
+Lakukan pembagian akhir:
+$$ \frac{10.000}{500} = 20 $$
+
+Jadi, nilai dari operasi hitung tersebut adalah **$20$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan barisan bilangan ribuan dan ratusan berikut:
+
+$$ 1.024,\; 512,\; 1.012,\; 524,\; 988,\; 548,\; 940,\; \dots $$
+
+Bilangan yang **paling tepat** untuk melanjutkan barisan tersebut adalah....
+A: $572$
+B: $580$
+C: $588$
+D: $596$
+E: $604$
+KUNCI: D
+PEMBAHASAN: Barisan tersebut merupakan pola dua larik (selang-seling):
+
+- Larik ganjil (suku ke-1, ke-3, ke-5, ke-7):
+$$ 1.024 \xrightarrow{-12} 1.012 \xrightarrow{-24} 988 \xrightarrow{-48} 940 $$
+- Larik genap (suku ke-2, ke-4, ke-6, ke-8):
+$$ 512 \xrightarrow{+12} 524 \xrightarrow{+24} 548 \xrightarrow{+48} 596 $$
+
+Karena suku yang ditanyakan adalah suku ke-8 (berada pada larik genap), maka nilainya adalah $548 + 48 = 596$.
+
+Jadi, bilangan yang tepat adalah **$596$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan dalam tabel berikut:
+
+| Baris | Kolom A | Kolom B | Kolom C |
+| :---: | :---: | :---: | :---: |
+| 1 | $5$ | $4$ | $11$ |
+| 2 | $7$ | $6$ | $29$ |
+| 3 | $9$ | $5$ | $31$ |
+| 4 | $8$ | $7$ | $x$ |
+
+Nilai $x$ yang **paling tepat** untuk melengkapi tabel tersebut adalah....
+A: $37$
+B: $39$
+C: $41$
+D: $43$
+E: $45$
+KUNCI: C
+PEMBAHASAN: Analisis hubungan operasi antar-kolom pada setiap baris menghasilkan pola $C = (A \times B) - (A + B)$:
+
+- Baris 1: $(5 \times 4) - (5 + 4) = 20 - 9 = 11$
+- Baris 2: $(7 \times 6) - (7 + 6) = 42 - 13 = 29$
+- Baris 3: $(9 \times 5) - (9 + 5) = 45 - 14 = 31$
+
+Terapkan pola yang sama pada Baris 4:
+$$ x = (8 \times 7) - (8 + 7) = 56 - 15 = 41 $$
+
+Jadi, nilai $x$ yang tepat adalah **$41$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan deret bilangan berikut:
+
+$$ 7,\; 11,\; 20,\; 36,\; 61,\; 97,\; \dots $$
+
+Bilangan selanjutnya yang **paling tepat** adalah....
+A: $142$
+B: $146$
+C: $148$
+D: $152$
+E: $156$
+KUNCI: B
+PEMBAHASAN: Hitung selisih antarsuku berurutan pada deret tersebut:
+$$ 11 - 7 = 4 = 2^2 $$
+$$ 20 - 11 = 9 = 3^2 $$
+$$ 36 - 20 = 16 = 4^2 $$
+$$ 61 - 36 = 25 = 5^2 $$
+$$ 97 - 61 = 36 = 6^2 $$
+
+Pola penjumlahan mengikuti bilangan kuadrat berurutan, sehingga selisih berikutnya adalah $7^2 = 49$.
+$$ 97 + 49 = 146 $$
+
+Jadi, bilangan selanjutnya yang paling tepat adalah **$146$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Perhatikan tiga nilai kuantitatif berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| $62{,}5\% \times 192 - \dfrac{5}{7} \times 84$ | $\dfrac{13}{15} \times 105 - 35\% \times 80$ | $0{,}45 \times 180 - \dfrac{4}{9} \times 45$ |
+
+Berdasarkan tabel di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $P < Q < R$
+B: $Q < R < P$
+C: $R < P < Q$
+D: $P = R < Q$
+E: $P < R < Q$
+KUNCI: E
+PEMBAHASAN: Sederhanakan perhitungan masing-masing variabel menggunakan pecahan istimewa ($62{,}5\% = \dfrac{5}{8}$ dan $0{,}45 = \dfrac{9}{20}$):
+$$ P = \left(\frac{5}{8} \times 192\right) - \left(\frac{5}{7} \times 84\right) = 120 - 60 = 60 $$
+$$ Q = \left(\frac{13}{15} \times 105\right) - \left(\frac{35}{100} \times 80\right) = 91 - 28 = 63 $$
+$$ R = \left(\frac{9}{20} \times 180\right) - \left(\frac{4}{9} \times 45\right) = 81 - 20 = 61 $$
+
+Karena $60 < 61 < 63$, maka urutan hubungan yang tepat adalah **$P < R < Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Suatu proyek pembangunan fasilitas publik direncanakan selesai dalam waktu $50\text{ hari}$ oleh $18\text{ pekerja}$. Setelah berjalan selama $10\text{ hari}$, proyek dihentikan sementara selama $10\text{ hari}$ karena kendala cuaca. Perhatikan tiga kuantitas berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Banyaknya pekerja tambahan agar proyek selesai tepat waktu | Selisih waktu pengerjaan (dalam hari) beban $720\text{ orang-hari}$ oleh $24\text{ pekerja}$ dibanding $30\text{ pekerja}$ | Selisih waktu pengerjaan (dalam hari) beban $600\text{ orang-hari}$ oleh $24\text{ pekerja}$ dibanding $30\text{ pekerja}$ |
+
+Hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $R < P = Q$
+B: $P = Q < R$
+C: $P < R < Q$
+D: $Q < P < R$
+E: $P = Q = R$
+KUNCI: A
+PEMBAHASAN: Hitung masing-masing nilai secara berurutan:
+
+1. Menentukan $P$: sisa waktu kerja adalah $50 - 10 - 10 = 30\text{ hari}$, sedangkan sisa beban kerja adalah $18 \times (50 - 10) = 720\text{ orang-hari}$. Total pekerja yang dibutuhkan adalah $\dfrac{720}{30} = 24\text{ pekerja}$, sehingga tambahan pekerja $P = 24 - 18 = 6$.
+2. Menentukan $Q$: selisih hari pengerjaan adalah:
+$$ Q = \frac{720}{24} - \frac{720}{30} = 30 - 24 = 6 $$
+3. Menentukan $R$: selisih hari pengerjaan adalah:
+$$ R = \frac{600}{24} - \frac{600}{30} = 25 - 20 = 5 $$
+
+Karena $R = 5$ dan $P = Q = 6$, maka hubungan yang tepat adalah **$R < P = Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ dan $y$ adalah bilangan real tak nol. Berapakah nilai dari $\dfrac{x^2 - y^2}{xy}$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $2x^2 - 5xy + 2y^2 = 0$
+- (2) $x > 0$ dan $x > y$
+
+Pilihan kesimpulan kecukupan data yang **paling tepat** adalah....
+A: pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup
+B: pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup
+D: pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup
+E: pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan
+KUNCI: C
+PEMBAHASAN: Perhatikan bahwa bentuk yang ditanyakan dapat diuraikan menjadi $\dfrac{x^2 - y^2}{xy} = \dfrac{x}{y} - \dfrac{y}{x}$.
+
+1. Evaluasi pernyataan (1) saja: faktorkan persamaan kuadrat homogen tersebut menjadi $(2x - y)(x - 2y) = 0$.
+   - Jika $x = 2y$, maka $\dfrac{x}{y} - \dfrac{y}{x} = 2 - \dfrac{1}{2} = \dfrac{3}{2}$.
+   - Jika $y = 2x$, maka $\dfrac{x}{y} - \dfrac{y}{x} = \dfrac{1}{2} - 2 = -\dfrac{3}{2}$.
+   Karena menghasilkan dua nilai berbeda, pernyataan (1) saja tidak cukup.
+2. Evaluasi pernyataan (2) saja: pertidaksamaan $x > 0$ dan $x > y$ memiliki tak hingga pasangan nilai $(x, y)$, sehingga tidak cukup.
+3. Evaluasi gabungan (1) dan (2): karena $x > 0$ dan rasio $\dfrac{y}{x}$ bernilai positif ($2$ atau $\dfrac{1}{2}$), maka $y > 0$. Syarat $x > y > 0$ menggugurkan $y = 2x$ dan menyisakan hanya $x = 2y$, sehingga nilainya tunggal yaitu $\dfrac{3}{2}$.
+
+Jadi, **DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $n$ adalah bilangan bulat positif lebih dari $1$. Apakah $n$ merupakan bilangan prima?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $n$ tidak memiliki faktor prima yang lebih kecil atau sama dengan $\sqrt{n}$.
+- (2) $(n - 1)! + 1$ habis dibagi oleh $n$.
+
+Pilihan kesimpulan kecukupan data yang **paling tepat** adalah....
+A: pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup
+B: pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup
+D: pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup
+E: pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan
+KUNCI: D
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan berdasarkan teori bilangan:
+
+1. Pernyataan (1) saja: setiap bilangan komposit $n > 1$ pasti memiliki minimal satu faktor prima $p \le \sqrt{n}$. Karena $n$ tidak memiliki faktor prima $\le \sqrt{n}$, maka $n$ dipastikan bilangan prima (jawaban pasti: Ya). Pernyataan (1) saja cukup.
+2. Pernyataan (2) saja: menurut Teorema Wilson, untuk setiap bilangan bulat $n > 1$, ekspresi $(n - 1)! + 1$ habis dibagi $n$ jika dan hanya jika $n$ merupakan bilangan prima (untuk bilangan komposit $n = 4$, $3! + 1 = 7$ tidak habis dibagi $4$, dan untuk komposit $n > 4$, $(n - 1)!$ habis dibagi $n$ sehingga bersisa $1$). Dengan demikian, $n$ dipastikan bilangan prima (jawaban pasti: Ya). Pernyataan (2) saja cukup.
+
+Jadi, **pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah tangki penampungan air diisi secara bersamaan menggunakan Pompa A dan Pompa B mulai pukul $08.00\text{ WIB}$ dari kondisi kosong hingga penuh. Pada pukul berapa tangki tersebut akan terisi penuh?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Debit Pompa A adalah $150\text{ liter/menit}$ dan debit Pompa B adalah $250\text{ liter/menit}$.
+- (2) Pompa A saja membutuhkan waktu $4\text{ jam}$ untuk mengisi penuh tangki, sedangkan laju pengisian Pompa B adalah $\dfrac{5}{3}$ kali laju Pompa A.
+
+Pilihan kesimpulan kecukupan data yang **paling tepat** adalah....
+A: pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup
+B: pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup
+D: pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup
+E: pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan informasi dari kedua pernyataan:
+
+1. Pernyataan (1) saja: diketahui debit gabungan sebesar $150 + 250 = 400\text{ liter/menit}$, tetapi volume total tangki tidak diketahui sehingga waktu pengisian tidak dapat dihitung. Pernyataan (1) saja tidak cukup.
+2. Pernyataan (2) saja: laju Pompa A adalah $\dfrac{1}{4}\text{ tangki/jam}$ dan laju Pompa B adalah $\dfrac{5}{3} \times \dfrac{1}{4} = \dfrac{5}{12}\text{ tangki/jam}$. Laju gabungan keduanya adalah $\dfrac{3}{12} + \dfrac{5}{12} = \dfrac{2}{3}\text{ tangki/jam}$, sehingga waktu pengisian penuh adalah $\dfrac{3}{2}\text{ jam} = 1\text{ jam } 30\text{ menit}$ (penuh pukul $09.30\text{ WIB}$). Pernyataan (2) saja cukup.
+
+Jadi, **pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Tabel berikut menyajikan laporan serapan anggaran (dalam juta rupiah) dan capaian paket kegiatan pada empat unit kerja di akhir tahun anggaran:
+
+| Unit Kerja | Pagu Anggaran | Realisasi Anggaran | Target Kegiatan | Kegiatan Selesai |
+| :--- | :---: | :---: | :---: | :---: |
+| **Alpha** | $480$ | $432$ | $20$ | $18$ |
+| **Beta** | $600$ | $510$ | $25$ | $20$ |
+| **Gamma** | $750$ | $675$ | $30$ | $27$ |
+| **Delta** | $500$ | $400$ | $20$ | $15$ |
+
+Berdasarkan data pada tabel tersebut, perhatikan empat pernyataan berikut:
+
+- (1) Persentase serapan anggaran Unit Alpha sama besar dengan persentase serapan anggaran Unit Gamma.
+- (2) Rata-rata biaya realisasi per kegiatan yang selesai pada Unit Beta adalah $\text{Rp}25{,}5\text{ juta}$.
+- (3) Persentase penyelesaian kegiatan Unit Delta lebih tinggi daripada Unit Beta.
+- (4) Total sisa pagu anggaran yang tidak terserap dari keempat unit kerja adalah $\text{Rp}323\text{ juta}$.
+
+Kombinasi pernyataan yang **benar** adalah....
+A: hanya (1) dan (2) yang benar
+B: hanya (1) dan (3) yang benar
+C: hanya (2) dan (4) yang benar
+D: hanya (1), (2), dan (3) yang benar
+E: hanya (2), (3), dan (4) yang benar
+KUNCI: A
+PEMBAHASAN: Verifikasi kebenaran setiap pernyataan secara sistematis:
+
+- Pernyataan (1) benar: serapan Unit Alpha adalah $\dfrac{432}{480} \times 100\% = 90\%$ dan serapan Unit Gamma adalah $\dfrac{675}{750} \times 100\% = 90\%$.
+- Pernyataan (2) benar: rata-rata realisasi per kegiatan selesai di Unit Beta adalah $\dfrac{510}{20} = \text{Rp}25{,}5\text{ juta}$.
+- Pernyataan (3) salah: capaian kegiatan Unit Delta adalah $\dfrac{15}{20} = 75\%$, lebih rendah dibandingkan Unit Beta sebesar $\dfrac{20}{25} = 80\%$.
+- Pernyataan (4) salah: total sisa pagu tidak terserap adalah $(480 - 432) + (600 - 510) + (750 - 675) + (500 - 400) = 48 + 90 + 75 + 100 = \text{Rp}313\text{ juta}$.
+
+Jadi, kombinasi pernyataan yang tepat adalah **hanya (1) dan (2) yang benar**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Sebuah pusat data instansi membutuhkan penambahan kapasitas penyimpanan **tepat $340\text{ TB}$** dengan biaya sewa bulanan **seminimal mungkin**. Penyedia layanan menyediakan tiga pilihan paket klaster dengan ketentuan sebagai berikut:
+
+| Jenis Paket | Kapasitas per Unit | Biaya Sewa per Unit | Kuota Maksimal |
+| :--- | :---: | :---: | :---: |
+| **Paket P** | $80\text{ TB}$ | $\text{Rp}14.000.000$ | $3\text{ unit}$ |
+| **Paket Q** | $60\text{ TB}$ | $\text{Rp}9.600.000$ | $4\text{ unit}$ |
+| **Paket R** | $40\text{ TB}$ | $\text{Rp}6.800.000$ | $5\text{ unit}$ |
+
+Kombinasi penyewaan yang **paling optimal** untuk memenuhi kebutuhan kapasitas tepat $340\text{ TB}$ tersebut adalah....
+A: $3\text{ unit Paket P}$, $1\text{ unit Paket Q}$, dan $1\text{ unit Paket R}$ dengan total biaya $\text{Rp}58.400.000$
+B: $2\text{ unit Paket P}$, $1\text{ unit Paket Q}$, dan $3\text{ unit Paket R}$ dengan total biaya $\text{Rp}58.000.000$
+C: $2\text{ unit Paket P}$ dan $3\text{ unit Paket Q}$ dengan total biaya $\text{Rp}56.800.000$
+D: $1\text{ unit Paket P}$, $3\text{ unit Paket Q}$, dan $2\text{ unit Paket R}$ dengan total biaya $\text{Rp}56.400.000$
+E: $3\text{ unit Paket Q}$ dan $4\text{ unit Paket R}$ dengan total biaya $\text{Rp}56.000.000$
+KUNCI: E
+PEMBAHASAN: Hitung biaya satuan per $\text{TB}$ untuk menentukan prioritas efisiensi:
+
+- Paket P: $\dfrac{\text{Rp}14.000.000}{80\text{ TB}} = \text{Rp}175.000/\text{TB}$
+- Paket Q: $\dfrac{\text{Rp}9.600.000}{60\text{ TB}} = \text{Rp}160.000/\text{TB}$ (paling hemat)
+- Paket R: $\dfrac{\text{Rp}6.800.000}{40\text{ TB}} = \text{Rp}170.000/\text{TB}$ (terhemat kedua)
+
+Karena syarat kapasitas harus **tepat $340\text{ TB}$** ($80p + 60q + 40r = 340 \iff 4p + 3q + 2r = 17$), nilai $q$ wajib bilangan ganjil ($q = 1$ atau $q = 3$). Prioritaskan $q = 3$ ($180\text{ TB}$) lalu penuhi sisa $160\text{ TB}$ menggunakan paket termurah kedua, yaitu $4\text{ unit Paket R}$ ($4 \times 40\text{ TB} = 160\text{ TB}$):
+$$ \text{Total Biaya} = (3 \times \text{Rp}9.600.000) + (4 \times \text{Rp}6.800.000) = \text{Rp}28.800.000 + \text{Rp}27.200.000 = \text{Rp}56.000.000 $$
+
+Jadi, kombinasi paling optimal adalah **$3\text{ unit Paket Q}$ dan $4\text{ unit Paket R}$ dengan total biaya $\text{Rp}56.000.000$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan pasangan transformasi gambar berikut untuk menentukan gambar keempat yang melengkapi analogi tersebut:
+
+[GAMBAR: img/127MO/figural_analogi_01.webp]
+
+Konfigurasi visual yang **paling tepat** untuk menggantikan tanda tanya pada kotak keempat adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: B
+PEMBAHASAN: Perubahan dari gambar pertama ke gambar kedua mengikuti tiga aturan transformasi yang bekerja serempak:
+
+1. Penambahan jumlah sisi pada bangun luar sebanyak satu sisi (persegi menjadi segi lima beraturan). Pada pasangan kedua, segi lima besar bertambah satu sisi menjadi **segi enam besar**.
+2. Rotasi seluruh elemen di dalam bangun sebesar $90^\circ$ searah jarum jam: elemen di sudut kiri bawah berpindah ke **sudut kiri atas**, sedangkan elemen di sisi atas berpindah ke **sisi kanan**.
+3. Inversi warna seluruh elemen internal: lingkaran putih berubah menjadi **lingkaran hitam**, sedangkan tiga garis hitam berubah menjadi **tiga garis putih** (bergaris tepi tanpa arsiran).
+
+Jadi, konfigurasi yang paling tepat adalah **segi enam besar berisi lingkaran hitam di sudut kiri atas dan tiga garis pendek putih di sisi kanan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Cermati pola perubahan antara dua pasangan gambar pada ilustrasi berikut:
+
+[GAMBAR: img/127MO/figural_analogi_02.webp]
+
+Berdasarkan pola transformasi pasangan pertama, gambar yang **paling tepat** melengkapi pasangan kedua adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: C
+PEMBAHASAN: Analisis perubahan dari gambar pertama ke gambar kedua menunjukkan tiga kaidah utama:
+
+1. Pertukaran hierarki posisi dan warna antara bangun luar dan bangun dalam: bangun luar yang semula berarsir hitam berpindah menjadi bangun dalam berarsir hitam, sedangkan bangun dalam yang semula putih membesar menjadi bangun luar berwarna putih. Pada pasangan kedua, persegi panjang menjadi bangun luar putih dan belah ketupat menjadi bangun dalam hitam.
+2. Pengurangan jumlah ruas garis penghubung di antara kedua bangun sebanyak satu garis (pada pasangan kedua dari tiga garis berkurang menjadi **dua ruas garis penghubung**).
+3. Pencerminan horizontal terhadap sumbu vertikal tengah yang membalik posisi garis penghubung dari sisi kanan ke sisi kiri.
+
+Jadi, gambar yang paling tepat adalah **persegi panjang putih di luar dengan belah ketupat hitam di dalam serta dua ruas garis penghubung**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan barisan empat gambar berikut yang membentuk pola perubahan berurutan:
+
+[GAMBAR: img/127MO/figural_serial_01.webp]
+
+Susunan elemen pada gambar kelima yang **paling tepat** untuk melanjutkan serial tersebut adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: D
+PEMBAHASAN: Lacak tiga komponen visual yang bergerak secara independen dari Gambar 1 hingga Gambar 4:
+
+1. Rotasi panah utama: sudut rotasi searah jarum jam bertambah secara bertingkat sebesar $+45^\circ$, $+90^\circ$, dan $+135^\circ$. Pada langkah keempat menuju Gambar 5, panah berotasi sebesar $+180^\circ$ sehingga menghadap ke arah **barat daya**.
+2. Pergerakan titik hitam: titik hitam pada bingkai segi delapan berpindah berlawanan arah jarum jam sebanyak dua sudut setiap langkahnya, sehingga pada Gambar 5 tiba di **sudut kanan bawah**.
+3. Jumlah bangun kecil di pusat: banyaknya bangun bertambah mengikuti deret Fibonacci ($1, 1, 2, 3$), sehingga suku kelima memuat $2 + 3 = 5$ bangun kecil.
+
+Jadi, susunan yang paling tepat adalah **panah utama menghadap barat daya, titik hitam di sudut kanan bawah, dan lima bangun kecil di pusat**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Amati pergeseran pola petak hitam dan tanda silang pada serial empat grid berukuran $4 \times 4$ berikut:
+
+[GAMBAR: img/127MO/figural_serial_02.webp]
+
+Konfigurasi grid kelima yang **paling tepat** melanjutkan pola tersebut adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: C
+PEMBAHASAN: Serial grid $4 \times 4$ tersebut diatur oleh dua mekanisme berulang:
+
+1. Pergeseran siklik vertikal: seluruh blok petak hitam bergeser turun satu baris pada setiap langkah (baris 1 $\to$ baris 2 $\to$ baris 3 $\to$ baris 4), sehingga pada Gambar 5 kembali menempati **baris pertama**.
+2. Alternasi diagonal tanda silang: tanda silang berpindah bergantian antara diagonal utama (kiri atas–kanan bawah pada gambar bernomor ganjil) dan diagonal sekunder (kanan atas–kiri bawah pada gambar bernomor genap), kecuali saat tertimpa blok hitam pada baris pertama yang memaksa tanda silang bergeser ke **pojok kanan atas dan pojok kiri bawah**.
+
+Jadi, konfigurasi yang paling tepat adalah **petak hitam penuh pada baris pertama serta tanda silang di pojok kanan atas dan pojok kiri bawah**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian empat bangun beraturan bertingkat dengan sektor berarsir dan simbol luar berikut:
+
+[GAMBAR: img/127MO/figural_serial_03.webp]
+
+Bentuk gambar kelima yang **paling tepat** untuk melengkapi serial di atas adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: E
+PEMBAHASAN: Analisis tiga pola perubahan bertahap dari suku pertama hingga keempat:
+
+1. Poligon luar: jumlah sisi bertambah satu setiap langkah (segitiga $\to$ segi empat $\to$ segi lima $\to$ segi enam), sehingga suku kelima merupakan **segi tujuh beraturan**.
+2. Pergeseran arsiran sektor: posisi dua sektor berarsir bergerak menyusuri keliling secara bergantian dengan langkah $+1$ sektor searah jarum jam, $-2$ sektor berlawanan arah, $+3$ sektor searah jarum jam, dan pada langkah kelima bergerak $-4$ sektor berlawanan arah hingga berhenti di **kiri atas**.
+3. Simbol luar sudut puncak: berganti bentuk setiap dua langkah (`+`, `+`, `×`, `×`), sehingga pada gambar kelima kembali menjadi **tanda tambah di luar sudut puncak**.
+
+Jadi, bentuk gambar kelima yang paling tepat adalah **segi tujuh beraturan dengan dua sektor berarsir di kiri atas dan tanda tambah di luar sudut puncak**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks figural berukuran $3 \times 3$ yang terdiri atas sembilan kotak berikut:
+
+[GAMBAR: img/127MO/figural_matriks_01.webp]
+
+Elemen visual yang **paling tepat** untuk mengisi kotak kosong pada baris ketiga kolom ketiga adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: B
+PEMBAHASAN: Penalaran matriks $3 \times 3$ tersebut menggabungkan dua kaidah yang berlaku serentak pada setiap baris dan kolom:
+
+1. Operasi beda simetrik (XOR visual) pada garis latar: garis pada kotak ketiga diperoleh dengan menggabungkan garis pada kotak pertama dan kotak kedua, lalu menghapus garis yang sama-sama muncul pada keduanya. Pada baris ketiga, garis horizontal yang beririsan saling menghilangkan sehingga menyisakan **dua garis tegak lurus membentuk tanda tambah**.
+2. Distribusi latin pada simbol pusat: setiap baris dan kolom wajib memuat tepat satu lingkaran, satu persegi, dan satu segitiga, serta masing-masing satu warna hitam, putih, dan berarsir diagonal. Karena baris ketiga sudah memiliki lingkaran hitam dan persegi putih, kotak terakhir wajib berisi **simbol segitiga berarsir diagonal di titik pusat**.
+
+Jadi, elemen visual yang paling tepat adalah **dua garis tegak lurus membentuk tanda tambah dengan simbol segitiga berarsir diagonal di titik pusat**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Cermati susunan sembilan konfigurasi geometris pada matriks $3 \times 3$ berikut:
+
+[GAMBAR: img/127MO/figural_matriks_02.webp]
+
+Konfigurasi yang **paling tepat** untuk melengkapi kotak pada pojok kanan bawah matriks tersebut adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: A
+PEMBAHASAN: Evaluasi pola transformasi mendatar pada setiap baris matriks $3 \times 3$:
+
+1. Orientasi bangun: kotak kolom kedua merupakan hasil rotasi $90^\circ$ berlawanan arah jarum jam dari kotak kolom pertama, sedangkan kotak kolom ketiga merupakan hasil pencerminan vertikal dari kotak kolom kedua. Pada baris ketiga, pencerminan vertikal kotak kedua menghasilkan **bangun berbentuk huruf L terbalik dengan ujung menghadap ke kiri bawah**.
+2. Jumlah dan posisi titik hitam: banyaknya titik hitam pada kotak kolom ketiga selalu merupakan selisih mutlak antara jumlah titik kotak kolom pertama ($5$) dan kotak kolom kedua ($2$), yaitu $|5 - 2| = 3$ titik, yang ditempatkan di **sisi luar** sudut siku-siku.
+
+Jadi, konfigurasi yang paling tepat adalah **bangun berbentuk huruf L terbalik dengan ujung menghadap ke kiri bawah dan tepat tiga titik hitam di sisi luar**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks $3 \times 3$ berikut yang memuat kombinasi bangun luar, sektor arsiran, dan ruas garis internal:
+
+[GAMBAR: img/127MO/figural_matriks_03.webp]
+
+Gambar yang **paling tepat** mengisi bagian yang kosong pada baris ketiga kolom ketiga adalah....
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: D
+PEMBAHASAN: Pola pada matriks $3 \times 3$ tersebut ditentukan oleh tiga aturan konstan pada setiap baris:
+
+1. Siklus bangun luar: setiap baris memuat tiga jenis bangun yang sama secara siklik (lingkaran, belah ketupat, dan segi enam). Karena baris ketiga sudah memuat lingkaran (kolom 1) dan belah ketupat (kolom 2), kolom ketiga wajib berupa **segi enam beraturan**.
+2. Rotasi sektor arsiran: posisi arsiran bergeser searah jarum jam sebesar $120^\circ$ dari kolom ke kolom (kiri $\to$ atas $\to$ **kanan**).
+3. Invarian jumlah ruas garis internal: total ruas garis internal pada setiap baris selalu berjumlah $15$. Pada baris ketiga, kotak pertama memuat $4$ garis dan kotak kedua memuat $6$ garis, sehingga kotak ketiga wajib memuat $15 - (4 + 6) = 5$ ruas garis internal.
+
+Jadi, gambar yang paling tepat adalah **segi enam beraturan dengan arsiran di sektor kanan dan total lima ruas garis internal**.
 ===
 KATEGORI: TKP
 SUB_KATEGORI: Pelayanan Publik
