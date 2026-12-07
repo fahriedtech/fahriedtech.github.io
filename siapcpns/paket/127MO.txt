@@ -660,6 +660,36 @@ Melalui rantai implikasi $H \to (E \land M)$ dan $M \to P$, beberapa usulan klas
 Jadi, simpulan yang sah adalah **beberapa usulan riset dari klaster energi terbarukan lolos uji kelayakan etik dan dikerjakan oleh tim peneliti berpengalaman publikasi internasional**.
 ===
 KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan dua premis berikut:
+
+- Semua pejabat fungsional yang diusulkan mengikuti uji kompetensi penjenjangan telah lulus evaluasi kinerja tahunan dan tidak sedang menjalani hukuman disiplin tingkat sedang maupun berat.
+- Sebagian koordinator tim kerja di direktorat perencanaan teknis tidak lulus evaluasi kinerja tahunan atau sedang menjalani hukuman disiplin tingkat sedang.
+
+Berdasarkan kedua premis di atas, simpulan yang **sah** secara deduktif adalah....
+A: sebagian koordinator tim kerja di direktorat perencanaan teknis tidak diusulkan mengikuti uji kompetensi penjenjangan
+B: semua koordinator tim kerja di direktorat perencanaan teknis tidak diusulkan mengikuti uji kompetensi penjenjangan
+C: sebagian pejabat fungsional yang tidak diusulkan mengikuti uji kompetensi penjenjangan merupakan koordinator tim kerja
+D: sebagian koordinator tim kerja di direktorat perencanaan teknis tetap diusulkan mengikuti uji kompetensi penjenjangan
+E: semua pejabat fungsional yang lulus evaluasi kinerja tahunan pasti diusulkan mengikuti uji kompetensi penjenjangan
+KUNCI: A
+PEMBAHASAN: Misalkan $U(x)$ adalah pejabat fungsional yang diusulkan mengikuti uji kompetensi penjenjangan, $E(x)$ adalah lulus evaluasi kinerja tahunan, $H(x)$ adalah sedang menjalani hukuman disiplin tingkat sedang atau berat, dan $K(x)$ adalah koordinator tim kerja di direktorat perencanaan teknis.
+
+1. Premis 1 berbentuk implikasi universal:
+$$ \forall x,\; U(x) \to \bigl(E(x) \land \neg H(x)\bigr) $$
+2. Premis 2 berbentuk pernyataan eksistensial:
+$$ \exists x,\; K(x) \land \bigl(\neg E(x) \lor H(x)\bigr) $$
+3. Berdasarkan hukum De Morgan, pernyataan $\neg E(x) \lor H(x)$ ekuivalen dengan $\neg\bigl(E(x) \land \neg H(x)\bigr)$. Melalui kaidah *modus tollens* terhadap Premis 1, setiap individu yang memenuhi $\neg\bigl(E(x) \land \neg H(x)\bigr)$ pasti memenuhi $\neg U(x)$.
+
+Dengan menggabungkan Premis 2 dan hasil *modus tollens* tersebut, diperoleh $\exists x,\; K(x) \land \neg U(x)$.
+
+- Opsi B keliru karena melakukan generalisasi berlebihan dari kuantor "sebagian" menjadi "semua".
+- Opsi C dan D tidak dapat disimpulkan karena kuantor eksistensial pada Premis 2 tidak menjamin keberadaan anggota himpunan yang berkebalikan.
+- Opsi E keliru karena membalik arah implikasi pada Premis 1 (*converse fallacy*).
+
+Jadi, simpulan yang sah secara deduktif adalah **sebagian koordinator tim kerja di direktorat perencanaan teknis tidak diusulkan mengikuti uji kompetensi penjenjangan**.
+===
+KATEGORI: TIU
 SUB_KATEGORI: Verbal - Penalaran Induktif
 SOAL: Tim evaluasi tata ruang mencatat efektivitas tiga jenis intervensi pengendalian banjir selama dua musim hujan di lima wilayah dengan karakteristik hidrologi serupa:
 
@@ -1014,6 +1044,118 @@ $$ 1.104 - 1.056 = 48 $$
 
 Jadi, nilai eksak operasi tersebut adalah **$48$**.
 ===
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| $1$ | $2$ | $3$ |
+| :---: | :---: | :---: |
+| $50$ | $70$ | $85$ |
+| $70$ | $110$ | $145$ |
+| $90$ | $P$ | $Q$ |
+
+Nilai $P$ dan $Q$ secara berturut-turut yang tepat untuk melengkapi tabel di atas adalah....
+A: $140$ dan $190$
+B: $145$ dan $200$
+C: $150$ dan $205$
+D: $155$ dan $210$
+E: $160$ dan $215$
+KUNCI: C
+PEMBAHASAN: Tabel tersebut memenuhi aturan operasi horizontal dua langkah sekaligus pola selisih vertikal yang konsisten:
+
+1. **Pola Horizontal** dari Kolom $1$ ($C_1$), Kolom $2$ ($C_2$), hingga Kolom $3$ ($C_3$) pada setiap baris:
+   - $C_2 = 2 \times C_1 - 30$
+   - $C_3 = \dfrac{3}{2} \times C_2 - 20$
+
+   Verifikasi pada Baris 1 dan Baris 2:
+   - Baris 1: $C_2 = 2(50) - 30 = 70$, kemudian $C_3 = \dfrac{3}{2}(70) - 20 = 105 - 20 = 85$ (cocok).
+   - Baris 2: $C_2 = 2(70) - 30 = 110$, kemudian $C_3 = \dfrac{3}{2}(110) - 20 = 165 - 20 = 145$ (cocok).
+
+   Terapkan pola yang sama pada **Baris 3** ($C_1 = 90$):
+$$ P = C_2 = 2(90) - 30 = 180 - 30 = 150 $$
+$$ Q = C_3 = \dfrac{3}{2}(150) - 20 = 225 - 20 = 205 $$
+
+2. **Verifikasi Pola Vertikal** (antarbaris dari atas ke bawah):
+   - Kolom $1$: $50,\; 70,\; 90$ (selisih konstan $+20$).
+   - Kolom $2$: $70,\; 110,\; 150$ (selisih konstan $+40$).
+   - Kolom $3$: $85,\; 145,\; 205$ (selisih konstan $+60$).
+
+Jadi, nilai $P$ dan $Q$ secara berturut-turut adalah **$150$ dan $205$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan hubungan operasi antarbilangan pada tabel tiga kolom berikut:
+
+| $1$ | $2$ | $3$ |
+| :---: | :---: | :---: |
+| $20$ | $60$ | $45$ |
+| $40$ | $50$ | $65$ |
+| $60$ | $80$ | $135$ |
+| $80$ | $P$ | $195$ |
+
+Nilai $P$ yang tepat untuk melengkapi baris terakhir tabel di atas adalah....
+A: $75$
+B: $80$
+C: $85$
+D: $90$
+E: $95$
+KUNCI: D
+PEMBAHASAN: Setiap baris pada tabel mengikuti aturan aljabar antarkolom yang menghubungkan Kolom $1$ ($C_1$) dan Kolom $2$ ($C_2$) untuk menghasilkan Kolom $3$ ($C_3$):
+
+$$ C_3 = \dfrac{C_1 \times C_2}{40} + 15 $$
+
+Verifikasi pada tiga baris pertama:
+
+- Baris 1: $\dfrac{20 \times 60}{40} + 15 = 30 + 15 = 45$ (cocok).
+- Baris 2: $\dfrac{40 \times 50}{40} + 15 = 50 + 15 = 65$ (cocok).
+- Baris 3: $\dfrac{60 \times 80}{40} + 15 = 120 + 15 = 135$ (cocok).
+
+Terapkan persamaan yang sama pada **Baris 4** ($C_1 = 80$, $C_2 = P$, dan $C_3 = 195$):
+
+$$ \dfrac{80 \times P}{40} + 15 = 195 $$
+$$ 2P + 15 = 195 $$
+$$ 2P = 180 \implies P = 90 $$
+
+Jadi, nilai $P$ yang tepat adalah **$90$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan silang pada tabel dua kolom berikut:
+
+| $X$ | $Y$ |
+| :---: | :---: |
+| $30$ | $20$ |
+| $40$ | $60$ |
+| $50$ | $80$ |
+| $100$ | $100$ |
+| $90$ | $200$ |
+| $220$ | $180$ |
+| $P$ | $Q$ |
+
+Nilai $P + Q$ yang tepat untuk melengkapi baris terakhir tabel di atas adalah....
+A: $610$
+B: $620$
+C: $630$
+D: $640$
+E: $650$
+KUNCI: A
+PEMBAHASAN: Tabel dua kolom tersebut dibentuk oleh dua larik diagonal silang (zig-zag) yang saling bersilangan dari Baris 1 hingga Baris 7:
+
+1. **Larik 1** ($X_1 \to Y_2 \to X_3 \to Y_4 \to X_5 \to Y_6 \to X_7$) menggunakan pola operasi bergantian $\times 2$ lalu $-10$:
+$$ 30 \xrightarrow{\times 2} 60 \xrightarrow{-10} 50 \xrightarrow{\times 2} 100 \xrightarrow{-10} 90 \xrightarrow{\times 2} 180 \xrightarrow{-10} P $$
+$$ P = 180 - 10 = 170 $$
+2. **Larik 2** ($Y_1 \to X_2 \to Y_3 \to X_4 \to Y_5 \to X_6 \to Y_7$) menggunakan pola operasi bergantian $+20$ lalu $\times 2$:
+$$ 20 \xrightarrow{+20} 40 \xrightarrow{\times 2} 80 \xrightarrow{+20} 100 \xrightarrow{\times 2} 200 \xrightarrow{+20} 220 \xrightarrow{\times 2} Q $$
+$$ Q = 220 \times 2 = 440 $$
+
+Pola ini juga terkonfirmasi secara mandiri pada baris-baris ganjil tiap kolom: Kolom $X$ ($30,\; 50,\; 90,\; 170$ berpola $+20,\; +40,\; +80$) dan Kolom $Y$ ($20,\; 80,\; 200,\; 440$ berpola $+60,\; +120,\; +240$).
+
+Hitung nilai $P + Q$:
+$$ P + Q = 170 + 440 = 610 $$
+
+Jadi, nilai $P + Q$ yang tepat adalah **$610$**.
+===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
 SOAL: Perhatikan tiga ekspresi kuantitatif berikut:
@@ -1234,6 +1376,37 @@ Perbandingan dengan kombinasi valid lainnya:
 - Opsi E: $2(\text{Rp}6.600.000) + 2(\text{Rp}4.500.000) + \text{Rp}2.400.000 = \text{Rp}24.600.000$.
 
 Jadi, kombinasi armada dengan biaya sewa paling murah adalah **$2$ Kontainer dan $1$ Truk Tronton**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Sebuah panitia rapat koordinasi nasional mengalokasikan konsumsi selama dua hari bagi peserta dari unit pusat dan unit daerah. Pada hari pertama, dana sebesar $\text{Rp}9.600.000$ habis digunakan untuk memesan paket konsumsi bagi $120$ peserta pusat dan $80$ peserta daerah, dengan harga paket peserta pusat $\text{Rp}15.000$ lebih mahal per orang dibandingkan harga paket peserta daerah. Pada hari kedua, jumlah peserta pusat berkurang $25\%$ dan jumlah peserta daerah bertambah $50\%$, sedangkan penyedia katering memberikan potongan harga sebesar $10\%$ untuk setiap jenis paket. Berapakah besar penghematan anggaran konsumsi pada hari kedua dibandingkan hari pertama?
+A: $\text{Rp}684.000$
+B: $\text{Rp}756.000$
+C: $\text{Rp}846.000$
+D: $\text{Rp}960.000$
+E: $\text{Rp}1.014.000$
+KUNCI: E
+PEMBAHASAN: Tentukan harga satuan masing-masing paket pada hari pertama terlebih dahulu, lalu hitung total pengeluaran pada hari kedua:
+
+1. Misalkan harga paket peserta daerah adalah $x$, sehingga harga paket peserta pusat adalah $x + 15.000$. Dari total pengeluaran hari pertama diperoleh:
+$$ 120(x + 15.000) + 80x = 9.600.000 $$
+$$ 200x + 1.800.000 = 9.600.000 $$
+$$ 200x = 7.800.000 \implies x = 39.000 $$
+   Dengan demikian, harga paket daerah adalah $\text{Rp}39.000$ dan harga paket pusat adalah $\text{Rp}39.000 + \text{Rp}15.000 = \text{Rp}54.000$.
+
+2. Hitung jumlah peserta pada hari kedua:
+$$ \text{Peserta pusat} = (100\% - 25\%) \times 120 = \dfrac{3}{4} \times 120 = 90\text{ orang} $$
+$$ \text{Peserta daerah} = (100\% + 50\%) \times 80 = \dfrac{3}{2} \times 80 = 120\text{ orang} $$
+
+3. Hitung harga paket setelah potongan $10\%$ (membayar $90\%$ dari harga awal) dan total biaya hari kedua:
+$$ \text{Paket pusat baru} = 90\% \times 54.000 = \text{Rp}48.600 $$
+$$ \text{Paket daerah baru} = 90\% \times 39.000 = \text{Rp}35.100 $$
+$$ \text{Total biaya hari kedua} = (90 \times 48.600) + (120 \times 35.100) = 4.374.000 + 4.212.000 = \text{Rp}8.586.000 $$
+
+4. Hitung besar penghematan anggaran pada hari kedua:
+$$ \text{Penghematan} = 9.600.000 - 8.586.000 = \text{Rp}1.014.000 $$
+
+Jadi, besar penghematan anggaran konsumsi pada hari kedua adalah **$\text{Rp}1.014.000$**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
@@ -1682,118 +1855,6 @@ PEMBAHASAN: Aspek **Profesionalisme** menguji keteguhan memegang prinsip objekti
 - Opsi A (skor 1) merupakan bentuk penyalahgunaan wewenang dan ketidakadilan nyata.
 
 Jadi, jawaban dengan skor tertinggi adalah **opsi B**.
-===
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Deret Angka
-SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
-
-| $1$ | $2$ | $3$ |
-| :---: | :---: | :---: |
-| $50$ | $70$ | $85$ |
-| $70$ | $110$ | $145$ |
-| $90$ | $P$ | $Q$ |
-
-Nilai $P$ dan $Q$ secara berturut-turut yang tepat untuk melengkapi tabel di atas adalah....
-A: $140$ dan $190$
-B: $145$ dan $200$
-C: $150$ dan $205$
-D: $155$ dan $210$
-E: $160$ dan $215$
-KUNCI: C
-PEMBAHASAN: Tabel tersebut memenuhi aturan operasi horizontal dua langkah sekaligus pola selisih vertikal yang konsisten:
-
-1. **Pola Horizontal** dari Kolom $1$ ($C_1$), Kolom $2$ ($C_2$), hingga Kolom $3$ ($C_3$) pada setiap baris:
-   - $C_2 = 2 \times C_1 - 30$
-   - $C_3 = \dfrac{3}{2} \times C_2 - 20$
-
-   Verifikasi pada Baris 1 dan Baris 2:
-   - Baris 1: $C_2 = 2(50) - 30 = 70$, kemudian $C_3 = \dfrac{3}{2}(70) - 20 = 105 - 20 = 85$ (cocok).
-   - Baris 2: $C_2 = 2(70) - 30 = 110$, kemudian $C_3 = \dfrac{3}{2}(110) - 20 = 165 - 20 = 145$ (cocok).
-
-   Terapkan pola yang sama pada **Baris 3** ($C_1 = 90$):
-$$ P = C_2 = 2(90) - 30 = 180 - 30 = 150 $$
-$$ Q = C_3 = \dfrac{3}{2}(150) - 20 = 225 - 20 = 205 $$
-
-2. **Verifikasi Pola Vertikal** (antarbaris dari atas ke bawah):
-   - Kolom $1$: $50,\; 70,\; 90$ (selisih konstan $+20$).
-   - Kolom $2$: $70,\; 110,\; 150$ (selisih konstan $+40$).
-   - Kolom $3$: $85,\; 145,\; 205$ (selisih konstan $+60$).
-
-Jadi, nilai $P$ dan $Q$ secara berturut-turut adalah **$150$ dan $205$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Deret Angka
-SOAL: Perhatikan hubungan operasi antarbilangan pada tabel tiga kolom berikut:
-
-| $1$ | $2$ | $3$ |
-| :---: | :---: | :---: |
-| $20$ | $60$ | $45$ |
-| $40$ | $50$ | $65$ |
-| $60$ | $80$ | $135$ |
-| $80$ | $P$ | $195$ |
-
-Nilai $P$ yang tepat untuk melengkapi baris terakhir tabel di atas adalah....
-A: $75$
-B: $80$
-C: $85$
-D: $90$
-E: $95$
-KUNCI: D
-PEMBAHASAN: Setiap baris pada tabel mengikuti aturan aljabar antarkolom yang menghubungkan Kolom $1$ ($C_1$) dan Kolom $2$ ($C_2$) untuk menghasilkan Kolom $3$ ($C_3$):
-
-$$ C_3 = \dfrac{C_1 \times C_2}{40} + 15 $$
-
-Verifikasi pada tiga baris pertama:
-
-- Baris 1: $\dfrac{20 \times 60}{40} + 15 = 30 + 15 = 45$ (cocok).
-- Baris 2: $\dfrac{40 \times 50}{40} + 15 = 50 + 15 = 65$ (cocok).
-- Baris 3: $\dfrac{60 \times 80}{40} + 15 = 120 + 15 = 135$ (cocok).
-
-Terapkan persamaan yang sama pada **Baris 4** ($C_1 = 80$, $C_2 = P$, dan $C_3 = 195$):
-
-$$ \dfrac{80 \times P}{40} + 15 = 195 $$
-$$ 2P + 15 = 195 $$
-$$ 2P = 180 \implies P = 90 $$
-
-Jadi, nilai $P$ yang tepat adalah **$90$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Deret Angka
-SOAL: Perhatikan pola bilangan silang pada tabel dua kolom berikut:
-
-| $X$ | $Y$ |
-| :---: | :---: |
-| $30$ | $20$ |
-| $40$ | $60$ |
-| $50$ | $80$ |
-| $100$ | $100$ |
-| $90$ | $200$ |
-| $220$ | $180$ |
-| $P$ | $Q$ |
-
-Nilai $P + Q$ yang tepat untuk melengkapi baris terakhir tabel di atas adalah....
-A: $610$
-B: $620$
-C: $630$
-D: $640$
-E: $650$
-KUNCI: A
-PEMBAHASAN: Tabel dua kolom tersebut dibentuk oleh dua larik diagonal silang (zig-zag) yang saling bersilangan dari Baris 1 hingga Baris 7:
-
-1. **Larik 1** ($X_1 \to Y_2 \to X_3 \to Y_4 \to X_5 \to Y_6 \to X_7$) menggunakan pola operasi bergantian $\times 2$ lalu $-10$:
-$$ 30 \xrightarrow{\times 2} 60 \xrightarrow{-10} 50 \xrightarrow{\times 2} 100 \xrightarrow{-10} 90 \xrightarrow{\times 2} 180 \xrightarrow{-10} P $$
-$$ P = 180 - 10 = 170 $$
-2. **Larik 2** ($Y_1 \to X_2 \to Y_3 \to X_4 \to Y_5 \to X_6 \to Y_7$) menggunakan pola operasi bergantian $+20$ lalu $\times 2$:
-$$ 20 \xrightarrow{+20} 40 \xrightarrow{\times 2} 80 \xrightarrow{+20} 100 \xrightarrow{\times 2} 200 \xrightarrow{+20} 220 \xrightarrow{\times 2} Q $$
-$$ Q = 220 \times 2 = 440 $$
-
-Pola ini juga terkonfirmasi secara mandiri pada baris-baris ganjil tiap kolom: Kolom $X$ ($30,\; 50,\; 90,\; 170$ berpola $+20,\; +40,\; +80$) dan Kolom $Y$ ($20,\; 80,\; 200,\; 440$ berpola $+60,\; +120,\; +240$).
-
-Hitung nilai $P + Q$:
-$$ P + Q = 170 + 440 = 610 $$
-
-Jadi, nilai $P + Q$ yang tepat adalah **$610$**.
 ===
 KATEGORI: TKP
 SUB_KATEGORI: Anti Radikalisme
