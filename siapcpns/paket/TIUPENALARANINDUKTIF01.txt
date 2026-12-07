@@ -1,4 +1,6 @@
-
+JUDUL: Drilling SKD TIU Penalaran Induktif
+DURASI: 100
+IZINKAN_REVIEW: true
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Verbal - Penalaran Induktif
