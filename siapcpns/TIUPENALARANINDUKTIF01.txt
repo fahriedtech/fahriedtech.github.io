@@ -1,0 +1,637 @@
+
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Audit kinerja lima dinas kependudukan di Provinsi X selama periode 2024–2026 mencatat rangkaian data berikut:
+
+- Dinas A, B, dan C yang memiliki kepadatan penduduk di atas $1.500\text{ jiwa/km}^2$ serta mengadopsi antrean biometrik terintegrasi dengan basis data pusat mengalami penurunan keluhan keterlambatan berkas sebesar $42\%$ hingga $51\%$.
+- Dinas D yang berkepadatan $1.800\text{ jiwa/km}^2$ menerapkan antrean biometrik tanpa integrasi basis data pusat sehingga keluhan hanya turun $6\%$.
+- Dinas E yang berkepadatan $320\text{ jiwa/km}^2$ tidak menerapkan antrean biometrik, tetapi tingkat keluhan tetap rendah di bawah $3\%$.
+
+Berdasarkan rangkaian pengamatan tersebut, generalisasi yang **paling berpeluang benar** adalah....
+A: seluruh dinas kependudukan di Provinsi X wajib memakai antrean biometrik agar keluhan turun drastis
+B: penerapan antrean biometrik tanpa integrasi data tidak memberikan pengaruh apa pun terhadap keluhan
+C: integrasi antrean biometrik dengan basis data pusat cenderung efektif menekan keluhan pada wilayah berkepadatan tinggi
+D: tingkat kepadatan penduduk merupakan satu-satunya faktor penentu tingginya keluhan layanan kependudukan
+E: setiap dinas yang mengintegrasikan basis data pusat dipastikan mengalami penurunan keluhan di atas $42\%$
+KUNCI: C
+PEMBAHASAN: Soal ini menguji **Generalisasi** bersyarat dengan beberapa variabel kontrol. Perbandingan Dinas A, B, C terhadap Dinas D menunjukkan bahwa antrean biometrik baru berdampak besar jika disertai integrasi basis data pusat pada wilayah padat penduduk, sedangkan Dinas E menunjukkan wilayah berkepadatan rendah tidak memerlukan mekanisme tersebut untuk menjaga keluhan tetap rendah.
+
+- Opsi A keliru karena melakukan overgeneralisasi terhadap seluruh dinas (bertentangan dengan kasus Dinas E).
+- Opsi B keliru karena memakai klaim mutlak "tidak memberikan pengaruh apa pun", padahal Dinas D tetap mencatat penurunan $6\%$.
+- Opsi D keliru karena klaim "satu-satunya faktor" tidak didukung data.
+- Opsi E keliru karena menggunakan klaim kepastian mutlak ("dipastikan di atas $42\%$").
+
+Jadi, generalisasi yang paling berpeluang benar adalah **integrasi antrean biometrik dengan basis data pusat cenderung efektif menekan keluhan pada wilayah berkepadatan tinggi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Kota Pelabuhan K dan Kota Industri L sama-sama mengandalkan satu koridor tol utama menuju pusat logistik, memiliki rasio kendaraan berat di atas $35\%$ pada jam sibuk, serta menerapkan tarif tol datar sepanjang hari. Ketika Kota K memberlakukan skema tarif dinamis yang menaikkan biaya sebesar $60\%$ pada pukul $06.00$–$09.00$ dan memberikan diskon $40\%$ pada pukul $22.00$–$04.00$, volume kendaraan berat pada jam sibuk pagi turun $38\%$ dan rata-rata waktu tempuh membaik $27\%$ dalam enam bulan. Sementara itu, Kota L memiliki jumlah penduduk dua kali lebih banyak dari Kota K dan baru saja mengesahkan skema tarif dinamis yang identik.
+
+Jika tidak ada perubahan infrastruktur baru di Kota L, simpulan analogi induktif yang **paling berpeluang benar** adalah....
+A: rata-rata waktu tempuh di koridor tol Kota L dipastikan membaik tepat sebesar $27\%$ dalam enam bulan
+B: kebijakan tarif dinamis di Kota L tidak akan berdampak karena jumlah penduduknya dua kali lipat Kota K
+C: seluruh kendaraan berat di Kota L akan berhenti melintas pada pukul $06.00$–$09.00$ demi menghindari kenaikan tarif
+D: pendapatan operator tol di Kota L pasti meningkat dua kali lipat dibandingkan pendapatan operator tol Kota K
+E: penerapan tarif dinamis di Kota L berpotensi mengalihkan sebagian arus kendaraan berat ke jam malam dan mengurangi kepadatan pagi
+KUNCI: E
+PEMBAHASAN: Soal ini menguji **Analogi Induktif**. Kota K dan Kota L memiliki tiga kesamaan struktural yang relevan secara langsung dengan mekanisme kebijakan (satu koridor tol logistik, rasio kendaraan berat $>35\%$, dan tarif awal datar), sedangkan perbedaan jumlah penduduk merupakan variabel permukaan yang tidak meniadakan mekanisme insentif tarif bagi angkutan barang.
+
+- Opsi A dan D keliru karena memuat klaim kepastian numerik mutlak ("dipastikan tepat $27\%$", "pasti meningkat dua kali lipat").
+- Opsi B keliru karena mengabaikan kesamaan mekanisme struktural yang sangat kuat antara kedua kota.
+- Opsi C keliru karena menggunakan kata ekstrem "seluruh" yang melampaui hasil empiris di Kota K ($38\%$).
+
+Jadi, simpulan analogi induktif yang paling berpeluang benar adalah **penerapan tarif dinamis di Kota L berpotensi mengalihkan sebagian arus kendaraan berat ke jam malam dan mengurangi kepadatan pagi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Dalam ekosistem pertanian lahan basah di Kabupaten M, keberadaan burung pemangsa alami secara langsung menekan populasi tikus sawah agar tetap di bawah ambang batas kerusakan. Namun, penggunaan pestisida organofosfat dosis tinggi secara berulang terbukti menurunkan tingkat penetasan telur burung pemangsa hingga $70\%$ dalam dua musim tanam. Apabila populasi tikus sawah meningkat lebih dari tiga kali lipat, kehilangan hasil gabah petani melonjak dan memaksa kelompok tani menaikkan anggaran benih ulang pada musim berikutnya. Tahun ini, mayoritas kecamatan sentra padi di Kabupaten M beralih menggunakan pestisida organofosfat dosis tinggi secara serentak untuk mengejar target panen cepat.
+
+Dampak jangka menengah yang **paling berpeluang terjadi** di Kabupaten M adalah....
+A: seluruh petani di Kabupaten M mengalami gagal panen total pada musim tanam pertama
+B: meningkatnya populasi tikus sawah yang diikuti naiknya risiko kerugian panen dan biaya tanam ulang petani
+C: punahnya seluruh spesies burung di Kabupaten M dalam waktu kurang dari satu musim tanam
+D: menurunnya harga gabah nasional secara drastis akibat kelebihan pasokan dari target panen cepat
+E: berkurangnya ketergantungan petani terhadap pestisida kimia karena hama tikus hilang dengan sendirinya
+KUNCI: B
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Sebab ke Akibat)** berantai: penggunaan pestisida organofosfat dosis tinggi $\rightarrow$ penetasan telur burung pemangsa turun drastis $\rightarrow$ predator tikus berkurang sehingga populasi tikus meningkat $\rightarrow$ risiko kehilangan hasil panen dan anggaran benih ulang naik.
+
+- Opsi A dan C keliru karena mengandung klaim ekstrem ("seluruh petani", "gagal panen total", "punahnya seluruh spesies") serta tidak sesuai dengan rentang waktu efek dalam teks (dua musim tanam).
+- Opsi D keliru karena melompat ke skala harga nasional dan bertentangan dengan potensi lonjakan kehilangan hasil gabah.
+- Opsi E keliru karena membalik arah hubungan kausal pada teks.
+
+Jadi, dampak jangka menengah yang paling berpeluang terjadi adalah **meningkatnya populasi tikus sawah yang diikuti naiknya risiko kerugian panen dan biaya tanam ulang petani**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sepanjang kuartal ketiga, empat rumah sakit rujukan tipe B di wilayah yang sama mengalami lonjakan waktu tunggu resep farmasi rawat jalan hingga lebih dari $90$ menit, padahal sebelumnya rata-rata hanya $25$ menit. Investigasi awal mencatat data komparatif berikut:
+
+- Jumlah pasien harian di keempat rumah sakit relatif stabil dibandingkan kuartal sebelumnya.
+- Dua rumah sakit mengganti kepala instalasi farmasi, sedangkan dua lainnya tetap menggunakan struktur lama.
+- Seluruh rumah sakit baru saja memigrasi sistem peresepan elektronik ke versi baru yang mewajibkan verifikasi manual berlapis oleh dua apoteker untuk setiap resep racikan.
+- Ketersediaan stok obat generik di tiga rumah sakit berada pada kondisi aman di atas $95\%$.
+
+Berdasarkan bukti tersebut, penyebab utama yang **paling berpeluang memicu** lonjakan waktu tunggu resep adalah....
+A: lonjakan mendadak jumlah kunjungan pasien rawat jalan sepanjang kuartal ketiga
+B: pergantian kepala instalasi farmasi yang memicu ketidakstabilan manajemen operasional
+C: kelangkaan stok obat generik secara merata di seluruh rumah sakit rujukan tipe B
+D: prosedur verifikasi manual berlapis pada sistem peresepan elektronik versi baru
+E: menurunnya kompetensi teknis para apoteker dalam meracik obat secara konvensional
+KUNCI: D
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Akibat ke Sebab)** menggunakan metode eliminasi variabel (*method of agreement/difference*). Lonjakan waktu tunggu terjadi di keempat rumah sakit secara serentak, sehingga penyebab utamanya haruslah faktor baru yang hadir secara konsisten di keempat rumah sakit tersebut.
+
+- Opsi A gugur karena jumlah pasien harian tercatat relatif stabil.
+- Opsi B gugur karena pergantian kepala instalasi hanya terjadi di dua dari empat rumah sakit.
+- Opsi C gugur karena stok obat generik di tiga rumah sakit berada di atas $95\%$.
+- Opsi E merupakan asumsi di luar bukti investigasi.
+
+Jadi, penyebab utama yang paling berpeluang memicu lonjakan waktu tunggu adalah **prosedur verifikasi manual berlapis pada sistem peresepan elektronik versi baru**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Data iklim dan ekonomi pesisir di Kepulauan N selama dua dekade menunjukkan bahwa fenomena kenaikan suhu permukaan laut di atas $1{,}8^\circ\text{C}$ dari normal selalu memicu pemutihan terumbu karang secara luas sekaligus menurunkan kadar oksigen terlarut di perairan dangkal. Penurunan oksigen terlarut tersebut secara konsisten mendorong migrasi ikan pelagis menjauh dari zona tangkap tradisional nelayan. Pada awal bulan ini, tim peneliti kelautan melaporkan terjadinya pemutihan terumbu karang yang meluas di hampir seluruh perairan dangkal Kepulauan N.
+
+Berdasarkan pola kausalitas akibat ke akibat tersebut, kejadian lain yang **paling berpeluang teramati** dalam waktu dekat adalah....
+A: berkurangnya hasil tangkapan ikan pelagis nelayan tradisional akibat pergeseran zona migrasi ikan
+B: pemutihan terumbu karang secara langsung membunuh seluruh ikan pelagis di perairan laut dalam
+C: peningkatan kadar oksigen terlarut di perairan dangkal karena berkurangnya organisme karang
+D: penurunan suhu permukaan laut secara drastis sebagai mekanisme pemulihan alami terumbu karang
+E: peralihan seluruh nelayan Kepulauan N menjadi petani darat dalam kurun waktu kurang dari sebulan
+KUNCI: A
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Akibat ke Akibat)** yang berangkat dari satu sebab bersama (*common cause*). Meluasnya pemutihan terumbu karang (Akibat 1) menjadi indikator kuat terjadinya kenaikan suhu permukaan laut (Sebab Bersama), yang secara konsisten juga menurunkan kadar oksigen terlarut dan mendorong migrasi ikan pelagis menjauh dari zona tangkap tradisional (Akibat 2).
+
+- Opsi B keliru karena menganggap Akibat 1 membunuh ikan secara langsung serta salah sasaran lokasi ("laut dalam").
+- Opsi C dan D bertentangan dengan mekanisme sebab-akibat yang dijelaskan dalam teks.
+- Opsi E merupakan asumsi ekstrem yang berada di luar bukti data.
+
+Jadi, kejadian lain yang paling berpeluang teramati adalah **berkurangnya hasil tangkapan ikan pelagis nelayan tradisional akibat pergeseran zona migrasi ikan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Manajemen sebuah perusahaan logistik mengklaim bahwa penerapan sistem kerja empat hari seminggu dengan jam kerja terkompresi merupakan faktor utama yang meningkatkan ketepatan waktu pengiriman paket sebesar $18\%$ selama enam bulan uji coba. Klaim tersebut didasarkan pada perbandingan langsung performa pengiriman sebelum dan sesudah kebijakan diterapkan di seluruh cabang wilayah barat.
+
+Manakah pernyataan berikut yang **paling memperkuat** klaim manajemen perusahaan logistik tersebut?
+A: Sebagian besar kurir menyatakan merasa lebih bahagia sejak jadwal kerja empat hari diterapkan.
+B: Perusahaan pesaing di sektor ritel daring juga mulai mengkaji penerapan sistem kerja empat hari.
+C: Volume total pengiriman paket di wilayah barat mengalami penurunan tajam selama enam bulan uji coba.
+D: Jumlah armada kendaraan baru di seluruh cabang wilayah barat ditambah $30\%$ tepat saat uji coba dimulai.
+E: Cabang di wilayah timur dengan beban paket dan armada setara yang tetap bekerja lima hari tidak mengalami peningkatan ketepatan pengiriman.
+KUNCI: E
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Memperkuat Argumen)**. Klaim kausal manajemen paling kuat dibuktikan apabila terdapat kelompok pembanding (*control group*) yang memiliki kondisi setara tetapi tidak menerima perlakuan kebijakan tersebut, sehingga faktor eksternal atau musiman dapat disingkirkan.
+
+- Opsi A terlalu subjektif karena kebahagiaan tidak otomatis membuktikan hubungan sebab-akibat dengan ketepatan pengiriman.
+- Opsi B tidak relevan dengan validitas kinerja internal perusahaan.
+- Opsi C dan D justru **memperlemah** klaim karena memunculkan penyebab alternatif (beban paket menurun atau armada bertambah $30\%$).
+
+Jadi, pernyataan yang paling memperkuat klaim manajemen adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah studi internal di sepuluh sekolah menengah menyimpulkan bahwa mewajibkan siswa mengikuti klub debat secara signifikan meningkatkan kemampuan penulisan esai akademik. Kesimpulan ini diambil setelah peneliti menemukan bahwa rata-rata nilai esai siswa yang tergabung dalam klub debat lebih tinggi $22$ poin dibandingkan siswa yang tidak mengikuti klub debat pada akhir semester.
+
+Manakah pernyataan berikut yang **paling memperlemah** kesimpulan studi tersebut?
+A: Siswa yang mengikuti klub debat rata-rata menghabiskan waktu dua jam lebih banyak di sekolah setiap pekan.
+B: Beberapa guru pembina klub debat juga mengajar mata pelajaran bahasa Indonesia di sekolah tersebut.
+C: Hanya siswa yang sudah memiliki nilai literasi dan menulis pada peringkat $15\%$ teratas yang diizinkan mendaftar klub debat.
+D: Tidak semua sekolah menengah di kota tersebut memiliki fasilitas ruang khusus untuk kegiatan ekstrakurikuler debat.
+E: Sebagian siswa anggota klub debat juga meraih prestasi pada kompetisi pidato tingkat provinsi.
+KUNCI: C
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Memperlemah Argumen)** dengan membongkar bias seleksi (*selection bias*). Studi menyimpulkan bahwa klub debat *menyebabkan* tingginya nilai esai. Jika sejak awal hanya siswa pada peringkat $15\%$ teratas dalam literasi dan menulis yang boleh mendaftar, maka selisih $22$ poin tersebut sangat mungkin berasal dari kemampuan awal siswa, bukan dampak klub debat.
+
+- Opsi A, B, dan E tidak meruntuhkan klaim kausal utama studi.
+- Opsi D tidak relevan karena studi hanya mengevaluasi sepuluh sekolah yang sudah memiliki klub debat.
+
+Jadi, pernyataan yang paling memperlemah kesimpulan studi adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Laporan anggaran tahunan Dinas Pendidikan Kota P mencatat bahwa total alokasi dana pendidikan meningkat sebesar $10\%$ dari tahun 2025 ke tahun 2026. Pada tahun 2025, pos belanja pemeliharaan laboratorium mengambil porsi tepat $20\%$ dari total anggaran. Pada tahun 2026, porsi pos belanja pemeliharaan laboratorium turun menjadi $18\%$ dari total anggaran baru. Sementara itu, tidak ada pengalihan sisa anggaran dari tahun sebelumnya ke pos pemeliharaan laboratorium.
+
+Berdasarkan laporan tersebut, manakah pernyataan berikut yang **pasti benar**?
+A: Nilai nominal dana pemeliharaan laboratorium pada tahun 2026 lebih kecil dibandingkan tahun 2025.
+B: Kualitas fasilitas laboratorium di seluruh sekolah Kota P akan menurun pada tahun 2026.
+C: Selisih nominal antara total anggaran tahun 2026 dan tahun 2025 lebih besar daripada dana laboratorium tahun 2025.
+D: Pos belanja gaji guru di Kota P mengalami kenaikan persentase porsi pada tahun 2026.
+E: Jumlah sekolah yang menerima dana pemeliharaan laboratorium pada tahun 2026 berkurang dibandingkan tahun 2025.
+KUNCI: A
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Pasti Benar)** dengan memadukan penalaran verbal dan kuantitatif. Misalkan total anggaran tahun 2025 adalah $A$ (dengan $A > 0$):
+$$ \text{Dana Lab}_{2025} = 20\% \times A = 0{,}20A $$
+$$ \text{Total Anggaran}_{2026} = 110\% \times A = 1{,}10A $$
+$$ \text{Dana Lab}_{2026} = 18\% \times 1{,}10A = 0{,}198A $$
+
+Karena $0{,}198A < 0{,}20A$, maka nilai nominal dana pemeliharaan laboratorium tahun 2026 **pasti lebih kecil** daripada tahun 2025.
+
+- Opsi B hanya **mungkin benar** karena kualitas fasilitas belum tentu turun jika terjadi efisiensi belanja.
+- Opsi C **pasti salah** karena selisih total anggaran adalah $0{,}10A$, yang lebih kecil dari dana laboratorium 2025 ($0{,}20A$).
+- Opsi D dan E **tidak dapat dinilai** karena rincian pos gaji guru dan jumlah sekolah tidak dimuat dalam laporan.
+
+Jadi, pernyataan yang pasti benar adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Selama tiga tahun berturut-turut, setiap cabang koperasi simpan pinjam di Provinsi R yang menyediakan layanan pendampingan usaha mikro mencatatkan rasio kredit macet di bawah $2\%$. Sebaliknya, cabang yang tidak menyediakan layanan pendampingan memiliki rata-rata rasio kredit macet sebesar $6{,}5\%$. Pada tahun ini, Cabang S yang sebelumnya tidak memiliki layanan pendampingan melaporkan penurunan rasio kredit macet dari $7\%$ menjadi $1{,}9\%$. Seorang pengamat menyimpulkan bahwa Cabang S telah mulai menyediakan layanan pendampingan usaha mikro pada tahun ini.
+
+Berdasarkan informasi di atas, evaluasi yang **paling tepat** terhadap kualitas simpulan pengamat tersebut adalah....
+A: simpulan tersebut pasti benar karena hanya cabang dengan layanan pendampingan yang mampu menekan kredit macet di bawah $2\%$
+B: simpulan tersebut pasti salah karena Cabang S sebelumnya tercatat tidak memiliki layanan pendampingan usaha mikro
+C: simpulan tersebut tidak relevan karena data koperasi tidak berkaitan dengan kinerja rasio kredit macet Cabang S
+D: simpulan tersebut mungkin benar karena selaras dengan pola data, tetapi masih terbuka kemungkinan faktor lain yang menurunkan kredit macet Cabang S
+E: simpulan tersebut tidak dapat dinilai sama sekali karena teks tidak memuat angka rasio kredit macet cabang pendampingan
+KUNCI: D
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Mungkin Benar)**. Pola premis berbentuk "Jika ada pendampingan ($P$), maka kredit macet $<2\%$ ($Q$)". Ketika ditemukan fakta $Q$ terjadi pada Cabang S ($1{,}9\%$), menyimpulkan $P$ (afirmasi konsekuen) tidak sah secara mutlak karena teks tidak menyatakan bahwa pendampingan adalah *satu-satunya* cara menekan kredit macet (bisa saja karena pengetatan seleksi agunan atau perbaikan ekonomi lokal). Namun, karena selaras dengan pola data tiga tahun terakhir, simpulan tersebut berstatus **mungkin benar**.
+
+- Opsi A keliru karena menambahkan kata mutlak "hanya" yang tidak ada di teks.
+- Opsi B keliru karena kondisi masa lalu tidak menutup kemungkinan perubahan kebijakan pada tahun ini.
+- Opsi C dan E keliru karena bertentangan langsung dengan data eksplisit yang tersedia dalam teks.
+
+Jadi, evaluasi yang paling tepat adalah **simpulan tersebut mungkin benar karena selaras dengan pola data, tetapi masih terbuka kemungkinan faktor lain yang menurunkan kredit macet Cabang S**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Survei transportasi urban di Kota Q melibatkan $2.000$ responden pekerja komuter. Sebanyak $60\%$ responden menggunakan kendaraan pribadi, $30\%$ menggunakan kereta komuter, dan sisanya menggunakan bus kota. Tidak ada responden yang tercatat pada lebih dari satu kategori moda utama. Di antara pengguna kereta komuter, tepat $40\%$ mengeluhkan keterlambatan jadwal pada jam sibuk sore. Sementara itu, tingkat kepuasan pengguna bus kota terhadap ketepatan waktu mencapai $85\%$.
+
+Berdasarkan data survei tersebut, manakah pernyataan berikut yang kebenarannya **tidak dapat dinilai**?
+A: Jumlah responden pengguna bus kota dalam survei tersebut adalah $200$ orang.
+B: Mayoritas responden pengguna kendaraan pribadi merasa puas dengan kelancaran lalu lintas pada jam sibuk sore.
+C: Banyaknya pengguna kereta komuter yang mengeluhkan keterlambatan jadwal melebihi jumlah total pengguna bus kota.
+D: Jumlah responden pengguna kendaraan pribadi lebih sedikit daripada gabungan pengguna kereta komuter dan bus kota.
+E: Lebih dari separuh pengguna kereta komuter mengeluhkan keterlambatan jadwal pada jam sibuk sore.
+KUNCI: B
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Tidak Dapat Dinilai)** dengan memverifikasi seluruh data numerik yang tersedia:
+$$ \text{Kendaraan Pribadi} = 60\% \times 2.000 = 1.200\text{ orang} $$
+$$ \text{Kereta Komuter} = 30\% \times 2.000 = 600\text{ orang} $$
+$$ \text{Bus Kota} = 10\% \times 2.000 = 200\text{ orang} $$
+$$ \text{Pengguna Kereta Mengeluh} = 40\% \times 600 = 240\text{ orang} $$
+
+- Opsi A **pasti benar** karena $10\% \times 2.000 = 200$ orang.
+- Opsi B **tidak dapat dinilai** karena teks sama sekali tidak menyajikan data mengenai tingkat kepuasan atau keluhan pengguna kendaraan pribadi terhadap kelancaran lalu lintas.
+- Opsi C **pasti benar** karena $240 > 200$.
+- Opsi D **pasti salah** karena $1.200 > (600 + 200) = 800$.
+- Opsi E **pasti salah** karena yang mengeluh tepat $40\%$, bukan lebih dari $50\%$.
+
+Jadi, pernyataan yang kebenarannya tidak dapat dinilai adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Evaluasi program peremajaan pasar tradisional di lima kabupaten sepanjang tahun 2025–2026 menghasilkan catatan sebagai berikut:
+
+- Kabupaten P dan Q merenovasi bangunan pasar sekaligus memindahkan terminal angkutan desa tepat di sisi pasar, sehingga omzet pedagang harian naik sebesar $34\%$ hingga $41\%$.
+- Kabupaten R merenovasi bangunan pasar dengan standar fisik serupa, tetapi memindahkan terminal angkutan desa sejauh $3\text{ km}$ dari pasar; omzet pedagang justru turun $12\%$.
+- Kabupaten S tidak merenovasi bangunan pasar, namun membangun halte terpadu di depan pasar sehingga omzet pedagang naik $15\%$.
+- Kabupaten T merenovasi pasar di kawasan perumahan elit yang tidak dilalui angkutan desa, dan omzet pedagang hanya naik $4\%$.
+
+Berdasarkan rangkaian data tersebut, generalisasi yang **paling berpeluang benar** adalah....
+A: renovasi fisik bangunan pasar merupakan syarat mutlak agar omzet pedagang tradisional tidak menurun
+B: kedekatan akses transportasi umum cenderung berperan krusial dalam mendorong efektivitas kenaikan omzet pasar tradisional
+C: pemindahan terminal angkutan desa sejauh $3\text{ km}$ pasti menyebabkan seluruh pedagang pasar mengalami kebangkrutan
+D: setiap pasar tradisional yang tidak memiliki akses angkutan desa dipastikan mengalami penurunan omzet harian
+E: pembangunan halte terpadu tanpa renovasi bangunan selalu menghasilkan kenaikan omzet lebih tinggi daripada renovasi fisik
+KUNCI: B
+PEMBAHASAN: Soal ini menguji **Generalisasi** dengan membandingkan variabel renovasi fisik dan akses transportasi umum. Pada Kabupaten P, Q, dan S, kedekatan akses angkutan umum (terminal/halte) secara konsisten berkorelasi dengan kenaikan omzet ($15\%$ hingga $41\%$). Sebaliknya, ketika akses angkutan dijauhkan (Kabupaten R) atau tidak ada (Kabupaten T), renovasi fisik saja tidak mampu mendongkrak omzet secara signifikan.
+
+- Opsi A keliru karena Kabupaten S membuktikan omzet tetap naik $15\%$ tanpa renovasi fisik.
+- Opsi C keliru karena mengandung klaim ekstrem ("pasti", "seluruh pedagang", "kebangkrutan").
+- Opsi D keliru karena Kabupaten T tidak dilalui angkutan desa, namun omzetnya tetap naik $4\%$ (tidak turun).
+- Opsi E keliru karena Kabupaten P dan Q (renovasi + akses) mencatat kenaikan $34\%$–$41\%$, jauh lebih tinggi daripada Kabupaten S ($15\%$).
+
+Jadi, generalisasi yang paling berpeluang benar adalah **kedekatan akses transportasi umum cenderung berperan krusial dalam mendorong efektivitas kenaikan omzet pasar tradisional**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sistem penyediaan air bersih di Wilayah Hulu X dan Wilayah Hulu Y sama-sama bertumpu pada satu bendungan utama, memiliki tingkat kebocoran pipa distribusi di atas $30\%$, serta menerapkan tarif air progresif rendah bagi pelanggan rumah tangga. Saat Wilayah X memasang sensor tekanan pintar untuk mendeteksi kebocoran secara *real-time* tanpa membangun bendungan baru, kehilangan air turun $24\%$ dan pasokan musim kemarau tetap stabil selama delapan bulan. Wilayah Y memiliki luas wilayah administratif tiga kali lebih besar dari Wilayah X, namun memiliki panjang jaringan pipa distribusi yang hampir setara dan baru saja menyetujui pemasangan sensor tekanan pintar serupa.
+
+Apabila pola curah hujan tahun depan di Wilayah Y berada pada level normal, simpulan analogi induktif yang **paling berpeluang benar** adalah....
+A: tingkat kehilangan air di Wilayah Y dipastikan turun tepat sebesar $24\%$ dalam waktu kurang dari enam bulan
+B: pemasangan sensor tekanan pintar di Wilayah Y tidak akan efektif karena luas wilayah administratifnya tiga kali lebih besar
+C: Wilayah Y tidak lagi memerlukan pemeliharaan bendungan utama setelah seluruh sensor tekanan pintar aktif
+D: pemasangan sensor tekanan pintar di Wilayah Y berpotensi menekan tingkat kebocoran dan menjaga stabilitas pasokan musim kemarau
+E: tarif air pelanggan rumah tangga di Wilayah Y pasti akan diturunkan sebesar $30\%$ setelah kebocoran teratasi
+KUNCI: D
+PEMBAHASAN: Soal ini menguji **Analogi Induktif** dengan membedakan kesamaan struktural yang relevan dan perbedaan permukaan. Wilayah X dan Y memiliki kesamaan pada variabel kunci yang menentukan kinerja sensor: satu bendungan utama, kebocoran $>30\%$, dan panjang jaringan pipa yang hampir setara. Perbedaan luas wilayah administratif bersifat permukaan karena panjang jaringan pipanya setara.
+
+- Opsi A dan E keliru karena menggunakan klaim kepastian angka mutlak ("dipastikan tepat $24\%$", "pasti diturunkan $30\%$").
+- Opsi B keliru karena terjebak pada perbedaan permukaan (luas administratif) dan mengabaikan kesamaan panjang jaringan pipa.
+- Opsi C keliru karena sensor kebocoran pipa tidak menghilangkan kebutuhan pemeliharaan bendungan.
+
+Jadi, simpulan analogi induktif yang paling berpeluang benar adalah **pemasangan sensor tekanan pintar di Wilayah Y berpotensi menekan tingkat kebocoran dan menjaga stabilitas pasokan musim kemarau**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Pada sistem pengadaan barang elektronik instansi pemerintah, kebijakan pemotongan waktu verifikasi faktur dari $14$ hari menjadi $3$ hari kerja terbukti mempercepat arus kas pemasok kecil. Namun, apabila pemotongan waktu verifikasi tersebut dilakukan tanpa memperluas kapasitas sistem audit otomatis, tingkat kesalahan pencocokan spesifikasi barang oleh petugas meningkat hingga empat kali lipat. Lonjakan kesalahan pencocokan spesifikasi secara langsung memicu tingginya temuan audit eksternal yang berujung pada penundaan pencairan anggaran unit kerja pada triwulan berikutnya. Bulan ini, sepuluh kementerian memangkas batas waktu verifikasi faktur menjadi $3$ hari kerja secara serentak, sementara peningkatan kapasitas sistem audit otomatis baru dijadwalkan beroperasi tahun depan.
+
+Dampak yang **paling berpeluang terjadi** pada kesepuluh kementerian tersebut adalah....
+A: meningkatnya kesalahan pencocokan spesifikasi yang berisiko memicu temuan audit eksternal dan penundaan pencairan anggaran triwulan berikutnya
+B: seluruh pemasok kecil di kesepuluh kementerian tersebut mengalami kebangkrutan akibat penundaan pembayaran faktur
+C: kapasitas sistem audit otomatis akan beroperasi lebih cepat dari jadwal karena tingginya tekanan beban verifikasi
+D: berkurangnya jumlah temuan audit eksternal karena seluruh faktur telah diverifikasi dalam waktu tiga hari kerja
+E: penghapusan permanen seluruh prosedur verifikasi faktur pada tahun anggaran mendatang
+KUNCI: A
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Sebab ke Akibat)** berantai: pemangkasan waktu verifikasi menjadi $3$ hari tanpa perluasan audit otomatis $\rightarrow$ kesalahan pencocokan spesifikasi melonjak $\rightarrow$ temuan audit eksternal meningkat $\rightarrow$ pencairan anggaran unit kerja pada triwulan berikutnya berisiko tertunda.
+
+- Opsi B keliru karena bertentangan dengan premis bahwa percepatan verifikasi justru mempercepat arus kas pemasok kecil, serta memakai kata ekstrem "seluruh".
+- Opsi C dan E merupakan spekulasi di luar rantai kausal teks.
+- Opsi D membalik arah hubungan sebab-akibat yang dinyatakan dalam premis.
+
+Jadi, dampak yang paling berpeluang terjadi adalah **meningkatnya kesalahan pencocokan spesifikasi yang berisiko memicu temuan audit eksternal dan penundaan pencairan anggaran triwulan berikutnya**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Dalam dua bulan terakhir, lima cabang bank daerah di wilayah pesisir melaporkan lonjakan transaksi gagal pada mesin ATM sebesar $65\%$ dibandingkan rata-rata bulanan sebelumnya. Tim teknis melakukan penelusuran dan mencatat empat temuan berikut:
+
+- Hanya dua cabang yang baru saja mengganti vendor penyedia jaringan fiber optik.
+- Jumlah total nasabah yang bertransaksi di kelima cabang relatif tidak berubah dibandingkan bulan-bulan sebelumnya.
+- Tiga cabang mengalami pemadaman listrik singkat, sedangkan dua cabang lainnya memiliki pasokan listrik cadangan tanpa gangguan.
+- Kelima cabang baru saja memperbarui perangkat lunak keamanan kartu cip ke versi `v4.2` yang belum kompatibel penuh dengan kartu lama terbitan sebelum tahun 2022.
+
+Berdasarkan data penelusuran tersebut, penyebab utama yang **paling berpeluang memicu** lonjakan transaksi gagal di kelima cabang adalah....
+A: pergantian vendor penyedia jaringan fiber optik pada sebagian cabang bank daerah
+B: lonjakan volume transaksi nasabah yang melampaui kapasitas harian mesin ATM
+C: gangguan pasokan listrik yang terjadi secara merata di seluruh wilayah pesisir
+D: kerusakan fisik perangkat keras mesin ATM akibat kelembapan udara wilayah pesisir
+E: ketidakcocokan pembaruan perangkat lunak keamanan versi `v4.2` dengan kartu cip lama
+KUNCI: E
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Akibat ke Sebab)** melalui eliminasi variabel. Lonjakan transaksi gagal terjadi di *kelima* cabang secara serentak, sehingga penyebab utamanya haruslah faktor yang hadir di seluruh lima cabang tersebut.
+
+- Opsi A gugur karena hanya terjadi di dua dari lima cabang.
+- Opsi B gugur karena jumlah transaksi nasabah tercatat relatif tidak berubah.
+- Opsi C gugur karena dua cabang tidak mengalami gangguan pasokan listrik.
+- Opsi D adalah asumsi di luar temuan tim teknis.
+
+Jadi, penyebab utama yang paling berpeluang memicu lonjakan transaksi gagal adalah **ketidakcocokan pembaruan perangkat lunak keamanan versi `v4.2` dengan kartu cip lama**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Catatan operasional pabrik pengolahan teh di Dataran Tinggi Z selama lima belas tahun memperlihatkan bahwa penurunan kelembapan udara ekstrem di bawah $40\%$ selama lebih dari dua pekan selalu mengakibatkan pucuk daun teh mengering sebelum panen sekaligus menurunkan kadar minyak atsiri daun secara drastis. Penurunan kadar minyak atsiri tersebut secara konsisten membuat skor aroma teh pada uji mutu ekspor jatuh di bawah standar kelas premium. Pekan ini, mandor kebun melaporkan bahwa mayoritas pucuk daun teh di Dataran Tinggi Z mulai mengering sebelum memasuki jadwal petik.
+
+Berdasarkan pola kausalitas akibat ke akibat tersebut, kejadian lain yang **paling berpeluang teramati** pada siklus produksi kali ini adalah....
+A: kadar minyak atsiri daun teh meningkat tajam sebagai respons alami tanaman terhadap kekeringan pucuk
+B: pucuk daun yang mengering secara langsung meningkatkan kelembapan udara di sekitar perkebunan teh
+C: menurunnya skor aroma teh hasil olahan pada uji mutu ekspor hingga berisiko gagal memenuhi standar kelas premium
+D: seluruh pabrik pengolahan teh di Dataran Tinggi Z menghentikan kegiatan ekspor secara permanen tahun ini
+E: kenaikan harga jual teh kelas premium di pasar domestik sebesar dua kali lipat dalam satu pekan
+KUNCI: C
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Akibat ke Akibat)** yang dihubungkan oleh satu sebab bersama (*common cause*). Mengeringnya pucuk daun teh sebelum panen (Akibat 1) menandakan terjadinya penurunan kelembapan udara ekstrem $<40\%$ (Sebab Bersama), yang secara konsisten juga menurunkan kadar minyak atsiri dan membuat skor aroma teh jatuh di bawah standar kelas premium pada uji mutu ekspor (Akibat 2).
+
+- Opsi A dan B bertentangan langsung dengan arah hubungan sebab-akibat pada teks.
+- Opsi D dan E memuat klaim ekstrem dan spekulasi pasar di luar premis.
+
+Jadi, kejadian lain yang paling berpeluang teramati adalah **menurunnya skor aroma teh hasil olahan pada uji mutu ekspor hingga berisiko gagal memenuhi standar kelas premium**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Pengelola sebuah perpustakaan universitas menyimpulkan bahwa perpanjangan jam operasional hingga pukul $23.00$ merupakan penyebab utama meningkatnya jumlah peminjaman buku referensi sebesar $28\%$ pada semester ganjil tahun ini. Kesimpulan tersebut diambil karena rekor peminjaman tertinggi selama lima tahun terakhir tercatat tepat pada semester diberlakukannya jam operasional baru.
+
+Manakah pernyataan berikut yang **paling memperkuat** kesimpulan pengelola perpustakaan tersebut?
+A: Sebagian besar mahasiswa menyatakan senang karena ruang baca perpustakaan kini dilengkapi pendingin udara baru.
+B: Jumlah mahasiswa baru yang diterima universitas pada semester ganjil tahun ini meningkat $35\%$ dibandingkan tahun sebelumnya.
+C: Universitas baru saja menerapkan kebijakan wajib melampirkan minimal sepuluh referensi cetak pada setiap tugas akhir semester ini.
+D: Jumlah mahasiswa aktif dan beban tugas akademik relatif sama dengan tahun lalu, serta lebih dari $70\%$ kenaikan peminjaman terjadi pada pukul $18.00$–$23.00$.
+E: Perpustakaan di universitas lain yang tidak memperpanjang jam operasional juga mencatat kenaikan peminjaman buku sebesar $30\%$.
+KUNCI: D
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Memperkuat Argumen)**. Klaim pengelola bahwa perpanjangan jam operasional adalah *penyebab utama* kenaikan peminjaman akan sangat kuat jika faktor perancu utama (jumlah mahasiswa dan beban tugas) disingkirkan, sekaligus ada bukti langsung bahwa mayoritas kenaikan peminjaman memang terjadi pada rentang jam tambahan ($18.00$–$23.00$).
+
+- Opsi A tidak relevan langsung dengan peminjaman buku referensi.
+- Opsi B dan C justru **memperlemah** klaim karena memunculkan penyebab alternatif (jumlah mahasiswa naik $35\%$ atau kewajiban referensi cetak).
+- Opsi E **memperlemah** klaim karena menunjukkan kenaikan serupa tetap terjadi tanpa perpanjangan jam operasional.
+
+Jadi, pernyataan yang paling memperkuat kesimpulan pengelola perpustakaan adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah riset pemasaran menyimpulkan bahwa penggunaan aplikasi pencatat kalori harian secara aktif menyebabkan penurunan berat badan yang signifikan pada orang dewasa. Kesimpulan ini didasarkan pada temuan bahwa responden yang secara konsisten mencatat asupan makanannya di aplikasi selama enam bulan memiliki rata-rata penurunan berat badan $6\text{ kg}$ lebih besar dibandingkan responden yang jarang membuka aplikasi tersebut.
+
+Manakah pernyataan berikut yang **paling memperlemah** kesimpulan riset tersebut?
+A: Responden yang sejak awal mulai berhasil menurunkan berat badan menjadi jauh lebih termotivasi untuk rutin membuka dan mencatat progresnya di aplikasi.
+B: Aplikasi pencatat kalori tersebut menyediakan fitur pengingat minum air putih yang dapat disesuaikan setiap dua jam sekali.
+C: Sebagian besar responden dalam riset tersebut menggunakan ponsel pintar dengan sistem operasi versi terbaru.
+D: Biaya berlangganan fitur premium pada aplikasi pencatat kalori tersebut tergolong terjangkau bagi pekerja kantoran.
+E: Beberapa responden yang rutin mencatat kalori juga membagikan grafik progres hariannya di media sosial pribadi.
+KUNCI: A
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Memperlemah Argumen)** dengan pola **kausalitas terbalik** (*reverse causality*). Riset mengklaim bahwa penggunaan aplikasi ($X$) menyebabkan penurunan berat badan ($Y$). Opsi A membalik arah kausalitas tersebut: justru keberhasilan penurunan berat badan di awal ($Y$) yang membuat pengguna termotivasi rutin mencatat di aplikasi ($X$). Hal ini meruntuhkan klaim bahwa aplikasi adalah penyebab utamanya.
+
+- Opsi B, C, D, dan E tidak menyentuh validitas hubungan sebab-akibat antara pencatatan kalori dan penurunan berat badan.
+
+Jadi, pernyataan yang paling memperlemah kesimpulan riset tersebut adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah lembaga pengawas memiliki dua divisi operasional utama, yaitu Divisi Layanan yang menampung tepat $60\%$ dari seluruh pegawai lembaga dan Divisi Pengawasan yang menampung sisanya. Tidak ada pegawai yang merangkap di kedua divisi. Pada akhir tahun 2025, tercatat tepat $25\%$ pegawai Divisi Layanan dan $50\%$ pegawai Divisi Pengawasan telah memperoleh sertifikasi kompetensi nasional.
+
+Berdasarkan data kepegawaian tersebut, manakah pernyataan berikut yang **pasti benar**?
+A: Lebih dari separuh seluruh pegawai lembaga tersebut telah memperoleh sertifikasi kompetensi nasional.
+B: Jumlah pegawai Divisi Layanan yang belum bersertifikasi lebih sedikit daripada jumlah total pegawai Divisi Pengawasan.
+C: Jumlah pegawai bersertifikasi di Divisi Layanan sama banyaknya dengan jumlah pegawai bersertifikasi di Divisi Pengawasan.
+D: Divisi Pengawasan memiliki tingkat kinerja tahunan lebih tinggi dibandingkan Divisi Layanan.
+E: Jumlah pegawai bersertifikasi di Divisi Pengawasan lebih banyak daripada jumlah pegawai bersertifikasi di Divisi Layanan.
+KUNCI: E
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Pasti Benar)** menggunakan proporsi relatif. Misalkan total seluruh pegawai lembaga adalah $N$ (dengan $N > 0$):
+$$ \text{Divisi Layanan} = 60\%N = 0{,}60N, \quad \text{Divisi Pengawasan} = 40\%N = 0{,}40N $$
+$$ \text{Bersertifikasi (Layanan)} = 25\% \times 0{,}60N = 0{,}15N $$
+$$ \text{Bersertifikasi (Pengawasan)} = 50\% \times 0{,}40N = 0{,}20N $$
+$$ \text{Total Bersertifikasi} = 0{,}15N + 0{,}20N = 0{,}35N \;(35\%) $$
+
+- Opsi A **pasti salah** karena total bersertifikasi hanya $35\%$ (kurang dari separuh).
+- Opsi B **pasti salah** karena pegawai Layanan yang belum bersertifikasi adalah $0{,}60N - 0{,}15N = 0{,}45N$, yang lebih *banyak* daripada total pegawai Pengawasan ($0{,}40N$).
+- Opsi C **pasti salah** karena $0{,}15N \neq 0{,}20N$.
+- Opsi D **tidak dapat dinilai** karena teks tidak memuat data kinerja tahunan.
+- Opsi E **pasti benar** karena $0{,}20N > 0{,}15N$.
+
+Jadi, pernyataan yang pasti benar adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Berdasarkan protokol keamanan siber Instansi W, apabila suatu perangkat kerja tidak memasang pembaruan sistem keamanan dalam waktu lebih dari $30$ hari, perangkat tersebut akan otomatis diblokir dari jaringan internal. Pada hari Senin, perangkat kerja milik seorang staf di Divisi Keuangan tercatat telah memasang seluruh pembaruan sistem keamanan tepat waktu pada pekan sebelumnya. Seorang analis junior menyimpulkan bahwa perangkat kerja staf tersebut dipastikan tidak akan diblokir dari jaringan internal pada hari Senin.
+
+Berdasarkan informasi di atas, evaluasi yang **paling tepat** terhadap simpulan analis junior tersebut adalah....
+A: simpulan tersebut pasti benar karena syarat utama pemblokiran jaringan internal tidak terpenuhi oleh perangkat staf tersebut
+B: simpulan tersebut mungkin benar, tetapi tidak mutlak karena teks tidak menyatakan bahwa keterlambatan pembaruan adalah satu-satunya penyebab pemblokiran
+C: simpulan tersebut pasti salah karena setiap perangkat kerja di Divisi Keuangan selalu diblokir secara berkala setiap hari Senin
+D: simpulan tersebut tidak dapat dinilai sama sekali karena teks tidak menyebutkan apakah perangkat staf tersebut sudah diperbarui
+E: simpulan tersebut pasti benar apabila seluruh staf lain di Divisi Keuangan juga telah memasang pembaruan sistem keamanan
+KUNCI: B
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Mungkin Benar)** yang menguji jebakan **ingkaran anteseden** (*denying the antecedent*). Premis berbentuk: "Jika tidak memasang pembaruan $>30$ hari ($P$), maka otomatis diblokir ($Q$)." Fakta yang terjadi adalah $\sim P$ (sudah memasang pembaruan tepat waktu). Menyimpulkan $\sim Q$ (pasti tidak diblokir) tidak sah secara mutlak karena perangkat tetap bisa diblokir oleh sebab lain (misalnya terdeteksi *malware* atau salah sandi berulang). Oleh karena itu, status simpulan analis junior adalah **mungkin benar**, bukan pasti benar.
+
+- Opsi A dan E keliru karena menganggap ingkaran anteseden menghasilkan kepastian mutlak.
+- Opsi C keliru karena mengarang aturan pemblokiran berkala yang tidak ada di teks.
+- Opsi D keliru karena teks secara eksplisit menyatakan perangkat staf sudah diperbarui tepat waktu.
+
+Jadi, evaluasi yang paling tepat adalah **simpulan tersebut mungkin benar, tetapi tidak mutlak karena teks tidak menyatakan bahwa keterlambatan pembaruan adalah satu-satunya penyebab pemblokiran**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah platform pembelajaran daring memiliki tepat $4.000$ pengguna aktif yang terbagi ke dalam tiga paket langganan tanpa tumpang tindih: $50\%$ pengguna paket Dasar, $35\%$ pengguna paket Profesional, dan sisanya pengguna paket Korporasi. Laporan penggunaan fitur mencatat bahwa tepat $60\%$ pengguna paket Profesional dan $90\%$ pengguna paket Korporasi secara rutin memanfaatkan fitur Simulasi Ujian.
+
+Berdasarkan data platform tersebut, manakah pernyataan berikut yang kebenarannya **tidak dapat dinilai**?
+A: Jumlah pengguna aktif paket Korporasi di platform tersebut adalah $600$ orang.
+B: Banyaknya pengguna paket Profesional yang memanfaatkan fitur Simulasi Ujian lebih besar daripada jumlah total pengguna paket Korporasi.
+C: Lebih dari separuh total pengguna aktif platform tersebut secara rutin memanfaatkan fitur Simulasi Ujian.
+D: Gabungan pengguna paket Profesional dan paket Korporasi yang memanfaatkan fitur Simulasi Ujian berjumlah $1.380$ orang.
+E: Jumlah pengguna paket Dasar sama dengan gabungan jumlah pengguna paket Profesional dan paket Korporasi.
+KUNCI: C
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Tidak Dapat Dinilai)** melalui analisis batas data yang tidak tertutup:
+$$ \text{Paket Dasar} = 50\% \times 4.000 = 2.000\text{ orang} $$
+$$ \text{Paket Profesional} = 35\% \times 4.000 = 1.400\text{ orang} $$
+$$ \text{Paket Korporasi} = 15\% \times 4.000 = 600\text{ orang} $$
+$$ \text{Fitur Simulasi (Profesional)} = 60\% \times 1.400 = 840\text{ orang} $$
+$$ \text{Fitur Simulasi (Korporasi)} = 90\% \times 600 = 540\text{ orang} $$
+$$ \text{Gabungan (Profesional + Korporasi)} = 840 + 540 = 1.380\text{ orang} $$
+
+- Opsi A **pasti benar** ($600$ orang).
+- Opsi B **pasti benar** ($840 > 600$).
+- Opsi C **tidak dapat dinilai** karena batas "lebih dari separuh" adalah $>2.000$ orang, sedangkan teks tidak menyebutkan berapa banyak dari $2.000$ pengguna paket Dasar yang memakai fitur Simulasi Ujian (jika $0$ orang, totalnya $1.380 < 2.000$; jika $1.000$ orang, totalnya $2.380 > 2.000$).
+- Opsi D **pasti benar** ($840 + 540 = 1.380$ orang).
+- Opsi E **pasti benar** ($2.000 = 1.400 + 600$).
+
+Jadi, pernyataan yang kebenarannya tidak dapat dinilai adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Kajian terhadap lima proyek rehabilitasi hutan bakau di kawasan pesisir utara sepanjang 2022–2026 menghasilkan temuan sebagai berikut:
+
+- Lokasi 1 dan 2 menanam bibit bakau di belakang pemecah ombak beton (*breakwater*) dengan tingkat keberhasilan hidup bibit setelah dua tahun mencapai $82\%$ dan $88\%$.
+- Lokasi 3 menanam bibit bakau jenis yang sama di area terbuka tanpa pemecah ombak, dan tingkat keberhasilan hidup bibit hanya $14\%$.
+- Lokasi 4 menanam bibit bakau di belakang pemecah ombak bambu sederhana pada zona ombak sedang, dengan tingkat keberhasilan hidup $76\%$.
+- Lokasi 5 membangun pemecah ombak beton yang sangat kokoh, tetapi menanam bibit pada sedimen berpasir murni tanpa lumpur organik; tingkat keberhasilan hidup bibit hanya $19\%$.
+
+Berdasarkan rangkaian data tersebut, generalisasi yang **paling berpeluang benar** adalah....
+A: pemecah ombak beton merupakan satu-satunya faktor penentu keberhasilan hidup bibit bakau di seluruh wilayah pesisir
+B: penanaman bakau tanpa pemecah ombak beton dipastikan selalu gagal total hingga $0\%$ di semua zona pantai
+C: keberhasilan hidup bibit bakau cenderung memerlukan kombinasi perlindungan dari hantaman ombak dan kesesuaian substrat tanam
+D: pemecah ombak bambu sederhana selalu menghasilkan tingkat keberhasilan hidup bibit lebih tinggi daripada pemecah ombak beton
+E: seluruh kawasan pesisir berpasir murni tidak dapat ditanami jenis vegetasi pantai apa pun meskipun diberi pemecah ombak
+KUNCI: C
+PEMBAHASAN: Soal ini menguji **Generalisasi** dengan interaksi dua syarat. Lokasi 1, 2, dan 4 menunjukkan bahwa peredam ombak (beton maupun bambu) sangat krusial dibandingkan Lokasi 3 yang terbuka ($14\%$). Namun, Lokasi 5 membuktikan bahwa peredam ombak saja tidak cukup jika substratnya tidak sesuai (pasir murni tanpa lumpur organik hanya $19\%$).
+
+- Opsi A keliru karena Lokasi 4 berhasil dengan bambu ($76\%$) dan Lokasi 5 gagal meski memakai beton ($19\%$).
+- Opsi B keliru karena Lokasi 3 masih memiliki tingkat hidup $14\%$ (tidak $0\%$).
+- Opsi D keliru karena Lokasi 4 ($76\%$) masih lebih rendah daripada Lokasi 1 ($82\%$) dan 2 ($88\%$).
+- Opsi E melompat terlalu jauh dari data (menggeneralisasi ke "seluruh vegetasi pantai apa pun").
+
+Jadi, generalisasi yang paling berpeluang benar adalah **keberhasilan hidup bibit bakau cenderung memerlukan kombinasi perlindungan dari hantaman ombak dan kesesuaian substrat tanam**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sistem perkeretaapian komuter di Kota M dan Kota N sama-sama beroperasi pada jalur padat berkapasitas penuh saat jam sibuk, menggunakan persinyalan otomatis berbasis blok tetap, serta memiliki rata-rata jeda antarkereta (*headway*) $6$ menit. Ketika Kota M memperbarui sistem persinyalan menjadi berbasis komunikasi (*CBTC*) tanpa menambah jumlah rangkaian kereta, kapasitas angkut penumpang jam sibuk meningkat $22\%$ karena jeda antarkereta berhasil dipangkas menjadi $4$ menit. Kota N memiliki jumlah stasiun yang lebih sedikit dan warna armada kereta yang berbeda dari Kota M, namun baru saja merampungkan pemasangan sistem persinyalan *CBTC* yang identik.
+
+Apabila tingkat keandalan pasokan listrik traksi di Kota N tetap terjaga, simpulan analogi induktif yang **paling berpeluang benar** adalah....
+A: pembaruan persinyalan *CBTC* di Kota N berpotensi memangkas jeda antarkereta dan meningkatkan kapasitas angkut pada jam sibuk
+B: kapasitas angkut penumpang di Kota N dipastikan meningkat tepat sebesar $22\%$ sejak hari pertama pengoperasian *CBTC*
+C: pemasangan *CBTC* di Kota N tidak akan berdampak pada kapasitas angkut karena jumlah stasiunnya lebih sedikit daripada Kota M
+D: Kota N harus mengganti seluruh rangkaian kereta lamanya terlebih dahulu sebelum jeda antarkereta dapat berkurang
+E: jeda antarkereta di Kota N pasti turun menjadi di bawah $2$ menit karena jumlah stasiunnya lebih sedikit
+KUNCI: A
+PEMBAHASAN: Soal ini menguji **Analogi Induktif** dengan memisahkan kesamaan struktural yang relevan (jalur padat, persinyalan awal blok tetap, *headway* $6$ menit, dan adopsi *CBTC* identik) dari perbedaan permukaan (warna armada dan jumlah stasiun). Karena mekanisme peningkatan kapasitas berasal dari pemangkasan *headway* oleh *CBTC*, Kota N berpotensi mengalami dampak serupa.
+
+- Opsi B dan E keliru karena menyatakan kepastian angka mutlak ("dipastikan tepat $22\%$", "pasti di bawah $2$ menit").
+- Opsi C keliru karena terjebak pada perbedaan permukaan yang tidak membatalkan mekanisme kerja *CBTC*.
+- Opsi D bertentangan dengan bukti pada Kota M yang berhasil meningkatkan kapasitas tanpa menambah atau mengganti rangkaian kereta.
+
+Jadi, simpulan analogi induktif yang paling berpeluang benar adalah **pembaruan persinyalan *CBTC* di Kota N berpotensi memangkas jeda antarkereta dan meningkatkan kapasitas angkut pada jam sibuk**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Dalam pengelolaan gudang logistik berpendingin (*cold storage*), penurunan suhu ruang secara mendadak di bawah $-25^\circ\text{C}$ tanpa tahap penyesuaian kelembapan selalu memicu pembentukan lapisan es tebal pada kumparan evaporator dalam waktu kurang dari $12$ jam. Penumpukan lapisan es pada evaporator secara langsung menghambat perpindahan panas dan memaksa kompresor bekerja pada beban puncak secara terus-menerus. Kerja kompresor pada beban puncak selama lebih dari $24$ jam terbukti meningkatkan risiko kegagalan motor kompresor serta memicu lonjakan konsumsi daya listrik hingga $40\%$. Malam ini, operator baru di Gudang K menurunkan suhu seluruh ruang simpan secara mendadak ke $-28^\circ\text{C}$ tanpa mengaktifkan prosedur penyesuaian kelembapan, dan kondisi tersebut baru akan diperiksa kembali dua hari kemudian.
+
+Dampak yang **paling berpeluang terjadi** di Gudang K dalam dua hari ke depan adalah....
+A: daya tahan seluruh produk beku di Gudang K meningkat drastis tanpa menimbulkan beban tambahan pada mesin pendingin
+B: lapisan es pada kumparan evaporator akan mencair secara otomatis setelah kompresor bekerja selama $12$ jam
+C: konsumsi daya listrik Gudang K menurun $40\%$ karena suhu ruang sudah tercapai lebih cepat
+D: operator baru akan membatalkan seluruh jadwal pengiriman barang karena suhu ruang terlalu tinggi
+E: terbentuknya lapisan es tebal pada evaporator yang memicu kerja kompresor pada beban puncak, lonjakan konsumsi daya, serta risiko kegagalan motor kompresor
+KUNCI: E
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Sebab ke Akibat)** berantai: penurunan suhu mendadak ke $-28^\circ\text{C}$ tanpa penyesuaian kelembapan $\rightarrow$ es tebal terbentuk di evaporator ($<12$ jam) $\rightarrow$ kompresor bekerja pada beban puncak selama dua hari ($48$ jam $> 24$ jam) $\rightarrow$ risiko kegagalan motor kompresor meningkat dan konsumsi daya listrik melonjak hingga $40\%$.
+
+- Opsi A, B, dan C bertentangan langsung dengan mekanisme kausal yang dijelaskan dalam teks.
+- Opsi D adalah spekulasi operasional di luar rantai sebab-akibat teks.
+
+Jadi, dampak yang paling berpeluang terjadi adalah **terbentuknya lapisan es tebal pada evaporator yang memicu kerja kompresor pada beban puncak, lonjakan konsumsi daya, serta risiko kegagalan motor kompresor**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Selama tiga bulan terakhir, empat rumah sakit pemerintah di Provinsi V melaporkan lonjakan keluhan pasien terkait lamanya waktu tunggu pengambilan obat racikan hingga dua kali lipat dari standar layanan. Tim inspeksi melakukan audit lapangan dan menemukan fakta berikut:
+
+- Hanya satu rumah sakit yang mengalami kekosongan stok bahan baku obat racikan selama sepekan.
+- Jumlah total kunjungan pasien rawat jalan di keempat rumah sakit relatif stabil dibandingkan kuartal sebelumnya.
+- Dua rumah sakit baru saja merenovasi ruang tunggu farmasi, sedangkan dua lainnya tidak melakukan perubahan fisik ruang.
+- Keempat rumah sakit baru saja beralih ke sistem resep elektronik terpusat yang mewajibkan verifikasi manual berlapis oleh apoteker penanggung jawab sebelum etiket racikan dapat dicetak.
+
+Berdasarkan hasil audit tersebut, penyebab utama yang **paling berpeluang memicu** lonjakan waktu tunggu di keempat rumah sakit adalah....
+A: kekosongan stok bahan baku obat racikan yang melumpuhkan seluruh instalasi farmasi provinsi
+B: penerapan sistem resep elektronik terpusat dengan prosedur verifikasi manual berlapis sebelum pencetakan etiket
+C: lonjakan drastis jumlah kunjungan pasien rawat jalan pada kuartal berjalan
+D: gangguan alur layanan akibat proyek renovasi ruang tunggu farmasi di seluruh rumah sakit
+E: penurunan jumlah apoteker yang mengundurkan diri secara serentak di keempat rumah sakit
+KUNCI: B
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Akibat ke Sebab)** menggunakan metode eliminasi (*Method of Agreement*). Karena lonjakan waktu tunggu terjadi di *keempat* rumah sakit secara bersamaan, faktor penyebab utamanya haruslah variabel yang hadir di seluruh empat rumah sakit tersebut.
+
+- Opsi A gugur karena hanya terjadi di satu rumah sakit.
+- Opsi C gugur karena jumlah kunjungan pasien tercatat relatif stabil.
+- Opsi D gugur karena hanya dua rumah sakit yang melakukan renovasi ruang tunggu.
+- Opsi E merupakan asumsi baru yang tidak ditemukan dalam hasil audit.
+
+Jadi, penyebab utama yang paling berpeluang memicu lonjakan waktu tunggu adalah **penerapan sistem resep elektronik terpusat dengan prosedur verifikasi manual berlapis sebelum pencetakan etiket**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Data pemantauan ekosistem Danau T selama dua dekade menunjukkan bahwa lonjakan limpasan pupuk fosfat dari lahan pertanian di hulu selalu memicu ledakan populasi alga hijau (*algal bloom*) di permukaan air sekaligus menurunkan kadar oksigen terlarut di lapisan dasar danau secara tajam. Penurunan kadar oksigen terlarut di lapisan dasar tersebut secara konsisten menyebabkan kematian massal ikan budidaya keramba jaring apung dalam waktu kurang dari satu pekan. Pagi ini, satelit pemantau mendeteksi permukaan Danau T tertutup ledakan populasi alga hijau yang sangat pekat.
+
+Berdasarkan pola kausalitas akibat ke akibat tersebut, peristiwa lain yang **paling berpeluang terjadi** dalam waktu dekat di Danau T adalah....
+A: kadar pupuk fosfat di lahan pertanian hulu menurun drastis akibat terserap oleh keramba jaring apung
+B: kadar oksigen terlarut di lapisan dasar danau meningkat tajam akibat proses fotosintesis alga permukaan
+C: seluruh petani di wilayah hulu menghentikan penggunaan pupuk secara permanen pada musim tanam berikutnya
+D: terjadinya penurunan kadar oksigen terlarut di lapisan dasar danau yang berisiko memicu kematian massal ikan budidaya keramba jaring apung
+E: populasi alga hijau di permukaan danau akan meningkatkan hasil panen ikan budidaya hingga dua kali lipat
+KUNCI: D
+PEMBAHASAN: Soal ini menguji **Hubungan Kausalitas (Akibat ke Akibat)** melalui sebab bersama (*common cause*). Terdeteksinya ledakan populasi alga hijau di permukaan air (Akibat 1) mengindikasikan terjadinya lonjakan limpasan pupuk fosfat dari hulu (Sebab Bersama), yang secara konsisten juga menurunkan kadar oksigen terlarut di lapisan dasar danau dan memicu kematian massal ikan budidaya keramba jaring apung (Akibat 2).
+
+- Opsi A, B, dan E bertentangan langsung dengan fakta ekologis dalam premis.
+- Opsi C adalah spekulasi perilaku petani yang tidak didukung oleh premis.
+
+Jadi, peristiwa lain yang paling berpeluang terjadi adalah **terjadinya penurunan kadar oksigen terlarut di lapisan dasar danau yang berisiko memicu kematian massal ikan budidaya keramba jaring apung**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Manajemen sebuah perusahaan teknologi menyimpulkan bahwa penerapan kebijakan kerja empat hari sepekan selama masa uji coba enam bulan telah berhasil meningkatkan produktivitas tim pengembang perangkat lunak sebesar $18\%$. Kesimpulan ini diambil karena jumlah fitur aplikasi yang berhasil dirilis ke produksi selama masa uji coba tercatat $18\%$ lebih banyak dibandingkan rata-rata enam bulan sebelumnya.
+
+Manakah pernyataan berikut yang **paling memperkuat** kesimpulan manajemen tersebut?
+A: Kompleksitas teknis fitur, jumlah anggota tim, dan tingkat kesalahan kode (*bug*) tetap sama dengan periode sebelumnya, sedangkan divisi lain yang tetap bekerja lima hari tidak mengalami kenaikan produktivitas.
+B: Sebagian besar anggota tim pengembang melaporkan bahwa mereka memanfaatkan hari libur tambahan untuk berolahraga dan berkumpul bersama keluarga.
+C: Perusahaan baru saja merekrut sepuluh insinyur perangkat lunak senior tambahan tepat pada awal masa uji coba empat hari kerja.
+D: Pada masa uji coba tersebut, perusahaan mulai menggunakan alat bantu pemrograman berbasis kecerdasan artifisial yang mempercepat penulisan kode.
+E: Jumlah fitur yang dirilis meningkat, tetapi sebagian besar fitur tersebut berukuran jauh lebih sederhana dibandingkan fitur pada periode sebelumnya.
+KUNCI: A
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Memperkuat Argumen)**. Klaim bahwa kebijakan empat hari kerja adalah penyebab kenaikan produktivitas akan sangat kuat jika variabel perancu (kompleksitas fitur, jumlah orang, kualitas/bug) dipastikan konstan, sekaligus ada kelompok kontrol (divisi lain yang tetap bekerja lima hari) yang tidak menunjukkan kenaikan serupa.
+
+- Opsi B hanya membahas kepuasan pribadi, bukan validitas kenaikan produktivitas.
+- Opsi C, D, dan E justru **memperlemah** kesimpulan karena memunculkan penyebab alternatif (tambahan insinyur senior, alat AI, atau penurunan kompleksitas fitur).
+
+Jadi, pernyataan yang paling memperkuat kesimpulan manajemen adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah lembaga survei pendidikan menyimpulkan bahwa siswa sekolah menengah yang mengikuti program bimbingan belajar daring berbayar memiliki peluang lulus seleksi perguruan tinggi negeri $45\%$ lebih tinggi karena kualitas modul ajarnya yang unggul. Kesimpulan tersebut didasarkan pada perbandingan tingkat kelulusan antara kelompok siswa yang mendaftar secara sukarela di platform tersebut dan rata-rata tingkat kelulusan nasional.
+
+Manakah pernyataan berikut yang **paling memperlemah** kesimpulan lembaga survei tersebut?
+A: Platform bimbingan belajar daring tersebut menyediakan fitur rekaman video pembahasan soal yang dapat diputar ulang kapan saja.
+B: Sebagian besar tutor yang mengajar di platform tersebut merupakan lulusan perguruan tinggi negeri ternama.
+C: Siswa yang mendaftar secara sukarela di platform berbayar tersebut mayoritas sudah memiliki nilai rapor dan motivasi belajar jauh di atas rata-rata nasional sejak sebelum mendaftar.
+D: Biaya langganan platform bimbingan belajar daring tersebut dapat dicicil secara bulanan oleh orang tua siswa.
+E: Rata-rata tingkat kelulusan nasional tahun ini sedikit lebih tinggi dibandingkan lima tahun yang lalu.
+KUNCI: C
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Memperlemah Argumen)** dengan pola **bias seleksi** (*selection bias*). Jika kelompok yang mendaftar secara sukarela sejak awal sudah memiliki kemampuan akademik (nilai rapor) dan motivasi belajar jauh di atas rata-rata nasional, maka tingginya tingkat kelulusan mereka sangat mungkin disebabkan oleh kualitas awal siswanya, bukan semata-mata karena keunggulan modul ajar platform tersebut.
+
+- Opsi A dan B justru cenderung mendukung kualitas layanan platform.
+- Opsi D dan E tidak relevan dengan validitas hubungan sebab-akibat antara modul ajar dan tingkat kelulusan.
+
+Jadi, pernyataan yang paling memperlemah kesimpulan lembaga survei tersebut adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah kementerian memiliki tepat $500$ pegawai fungsional. Berdasarkan hasil pemetaan kompetensi tahun 2026, tercatat sebanyak $70\%$ pegawai fungsional menguasai analisis data dan $60\%$ pegawai fungsional menguasai bahasa Inggris aktif.
+
+Berdasarkan data pemetaan kompetensi tersebut, manakah pernyataan berikut yang **pasti benar**?
+A: Tepat $150$ pegawai fungsional di kementerian tersebut menguasai analisis data sekaligus bahasa Inggris aktif.
+B: Seluruh pegawai fungsional di kementerian tersebut menguasai sedikitnya satu dari kedua keahlian tersebut.
+C: Jumlah pegawai yang hanya menguasai analisis data lebih banyak daripada jumlah pegawai yang menguasai kedua keahlian sekaligus.
+D: Sedikitnya $150$ pegawai fungsional di kementerian tersebut menguasai analisis data sekaligus bahasa Inggris aktif.
+E: Tidak ada pegawai fungsional di kementerian tersebut yang tidak menguasai analisis data maupun bahasa Inggris aktif.
+KUNCI: D
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Pasti Benar)** melalui analisis batas irisan minimum dua himpunan. Diketahui total pegawai $N = 500$:
+$$ \text{Analisis Data } (A) = 70\% \times 500 = 350\text{ orang} $$
+$$ \text{Bahasa Inggris } (B) = 60\% \times 500 = 300\text{ orang} $$
+Batas minimum irisan kedua himpunan terjadi ketika gabungan keduanya mencapai nilai maksimum ($500$):
+$$ |A \cap B|_{\min} = |A| + |B| - N = 350 + 300 - 500 = 150\text{ orang} $$
+Sementara batas maksimum irisannya adalah $\min(350, 300) = 300$ orang.
+
+- Opsi A tidak pasti karena irisannya bisa berada di antara $150$ hingga $300$ orang (tidak harus tepat $150$).
+- Opsi B dan E tidak pasti karena teks tidak melarang adanya pegawai yang tidak menguasai keduanya (maksimal $150$ orang jika irisan $300$).
+- Opsi C tidak pasti karena jika irisannya $300$ orang, pegawai yang hanya menguasai analisis data hanya $50$ orang ($50 < 300$).
+- Opsi D **pasti benar** karena irisan tidak mungkin kurang dari $150$ orang.
+
+Jadi, pernyataan yang pasti benar adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Di sebuah rumah sakit rujukan, tepat $40\%$ pasien rawat inap berada di Kelas I dan sisanya berada di Kelas II. Tidak ada pasien yang terdaftar di kedua kelas secara bersamaan. Pada survei mutu bulan Maret, tingkat kepuasan tinggi tercatat pada $80\%$ pasien Kelas I dan $50\%$ pasien Kelas II.
+
+Berdasarkan data survei tersebut, manakah pernyataan berikut yang **pasti salah**?
+A: Lebih dari $60\%$ total pasien rawat inap di rumah sakit tersebut menyatakan kepuasan tinggi.
+B: Jumlah pasien Kelas II yang menyatakan kepuasan tinggi lebih banyak daripada jumlah pasien Kelas I yang menyatakan kepuasan tinggi.
+C: Jumlah pasien Kelas II yang tidak menyatakan kepuasan tinggi lebih banyak daripada jumlah pasien Kelas I yang tidak menyatakan kepuasan tinggi.
+D: Sebagian besar pasien rawat inap yang menyatakan kepuasan tinggi berasal dari Kelas I.
+E: Lebih dari sepertiga total pasien rawat inap di rumah sakit tersebut tidak menyatakan kepuasan tinggi.
+KUNCI: B
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Pasti Salah)** melalui perbandingan proporsi. Misalkan total pasien rawat inap adalah $N$ (dengan $N > 0$):
+$$ \text{Kelas I} = 0{,}40N \implies \text{Puas} = 80\% \times 0{,}40N = 0{,}32N, \quad \text{Tidak Puas} = 0{,}08N $$
+$$ \text{Kelas II} = 0{,}60N \implies \text{Puas} = 50\% \times 0{,}60N = 0{,}30N, \quad \text{Tidak Puas} = 0{,}30N $$
+$$ \text{Total Puas} = 0{,}32N + 0{,}30N = 0{,}62N \;(62\%), \quad \text{Total Tidak Puas} = 0{,}38N \;(38\%) $$
+
+- Opsi A **pasti benar** ($62\% > 60\%$).
+- Opsi B **pasti salah** karena jumlah pasien Kelas II yang puas ($0{,}30N$) lebih *sedikit* daripada jumlah pasien Kelas I yang puas ($0{,}32N$).
+- Opsi C **pasti benar** ($0{,}30N > 0{,}08N$).
+- Opsi D **pasti benar** karena dari total $0{,}62N$ yang puas, $0{,}32N$ (lebih dari separuhnya) berasal dari Kelas I.
+- Opsi E **pasti benar** ($38\% > 33{,}33\%$).
+
+Jadi, pernyataan yang pasti salah adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah perusahaan logistik mengoperasikan dua armada pengiriman paket, yaitu Armada Darat dan Armada Laut. Pada kuartal pertama tahun ini, masing-masing armada mengirim lebih dari seribu paket. Rata-rata waktu pengiriman paket pada Armada Darat tercatat tepat $3$ hari, sedangkan rata-rata waktu pengiriman paket pada Armada Laut tercatat tepat $9$ hari.
+
+Berdasarkan data operasional tersebut, manakah pernyataan berikut yang kebenarannya **tidak dapat dinilai**?
+A: Rata-rata waktu pengiriman gabungan seluruh paket perusahaan pada kuartal pertama berada di antara $3$ hari dan $9$ hari.
+B: Rata-rata waktu pengiriman paket pada Armada Laut tiga kali lebih lama dibandingkan rata-rata pada Armada Darat.
+C: Apabila jumlah paket Armada Darat lebih banyak daripada Armada Laut, rata-rata waktu pengiriman gabungan pasti kurang dari $6$ hari.
+D: Selisih rata-rata waktu pengiriman antara Armada Laut dan Armada Darat adalah $6$ hari.
+E: Rata-rata waktu pengiriman gabungan seluruh paket perusahaan pada kuartal pertama lebih cepat dari $6$ hari.
+KUNCI: E
+PEMBAHASAN: Soal ini menguji **Evaluasi Argumen (Menentukan Status: Tidak Dapat Dinilai)** pada konsep rata-rata tertimbang (*weighted average*). Misalkan jumlah paket Armada Darat adalah $n_D$ dan Armada Laut adalah $n_L$ (dengan $n_D, n_L > 1.000$):
+$$ \bar{x}_{\text{gabungan}} = \frac{3n_D + 9n_L}{n_D + n_L} $$
+
+- Opsi A **pasti benar** karena $n_D > 0$ dan $n_L > 0$, sehingga rata-rata gabungan pasti berada di antara $3$ hari dan $9$ hari.
+- Opsi B **pasti benar** ($9 = 3 \times 3$).
+- Opsi C **pasti benar** karena jika $n_D > n_L$, bobot nilai $3$ lebih besar daripada nilai $9$, sehingga rata-rata gabungan $<6$.
+- Opsi D **pasti benar** ($9 - 3 = 6$).
+- Opsi E **tidak dapat dinilai** karena teks tidak menyebutkan perbandingan jumlah paket ($n_D$ vs $n_L$). Jika $n_D > n_L$, rata-ratanya $<6$ hari; tetapi jika $n_D \le n_L$, rata-ratanya $\ge 6$ hari.
+
+Jadi, pernyataan yang kebenarannya tidak dapat dinilai adalah **opsi E**.
