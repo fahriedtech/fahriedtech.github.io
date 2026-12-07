@@ -1,0 +1,840 @@
+JUDUL: Drilling TIU Deret
+DURASI: 30
+IZINKAN_REVIEW: true
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel hubungan antara urutan suku ($n$) dan nilai suku ($U_n$) berikut:
+
+| $n$ | $3$ | $5$ | $6$ | $8$ | $11$ |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **$U_n$** | $21$ | $115$ | $204$ | $496$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel di atas adalah....
+A: $1210$
+B: $1265$
+C: $1287$
+D: $1309$
+E: $1331$
+KUNCI: D
+PEMBAHASAN: Karena indeks $n$ pada baris atas melompat tidak berurutan, hubungan harus dicari secara vertikal dari $n$ ke $U_n$. Perhatikan bahwa setiap nilai $U_n$ habis dibagi oleh $n$:
+$$ U_3 = 21 = 3 \times 7 = 3 \times (3^2 - 2) $$
+$$ U_5 = 115 = 5 \times 23 = 5 \times (5^2 - 2) $$
+$$ U_6 = 204 = 6 \times 34 = 6 \times (6^2 - 2) $$
+$$ U_8 = 496 = 8 \times 62 = 8 \times (8^2 - 2) $$
+
+Dengan demikian, rumus umum suku ke-$n$ adalah $U_n = n(n^2 - 2) = n^3 - 2n$. Untuk $n = 11$, diperoleh:
+$$ U_{11} = 11 \times (11^2 - 2) = 11 \times (121 - 2) = 11 \times 119 = 1309 $$
+
+Jadi, bilangan yang paling tepat menggantikan tanda tanya adalah **$1309$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel hubungan suku ke-$n$ dan nilai fungsinya berikut:
+
+| $n$ | $2$ | $4$ | $7$ | $9$ | $12$ |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **$U_n$** | $9$ | $31$ | $94$ | $X$ | $Y$ |
+
+Berdasarkan pola hubungan pada tabel tersebut, nilai dari $Y - X$ yang **paling tepat** adalah....
+A: $117$
+B: $123$
+C: $129$
+D: $135$
+E: $141$
+KUNCI: B
+PEMBAHASAN: Uji hubungan vertikal antara baris atas ($n$) dan baris bawah ($U_n$) menggunakan pendekatan bilangan kuadrat $2n^2$:
+$$ U_2 = 2(2^2) - 2 + 3 = 8 - 2 + 3 = 9 $$
+$$ U_4 = 2(4^2) - 4 + 3 = 32 - 4 + 3 = 31 $$
+$$ U_7 = 2(7^2) - 7 + 3 = 98 - 7 + 3 = 94 $$
+
+Pola fungsi yang konsisten adalah $U_n = 2n^2 - n + 3$. Hitung nilai $X$ saat $n = 9$ dan nilai $Y$ saat $n = 12$:
+$$ X = U_9 = 2(9^2) - 9 + 3 = 162 - 9 + 3 = 156 $$
+$$ Y = U_{12} = 2(12^2) - 12 + 3 = 288 - 12 + 3 = 279 $$
+
+Selisih kedua nilai tersebut adalah:
+$$ Y - X = 279 - 156 = 123 $$
+
+Jadi, nilai dari $Y - X$ yang paling tepat adalah **$123$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan matriks bilangan berukuran $3 \times 4$ berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $48$ | $6$ | $5$ | $33$ |
+| $63$ | $7$ | $6$ | $45$ |
+| $84$ | $12$ | $8$ | $?$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel bertanda tanya ($?$) pada baris ketiga adalah....
+A: $55$
+B: $61$
+C: $64$
+D: $69$
+E: $71$
+KUNCI: E
+PEMBAHASAN: Pola matriks dibaca secara mendatar per baris dari Kolom 1, Kolom 2, dan Kolom 3 untuk menghasilkan Kolom 4 dengan aturan $(\text{Kolom } 1 \div \text{Kolom } 2) + (\text{Kolom } 3)^2 = \text{Kolom } 4$:
+$$ \text{Baris 1: } (48 \div 6) + 5^2 = 8 + 25 = 33 $$
+$$ \text{Baris 2: } (63 \div 7) + 6^2 = 9 + 36 = 45 $$
+
+Terapkan aturan operasi mendatar yang sama pada baris ketiga:
+$$ \text{Baris 3: } (84 \div 12) + 8^2 = 7 + 64 = 71 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel kosong tersebut adalah **$71$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan bilangan pada tabel matriks berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $7$ | $6$ | $5$ | $72$ |
+| $9$ | $8$ | $6$ | $120$ |
+| $11$ | $?$ | $8$ | $133$ |
+
+Nilai yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada kolom kedua adalah....
+A: $7$
+B: $8$
+C: $9$
+D: $11$
+E: $12$
+KUNCI: A
+PEMBAHASAN: Pada setiap baris, hasil di Kolom 4 diperoleh dengan menjumlahkan Kolom 1 dan Kolom 3 lalu mengalikannya dengan Kolom 2:
+$$ \text{Baris 1: } (7 + 5) \times 6 = 12 \times 6 = 72 $$
+$$ \text{Baris 2: } (9 + 6) \times 8 = 15 \times 8 = 120 $$
+
+Misalkan nilai pada tanda tanya adalah $x$. Gunakan persamaan yang sama pada baris ketiga:
+$$ (11 + 8) \times x = 133 $$
+$$ 19 \times x = 133 $$
+$$ x = 133 \div 19 = 7 $$
+
+Jadi, nilai yang paling tepat untuk menggantikan tanda tanya adalah **$7$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks bilangan berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $12$ | $15$ | $14$ |
+| $4$ | $6$ | $5$ |
+| $5$ | $4$ | $7$ |
+| $44$ | $24$ | $?$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel bertanda tanya ($?$) pada baris keempat adalah....
+A: $63$
+B: $68$
+C: $73$
+D: $78$
+E: $83$
+KUNCI: C
+PEMBAHASAN: Operasi mendatar antarbaris tidak membentuk pola tetap, sehingga hubungan harus dibaca secara menurun per kolom. Pada setiap kolom, bilangan baris keempat merupakan hasil perkalian baris pertama dan ketiga dikurangi kuadrat baris kedua:
+$$ \text{Kolom 1: } (12 \times 5) - 4^2 = 60 - 16 = 44 $$
+$$ \text{Kolom 2: } (15 \times 4) - 6^2 = 60 - 36 = 24 $$
+
+Terapkan pola vertikal yang sama pada kolom ketiga:
+$$ \text{Kolom 3: } (14 \times 7) - 5^2 = 98 - 25 = 73 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel bertanda tanya adalah **$73$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel bilangan berukuran $4 \times 4$ berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $3$ | $5$ | $8$ | $11$ |
+| $7$ | $11$ | $17$ | $23$ |
+| $17$ | $25$ | $37$ | $49$ |
+| $39$ | $55$ | $79$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel tersebut adalah....
+A: $95$
+B: $98$
+C: $99$
+D: $101$
+E: $103$
+KUNCI: E
+PEMBAHASAN: Jika diamati mendatar, selisih antarkolom tidak konsisten pada kolom ketiga. Namun, jika dibaca menurun dari atas ke bawah pada setiap kolom, seluruh kolom mengikuti barisan bertingkat dengan aturan $\times 2 + 1$, lalu $\times 2 + 3$, dan terakhir $\times 2 + 5$:
+$$ \text{Kolom 1: } 3 \xrightarrow{\times 2 + 1} 7 \xrightarrow{\times 2 + 3} 17 \xrightarrow{\times 2 + 5} 39 $$
+$$ \text{Kolom 2: } 5 \xrightarrow{\times 2 + 1} 11 \xrightarrow{\times 2 + 3} 25 \xrightarrow{\times 2 + 5} 55 $$
+$$ \text{Kolom 3: } 8 \xrightarrow{\times 2 + 1} 17 \xrightarrow{\times 2 + 3} 37 \xrightarrow{\times 2 + 5} 79 $$
+
+Terapkan urutan operasi menurun yang sama pada kolom keempat:
+$$ \text{Kolom 4: } 11 \xrightarrow{\times 2 + 1} 23 \xrightarrow{\times 2 + 3} 49 \xrightarrow{\times 2 + 5} (49 \times 2) + 5 = 103 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$103$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel susunan bilangan berikut:
+
+| $4$ | $7$ | $12$ | $19$ |
+| :---: | :---: | :---: | :---: |
+| $67$ | $52$ | $39$ | $28$ |
+| $84$ | $?$ | $124$ | $147$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris ketiga adalah....
+A: $101$
+B: $103$
+C: $104$
+D: $105$
+E: $107$
+KUNCI: B
+PEMBAHASAN: Tabel tersebut merupakan satu rangkaian deret bertingkat yang disusun menyambung secara zig-zag (ular): baris pertama dibaca dari kiri ke kanan, baris kedua dibaca dari kanan ke kiri, dan baris ketiga kembali dibaca dari kiri ke kanan. Perhatikan pola selisih ganjil berurutan di setiap langkah:
+$$ 4 \xrightarrow{+3} 7 \xrightarrow{+5} 12 \xrightarrow{+7} 19 \text{ (baris 1: kiri ke kanan)} $$
+$$ 19 \xrightarrow{+9} 28 \xrightarrow{+11} 39 \xrightarrow{+13} 52 \xrightarrow{+15} 67 \text{ (baris 2: kanan ke kiri)} $$
+$$ 67 \xrightarrow{+17} 84 \xrightarrow{+19} ? \xrightarrow{+21} 124 \xrightarrow{+23} 147 \text{ (baris 3: kiri ke kanan)} $$
+
+Hitung suku setelah $84$ dan pastikan selisih berikutnya tepat menghasilkan $124$:
+$$ 84 + 19 = 103 \quad \text{dan} \quad 103 + 21 = 124 $$
+
+Jadi, bilangan yang paling tepat menggantikan tanda tanya adalah **$103$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks $3 \times 3$ berikut:
+
+| $2$ | $4$ | $9$ |
+| :---: | :---: | :---: |
+| $376$ | $?$ | $20$ |
+| $185$ | $90$ | $43$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel tengah bertanda tanya ($?$) adalah....
+A: $745$
+B: $752$
+C: $758$
+D: $759$
+E: $761$
+KUNCI: D
+PEMBAHASAN: Susunan bilangan pada matriks $3 \times 3$ tersebut membentuk satu deret berlanjut yang bergerak secara spiral searah jarum jam dimulai dari sel pojok kiri atas ($2$) hingga berakhir di sel tengah ($?$):
+$$ 2 \xrightarrow{\times 2 + 0} 4 \xrightarrow{\times 2 + 1} 9 \xrightarrow{\times 2 + 2} 20 \xrightarrow{\times 2 + 3} 43 \xrightarrow{\times 2 + 4} 90 \xrightarrow{\times 2 + 5} 185 \xrightarrow{\times 2 + 6} 376 \xrightarrow{\times 2 + 7} ? $$
+
+Berdasarkan pola pengali $2$ dengan penambah yang naik $+1$ pada setiap langkah, bilangan di pusat tabel adalah:
+$$ ? = (376 \times 2) + 7 = 752 + 7 = 759 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel tengah tersebut adalah **$759$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel kombinasi huruf dan angka berikut (dengan konversi urutan alfabet baku $A = 1$, $B = 2$, $\dots$, $Z = 26$):
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| `G` | $4$ | `M` | $15$ |
+| `K` | $5$ | `R` | $37$ |
+| `P` | $3$ | `W` | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris ketiga adalah....
+A: $25$
+B: $26$
+C: $28$
+D: $31$
+E: $71$
+KUNCI: A
+PEMBAHASAN: Konversikan setiap huruf ke dalam urutan angka alfabet ($A = 1$ hingga $Z = 26$):
+- Pada baris pertama: `G` $= 7$ dan `M` $= 13$.
+- Pada baris kedua: `K` $= 11$ dan `R` $= 18$.
+- Pada baris ketiga: `P` $= 16$ dan `W` $= 23$.
+
+Pola mendatar pada setiap baris adalah $(\text{Nilai Huruf } 1 \times \text{Kolom } 2) - \text{Nilai Huruf } 2 = \text{Kolom } 4$:
+$$ \text{Baris 1: } (7 \times 4) - 13 = 28 - 13 = 15 $$
+$$ \text{Baris 2: } (11 \times 5) - 18 = 55 - 18 = 37 $$
+$$ \text{Baris 3: } (16 \times 3) - 23 = 48 - 23 = 25 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$25$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks kode alfanumerik berikut (dengan konversi urutan alfabet baku $A = 1$, $B = 2$, $\dots$, $Z = 26$):
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| `B4` | `E6` | `H16` |
+| `D5` | `G7` | `J25` |
+| `I6` | `L8` | $?$ |
+
+Kode alfanumerik yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel tersebut adalah....
+A: `N33`
+B: `N34`
+C: `O33`
+D: `O34`
+E: `P33`
+KUNCI: C
+PEMBAHASAN: Setiap sel terdiri atas dua komponen yang harus dianalisis secara terpisah, yaitu huruf dan bilangan:
+
+1. **Pola Huruf:** Secara mendatar dari kiri ke kanan pada setiap baris, huruf melompat $+3$ urutan alfabet:
+$$ \text{Baris 1: } \text{B }(2) \xrightarrow{+3} \text{E }(5) \xrightarrow{+3} \text{H }(8) $$
+$$ \text{Baris 2: } \text{D }(4) \xrightarrow{+3} \text{G }(7) \xrightarrow{+3} \text{J }(10) $$
+$$ \text{Baris 3: } \text{I }(9) \xrightarrow{+3} \text{L }(12) \xrightarrow{+3} \text{O }(15) $$
+
+2. **Pola Angka:** Pada setiap baris, bilangan di kolom ketiga merupakan hasil perkalian bilangan kolom pertama dan kedua, lalu dikurangi nilai urutan alfabet huruf di kolom ketiga:
+$$ \text{Baris 1: } (4 \times 6) - 8 = 24 - 8 = 16 \rightarrow \text{kode } \text{H16} $$
+$$ \text{Baris 2: } (5 \times 7) - 10 = 35 - 10 = 25 \rightarrow \text{kode } \text{J25} $$
+$$ \text{Baris 3: } (6 \times 8) - 15 = 48 - 15 = 33 \rightarrow \text{kode } \text{O33} $$
+
+Jadi, kode alfanumerik yang paling tepat menggantikan tanda tanya adalah **`O33`**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel hubungan antara indeks suku ($n$) dan nilai suku ($U_n$) berikut:
+
+| $n$ | $2$ | $4$ | $6$ | $9$ | $13$ |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **$U_n$** | $9$ | $41$ | $97$ | $226$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel di atas adalah....
+A: $456$
+B: $469$
+C: $482$
+D: $495$
+E: $508$
+KUNCI: C
+PEMBAHASAN: Indeks $n$ pada baris atas melompat tidak berurutan, sehingga pola dicari secara vertikal dari $n$ menuju $U_n$ menggunakan pendekatan fungsi kuadrat $3n^2$:
+$$ U_2 = 3(2^2) - 2(2) + 1 = 12 - 4 + 1 = 9 $$
+$$ U_4 = 3(4^2) - 2(4) + 1 = 48 - 8 + 1 = 41 $$
+$$ U_6 = 3(6^2) - 2(6) + 1 = 108 - 12 + 1 = 97 $$
+$$ U_9 = 3(9^2) - 2(9) + 1 = 243 - 18 + 1 = 226 $$
+
+Rumus umum yang berlaku konsisten adalah $U_n = 3n^2 - 2n + 1$. Untuk $n = 13$, diperoleh:
+$$ U_{13} = 3(13^2) - 2(13) + 1 = 3(169) - 26 + 1 = 507 - 26 + 1 = 482 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$482$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel hubungan indeks suku ($n$) dan nilai fungsinya ($U_n$) berikut:
+
+| $n$ | $2$ | $3$ | $5$ | $6$ | $8$ |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **$U_n$** | $6$ | $20$ | $102$ | $P$ | $Q$ |
+
+Berdasarkan pola hubungan pada tabel tersebut, nilai dari $Q - 2P$ yang **paling tepat** adalah....
+A: $68$
+B: $74$
+C: $78$
+D: $82$
+E: $86$
+KUNCI: E
+PEMBAHASAN: Hubungan vertikal antara baris atas ($n$) dan baris bawah ($U_n$) mengikuti pola bilangan kubik $U_n = n^2(n - 1) + 2$:
+$$ U_2 = 2^2 \times (2 - 1) + 2 = 4 \times 1 + 2 = 6 $$
+$$ U_3 = 3^2 \times (3 - 1) + 2 = 9 \times 2 + 2 = 20 $$
+$$ U_5 = 5^2 \times (5 - 1) + 2 = 25 \times 4 + 2 = 102 $$
+
+Gunakan rumus fungsi yang sama untuk menentukan nilai $P$ saat $n = 6$ dan nilai $Q$ saat $n = 8$:
+$$ P = U_6 = 6^2 \times (6 - 1) + 2 = 36 \times 5 + 2 = 182 $$
+$$ Q = U_8 = 8^2 \times (8 - 1) + 2 = 64 \times 7 + 2 = 450 $$
+
+Hitung hasil akhir dari $Q - 2P$:
+$$ Q - 2P = 450 - 2(182) = 450 - 364 = 86 $$
+
+Jadi, nilai dari $Q - 2P$ yang paling tepat adalah **$86$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan matriks bilangan berukuran $3 \times 4$ berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $14$ | $5$ | $4$ | $31$ |
+| $17$ | $6$ | $5$ | $49$ |
+| $19$ | $7$ | $6$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris ketiga adalah....
+A: $65$
+B: $67$
+C: $71$
+D: $74$
+E: $79$
+KUNCI: A
+PEMBAHASAN: Pola matriks dibaca secara mendatar pada setiap baris: hasil perkalian Kolom 1 dan Kolom 3 dikurangi kuadrat Kolom 2 menghasilkan Kolom 4:
+$$ \text{Baris 1: } (14 \times 4) - 5^2 = 56 - 25 = 31 $$
+$$ \text{Baris 2: } (17 \times 5) - 6^2 = 85 - 36 = 49 $$
+
+Terapkan aturan operasi mendatar yang identik pada baris ketiga:
+$$ \text{Baris 3: } (19 \times 6) - 7^2 = 114 - 49 = 65 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$65$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks bilangan berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $54$ | $9$ | $7$ | $51$ |
+| $72$ | $8$ | $6$ | $62$ |
+| $?$ | $11$ | $5$ | $56$ |
+
+Nilai yang **paling tepat** untuk mengisi sel bertanda tanya ($?$) pada kolom pertama adalah....
+A: $66$
+B: $77$
+C: $88$
+D: $99$
+E: $110$
+KUNCI: D
+PEMBAHASAN: Pada setiap baris, hasil di Kolom 4 diperoleh dari operasi $(\text{Kolom } 1 \div \text{Kolom } 2) \times \text{Kolom } 3 + \text{Kolom } 2$:
+$$ \text{Baris 1: } (54 \div 9) \times 7 + 9 = 6 \times 7 + 9 = 51 $$
+$$ \text{Baris 2: } (72 \div 8) \times 6 + 8 = 9 \times 6 + 8 = 62 $$
+
+Misalkan bilangan yang dicari adalah $x$. Gunakan persamaan yang sama pada baris ketiga:
+$$ (x \div 11) \times 5 + 11 = 56 $$
+$$ (x \div 11) \times 5 = 45 $$
+$$ x \div 11 = 9 \implies x = 99 $$
+
+Jadi, nilai yang paling tepat untuk mengisi sel bertanda tanya adalah **$99$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan bilangan pada tabel matriks berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $6$ | $8$ | $9$ |
+| $5$ | $7$ | $4$ |
+| $4$ | $3$ | $5$ |
+| $38$ | $37$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris keempat adalah....
+A: $52$
+B: $56$
+C: $61$
+D: $65$
+E: $69$
+KUNCI: B
+PEMBAHASAN: Operasi mendatar antarbaris tidak menghasilkan konstanta yang sama, sehingga hubungan dibaca secara menurun per kolom dengan aturan $(\text{Baris } 1 + \text{Baris } 2) \times \text{Baris } 3 - \text{Baris } 1 = \text{Baris } 4$:
+$$ \text{Kolom 1: } (6 + 5) \times 4 - 6 = 44 - 6 = 38 $$
+$$ \text{Kolom 2: } (8 + 7) \times 3 - 8 = 45 - 8 = 37 $$
+
+Terapkan pola vertikal yang sama pada kolom ketiga:
+$$ \text{Kolom 3: } (9 + 4) \times 5 - 9 = 65 - 9 = 56 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$56$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks bilangan berukuran $4 \times 4$ berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $5$ | $7$ | $8$ | $11$ |
+| $9$ | $13$ | $15$ | $21$ |
+| $15$ | $23$ | $27$ | $39$ |
+| $25$ | $41$ | $49$ | $?$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel bertanda tanya ($?$) pada tabel tersebut adalah....
+A: $65$
+B: $67$
+C: $69$
+D: $71$
+E: $73$
+KUNCI: E
+PEMBAHASAN: Jika dibaca menurun dari atas ke bawah pada setiap kolom, seluruh kolom mengikuti barisan bertingkat yang identik dengan urutan operasi $\times 2 - 1$, lalu $\times 2 - 3$, dan terakhir $\times 2 - 5$:
+$$ \text{Kolom 1: } 5 \xrightarrow{\times 2 - 1} 9 \xrightarrow{\times 2 - 3} 15 \xrightarrow{\times 2 - 5} 25 $$
+$$ \text{Kolom 2: } 7 \xrightarrow{\times 2 - 1} 13 \xrightarrow{\times 2 - 3} 23 \xrightarrow{\times 2 - 5} 41 $$
+$$ \text{Kolom 3: } 8 \xrightarrow{\times 2 - 1} 15 \xrightarrow{\times 2 - 3} 27 \xrightarrow{\times 2 - 5} 49 $$
+
+Terapkan urutan operasi menurun yang sama pada kolom keempat:
+$$ \text{Kolom 4: } 11 \xrightarrow{\times 2 - 1} 21 \xrightarrow{\times 2 - 3} 39 \xrightarrow{\times 2 - 5} (39 \times 2) - 5 = 73 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel bertanda tanya adalah **$73$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel susunan bilangan berikut:
+
+| $12$ | $4$ | $19$ | $7$ |
+| :---: | :---: | :---: | :---: |
+| $28$ | $13$ | $39$ | $25$ |
+| $52$ | $?$ | $67$ | $97$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris ketiga adalah....
+A: $45$
+B: $47$
+C: $49$
+D: $50$
+E: $51$
+KUNCI: C
+PEMBAHASAN: Tabel tersebut merupakan satu rangkaian deret dua larik (larik lompat) yang disusun secara berlanjut dari kiri ke kanan, menyambung dari ujung kanan setiap baris ke ujung kiri baris berikutnya:
+
+1. **Larik ganjil (suku ke-$1, 3, 5, 7, 9, 11$):** Membentuk barisan dengan penambah ganjil berurutan ($+7, +9, +11, +13, +15$):
+$$ 12 \xrightarrow{+7} 19 \xrightarrow{+9} 28 \xrightarrow{+11} 39 \xrightarrow{+13} 52 \xrightarrow{+15} 67 $$
+
+2. **Larik genap (suku ke-$2, 4, 6, 8, 10, 12$):** Membentuk barisan dengan pola operasi $\times 2 - 1$:
+$$ 4 \xrightarrow{\times 2 - 1} 7 \xrightarrow{\times 2 - 1} 13 \xrightarrow{\times 2 - 1} 25 \xrightarrow{\times 2 - 1} ? \xrightarrow{\times 2 - 1} 97 $$
+
+Tanda tanya menempati posisi suku ke-$10$, sehingga nilainya adalah:
+$$ ? = (25 \times 2) - 1 = 49 \quad \text{dan suku ke-}12: (49 \times 2) - 1 = 97 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$49$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks $3 \times 3$ berikut:
+
+| $20$ | $12$ | $7$ |
+| :---: | :---: | :---: |
+| $33$ | $?$ | $4$ |
+| $54$ | $88$ | $2$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel tengah bertanda tanya ($?$) adalah....
+A: $142$
+B: $143$
+C: $144$
+D: $145$
+E: $146$
+KUNCI: B
+PEMBAHASAN: Susunan bilangan pada matriks $3 \times 3$ tersebut membentuk satu deret berlanjut yang bergerak secara spiral berlawanan arah jarum jam, dimulai dari sel pojok kanan bawah ($2$) hingga berakhir di sel tengah ($?$):
+$$ 2,\; 4,\; 7,\; 12,\; 20,\; 33,\; 54,\; 88,\; ? $$
+
+Pada deret tersebut, setiap suku setelah dua suku pertama diperoleh dengan menjumlahkan dua suku sebelumnya lalu ditambah $1$ ($U_k = U_{k-1} + U_{k-2} + 1$):
+$$ 2 + 4 + 1 = 7 $$
+$$ 4 + 7 + 1 = 12 $$
+$$ 7 + 12 + 1 = 20 $$
+$$ 12 + 20 + 1 = 33 $$
+$$ 20 + 33 + 1 = 54 $$
+$$ 33 + 54 + 1 = 88 $$
+
+Dengan demikian, bilangan pada sel tengah adalah:
+$$ ? = 54 + 88 + 1 = 143 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel tengah tersebut adalah **$143$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel kombinasi huruf dan angka berikut (dengan konversi urutan alfabet baku $A = 1$, $B = 2$, $\dots$, $Z = 26$):
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| `D` | $5$ | `N` | `M` |
+| `H` | $7$ | `T` | `U` |
+| `L` | $9$ | `V` | $?$ |
+
+Huruf yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris ketiga adalah....
+A: `Y`
+B: `X`
+C: `W`
+D: `V`
+E: `U`
+KUNCI: A
+PEMBAHASAN: Konversikan setiap huruf ke dalam urutan angka alfabet ($A = 1$ hingga $Z = 26$), lalu terapkan pola mendatar pada setiap baris, yaitu $(\text{Nilai Huruf } 1 + \text{Nilai Huruf } 3) - \text{Kolom } 2 = \text{Nilai Huruf } 4$:
+$$ \text{Baris 1: } \text{D }(4) + \text{N }(14) - 5 = 13 \rightarrow \text{huruf ke-}13\text{ adalah }\text{M} $$
+$$ \text{Baris 2: } \text{H }(8) + \text{T }(20) - 7 = 21 \rightarrow \text{huruf ke-}21\text{ adalah }\text{U} $$
+
+Terapkan pola perhitungan yang sama pada baris ketiga:
+$$ \text{Baris 3: } \text{L }(12) + \text{V }(22) - 9 = 34 - 9 = 25 \rightarrow \text{huruf ke-}25\text{ adalah }\text{Y} $$
+
+Jadi, huruf yang paling tepat untuk menggantikan tanda tanya adalah **`Y`**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks kode alfanumerik berikut (dengan konversi urutan alfabet baku $A = 1$, $B = 2$, $\dots$, $Z = 26$):
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| `3B` | `5E` | `11H` |
+| `4D` | `7I` | `15N` |
+| `6F` | `8L` | $?$ |
+
+Kode alfanumerik yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel tersebut adalah....
+A: `18P`
+B: `18R`
+C: `20P`
+D: `20R`
+E: `22T`
+KUNCI: D
+PEMBAHASAN: Setiap kode pada sel terdiri atas komponen angka dan huruf yang dianalisis secara terpisah per baris:
+
+1. **Pola Angka:** Pada setiap baris, bilangan di kolom ketiga merupakan hasil dari $(\text{Angka Kolom } 1 \times 2) + \text{Angka Kolom } 2$:
+$$ \text{Baris 1: } (3 \times 2) + 5 = 11 $$
+$$ \text{Baris 2: } (4 \times 2) + 7 = 15 $$
+$$ \text{Baris 3: } (6 \times 2) + 8 = 20 $$
+
+2. **Pola Huruf:** Secara mendatar dari kiri ke kanan pada setiap baris, urutan alfabet huruf membentuk barisan aritmetika dengan selisih tetap:
+$$ \text{Baris 1: } \text{B }(2) \xrightarrow{+3} \text{E }(5) \xrightarrow{+3} \text{H }(8) $$
+$$ \text{Baris 2: } \text{D }(4) \xrightarrow{+5} \text{I }(9) \xrightarrow{+5} \text{N }(14) $$
+$$ \text{Baris 3: } \text{F }(6) \xrightarrow{+6} \text{L }(12) \xrightarrow{+6} \text{R }(18) $$
+
+Penggabungan hasil angka ($20$) dan huruf ke-$18$ (`R`) menghasilkan kode `20R`.
+
+Jadi, kode alfanumerik yang paling tepat untuk menggantikan tanda tanya adalah **`20R`**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel hubungan antara indeks suku ($n$) dan nilai suku ($U_n$) berikut:
+
+| $n$ | $2$ | $3$ | $5$ | $7$ | $9$ |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **$U_n$** | $3$ | $18$ | $108$ | $318$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel di atas adalah....
+A: $687$
+B: $696$
+C: $705$
+D: $714$
+E: $723$
+KUNCI: B
+PEMBAHASAN: Karena indeks $n$ pada baris atas melompat tidak berurutan, hubungan dicari secara vertikal dari $n$ menuju $U_n$. Perhatikan bahwa setiap nilai $U_n$ jika dikurangi $3$ merupakan hasil kali tiga bilangan bulat dengan selisih $2$:
+$$ U_2 = 2 \times (2 - 2) \times (2 + 2) + 3 = 0 + 3 = 3 $$
+$$ U_3 = 3 \times (3 - 2) \times (3 + 2) + 3 = 15 + 3 = 18 $$
+$$ U_5 = 5 \times (5 - 2) \times (5 + 2) + 3 = 105 + 3 = 108 $$
+$$ U_7 = 7 \times (7 - 2) \times (7 + 2) + 3 = 315 + 3 = 318 $$
+
+Rumus umum suku ke-$n$ adalah $U_n = n(n - 2)(n + 2) + 3 = n^3 - 4n + 3$. Untuk $n = 9$, diperoleh:
+$$ U_9 = 9 \times (9 - 2) \times (9 + 2) + 3 = 9 \times 7 \times 11 + 3 = 693 + 3 = 696 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$696$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel hubungan indeks suku ($n$) dan nilai fungsinya ($U_n$) berikut:
+
+| $n$ | $2$ | $3$ | $5$ | $7$ | $10$ |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **$U_n$** | $8$ | $23$ | $77$ | $A$ | $B$ |
+
+Berdasarkan pola hubungan pada tabel tersebut, nilai dari $2B - 3A$ yang **paling tepat** adalah....
+A: $191$
+B: $197$
+C: $203$
+D: $209$
+E: $215$
+KUNCI: E
+PEMBAHASAN: Uji hubungan vertikal antara baris atas ($n$) dan baris bawah ($U_n$) menggunakan pendekatan fungsi kuadrat $4n^2$:
+$$ U_2 = 4(2^2) - 5(2) + 2 = 16 - 10 + 2 = 8 $$
+$$ U_3 = 4(3^2) - 5(3) + 2 = 36 - 15 + 2 = 23 $$
+$$ U_5 = 4(5^2) - 5(5) + 2 = 100 - 25 + 2 = 77 $$
+
+Pola fungsi yang berlaku konsisten adalah $U_n = 4n^2 - 5n + 2$. Hitung nilai $A$ saat $n = 7$ dan nilai $B$ saat $n = 10$:
+$$ A = U_7 = 4(7^2) - 5(7) + 2 = 196 - 35 + 2 = 163 $$
+$$ B = U_{10} = 4(10^2) - 5(10) + 2 = 400 - 50 + 2 = 352 $$
+
+Hitung nilai akhir dari $2B - 3A$:
+$$ 2B - 3A = 2(352) - 3(163) = 704 - 489 = 215 $$
+
+Jadi, nilai dari $2B - 3A$ yang paling tepat adalah **$215$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan matriks bilangan berukuran $3 \times 4$ berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $72$ | $8$ | $5$ | $63$ |
+| $96$ | $12$ | $7$ | $72$ |
+| $108$ | $9$ | $6$ | $?$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel bertanda tanya ($?$) pada baris ketiga adalah....
+A: $84$
+B: $90$
+C: $96$
+D: $102$
+E: $108$
+KUNCI: C
+PEMBAHASAN: Pola matriks dibaca secara mendatar pada setiap baris: hasil pembagian Kolom 1 oleh Kolom 2 dikalikan dengan $(\text{Kolom } 3 + 2)$ menghasilkan Kolom 4:
+$$ \text{Baris 1: } (72 \div 8) \times (5 + 2) = 9 \times 7 = 63 $$
+$$ \text{Baris 2: } (96 \div 12) \times (7 + 2) = 8 \times 9 = 72 $$
+
+Terapkan aturan operasi mendatar yang sama pada baris ketiga:
+$$ \text{Baris 3: } (108 \div 9) \times (6 + 2) = 12 \times 8 = 96 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel bertanda tanya adalah **$96$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan bilangan pada tabel matriks berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $9$ | $7$ | $6$ | $39$ |
+| $11$ | $8$ | $9$ | $49$ |
+| $13$ | $12$ | $?$ | $61$ |
+
+Nilai yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada kolom ketiga adalah....
+A: $9$
+B: $10$
+C: $11$
+D: $12$
+E: $13$
+KUNCI: A
+PEMBAHASAN: Pada setiap baris, hasil di Kolom 4 diperoleh dari kuadrat Kolom 1 dikurangi hasil perkalian Kolom 2 dan Kolom 3:
+$$ \text{Baris 1: } 9^2 - (7 \times 6) = 81 - 42 = 39 $$
+$$ \text{Baris 2: } 11^2 - (8 \times 9) = 121 - 72 = 49 $$
+
+Misalkan nilai yang dicari pada tanda tanya adalah $x$. Gunakan persamaan yang sama pada baris ketiga:
+$$ 13^2 - (12 \times x) = 61 $$
+$$ 169 - 12x = 61 $$
+$$ 12x = 169 - 61 = 108 \implies x = 9 $$
+
+Jadi, nilai yang paling tepat untuk menggantikan tanda tanya adalah **$9$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks bilangan berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $14$ | $21$ | $24$ |
+| $6$ | $10$ | $7$ |
+| $4$ | $6$ | $6$ |
+| $27$ | $45$ | $?$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel bertanda tanya ($?$) pada baris keempat adalah....
+A: $29$
+B: $31$
+C: $33$
+D: $35$
+E: $37$
+KUNCI: D
+PEMBAHASAN: Operasi mendatar antarbaris tidak menghasilkan konstanta yang sama, sehingga hubungan dibaca secara menurun per kolom dengan aturan $(\text{Baris } 1 \times \text{Baris } 2) \div \text{Baris } 3 + \text{Baris } 2 = \text{Baris } 4$:
+$$ \text{Kolom 1: } (14 \times 6) \div 4 + 6 = 84 \div 4 + 6 = 21 + 6 = 27 $$
+$$ \text{Kolom 2: } (21 \times 10) \div 6 + 10 = 210 \div 6 + 10 = 35 + 10 = 45 $$
+
+Terapkan pola vertikal yang sama pada kolom ketiga:
+$$ \text{Kolom 3: } (24 \times 7) \div 6 + 7 = 168 \div 6 + 7 = 28 + 7 = 35 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel bertanda tanya adalah **$35$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks bilangan berukuran $4 \times 4$ berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| $4$ | $6$ | $7$ | $9$ |
+| $10$ | $14$ | $16$ | $20$ |
+| $18$ | $26$ | $30$ | $?$ |
+| $38$ | $54$ | $62$ | $78$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel tersebut adalah....
+A: $36$
+B: $38$
+C: $40$
+D: $42$
+E: $44$
+KUNCI: B
+PEMBAHASAN: Jika dibaca menurun dari atas ke bawah pada setiap kolom, seluruh kolom mengikuti barisan bertingkat dengan urutan operasi bergantian $\times 2 + 2$, lalu $\times 2 - 2$, dan kembali $\times 2 + 2$:
+$$ \text{Kolom 1: } 4 \xrightarrow{\times 2 + 2} 10 \xrightarrow{\times 2 - 2} 18 \xrightarrow{\times 2 + 2} 38 $$
+$$ \text{Kolom 2: } 6 \xrightarrow{\times 2 + 2} 14 \xrightarrow{\times 2 - 2} 26 \xrightarrow{\times 2 + 2} 54 $$
+$$ \text{Kolom 3: } 7 \xrightarrow{\times 2 + 2} 16 \xrightarrow{\times 2 - 2} 30 \xrightarrow{\times 2 + 2} 62 $$
+
+Terapkan urutan operasi menurun yang identik pada kolom keempat:
+$$ \text{Kolom 4: } 9 \xrightarrow{\times 2 + 2} 20 \xrightarrow{\times 2 - 2} (20 \times 2) - 2 = 38 $$
+
+Verifikasi ke baris keempat menunjukkan $38 \times 2 + 2 = 78$, yang tepat sesuai dengan nilai pada sel terbawah.
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$38$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel susunan bilangan berikut:
+
+| $5$ | $35$ | $52$ | $247$ |
+| :---: | :---: | :---: | :---: |
+| $7$ | $23$ | $75$ | $?$ |
+| $10$ | $15$ | $105$ | $143$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris kedua adalah....
+A: $190$
+B: $192$
+C: $194$
+D: $196$
+E: $198$
+KUNCI: A
+PEMBAHASAN: Tabel tersebut merupakan satu rangkaian deret bertingkat tiga yang disusun menyambung secara zig-zag vertikal (ular menurun-naik per kolom): kolom pertama dibaca dari atas ke bawah, kolom kedua dari bawah ke atas, kolom ketiga dari atas ke bawah, dan kolom keempat dari bawah ke atas:
+$$ 5 \xrightarrow{+2} 7 \xrightarrow{+3} 10 \xrightarrow{+5} 15 \xrightarrow{+8} 23 \xrightarrow{+12} 35 \xrightarrow{+17} 52 \xrightarrow{+23} 75 \xrightarrow{+30} 105 \xrightarrow{+38} 143 \xrightarrow{+47} ? \xrightarrow{+57} 247 $$
+
+Perhatikan bahwa selisih tingkat pertama ($+2, +3, +5, +8, +12, +17, +23, +30, +38, +47, +57$) memiliki selisih tingkat kedua yang naik teratur $+1, +2, +3, \dots, +10$. Dengan demikian:
+$$ ? = 143 + 47 = 190 \quad \text{dan suku terakhir: } 190 + 57 = 247 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$190$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks $3 \times 3$ berikut:
+
+| $3$ | $8$ | $7$ |
+| :---: | :---: | :---: |
+| $13$ | $15$ | $23$ |
+| $31$ | $?$ | $63$ |
+
+Bilangan yang **paling tepat** untuk mengisi sel bertanda tanya ($?$) pada baris ketiga adalah....
+A: $39$
+B: $41$
+C: $43$
+D: $45$
+E: $47$
+KUNCI: C
+PEMBAHASAN: Susunan bilangan pada matriks $3 \times 3$ tersebut merupakan deret dua larik (larik lompat) yang dibaca mendatar dari kiri ke kanan, menyambung dari ujung kanan baris atas ke ujung kiri baris berikutnya ($3,\; 8,\; 7,\; 13,\; 15,\; 23,\; 31,\; ?,\; 63$):
+
+1. **Larik ganjil (sel ke-$1, 3, 5, 7, 9$):** Mengikuti pola operasi $\times 2 + 1$:
+$$ 3 \xrightarrow{\times 2 + 1} 7 \xrightarrow{\times 2 + 1} 15 \xrightarrow{\times 2 + 1} 31 \xrightarrow{\times 2 + 1} 63 $$
+
+2. **Larik genap (sel ke-$2, 4, 6, 8$):** Mengikuti barisan bertingkat dengan penambah yang berlipat dua ($+5, +10, +20$):
+$$ 8 \xrightarrow{+5} 13 \xrightarrow{+10} 23 \xrightarrow{+20} ? $$
+
+Tanda tanya menempati sel ke-$8$, sehingga nilainya adalah:
+$$ ? = 23 + 20 = 43 $$
+
+Jadi, bilangan yang paling tepat untuk mengisi sel bertanda tanya adalah **$43$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel kombinasi huruf dan angka berikut (dengan konversi urutan alfabet baku $A = 1$, $B = 2$, $\dots$, $Z = 26$):
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| :---: | :---: | :---: | :---: |
+| `C` | $7$ | `K` | $56$ |
+| `F` | $6$ | `P` | $60$ |
+| `I` | $8$ | `U` | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada baris ketiga adalah....
+A: $72$
+B: $80$
+C: $84$
+D: $88$
+E: $96$
+KUNCI: E
+PEMBAHASAN: Konversikan setiap huruf ke dalam urutan angka alfabet ($A = 1$ hingga $Z = 26$):
+- Pada baris pertama: `C` $= 3$ dan `K` $= 11$.
+- Pada baris kedua: `F` $= 6$ dan `P` $= 16$.
+- Pada baris ketiga: `I` $= 9$ dan `U` $= 21$.
+
+Pola mendatar pada setiap baris adalah $(\text{Nilai Huruf } 3 - \text{Nilai Huruf } 1) \times \text{Kolom } 2 = \text{Kolom } 4$:
+$$ \text{Baris 1: } (11 - 3) \times 7 = 8 \times 7 = 56 $$
+$$ \text{Baris 2: } (16 - 6) \times 6 = 10 \times 6 = 60 $$
+$$ \text{Baris 3: } (21 - 9) \times 8 = 12 \times 8 = 96 $$
+
+Jadi, bilangan yang paling tepat untuk menggantikan tanda tanya adalah **$96$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel matriks kode alfanumerik berikut (dengan konversi urutan alfabet baku $A = 1$, $B = 2$, $\dots$, $Z = 26$):
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| `B5` | `F9` | `K25` |
+| `D7` | `H12` | `M32` |
+| `G9` | `K14` | $?$ |
+
+Kode alfanumerik yang **paling tepat** untuk menggantikan tanda tanya ($?$) pada tabel tersebut adalah....
+A: `O38`
+B: `O39`
+C: `P38`
+D: `P39`
+E: `Q40`
+KUNCI: D
+PEMBAHASAN: Setiap kode pada sel terdiri atas komponen huruf dan bilangan yang dianalisis secara terpisah per baris:
+
+1. **Pola Huruf:** Secara mendatar dari kiri ke kanan pada setiap baris, urutan alfabet melompat $+4$ lalu $+5$:
+$$ \text{Baris 1: } \text{B }(2) \xrightarrow{+4} \text{F }(6) \xrightarrow{+5} \text{K }(11) $$
+$$ \text{Baris 2: } \text{D }(4) \xrightarrow{+4} \text{H }(8) \xrightarrow{+5} \text{M }(13) $$
+$$ \text{Baris 3: } \text{G }(7) \xrightarrow{+4} \text{K }(11) \xrightarrow{+5} \text{P }(16) $$
+
+2. **Pola Angka:** Pada setiap baris, bilangan di kolom ketiga merupakan jumlah bilangan kolom pertama dan kedua ditambah nilai urutan alfabet huruf di kolom ketiga:
+$$ \text{Baris 1: } (5 + 9) + 11 = 25 \rightarrow \text{kode } \text{K25} $$
+$$ \text{Baris 2: } (7 + 12) + 13 = 32 \rightarrow \text{kode } \text{M32} $$
+$$ \text{Baris 3: } (9 + 14) + 16 = 39 \rightarrow \text{kode } \text{P39} $$
+
+Jadi, kode alfanumerik yang paling tepat untuk menggantikan tanda tanya adalah **`P39`**.
