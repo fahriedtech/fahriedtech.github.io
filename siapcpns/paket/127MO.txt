@@ -283,7 +283,6 @@ PEMBAHASAN: Paragraf tersebut berpola deduktif–induktif (campuran) yang mengur
 
 Jadi, simpulan yang paling sahih berdasarkan paragraf tersebut adalah **opsi B**.
 ===
-===
 KATEGORI: TWK
 SUB_KATEGORI: Nasionalisme
 SOAL: Sebuah badan usaha milik negara di sektor farmasi berhasil mengembangkan formula vaksin berbasis bioteknologi lokal yang telah lulus uji klinis tahap akhir. Di tengah persiapan produksi massal, sebuah perusahaan multinasional menawarkan pembelian hak paten eksklusif dengan nilai kompensasi sangat tinggi yang mampu menutup seluruh defisit operasional perusahaan selama sepuluh tahun. Namun, klausul perjanjian mensyaratkan penghentian riset lanjutan di dalam negeri serta penentuan harga jual komersial sepenuhnya oleh pihak pembeli. Di sisi lain, apabila paten dipertahankan, perusahaan harus menempuh skema pembiayaan bertahap bersama konsorsium riset nasional dengan margin keuntungan awal yang jauh lebih rendah. Keputusan direksi yang **paling mencerminkan** semangat nasionalisme berwawasan global adalah....
@@ -573,7 +572,6 @@ PEMBAHASAN: Teks tersebut menegaskan bahwa subsidi kendaraan listrik pribadi saj
 Jadi, pernyataan yang paling sesuai adalah **opsi B**.
 ===
 
-===
 KATEGORI: TIU
 SUB_KATEGORI: Verbal - Silogisme
 SOAL: Perhatikan tiga premis berikut:
@@ -1015,8 +1013,6 @@ Kurangkan kedua nilai (perhatikan pula $1.104 = 23 \times 48$):
 $$ 1.104 - 1.056 = 48 $$
 
 Jadi, nilai eksak operasi tersebut adalah **$48$**.
-===
-===
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
