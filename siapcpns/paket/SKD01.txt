@@ -1,6 +1,6 @@
 JUDUL: Try Out Akbar SKD CPNS Paket 1
 DURASI: 100
-IZINKAN_REVIEW: false
+IZINKAN_REVIEW: true
 ===
 KATEGORI: TWK
 SUB_KATEGORI: Nasionalisme
