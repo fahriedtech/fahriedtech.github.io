@@ -1,0 +1,751 @@
+JUDUL: Drilling TIU Analitis
+DURASI:30
+IZINKAN_REVIEW: true
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima peserta seleksi CPNS bernama Andi, Bima, Citra, Dinda, dan Eko antre berderet memanjang dari depan ke belakang (urutan ke-1 paling depan hingga ke-5 paling belakang) di meja registrasi.
+
+- Citra berada tepat di depan Bima.
+- Andi berada pada urutan paling depan.
+- Eko berada tepat di belakang Bima.
+- Dinda berada pada urutan paling belakang.
+
+Berdasarkan informasi tersebut, peserta yang berada pada urutan ketiga dari depan adalah....
+A: Andi
+B: Citra
+C: Bima
+D: Eko
+E: Dinda
+KUNCI: C
+PEMBAHASAN: Susun posisi antrean dari depan (urutan ke-1) ke belakang (urutan ke-5) berdasarkan syarat yang diberikan:
+
+1. Andi berada pada urutan ke-1 (paling depan) dan Dinda pada urutan ke-5 (paling belakang).
+2. Citra berada tepat di depan Bima, sedangkan Eko tepat di belakang Bima, sehingga membentuk rangkaian berurutan: Citra – Bima – Eko.
+3. Susunan lengkap dari depan ke belakang menjadi: Andi (1) – Citra (2) – Bima (3) – Eko (4) – Dinda (5).
+
+Jadi, peserta yang berada pada urutan ketiga dari depan adalah **Bima**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima berkas laporan kinerja (berkas P, Q, R, S, dan T) disusun berderet dari kiri ke kanan di atas rak arsip.
+
+- Berkas R diletakkan di ujung paling kiri.
+- Berkas T diletakkan tepat di sebelah kanan berkas R.
+- Berkas S diletakkan tepat di antara berkas P dan berkas Q, dengan berkas P berada di sebelah kiri berkas S.
+
+Berdasarkan aturan penataan tersebut, berkas yang terletak di ujung paling kanan adalah....
+A: berkas R
+B: berkas T
+C: berkas P
+D: berkas S
+E: berkas Q
+KUNCI: E
+PEMBAHASAN: Urutkan posisi berkas dari ujung paling kiri ke ujung paling kanan:
+
+1. Berkas R menempati posisi paling kiri (urutan ke-1), diikuti berkas T tepat di sebelah kanannya (urutan ke-2).
+2. Berkas S berada di antara berkas P dan berkas Q dengan berkas P di sebelah kiri berkas S, sehingga urutannya adalah P – S – Q.
+3. Susunan lengkap dari kiri ke kanan adalah: R – T – P – S – Q.
+
+Jadi, berkas yang terletak di ujung paling kanan adalah **berkas Q**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima pelamar (Fajar, Gita, Hadi, Indah, dan Joko) mengikuti simulasi ujian SKD dengan perolehan skor total yang berbeda-beda.
+
+- Skor Hadi lebih tinggi daripada skor Gita, tetapi lebih rendah daripada skor Fajar.
+- Skor Joko lebih rendah daripada skor Gita.
+- Skor Indah lebih tinggi daripada skor Fajar.
+
+Siapakah pelamar yang memperoleh skor simulasi **paling tinggi**?
+A: Indah
+B: Fajar
+C: Hadi
+D: Gita
+E: Joko
+KUNCI: A
+PEMBAHASAN: Petakan perbandingan skor dari yang tertinggi ke yang terendah menggunakan simbol pertidaksamaan:
+
+1. Dari syarat pertama diperoleh urutan $\text{Fajar} > \text{Hadi} > \text{Gita}$.
+2. Dari syarat kedua diketahui $\text{Gita} > \text{Joko}$.
+3. Dari syarat ketiga diketahui $\text{Indah} > \text{Fajar}$.
+4. Gabungan seluruh syarat menghasilkan urutan lengkap: $\text{Indah} > \text{Fajar} > \text{Hadi} > \text{Gita} > \text{Joko}$.
+
+Jadi, pelamar yang memperoleh skor simulasi paling tinggi adalah **Indah**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Dalam evaluasi tahunan di sebuah unit kerja, masa pengabdian lima pegawai (Laras, Mira, Nando, Oki, dan Putra) dibandingkan untuk menentukan urutan senioritas.
+
+- Masa kerja Mira lebih lama daripada Nando.
+- Masa kerja Laras lebih lama daripada Mira.
+- Masa kerja Oki lebih singkat daripada Putra, tetapi lebih lama daripada Laras.
+
+Pegawai yang memiliki masa kerja pada urutan kedua paling lama adalah....
+A: Putra
+B: Laras
+C: Mira
+D: Oki
+E: Nando
+KUNCI: D
+PEMBAHASAN: Susun peringkat masa pengabdian pegawai dari yang paling lama hingga paling singkat:
+
+1. Syarat pertama dan kedua menghasilkan hubungan $\text{Laras} > \text{Mira} > \text{Nando}$.
+2. Syarat ketiga menghasilkan hubungan $\text{Putra} > \text{Oki} > \text{Laras}$.
+3. Urutan lengkap dari masa kerja paling lama ke paling singkat adalah: $\text{Putra} > \text{Oki} > \text{Laras} > \text{Mira} > \text{Nando}$.
+
+Jadi, pegawai dengan masa kerja urutan kedua paling lama adalah **Oki**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam pimpinan rapat (Rani, Sinta, Tono, Umar, Vina, dan Wawan) duduk mengelilingi meja bundar dengan enam kursi berjarak sama yang saling menghadap ke pusat meja.
+
+- Rani duduk tepat berseberangan dengan Tono.
+- Sinta duduk tepat di sebelah kanan Rani, sedangkan Wawan duduk tepat di sebelah kiri Rani.
+- Umar duduk tepat di sebelah kanan Tono.
+
+Siapakah yang duduk tepat berseberangan dengan Sinta?
+A: Rani
+B: Umar
+C: Tono
+D: Vina
+E: Wawan
+KUNCI: B
+PEMBAHASAN: Bayangkan posisi jarum jam dengan seluruh peserta menghadap ke tengah meja:
+
+1. Tempatkan Rani di posisi pukul 6 (menghadap utara). Karena duduk berseberangan, Tono berada di posisi pukul 12 (menghadap selatan).
+2. Sebelah kanan Rani adalah posisi pukul 4 (ditempati Sinta), sedangkan sebelah kiri Rani adalah posisi pukul 8 (ditempati Wawan).
+3. Bagi Tono yang berada di pukul 12 dan menghadap ke pusat meja, arah kanannya mengarah ke posisi pukul 10 (ditempati Umar), sedangkan sisa kursi di pukul 2 ditempati Vina.
+4. Posisi pukul 4 (Sinta) berhadapan langsung dengan posisi pukul 10 (Umar).
+
+Jadi, orang yang duduk tepat berseberangan dengan Sinta adalah **Umar**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam anggota panitia (Ayu, Bayu, Candra, Dewi, Erna, dan Farhan) duduk mengelilingi meja bundar dengan enam kursi berjarak sama dan menghadap ke pusat meja.
+
+- Ayu duduk tepat di sebelah kanan Bayu.
+- Candra duduk tepat di sebelah kiri Bayu.
+- Erna duduk tepat di sebelah kanan Ayu.
+- Dewi duduk tepat di sebelah kiri Candra.
+
+Berdasarkan posisi duduk tersebut, anggota panitia yang duduk tepat di sebelah kiri Candra adalah....
+A: Ayu
+B: Bayu
+C: Erna
+D: Farhan
+E: Dewi
+KUNCI: E
+PEMBAHASAN: Perhatikan petunjuk terakhir pada daftar syarat yang secara eksplisit menyebutkan bahwa Dewi duduk tepat di sebelah kiri Candra. Jika dipetakan searah jarum jam mulai dari Bayu di posisi pukul 6 (menghadap ke tengah meja):
+
+1. Sebelah kanan Bayu (pukul 4) ditempati Ayu, dan sebelah kanan Ayu (pukul 2) ditempati Erna.
+2. Sebelah kiri Bayu (pukul 8) ditempati Candra, dan sebelah kiri Candra (pukul 10) ditempati Dewi, sementara kursi pukul 12 ditempati Farhan.
+
+Jadi, anggota panitia yang duduk tepat di sebelah kiri Candra adalah **Dewi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Kepala bagian akan memilih 3 orang dari 5 staf (Galih, Hana, Irfan, Kiki, dan Lutfi) untuk membentuk tim verifikasi berkas.
+
+- Jika Galih dipilih, maka Hana wajib ikut dipilih.
+- Irfan dan Kiki tidak boleh berada dalam satu tim yang sama.
+- Lutfi wajib dipilih sebagai ketua tim.
+
+Komposisi anggota tim yang **paling tepat** dan memenuhi seluruh syarat tersebut adalah....
+A: Lutfi, Galih, dan Hana
+B: Lutfi, Galih, dan Irfan
+C: Lutfi, Irfan, dan Kiki
+D: Galih, Hana, dan Irfan
+E: Lutfi, Galih, dan Kiki
+KUNCI: A
+PEMBAHASAN: Evaluasi setiap opsi terhadap tiga aturan pembentukan tim:
+
+- Opsi A (Lutfi, Galih, dan Hana) memenuhi seluruh aturan karena Lutfi terpilih, Galih terpilih bersama Hana, serta Irfan dan Kiki tidak digabungkan.
+- Opsi B dan Opsi E keliru karena Galih dipilih tanpa mengikutsertakan Hana.
+- Opsi C keliru karena Irfan dan Kiki berada dalam satu tim yang sama.
+- Opsi D keliru karena tidak mengikutsertakan Lutfi sebagai anggota wajib.
+
+Jadi, komposisi anggota tim yang paling tepat adalah **Lutfi, Galih, dan Hana**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Panitia pelatihan menyusun paket perlengkapan peserta yang terdiri atas 3 jenis barang dari pilihan alat tulis (pulpen, pensil, penggaris) dan buku (buku tulis, buku catatan).
+
+- Setiap paket wajib memuat tepat 2 jenis alat tulis dan 1 jenis buku.
+- Jika pulpen dimasukkan, maka penggaris tidak boleh dimasukkan.
+- Buku tulis hanya boleh dipilih jika pensil ikut dimasukkan.
+
+Komposisi paket perlengkapan yang **sah** sesuai ketentuan panitia adalah....
+A: pulpen, penggaris, dan buku catatan
+B: pulpen, pensil, dan penggaris
+C: pensil, penggaris, dan buku tulis
+D: pulpen, buku tulis, dan buku catatan
+E: pulpen, penggaris, dan buku tulis
+KUNCI: C
+PEMBAHASAN: Periksa kesesuaian setiap komposisi paket terhadap seluruh ketentuan:
+
+- Opsi A dan Opsi E keliru karena menggabungkan pulpen dan penggaris dalam satu paket.
+- Opsi B keliru karena memuat 3 alat tulis tanpa satu pun jenis buku.
+- Opsi C (pensil, penggaris, dan buku tulis) memuat tepat 2 alat tulis dan 1 buku, tidak memasukkan pulpen, serta mengikutsertakan pensil sebagai syarat pemilihan buku tulis.
+- Opsi D keliru karena memuat 2 jenis buku dan hanya 1 alat tulis, serta memilih buku tulis tanpa pensil.
+
+Jadi, komposisi paket perlengkapan yang sah adalah **pensil, penggaris, dan buku tulis**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima pegawai layanan terpadu (Maya, Nia, Omar, Pandu, dan Qori) mendapat jadwal piket jaga loket secara bergiliran dari hari Senin hingga Jumat (satu orang per hari).
+
+- Omar bertugas piket pada hari Rabu.
+- Maya bertugas piket tepat satu hari sebelum Omar.
+- Qori bertugas piket pada hari Jumat.
+- Pandu tidak bertugas pada hari Senin.
+
+Siapakah pegawai yang bertugas piket pada hari Kamis?
+A: Maya
+B: Nia
+C: Omar
+D: Pandu
+E: Qori
+KUNCI: D
+PEMBAHASAN: Isikan jadwal piket yang sudah pasti terlebih dahulu pada tabel hari Senin sampai Jumat:
+
+1. Rabu ditempati Omar, sehingga hari Selasa (tepat satu hari sebelum Omar) ditempati Maya.
+2. Jumat ditempati Qori.
+3. Tersisa hari Senin dan Kamis untuk diisi oleh Nia dan Pandu. Karena Pandu tidak bertugas pada hari Senin, maka Nia bertugas pada hari Senin dan Pandu bertugas pada hari Kamis.
+
+Jadi, pegawai yang bertugas piket pada hari Kamis adalah **Pandu**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Tiga peserta pelatihan dasar CPNS (Raka, Sari, dan Tari) berasal dari kota yang berbeda (Bandung, Surabaya, dan Medan) serta ditempatkan pada bidang kerja yang berbeda (Keuangan, Kepegawaian, dan Hukum).
+
+- Raka berasal dari Bandung dan tidak ditempatkan di bidang Hukum.
+- Peserta yang berasal dari Surabaya ditempatkan di bidang Hukum.
+- Tari berasal dari Medan dan ditempatkan di bidang Keuangan.
+
+Berdasarkan informasi tersebut, asal kota dan bidang penempatan Sari secara berurutan adalah....
+A: Bandung dan Keuangan
+B: Surabaya dan Hukum
+C: Medan dan Keuangan
+D: Surabaya dan Kepegawaian
+E: Bandung dan Kepegawaian
+KUNCI: B
+PEMBAHASAN: Lakukan eliminasi silang antarvariabel nama, asal kota, dan bidang kerja:
+
+1. Tari berasal dari Medan (bidang Keuangan) dan Raka berasal dari Bandung, sehingga satu-satunya peserta tersisa yang berasal dari Surabaya adalah Sari.
+2. Karena peserta dari Surabaya ditempatkan di bidang Hukum, maka Sari ditempatkan di bidang Hukum (sementara Raka menempati bidang Kepegawaian).
+
+Jadi, asal kota dan bidang penempatan Sari secara berurutan adalah **Surabaya dan Hukum**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam ruang pelayanan publik (Ruang 1 sampai Ruang 6) berada dalam satu lorong lurus berurutan dari kiri ke kanan. Setiap ruang ditempati oleh satu loket layanan yang berbeda, yaitu Administrasi, Keuangan, Pengaduan, Perizinan, Konsultasi, dan Arsip.
+
+- Loket Arsip berada di Ruang 1 (ujung paling kiri).
+- Loket Keuangan berjarak tepat dua ruang di sebelah kanan Loket Administrasi.
+- Loket Pengaduan berada tepat di sebelah kiri Loket Perizinan.
+- Loket Konsultasi tidak bersebelahan dengan Loket Arsip maupun Loket Perizinan.
+
+Berdasarkan ketentuan penataan tersebut, pernyataan yang **pasti benar** adalah....
+A: loket keuangan selalu menempati ruang bernomor ganjil
+B: loket pengaduan berada tepat di sebelah kanan loket arsip
+C: loket perizinan berada di ujung paling kanan lorong
+D: loket konsultasi berada tepat di sebelah kanan loket administrasi
+E: loket administrasi bersebelahan langsung dengan loket arsip
+KUNCI: D
+PEMBAHASAN: Petakan seluruh kemungkinan susunan Ruang 1 sampai Ruang 6 dari kiri ke kanan dengan Ruang 1 ditempati Loket Arsip:
+
+1. Karena Loket Keuangan berjarak dua ruang di sebelah kanan Loket Administrasi (pola $\text{Administrasi} - [\text{X}] - \text{Keuangan}$) dan Loket Pengaduan tepat di sebelah kiri Loket Perizinan (pola $\text{Pengaduan} - \text{Perizinan}$), hanya terdapat dua susunan yang memenuhi syarat Loket Konsultasi tidak bersebelahan dengan Arsip (Ruang 1) maupun Perizinan.
+2. Kemungkinan pertama: Arsip (1) – Administrasi (2) – Konsultasi (3) – Keuangan (4) – Pengaduan (5) – Perizinan (6).
+3. Kemungkinan kedua: Arsip (1) – Pengaduan (2) – Perizinan (3) – Administrasi (4) – Konsultasi (5) – Keuangan (6).
+4. Pada kedua kemungkinan tersebut, Loket Konsultasi selalu berada tepat di sebelah kanan Loket Administrasi (Ruang 3 setelah Ruang 2, atau Ruang 5 setelah Ruang 4).
+
+Jadi, pernyataan yang pasti benar adalah **loket konsultasi berada tepat di sebelah kanan loket administrasi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam unit kendaraan dinas (Avanza, Brio, Camry, Fortuner, Innova, dan Xpander) diparkir sejajar dalam enam petak parkir bernomor 1 hingga 6 dari barat ke timur.
+
+- Fortuner diparkir tepat di antara Innova dan Xpander.
+- Camry diparkir tepat di sebelah timur Avanza.
+- Brio diparkir di petak paling timur (petak nomor 6).
+- Innova tidak diparkir di petak nomor 1.
+
+Jika Avanza diparkir di petak nomor 4, kendaraan yang diparkir di petak nomor 1 adalah....
+A: Avanza
+B: Xpander
+C: Fortuner
+D: Innova
+E: Camry
+KUNCI: B
+PEMBAHASAN: Tetapkan posisi petak parkir dari barat (petak 1) ke timur (petak 6) berdasarkan syarat tambahan:
+
+1. Brio menempati petak nomor 6 (paling timur).
+2. Avanza menempati petak nomor 4, sehingga Camry yang berada tepat di sebelah timurnya menempati petak nomor 5.
+3. Sisa petak nomor 1, 2, dan 3 diisi oleh rangkaian Fortuner yang berada tepat di antara Innova dan Xpander. Artinya, Fortuner menempati petak nomor 2, sedangkan petak nomor 1 dan 3 diisi oleh Innova dan Xpander.
+4. Karena Innova tidak diparkir di petak nomor 1, maka Innova menempati petak nomor 3 dan Xpander menempati petak nomor 1.
+
+Jadi, kendaraan yang diparkir di petak nomor 1 adalah **Xpander**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima peserta seleksi kompetensi bidang (Alvin, Bima, Caca, Doni, dan Elsa) memperoleh nilai akhir yang berbeda-beda untuk menentukan peringkat kelulusan.
+
+- Nilai akhir Bima lebih tinggi daripada Doni, tetapi lebih rendah daripada Alvin.
+- Nilai akhir Elsa lebih tinggi daripada Caca, tetapi lebih rendah daripada Doni.
+- Setelah dilakukan verifikasi ulang, peserta pada peringkat kedua dan peringkat keempat bertukar posisi karena penyesuaian bobot portofolio.
+
+Setelah penyesuaian bobot portofolio tersebut, urutan peserta dari peringkat tertinggi hingga terendah yang **paling tepat** adalah....
+A: Alvin, Bima, Doni, Elsa, Caca
+B: Elsa, Alvin, Doni, Bima, Caca
+C: Alvin, Doni, Elsa, Bima, Caca
+D: Alvin, Elsa, Bima, Doni, Caca
+E: Alvin, Elsa, Doni, Bima, Caca
+KUNCI: E
+PEMBAHASAN: Susun peringkat awal dari tertinggi (peringkat ke-1) hingga terendah (peringkat ke-5) sebelum penyesuaian bobot:
+
+1. Dari syarat pertama diperoleh hubungan $\text{Alvin} > \text{Bima} > \text{Doni}$.
+2. Dari syarat kedua diperoleh hubungan $\text{Doni} > \text{Elsa} > \text{Caca}$.
+3. Gabungan keduanya menghasilkan urutan awal: Alvin (1), Bima (2), Doni (3), Elsa (4), dan Caca (5).
+4. Setelah peserta peringkat ke-2 (Bima) dan peringkat ke-4 (Elsa) bertukar posisi, susunan akhir menjadi Alvin, Elsa, Doni, Bima, dan Caca.
+
+Jadi, urutan peserta dari peringkat tertinggi hingga terendah yang paling tepat adalah **Alvin, Elsa, Doni, Bima, Caca**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima instansi daerah (Kabupaten K, Kabupaten L, Kabupaten M, Kabupaten N, dan Kabupaten O) dinilai indeks kepuasan masyarakatnya dengan skor yang seluruhnya berbeda.
+
+- Skor Kabupaten M lebih tinggi daripada Kabupaten K, namun lebih rendah daripada Kabupaten L.
+- Skor Kabupaten N lebih tinggi daripada Kabupaten L.
+- Skor Kabupaten O lebih rendah daripada Kabupaten M, tetapi lebih tinggi daripada Kabupaten K.
+
+Berdasarkan hasil penilaian indeks tersebut, kabupaten yang menempati peringkat ketiga dan peringkat keempat secara berurutan adalah....
+A: Kabupaten M dan Kabupaten O
+B: Kabupaten L dan Kabupaten M
+C: Kabupaten O dan Kabupaten K
+D: Kabupaten M dan Kabupaten K
+E: Kabupaten L dan Kabupaten O
+KUNCI: A
+PEMBAHASAN: Gabungkan seluruh hubungan perbandingan skor indeks kepuasan masyarakat dari yang tertinggi ke yang terendah:
+
+1. Syarat pertama dan kedua menghasilkan urutan $\text{Kabupaten N} > \text{Kabupaten L} > \text{Kabupaten M} > \text{Kabupaten K}$.
+2. Syarat ketiga menyisipkan Kabupaten O di antara Kabupaten M dan Kabupaten K ($\text{Kabupaten M} > \text{Kabupaten O} > \text{Kabupaten K}$).
+3. Susunan lengkap peringkat ke-1 hingga ke-5 adalah: Kabupaten N, Kabupaten L, Kabupaten M, Kabupaten O, dan Kabupaten K.
+
+Jadi, kabupaten yang menempati peringkat ketiga dan peringkat keempat secara berurutan adalah **Kabupaten M dan Kabupaten O**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam anggota tim penyusun anggaran (Arif, Bagas, Citra, Dedi, Eka, dan Farah) duduk mengelilingi meja bundar dengan enam kursi berjarak sama yang menghadap ke pusat meja.
+
+- Arif duduk tepat berseberangan dengan Dedi.
+- Bagas duduk dua kursi di sebelah kanan Arif.
+- Citra duduk tepat di sebelah kanan Dedi.
+- Eka tidak duduk bersebelahan dengan Bagas.
+
+Siapakah yang duduk tepat di sebelah kanan Arif?
+A: Bagas
+B: Citra
+C: Farah
+D: Dedi
+E: Eka
+KUNCI: C
+PEMBAHASAN: Bayangkan posisi jarum jam dengan seluruh peserta duduk menghadap ke tengah meja:
+
+1. Tempatkan Arif di posisi pukul 6 (menghadap ke utara), sehingga Dedi yang berseberangan berada di posisi pukul 12 (menghadap ke selatan).
+2. Dua kursi di sebelah kanan Arif (berlawanan arah jarum jam dari pukul 6 melewati pukul 4) adalah posisi pukul 2, yang ditempati oleh Bagas.
+3. Sebelah kanan Dedi (pukul 12 menghadap ke selatan) mengarah ke posisi pukul 10, yang ditempati oleh Citra.
+4. Sisa kursi yang belum terisi adalah pukul 4 dan pukul 8. Karena Eka tidak bersebelahan dengan Bagas (pukul 2), Eka tidak dapat menempati pukul 4 sehingga Eka berada di pukul 8 dan Farah berada di pukul 4.
+5. Posisi tepat di sebelah kanan Arif (pukul 6) adalah posisi pukul 4 yang ditempati oleh Farah.
+
+Jadi, anggota tim yang duduk tepat di sebelah kanan Arif adalah **Farah**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam perwakilan bidang (Gita, Hadi, Irma, Joko, Kiki, dan Leni) duduk mengelilingi meja rapat bundar dengan enam kursi berjarak sama menghadap ke tengah meja.
+
+- Gita dan Hadi duduk saling berseberangan.
+- Irma duduk tepat di sebelah kiri Gita.
+- Joko duduk tepat di sebelah kiri Hadi.
+- Kiki tidak duduk bersebelahan dengan Gita.
+
+Berdasarkan posisi duduk tersebut, dua orang yang duduk tepat di sebelah kanan dan sebelah kiri Kiki secara berturut-turut adalah....
+A: Gita dan Irma
+B: Hadi dan Joko
+C: Leni dan Gita
+D: Hadi dan Irma
+E: Irma dan Hadi
+KUNCI: E
+PEMBAHASAN: Petakan posisi duduk mengelilingi meja bundar menggunakan analogi arah jarum jam dengan seluruh peserta menghadap ke pusat meja:
+
+1. Tempatkan Gita di posisi pukul 6 dan Hadi di posisi pukul 12 (saling berseberangan).
+2. Sebelah kiri Gita (searah jarum jam dari pukul 6) ditempati Irma di posisi pukul 8, sedangkan sebelah kiri Hadi (searah jarum jam dari pukul 12) ditempati Joko di posisi pukul 2.
+3. Tersisa kursi di posisi pukul 4 dan pukul 10. Karena Kiki tidak bersebelahan dengan Gita (pukul 6), Kiki menempati pukul 10 dan Leni menempati pukul 4.
+4. Bagi Kiki yang duduk di pukul 10 menghadap ke pusat meja, arah kanannya (berlawanan jarum jam) menuju pukul 8 (Irma) dan arah kirinya (searah jarum jam) menuju pukul 12 (Hadi).
+
+Jadi, dua orang yang duduk tepat di sebelah kanan dan sebelah kiri Kiki secara berturut-turut adalah **Irma dan Hadi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Sebuah instansi akan mengirim tim audit internal yang beranggotakan tepat 4 orang dari 6 calon auditor, yakni 3 auditor senior (Pak Arman, Bu Bela, Pak Candra) dan 3 auditor junior (Dina, Erik, Fani).
+
+- Tim wajib beranggotakan tepat 2 auditor senior dan 2 auditor junior.
+- Jika Pak Arman dipilih, maka Dina tidak boleh dipilih.
+- Bu Bela dan Erik harus selalu berada dalam tim yang sama.
+- Fani wajib diikutsertakan dalam tim audit tersebut.
+
+Komposisi anggota tim audit yang **sah** dan memenuhi seluruh ketentuan instansi adalah....
+A: Pak Arman, Pak Candra, Dina, dan Fani
+B: Bu Bela, Pak Candra, Erik, dan Fani
+C: Pak Arman, Bu Bela, Dina, dan Fani
+D: Bu Bela, Pak Candra, Dina, dan Fani
+E: Pak Arman, Pak Candra, Erik, dan Fani
+KUNCI: B
+PEMBAHASAN: Uji setiap opsi berdasarkan aturan kuota dan syarat hubungan antaranggota tim:
+
+- Opsi A keliru karena memilih Pak Arman bersamaan dengan Dina.
+- Opsi B (Bu Bela, Pak Candra, Erik, dan Fani) memenuhi seluruh syarat: terdiri atas 2 auditor senior dan 2 auditor junior, mengikutsertakan Fani, memasangkan Bu Bela dengan Erik, serta tidak melanggar larangan Pak Arman dan Dina.
+- Opsi C dan Opsi D keliru karena memilih Bu Bela tanpa mengikutsertakan Erik.
+- Opsi E keliru karena memilih Erik tanpa mengikutsertakan Bu Bela.
+
+Jadi, komposisi anggota tim audit yang sah adalah **Bu Bela, Pak Candra, Erik, dan Fani**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Dalam penyusunan anggaran pengadaan perangkat kerja, panitia harus memilih tepat 3 jenis perangkat dari 5 pilihan: Laptop, Komputer Desktop, Printer, Pemindai, dan Proyektor.
+
+- Laptop dan Komputer Desktop tidak boleh dipilih secara bersamaan.
+- Jika Proyektor dipilih, maka Laptop wajib dipilih.
+- Pemindai hanya boleh dipilih apabila Printer juga dipilih.
+
+Jika panitia memutuskan untuk memilih Proyektor, kombinasi 3 perangkat yang **sah** adalah....
+A: Komputer Desktop, Printer, dan Proyektor
+B: Laptop, Komputer Desktop, dan Proyektor
+C: Laptop, Pemindai, dan Proyektor
+D: Laptop, Printer, dan Proyektor
+E: Printer, Pemindai, dan Proyektor
+KUNCI: D
+PEMBAHASAN: Turunkan pilihan perangkat satu per satu dari syarat bahwa Proyektor dipilih:
+
+1. Karena Proyektor dipilih, maka berdasarkan syarat kedua Laptop wajib ikut dipilih (terpilih 2 perangkat: Proyektor dan Laptop).
+2. Karena Laptop sudah dipilih, Komputer Desktop tidak boleh dipilih (menggugurkan opsi A dan B).
+3. Slot perangkat ketiga hanya tersisa satu tempat. Jika Pemindai dipilih, Printer juga wajib dipilih sehingga jumlah perangkat menjadi 4 jenis (menggugurkan opsi C dan E). Dengan demikian, perangkat ketiga harus diisi oleh Printer.
+
+Jadi, kombinasi 3 perangkat yang sah adalah **Laptop, Printer, dan Proyektor**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima narasumber pelatihan (Narasumber P, Q, R, S, dan T) dijadwalkan memberikan materi secara bergiliran dalam lima hari kerja berturut-turut mulai Senin hingga Jumat (satu narasumber per hari).
+
+- Narasumber R dijadwalkan tampil dua hari setelah Narasumber P.
+- Narasumber S dijadwalkan tampil tepat satu hari sebelum Narasumber Q.
+- Narasumber T tidak dijadwalkan tampil pada hari Senin maupun hari Jumat.
+
+Berdasarkan ketentuan jadwal tersebut, pernyataan yang **pasti benar** adalah....
+A: Narasumber T tampil tepat satu hari setelah Narasumber P
+B: Narasumber P tampil pada hari Senin
+C: Narasumber Q tampil pada hari Jumat
+D: Narasumber R tampil pada hari Kamis
+E: Narasumber S tampil pada hari Senin
+KUNCI: A
+PEMBAHASAN: Susun seluruh kemungkinan jadwal hari Senin (hari ke-1) hingga Jumat (hari ke-5) yang memenuhi ketiga syarat:
+
+1. Narasumber R tampil dua hari setelah Narasumber P (pola $\text{P} - [\text{X}] - \text{R}$), sedangkan Narasumber S dan Q tampil berurutan (pola $\text{S} - \text{Q}$).
+2. Jika P di hari Senin dan R di hari Rabu, maka S dan Q menempati Kamis dan Jumat, sehingga T menempati hari Selasa (Susunan 1: P – T – R – S – Q).
+3. Jika P di hari Rabu dan R di hari Jumat, maka S dan Q menempati Senin dan Selasa, sehingga T menempati hari Kamis (Susunan 2: S – Q – P – T – R).
+4. Kemungkinan P di hari Selasa dan R di hari Kamis gugur karena tidak menyisakan dua hari berurutan untuk S dan Q.
+5. Pada kedua susunan yang valid (Susunan 1 maupun Susunan 2), Narasumber T selalu tampil tepat satu hari setelah Narasumber P.
+
+Jadi, pernyataan yang pasti benar adalah **Narasumber T tampil tepat satu hari setelah Narasumber P**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Empat pegawai baru (Vina, Wahyu, Yuni, dan Zaki) berasal dari empat provinsi berbeda (Jawa Barat, Jawa Tengah, Jawa Timur, dan Banten) serta ditugaskan pada empat bidang kerja berbeda (Perencanaan, Anggaran, Pengawasan, dan Umum).
+
+- Pegawai yang berasal dari Jawa Timur ditugaskan di bidang Pengawasan.
+- Vina berasal dari Jawa Barat, sedangkan Wahyu tidak berasal dari Jawa Timur maupun Banten.
+- Zaki tidak ditugaskan di bidang Umum maupun Perencanaan.
+- Pegawai dari Banten ditugaskan di bidang Umum.
+
+Berdasarkan informasi tersebut, pasangan nama pegawai, asal provinsi, dan bidang penugasan yang **pasti benar** adalah....
+A: Wahyu berasal dari Banten dan bertugas di bidang Umum
+B: Yuni berasal dari Jawa Timur dan bertugas di bidang Pengawasan
+C: Zaki berasal dari Jawa Timur dan bertugas di bidang Pengawasan
+D: Vina berasal dari Jawa Barat dan bertugas di bidang Umum
+E: Zaki berasal dari Banten dan bertugas di bidang Anggaran
+KUNCI: C
+PEMBAHASAN: Lakukan eliminasi silang antarvariabel nama pegawai, asal provinsi, dan bidang penugasan:
+
+1. Vina berasal dari Jawa Barat, sedangkan Wahyu tidak berasal dari Jawa Timur maupun Banten, sehingga satu-satunya provinsi tersisa bagi Wahyu adalah Jawa Tengah.
+2. Tersisa Yuni dan Zaki untuk menempati Jawa Timur (bidang Pengawasan) dan Banten (bidang Umum).
+3. Karena Zaki tidak ditugaskan di bidang Umum, maka Zaki tidak berasal dari Banten. Dengan demikian, Zaki berasal dari Jawa Timur dan bertugas di bidang Pengawasan (sedangkan Yuni berasal dari Banten dan bertugas di bidang Umum).
+
+Jadi, pasangan yang pasti benar adalah **Zaki berasal dari Jawa Timur dan bertugas di bidang Pengawasan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Tujuh loket layanan terpadu (Loket 1 sampai Loket 7) tersusun berderet lurus dari kiri ke kanan, masing-masing melayani bidang Adminduk, BPJS, Imigrasi, Keuangan, Pajak, Perizinan, dan Pertanahan.
+
+- Loket Pajak menempati Loket 5.
+- Loket Keuangan berjarak tepat tiga loket di sebelah kanan Loket Imigrasi.
+- Loket Adminduk berada tepat di sebelah kanan Loket Perizinan.
+- Loket Pertanahan tidak berada di ujung paling kiri (Loket 1) maupun ujung paling kanan (Loket 7), serta tidak bersebelahan dengan Loket Pajak.
+- Loket BPJS berada di sebelah kanan Loket Imigrasi.
+
+Berdasarkan ketentuan penataan tersebut, pernyataan yang **pasti benar** adalah....
+A: loket imigrasi selalu bersebelahan langsung dengan loket pajak
+B: loket bpjs selalu berada di sebelah kanan loket pajak
+C: loket adminduk selalu berada di ujung paling kanan lorong
+D: loket pertanahan selalu menempati loket nomor 2 atau nomor 3
+E: loket keuangan selalu berada di sebelah kanan loket pajak
+KUNCI: D
+PEMBAHASAN: Petakan seluruh kemungkinan susunan Loket 1 sampai Loket 7 dari kiri ke kanan dengan Loket 5 ditempati Loket Pajak:
+
+1. Loket Pertanahan tidak di ujung (Loket 1 dan 7) dan tidak bersebelahan dengan Loket Pajak (Loket 4 dan 6), sehingga Pertanahan hanya dapat menempati Loket 2 atau Loket 3.
+2. Loket Keuangan berjarak tiga loket di sebelah kanan Loket Imigrasi ($\text{Keuangan} - \text{Imigrasi} = 3$) tanpa memakai Loket 5, sehingga pasangan posisi (Imigrasi, Keuangan) yang mungkin adalah $(1, 4)$, $(3, 6)$, atau $(4, 7)$.
+3. Jika pasangan $(3, 6)$, Pertanahan wajib di Loket 2, sehingga tersisa Loket 1, 4, dan 7 yang tidak menyediakan dua loket bersebelahan untuk blok Perizinan–Adminduk (gagal).
+4. Jika pasangan $(1, 4)$, blok Perizinan–Adminduk menempati Loket 6–7, sedangkan Pertanahan dan BPJS mengisi Loket 2 dan 3 dalam dua urutan yang sah:
+   - Susunan 1: Imigrasi (1) – Pertanahan (2) – BPJS (3) – Keuangan (4) – Pajak (5) – Perizinan (6) – Adminduk (7).
+   - Susunan 2: Imigrasi (1) – BPJS (2) – Pertanahan (3) – Keuangan (4) – Pajak (5) – Perizinan (6) – Adminduk (7).
+5. Jika pasangan $(4, 7)$, Pertanahan wajib di Loket 3 agar blok Perizinan–Adminduk dapat mengisi Loket 1–2 dan BPJS di Loket 6:
+   - Susunan 3: Perizinan (1) – Adminduk (2) – Pertanahan (3) – Imigrasi (4) – Pajak (5) – BPJS (6) – Keuangan (7).
+6. Pada ketiga susunan yang sah tersebut, Loket Pertanahan selalu berada di Loket 2 atau Loket 3.
+
+Jadi, pernyataan yang pasti benar adalah **loket pertanahan selalu menempati loket nomor 2 atau nomor 3**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Tujuh berkas perkara (Berkas K, L, M, N, O, P, dan Q) disusun berderet vertikal dalam tujuh laci rak arsip bernomor 1 (paling atas) hingga 7 (paling bawah).
+
+- Berkas M berada tepat dua laci di bawah Berkas K.
+- Berkas P dan Berkas Q diletakkan pada laci yang bersebelahan.
+- Berkas L berada lebih atas daripada Berkas N, dan Berkas N berada lebih atas daripada Berkas O.
+- Berkas K tidak diletakkan di laci nomor 1 maupun laci nomor 2.
+
+Jika Berkas O diletakkan di laci nomor 6 dan Berkas P diletakkan di laci nomor 4, berkas yang diletakkan di laci nomor 3 adalah....
+A: Berkas N
+B: Berkas Q
+C: Berkas L
+D: Berkas K
+E: Berkas M
+KUNCI: B
+PEMBAHASAN: Tetapkan posisi setiap berkas dari laci nomor 1 (paling atas) hingga laci nomor 7 (paling bawah) berdasarkan syarat tambahan:
+
+1. Laci nomor 6 ditempati Berkas O dan laci nomor 4 ditempati Berkas P, sehingga laci yang masih kosong adalah nomor 1, 2, 3, 5, dan 7.
+2. Berkas M berada tepat dua laci di bawah Berkas K ($\text{M} - \text{K} = 2$) dan Berkas K tidak berada di laci 1 maupun 2 ($\text{K} \ge 3$). Dari laci tersisa $\{3, 5, 7\}$, pasangan yang memenuhi adalah $(\text{K}=3, \text{M}=5)$ atau $(\text{K}=5, \text{M}=7)$.
+3. Jika $\text{K}=3$ dan $\text{M}=5$, tidak ada lagi laci kosong yang bersebelahan dengan Berkas P (laci 4) untuk menempatkan Berkas Q (gagal).
+4. Oleh karena itu, Berkas K wajib menempati laci nomor 5 dan Berkas M menempati laci nomor 7.
+5. Laci yang bersebelahan dengan Berkas P (laci 4) kini tersisa laci nomor 3, sehingga Berkas Q ditempatkan di laci nomor 3, sedangkan laci nomor 1 dan 2 diisi oleh Berkas L dan Berkas N secara berurutan ($\text{L} < \text{N} < \text{O}$).
+
+Jadi, berkas yang diletakkan di laci nomor 3 adalah **Berkas Q**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam peserta seleksi jabatan pimpinan pratama (Ardi, Bimo, Cici, Dani, Eka, dan Fina) mengikuti uji kompetensi manajerial dengan perolehan skor akhir yang seluruhnya berbeda.
+
+- Terdapat tepat dua peserta yang memiliki skor di antara skor Ardi dan skor Dani, dengan skor Ardi lebih tinggi daripada skor Dani.
+- Skor Bimo lebih tinggi daripada skor Cici, tetapi lebih rendah daripada skor Eka.
+- Skor Fina tidak berada pada peringkat pertama maupun peringkat terakhir.
+- Skor Fina lebih rendah daripada skor Dani.
+
+Berdasarkan seluruh ketentuan penilaian tersebut, peserta yang menempati peringkat kedua dan peringkat kelima secara berurutan adalah....
+A: Bimo dan Fina
+B: Eka dan Dani
+C: Bimo dan Cici
+D: Dani dan Fina
+E: Eka dan Fina
+KUNCI: E
+PEMBAHASAN: Susun peringkat peserta dari peringkat ke-1 (tertinggi) hingga peringkat ke-6 (terendah) melalui eliminasi posisi:
+
+1. Karena terdapat tepat dua peserta di antara Ardi dan Dani dengan $\text{Ardi} > \text{Dani}$, pasangan peringkat $(\text{Ardi}, \text{Dani})$ yang mungkin hanyalah $(1, 4)$, $(2, 5)$, atau $(3, 6)$.
+2. Skor Fina lebih rendah daripada skor Dani ($\text{Dani} > \text{Fina}$) dan Fina bukan peringkat ke-6. Jika $(\text{Ardi}, \text{Dani})$ berada di $(2, 5)$ atau $(3, 6)$, Fina tidak memiliki tempat yang sah di bawah Dani.
+3. Dengan demikian, Ardi wajib menempati peringkat ke-1 dan Dani menempati peringkat ke-4, sehingga Fina wajib menempati peringkat ke-5.
+4. Tiga peringkat tersisa, yakni peringkat ke-2, ke-3, dan ke-6, diisi oleh rangkaian $\text{Eka} > \text{Bimo} > \text{Cici}$ secara berurutan.
+5. Susunan lengkap dari peringkat ke-1 hingga ke-6 adalah: Ardi (1), Eka (2), Bimo (3), Dani (4), Fina (5), dan Cici (6).
+
+Jadi, peserta yang menempati peringkat kedua dan peringkat kelima secara berurutan adalah **Eka dan Fina**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam instansi pemerintah daerah (Kota P, Q, R, S, T, dan U) dievaluasi kinerja reformasi birokrasinya dengan nilai evaluasi yang seluruhnya berbeda.
+
+- Nilai Kota R lebih tinggi daripada Kota P, tetapi lebih rendah daripada Kota Q.
+- Nilai Kota T lebih tinggi daripada Kota U, namun lebih rendah daripada Kota S.
+- Kota P memperoleh nilai lebih tinggi daripada Kota T.
+- Kota S memperoleh nilai lebih rendah daripada Kota R.
+
+Berdasarkan hasil evaluasi kinerja tersebut, pernyataan yang **pasti benar** adalah....
+A: Kota T selalu menempati peringkat kelima di antara keenam kota tersebut
+B: Kota P selalu menempati peringkat ketiga tepat di atas Kota S
+C: Kota S selalu memperoleh nilai lebih tinggi daripada Kota P
+D: Kota R selalu menempati peringkat pertama sebagai peraih nilai tertinggi
+E: Kota U selalu memperoleh nilai lebih tinggi daripada Kota P
+KUNCI: A
+PEMBAHASAN: Gabungkan seluruh hubungan pertidaksamaan nilai evaluasi dari yang tertinggi ke yang terendah:
+
+1. Dari syarat pertama dan keempat diperoleh $\text{Q} > \text{R} > \text{P}$ serta $\text{R} > \text{S}$, sehingga Kota Q menempati peringkat ke-1 dan Kota R menempati peringkat ke-2.
+2. Dari syarat kedua dan ketiga diketahui bahwa baik Kota P maupun Kota S memiliki nilai lebih tinggi daripada Kota T ($\text{P} > \text{T}$ dan $\text{S} > \text{T}$), sedangkan $\text{T} > \text{U}$.
+3. Karena tidak ada informasi pembanding langsung antara Kota P dan Kota S, keduanya dapat bertukar posisi pada peringkat ke-3 dan ke-4 dalam dua susunan yang sah:
+   - Susunan 1: $\text{Q} > \text{R} > \text{P} > \text{S} > \text{T} > \text{U}$.
+   - Susunan 2: $\text{Q} > \text{R} > \text{S} > \text{P} > \text{T} > \text{U}$.
+4. Pada kedua susunan tersebut, Kota T selalu berada tepat di bawah empat kota (Q, R, P, S) dan tepat di atas Kota U, sehingga Kota T terkunci pada peringkat ke-5.
+
+Jadi, pernyataan yang pasti benar adalah **Kota T selalu menempati peringkat kelima di antara keenam kota tersebut**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Delapan kepala biro (Ayu, Bayu, Candra, Dedi, Eka, Farhan, Gita, dan Hadi) duduk mengelilingi meja bundar dengan delapan kursi berjarak sama yang seluruhnya menghadap ke pusat meja.
+
+- Ayu duduk tepat berseberangan dengan Eka.
+- Bayu duduk tepat dua kursi di sebelah kanan Ayu.
+- Candra duduk tepat berseberangan dengan Bayu.
+- Dedi duduk tepat di sebelah kiri Eka.
+- Farhan tidak duduk bersebelahan dengan Ayu maupun Bayu.
+- Gita duduk tepat di sebelah kanan Ayu.
+
+Siapakah yang duduk tepat berseberangan dengan Dedi?
+A: Farhan
+B: Gita
+C: Hadi
+D: Candra
+E: Bayu
+KUNCI: C
+PEMBAHASAN: Petakan posisi duduk kedelapan kepala biro menggunakan delapan titik jam (1 sampai 8 searah jarum jam) dengan seluruh peserta menghadap ke pusat meja (sebelah kanan = berlawanan arah jarum jam; sebelah kiri = searah jarum jam):
+
+1. Tempatkan Ayu di titik 5 (pukul 6.00) dan Eka di titik 1 (pukul 12.00) karena saling berseberangan.
+2. Dua kursi di sebelah kanan Ayu (berlawanan jarum jam dari titik 5 melewati titik 4) adalah titik 3, sehingga Bayu duduk di titik 3, dan Candra yang berseberangan dengannya duduk di titik 7.
+3. Sebelah kiri Eka (searah jarum jam dari titik 1) adalah titik 2 (ditempati Dedi), sedangkan sebelah kanan Ayu adalah titik 4 (ditempati Gita).
+4. Kursi yang tersisa adalah titik 6 dan titik 8. Karena Farhan tidak bersebelahan dengan Ayu (titik 5) maupun Bayu (titik 3), Farhan tidak dapat menempati titik 6 sehingga Farhan duduk di titik 8 dan Hadi duduk di titik 6.
+5. Posisi titik 2 (Dedi) berseberangan langsung dengan titik 6 yang ditempati oleh Hadi.
+
+Jadi, kepala biro yang duduk tepat berseberangan dengan Dedi adalah **Hadi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam auditor (Irfan, Joko, Kartika, Laras, Made, dan Nisa) duduk mengelilingi meja bundar dengan enam kursi berjarak sama. Empat orang duduk menghadap ke pusat meja, sedangkan tepat dua orang duduk membelakangi pusat meja (menghadap ke luar).
+
+- Irfan dan Joko duduk saling berseberangan; Irfan menghadap ke pusat meja, sedangkan Joko membelakangi pusat meja.
+- Kartika duduk tepat di sebelah kanan Irfan dan menghadap ke pusat meja.
+- Laras duduk tepat di sebelah kanan Joko dan menghadap ke pusat meja.
+- Made duduk tepat berseberangan dengan Kartika.
+- Nisa duduk tepat di sebelah kiri Made.
+
+Berdasarkan posisi dan arah hadap tersebut, dua orang yang duduk membelakangi pusat meja adalah....
+A: Joko dan Nisa
+B: Made dan Nisa
+C: Joko dan Laras
+D: Kartika dan Made
+E: Joko dan Made
+KUNCI: E
+PEMBAHASAN: Gunakan enam titik jam searah jarum jam (1 = pukul 12.00, 2 = pukul 2.00, 3 = pukul 4.00, 4 = pukul 6.00, 5 = pukul 8.00, 6 = pukul 10.00) dengan memperhatikan pembalikan arah kiri–kanan bagi peserta yang membelakangi pusat meja:
+
+1. Tempatkan Irfan di titik 4 (menghadap pusat meja) dan Joko di titik 1 (membelakangi pusat meja).
+2. Bagi Irfan di titik 4 yang menghadap pusat meja, arah kanannya berlawanan arah jarum jam menuju titik 3 (ditempati Kartika, menghadap pusat meja).
+3. Bagi Joko di titik 1 yang membelakangi pusat meja (menghadap keluar), arah kanannya bergerak searah jarum jam menuju titik 2 (ditempati Laras, menghadap pusat meja).
+4. Made duduk berseberangan dengan Kartika (titik 3), sehingga Made menempati titik 6, dan satu-satunya kursi tersisa di titik 5 ditempati Nisa.
+5. Nisa (titik 5, berlawanan jarum jam dari titik 6) berada tepat di sebelah kiri Made. Agar arah berlawanan jarum jam menjadi sisi kiri Made di titik 6, Made wajib duduk membelakangi pusat meja (sehingga Nisa menghadap ke pusat meja).
+
+Jadi, dua orang yang duduk membelakangi pusat meja adalah **Joko dan Made**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Sebuah kementerian akan membentuk satuan tugas beranggotakan tepat 5 orang yang dipilih dari 8 kandidat lintas tiga bidang: Bidang Hukum (Arif, Bima, Citra), Bidang Keuangan (Dina, Eka, Fajar), dan Bidang Teknologi Informasi (Galih, Hana).
+
+- Satuan tugas wajib beranggotakan minimal 1 orang dari setiap bidang, dengan jumlah anggota Bidang Hukum sama dengan jumlah anggota Bidang Keuangan.
+- Jika Arif dipilih, maka Dina maupun Eka tidak boleh dipilih.
+- Citra hanya boleh dipilih apabila Galih juga dipilih.
+- Bima dan Fajar tidak boleh berada dalam satu satuan tugas yang sama.
+- Jika Hana dipilih, maka Eka tidak boleh dipilih.
+
+Berdasarkan seluruh syarat pembentukan satuan tugas tersebut, pernyataan yang **pasti benar** adalah....
+A: Citra dan Galih wajib dipilih bersama-sama ke dalam satuan tugas
+B: Arif dan Fajar merupakan anggota tetap satuan tugas tersebut
+C: Hana dipilih untuk mewakili Bidang Teknologi Informasi
+D: Fajar dipilih bersama Dina untuk mewakili Bidang Keuangan
+E: Bima tidak dapat dipilih karena bertentangan dengan kuota bidang
+KUNCI: A
+PEMBAHASAN: Turunkan komposisi anggota satuan tugas secara bertahap dari kuota bidang hingga syarat hubungan antarindividu:
+
+1. Total anggota adalah 5 orang dengan minimal 1 orang tiap bidang dan $\text{Hukum} = \text{Keuangan}$, sehingga satu-satunya komposisi kuota yang memenuhi adalah 2 orang Bidang Hukum, 2 orang Bidang Keuangan, dan 1 orang Bidang Teknologi Informasi.
+2. Jika Arif dipilih, Dina dan Eka tidak boleh dipilih sehingga Bidang Keuangan hanya menyisakan 1 kandidat (Fajar) dan gagal memenuhi kuota 2 orang. Dengan demikian, Arif tidak mungkin dipilih.
+3. Karena Arif gugur, dua kursi Bidang Hukum wajib diisi oleh Bima dan Citra.
+4. Karena Citra terpilih, syarat ketiga mewajibkan Galih ikut terpilih untuk mengisi satu-satunya kuota Bidang Teknologi Informasi (sehingga Hana tidak terpilih).
+5. Karena Bima terpilih, Fajar tidak boleh dipilih, sehingga dua kursi Bidang Keuangan wajib diisi oleh Dina dan Eka.
+
+Jadi, pernyataan yang pasti benar adalah **Citra dan Galih wajib dipilih bersama-sama ke dalam satuan tugas**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam analis kebijakan (Kiki, Lala, Maman, Nanda, Oki, dan Putri) dibagi ke dalam dua kelompok kerja untuk melakukan verifikasi lapangan, yaitu Kelompok Alfa dan Kelompok Beta, dengan masing-masing kelompok beranggotakan tepat 3 orang.
+
+- Kiki dan Maman harus berada pada kelompok yang berbeda.
+- Jika Lala berada di Kelompok Alfa, maka Nanda harus berada di Kelompok Beta.
+- Oki dan Putri harus selalu berada dalam satu kelompok yang sama.
+- Maman tidak boleh berada satu kelompok dengan Oki.
+
+Berdasarkan seluruh ketentuan pembagian kelompok tersebut, susunan anggota **Kelompok Alfa** yang **pasti benar** adalah....
+A: Lala, Maman, dan Nanda
+B: Kiki, Lala, dan Nanda
+C: Maman, Oki, dan Putri
+D: Kiki, Oki, dan Putri
+E: Kiki, Maman, dan Putri
+KUNCI: D
+PEMBAHASAN: Gunakan prinsip pengelompokan dan kontraposisi implikasi untuk menentukan anggota masing-masing kelompok berkapasitas 3 orang:
+
+1. Oki dan Putri merupakan satu pasangan yang harus berada dalam kelompok yang sama (2 orang).
+2. Karena Maman tidak boleh satu kelompok dengan Oki, Maman berada pada kelompok yang berlawanan dengan pasangan Oki–Putri.
+3. Karena Kiki dan Maman harus berada pada kelompok yang berbeda, Kiki wajib bergabung bersama pasangan Oki–Putri membentuk satu kelompok utuh beranggotakan 3 orang: Kiki, Oki, dan Putri.
+4. Tiga analis yang tersisa otomatis membentuk kelompok kedua: Lala, Maman, dan Nanda.
+5. Karena Lala dan Nanda berada dalam satu kelompok yang sama, syarat kedua melarang Lala berada di Kelompok Alfa (jika Lala di Alfa, Nanda wajib di Beta). Akibatnya, kelompok Lala, Maman, dan Nanda wajib menjadi Kelompok Beta, sedangkan Kelompok Alfa ditempati oleh Kiki, Oki, dan Putri.
+
+Jadi, susunan anggota Kelompok Alfa yang pasti benar adalah **Kiki, Oki, dan Putri**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam agenda evaluasi kinerja (Agenda A, B, C, D, E, dan F) dijadwalkan berlangsung selama enam hari berturut-turut dari Senin hingga Sabtu (satu agenda per hari).
+
+- Agenda C dilaksanakan tepat dua hari sebelum Agenda F.
+- Agenda A dilaksanakan lebih awal daripada Agenda D, tetapi lebih lambat daripada Agenda B.
+- Agenda E tidak dilaksanakan pada hari Senin maupun hari Sabtu.
+- Agenda D dilaksanakan tepat satu hari sebelum Agenda C.
+
+Berdasarkan seluruh aturan penjadwalan tersebut, agenda yang dilaksanakan pada hari **Kamis** dan hari **Jumat** secara berurutan adalah....
+A: Agenda D dan Agenda C
+B: Agenda C dan Agenda E
+C: Agenda E dan Agenda F
+D: Agenda A dan Agenda D
+E: Agenda C dan Agenda F
+KUNCI: B
+PEMBAHASAN: Petakan urutan hari ke-1 (Senin) hingga hari ke-6 (Sabtu) dengan menggabungkan seluruh batasan urutan dan jeda hari:
+
+1. Dari syarat kedua ($\text{B} < \text{A} < \text{D}$), syarat keempat ($\text{C} = \text{D} + 1$), dan syarat pertama ($\text{F} = \text{C} + 2 = \text{D} + 3$), posisi Agenda D terkunci di antara minimal 2 hari sebelumnya dan maksimal 3 hari sesudahnya.
+2. Karena total hari adalah 6 (Senin sampai Sabtu), satu-satunya hari yang memenuhi $\text{D} \ge 3$ sekaligus $\text{D} + 3 \le 6$ adalah hari ke-3 (Rabu).
+3. Susunan jadwal yang terbentuk adalah Senin (Agenda B), Selasa (Agenda A), Rabu (Agenda D), Kamis (Agenda C), dan Sabtu (Agenda F).
+4. Satu-satunya hari tersisa adalah hari ke-5 (Jumat) yang ditempati oleh Agenda E (memenuhi syarat tidak berada pada hari Senin maupun Sabtu).
+
+Jadi, agenda yang dilaksanakan pada hari Kamis dan hari Jumat secara berurutan adalah **Agenda C dan Agenda E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Empat pegawai fungsional (Raka, Sinta, Taufik, dan Ulfa) ditugaskan ke empat kota berbeda (Makassar, Balikpapan, Palembang, dan Pontianak), menangani empat bidang berbeda (Infrastruktur, Pendidikan, Kesehatan, dan Pariwisata), serta berangkat pada empat hari berbeda (Senin, Selasa, Rabu, dan Kamis).
+
+- Pegawai yang ditugaskan ke Balikpapan menangani bidang Infrastruktur dan tidak berangkat pada hari Senin maupun Selasa.
+- Sinta ditugaskan ke Palembang dan berangkat tepat satu hari setelah pegawai yang menangani bidang Kesehatan.
+- Taufik menangani bidang Pariwisata dan berangkat pada hari Senin.
+- Ulfa tidak ditugaskan ke Balikpapan maupun Pontianak, dan tidak berangkat pada hari Rabu.
+
+Berdasarkan informasi tersebut, pasangan kota tujuan, bidang tugas, dan hari keberangkatan **Ulfa** secara berurutan adalah....
+A: Pontianak, Pariwisata, dan Senin
+B: Makassar, Pendidikan, dan Selasa
+C: Makassar, Kesehatan, dan Selasa
+D: Palembang, Pendidikan, dan Rabu
+E: Balikpapan, Infrastruktur, dan Kamis
+KUNCI: C
+PEMBAHASAN: Lakukan eliminasi silang antarvariabel nama pegawai, kota tujuan, bidang tugas, dan hari keberangkatan:
+
+1. Taufik menangani bidang Pariwisata dan berangkat hari Senin, sehingga Taufik tidak ditugaskan ke Balikpapan. Karena Sinta ke Palembang dan Ulfa tidak ke Balikpapan, satu-satunya pegawai yang ditugaskan ke Balikpapan (bidang Infrastruktur) adalah Raka dengan jadwal berangkat Rabu atau Kamis.
+2. Karena Ulfa tidak ke Balikpapan (Raka), tidak ke Palembang (Sinta), dan tidak ke Pontianak, maka Ulfa ditugaskan ke Makassar (dan Taufik ke Pontianak).
+3. Sinta berangkat tepat satu hari setelah pegawai bidang Kesehatan, sehingga Sinta tidak menangani bidang Kesehatan. Dengan demikian, Ulfa menangani bidang Kesehatan dan Sinta menangani bidang Pendidikan.
+4. Tersisa hari Selasa, Rabu, dan Kamis untuk Ulfa, Sinta, dan Raka. Karena Sinta berangkat tepat satu hari setelah Ulfa dan Ulfa tidak berangkat hari Rabu, satu-satunya pasangan hari yang memenuhi adalah Ulfa berangkat hari Selasa dan Sinta berangkat hari Rabu (sementara Raka berangkat hari Kamis).
+
+Jadi, pasangan kota tujuan, bidang tugas, dan hari keberangkatan Ulfa secara berurutan adalah **Makassar, Kesehatan, dan Selasa**.
