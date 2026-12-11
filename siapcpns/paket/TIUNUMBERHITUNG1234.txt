@@ -1,0 +1,905 @@
+JUDUL: Drilling TIU Numerik Konsep Dasar Berhitung 1
+DURASI: 50
+IZINKAN_REVIEW: true
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $-36 \div (-9) + (-7) \times 6 - (-18)$ adalah....
+A: $-56$
+B: $-28$
+C: $-20$
+D: $20$
+E: $64$
+KUNCI: C
+PEMBAHASAN: Kerjakan operasi pembagian dan perkalian terlebih dahulu sambil mengunci aturan tanda bilangan bulat:
+$$ -36 \div (-9) = 4 $$
+$$ (-7) \times 6 = -42 $$
+$$ -(-18) = +18 $$
+
+Substitusikan kembali ke dalam operasi penjumlahan dan pengurangan:
+$$ 4 - 42 + 18 = 22 - 42 = -20 $$
+
+Jadi, nilai yang tepat adalah **$-20$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $-45 + 72 \div (-8) \times 6 - (-15)$ adalah....
+A: $-84$
+B: $-54$
+C: $-24$
+D: $24$
+E: $84$
+KUNCI: A
+PEMBAHASAN: Pembagian dan perkalian memiliki kedudukan setara sehingga dikerjakan berurutan dari kiri ke kanan:
+$$ 72 \div (-8) = -9 $$
+$$ -9 \times 6 = -54 $$
+
+Selanjutnya selesaikan penjumlahan dan pengurangannya:
+$$ -45 - 54 + 15 = -99 + 15 = -84 $$
+
+Jadi, hasil yang tepat adalah **$-84$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $12{,}6 \div 0{,}6 + 4{,}5 \times 8 - 15$ adalah....
+A: $12$
+B: $21$
+C: $27$
+D: $36$
+E: $42$
+KUNCI: E
+PEMBAHASAN: Sederhanakan pembagian desimal dengan mengalikan pembilang dan penyebut dengan $10$, serta pecah perkalian desimal agar mudah dihitung:
+$$ 12{,}6 \div 0{,}6 = \frac{126}{6} = 21 $$
+$$ 4{,}5 \times 8 = 9 \times 4 = 36 $$
+
+Gabungkan seluruh hasilnya:
+$$ 21 + 36 - 15 = 57 - 15 = 42 $$
+
+Jadi, nilai yang tepat adalah **$42$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $0{,}625 \times 72 + 33{,}33\% \times 54$ adalah....
+A: $54$
+B: $63$
+C: $68$
+D: $72$
+E: $81$
+KUNCI: B
+PEMBAHASAN: Ubah bilangan desimal dan persen ke bentuk pecahan istimewa untuk memudahkan pencoretan:
+$$ 0{,}625 = \frac{5}{8} $$
+$$ 33{,}33\% \approx \frac{1}{3} $$
+
+Hitung masing-masing suku secara terpisah:
+$$ \left(\frac{5}{8} \times 72\right) + \left(\frac{1}{3} \times 54\right) = (5 \times 9) + 18 = 45 + 18 = 63 $$
+
+Jadi, hasil yang tepat adalah **$63$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $2\dfrac{3}{4} + 0{,}875 - \dfrac{5}{8}$ adalah....
+A: $2{,}25$
+B: $2{,}5$
+C: $2{,}75$
+D: $3$
+E: $3{,}25$
+KUNCI: D
+PEMBAHASAN: Ubah $0{,}875$ menjadi pecahan istimewa $\dfrac{7}{8}$, lalu kelompokkan pecahan yang berpenyebut sama:
+$$ 2\frac{3}{4} + \left(\frac{7}{8} - \frac{5}{8}\right) = 2\frac{3}{4} + \frac{2}{8} $$
+
+Sederhanakan $\dfrac{2}{8}$ menjadi $\dfrac{1}{4}$:
+$$ 2\frac{3}{4} + \frac{1}{4} = 2 + 1 = 3 $$
+
+Jadi, nilai yang tepat adalah **$3$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Urutan bilangan $\dfrac{5}{8}$, $65\%$, $0{,}6$, dan $\dfrac{2}{3}$ dari yang **terkecil** hingga **terbesar** adalah....
+A: $0{,}6$; $65\%$; $\dfrac{5}{8}$; $\dfrac{2}{3}$
+B: $0{,}6$; $\dfrac{5}{8}$; $65\%$; $\dfrac{2}{3}$
+C: $\dfrac{5}{8}$; $0{,}6$; $65\%$; $\dfrac{2}{3}$
+D: $\dfrac{5}{8}$; $65\%$; $0{,}6$; $\dfrac{2}{3}$
+E: $\dfrac{2}{3}$; $65\%$; $\dfrac{5}{8}$; $0{,}6$
+KUNCI: B
+PEMBAHASAN: Konversikan seluruh bilangan ke bentuk desimal tiga angka di belakang koma agar perbandingannya akurat:
+- $0{,}6 = 0{,}600$
+- $\dfrac{5}{8} = 0{,}625$
+- $65\% = 0{,}650$
+- $\dfrac{2}{3} \approx 0{,}667$
+
+Urutan nilai dari yang terkecil hingga terbesar adalah $0{,}600 < 0{,}625 < 0{,}650 < 0{,}667$, sehingga urutan aslinya adalah **$0{,}6$; $\dfrac{5}{8}$; $65\%$; $\dfrac{2}{3}$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $37{,}5\%$ dari $40\%$ dari $320$ adalah....
+A: $24$
+B: $32$
+C: $36$
+D: $42$
+E: $48$
+KUNCI: E
+PEMBAHASAN: Ubah persentase bertingkat menjadi perkalian pecahan sederhana agar mudah dicoret:
+$$ 37{,}5\% = \frac{3}{8} $$
+$$ 40\% = \frac{2}{5} $$
+
+Kalikan ketiganya secara langsung:
+$$ \frac{3}{8} \times \frac{2}{5} \times 320 = \frac{3}{20} \times 320 = 3 \times 16 = 48 $$
+
+Jadi, hasil yang tepat adalah **$48$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $15\%$ dari $80\%$ dari $450$ adalah....
+A: $36$
+B: $45$
+C: $54$
+D: $60$
+E: $72$
+KUNCI: C
+PEMBAHASAN: Sederhanakan persentase ke bentuk pecahan paling ringkas:
+$$ 15\% = \frac{3}{20} $$
+$$ 80\% = \frac{4}{5} $$
+
+Hitung perkalian secara bertahap dari belakang:
+$$ \frac{3}{20} \times \left(\frac{4}{5} \times 450\right) = \frac{3}{20} \times 360 = 3 \times 18 = 54 $$
+
+Jadi, nilai yang tepat adalah **$54$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $68 \times 43 + 68 \times 57 - 68 \times 90$ adalah....
+A: $680$
+B: $780$
+C: $860$
+D: $1.360$
+E: $6.800$
+KUNCI: A
+PEMBAHASAN: Gunakan sifat distributif perkalian dengan mengeluarkan faktor persekutuan yang sama, yaitu $68$:
+$$ 68 \times (43 + 57 - 90) = 68 \times (100 - 90) $$
+$$ 68 \times 10 = 680 $$
+
+Jadi, hasil yang tepat adalah **$680$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\dfrac{145^2 - 135^2}{145 + 135}$ adalah....
+A: $1$
+B: $5$
+C: $8$
+D: $10$
+E: $20$
+KUNCI: D
+PEMBAHASAN: Terapkan sifat pemfaktoran selisih dua kuadrat $a^2 - b^2 = (a + b)(a - b)$ pada pembilang tanpa menguadratkan angka secara manual:
+$$ \frac{(145 + 135)(145 - 135)}{145 + 135} = 145 - 135 = 10 $$
+
+Jadi, nilai yang tepat adalah **$10$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $47^2 + 2 \times 47 \times 53 + 53^2$ adalah....
+A: $1.000$
+B: $2.500$
+C: $5.000$
+D: $9.800$
+E: $10.000$
+KUNCI: E
+PEMBAHASAN: Kenali pola aljabar kuadrat jumlah $a^2 + 2ab + b^2 = (a + b)^2$ dengan $a = 47$ dan $b = 53$:
+$$ 47^2 + 2(47)(53) + 53^2 = (47 + 53)^2 $$
+$$ 100^2 = 10.000 $$
+
+Jadi, hasil yang tepat adalah **$10.000$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\sqrt{289} + \sqrt[3]{2.197} - \sqrt{196}$ adalah....
+A: $12$
+B: $14$
+C: $16$
+D: $18$
+E: $20$
+KUNCI: C
+PEMBAHASAN: Tentukan masing-masing nilai akar kuadrat dan akar kubik:
+- $\sqrt{289} = 17$
+- $\sqrt[3]{2.197} = 13$ (angka ribuan $2$ berada di antara $1^3$ dan $2^3$ sehingga puluhannya $1$, sedangkan satuan $7$ berpasangan dengan $3$)
+- $\sqrt{196} = 14$
+
+Selesaikan operasi penjumlahan dan pengurangannya:
+$$ 17 + 13 - 14 = 30 - 14 = 16 $$
+
+Jadi, nilai yang tepat adalah **$16$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{3^5 \times 9^2}{27^3}$ adalah....
+A: $1$
+B: $3$
+C: $9$
+D: $27$
+E: $81$
+KUNCI: A
+PEMBAHASAN: Ubah seluruh bilangan berpangkat ke bilangan pokok (basis) yang sama, yaitu $3$:
+- $9^2 = (3^2)^2 = 3^4$
+- $27^3 = (3^3)^3 = 3^9$
+
+Gunakan sifat eksponen $\dfrac{a^m \times a^n}{a^p} = a^{m + n - p}$:
+$$ \frac{3^5 \times 3^4}{3^9} = \frac{3^{5 + 4}}{3^9} = \frac{3^9}{3^9} = 3^0 = 1 $$
+
+Jadi, hasil yang tepat adalah **$1$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai yang **paling mendekati** hasil dari $66{,}6\% \times 449{,}8$ adalah....
+A: $225$
+B: $250$
+C: $270$
+D: $300$
+E: $330$
+KUNCI: D
+PEMBAHASAN: Gunakan teknik aproksimasi dengan membulatkan kedua angka ke pecahan istimewa dan bilangan bulat terdekat:
+- $66{,}6\% \approx 66{,}67\% = \dfrac{2}{3}$
+- $449{,}8 \approx 450$
+
+Hitung hasil pendekatannya:
+$$ \frac{2}{3} \times 450 = 2 \times 150 = 300 $$
+
+Jadi, nilai yang paling mendekati adalah **$300$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai yang **paling mendekati** hasil dari $\dfrac{4.798 \times 12{,}51\%}{2{,}99}$ adalah....
+A: $150$
+B: $200$
+C: $250$
+D: $300$
+E: $400$
+KUNCI: B
+PEMBAHASAN: Lakukan pembulatan ke angka istimewa yang paling dekat agar mudah disederhanakan:
+- $4.798 \approx 4.800$
+- $12{,}51\% \approx 12{,}5\% = \dfrac{1}{8}$
+- $2{,}99 \approx 3$
+
+Substitusikan nilai pendekatan tersebut:
+$$ \frac{4.800 \times \frac{1}{8}}{3} = \frac{600}{3} = 200 $$
+
+Jadi, nilai yang paling mendekati adalah **$200$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $0{,}375 \times (-64) - 66\dfrac{2}{3}\% \times (-54) + 24 \div (-4)$ adalah....
+A: $-66$
+B: $-18$
+C: $-6$
+D: $6$
+E: $18$
+KUNCI: D
+PEMBAHASAN: Ubah bilangan desimal dan persen ke bentuk pecahan istimewa, lalu kerjakan perkalian serta pembagian terlebih dahulu sambil mengunci tanda negatif:
+$$ 0{,}375 \times (-64) = \frac{3}{8} \times (-64) = 3 \times (-8) = -24 $$
+$$ -66\frac{2}{3}\% \times (-54) = -\frac{2}{3} \times (-54) = +36 $$
+$$ 24 \div (-4) = -6 $$
+
+Gabungkan hasil seluruh suku:
+$$ -24 + 36 - 6 = 12 - 6 = 6 $$
+
+Jadi, nilai yang tepat adalah **$6$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $16\dfrac{2}{3}\%$ dari $75\%$ dari $192$ dikurangi $2\dfrac{1}{4} \times 8$ adalah....
+A: $4$
+B: $6$
+C: $8$
+D: $12$
+E: $18$
+KUNCI: B
+PEMBAHASAN: Konversikan persentase bertingkat ke pecahan paling sederhana agar mudah dicoret:
+$$ 16\frac{2}{3}\% \times 75\% \times 192 = \frac{1}{6} \times \frac{3}{4} \times 192 = \frac{1}{8} \times 192 = 24 $$
+
+Hitung suku pengurangnya dengan mengubah pecahan campuran menjadi pecahan biasa:
+$$ 2\frac{1}{4} \times 8 = \frac{9}{4} \times 8 = 18 $$
+
+Kurangkan kedua hasil tersebut:
+$$ 24 - 18 = 6 $$
+
+Jadi, hasil yang tepat adalah **$6$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $3{,}7 \times 46 + 7{,}4 \times 27 - 37 \times 5$ adalah....
+A: $37$
+B: $74$
+C: $111$
+D: $148$
+E: $185$
+KUNCI: E
+PEMBAHASAN: Perhatikan bahwa $7{,}4 = 2 \times 3{,}7$ dan $37 = 10 \times 3{,}7$. Ubah seluruh suku agar memiliki faktor persekutuan yang sama, yaitu $3{,}7$:
+$$ 3{,}7 \times 46 + (3{,}7 \times 2) \times 27 - (3{,}7 \times 10) \times 5 $$
+$$ = 3{,}7 \times 46 + 3{,}7 \times 54 - 3{,}7 \times 50 $$
+
+Terapkan sifat distributif perkalian:
+$$ 3{,}7 \times (46 + 54 - 50) = 3{,}7 \times 50 = 185 $$
+
+Jadi, nilai yang tepat adalah **$185$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{6{,}25^2 - 3{,}75^2}{0{,}25 \times 20} - 12{,}5\% \times 32$ adalah....
+A: $1$
+B: $2$
+C: $3$
+D: $5$
+E: $9$
+KUNCI: A
+PEMBAHASAN: Gunakan rumus selisih dua kuadrat $a^2 - b^2 = (a + b)(a - b)$ pada pembilang suku pertama:
+$$ \frac{(6{,}25 + 3{,}75)(6{,}25 - 3{,}75)}{0{,}25 \times 20} = \frac{10 \times 2{,}5}{5} = \frac{25}{5} = 5 $$
+
+Hitung suku kedua dengan pecahan istimewa $12{,}5\% = \dfrac{1}{8}$:
+$$ \frac{1}{8} \times 32 = 4 $$
+
+Kurangkan kedua hasilnya:
+$$ 5 - 4 = 1 $$
+
+Jadi, hasil yang tepat adalah **$1$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\sqrt{0{,}0144} + \sqrt[3]{0{,}027} + \sqrt{2{,}25}$ adalah....
+A: $1{,}65$
+B: $1{,}82$
+C: $1{,}92$
+D: $2{,}04$
+E: $2{,}22$
+KUNCI: C
+PEMBAHASAN: Tentukan masing-masing nilai akar desimal dengan mengubahnya menjadi pecahan perkelipatan $10$ agar terhindar dari kesalahan jumlah angka di belakang koma:
+- $\sqrt{0{,}0144} = \sqrt{\dfrac{144}{10.000}} = \dfrac{12}{100} = 0{,}12$
+- $\sqrt[3]{0{,}027} = \sqrt[3]{\dfrac{27}{1.000}} = \dfrac{3}{10} = 0{,}30$
+- $\sqrt{2{,}25} = \sqrt{\dfrac{225}{100}} = \dfrac{15}{10} = 1{,}50$
+
+Jumlahkan seluruh hasilnya:
+$$ 0{,}12 + 0{,}30 + 1{,}50 = 1{,}92 $$
+
+Jadi, nilai yang tepat adalah **$1{,}92$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\left(\dfrac{5}{6} - \dfrac{1}{4}\right) \div \left(\dfrac{3}{8} + \dfrac{1}{12}\right) \times 1\dfrac{4}{7}$ adalah....
+A: $1$
+B: $2$
+C: $3$
+D: $4$
+E: $6$
+KUNCI: B
+PEMBAHASAN: Selesaikan operasi di dalam masing-masing tanda kurung dengan menyamakan penyebutnya:
+$$ \frac{5}{6} - \frac{1}{4} = \frac{10 - 3}{12} = \frac{7}{12} $$
+$$ \frac{3}{8} + \frac{1}{12} = \frac{9 + 2}{24} = \frac{11}{24} $$
+
+Ubah pembagian pecahan menjadi perkalian terbalik dan ubah $1\dfrac{4}{7}$ menjadi $\dfrac{11}{7}$:
+$$ \frac{7}{12} \times \frac{24}{11} \times \frac{11}{7} = \frac{24}{12} = 2 $$
+
+Jadi, hasil yang tepat adalah **$2$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\dfrac{2^{10} + 2^{10} + 2^{10} + 2^{10}}{4^5} + \dfrac{3^8 - 3^7}{3^6}$ adalah....
+A: $4$
+B: $6$
+C: $8$
+D: $10$
+E: $12$
+KUNCI: D
+PEMBAHASAN: Sederhanakan setiap pecahan menggunakan sifat distributif dan penyamaan bilangan pokok (basis):
+$$ \frac{4 \times 2^{10}}{(2^2)^5} = \frac{2^2 \times 2^{10}}{2^{10}} = 2^2 = 4 $$
+$$ \frac{3^8 - 3^7}{3^6} = \frac{3^7(3 - 1)}{3^6} = 3^{7-6} \times 2 = 3 \times 2 = 6 $$
+
+Jumlahkan kedua nilai tersebut:
+$$ 4 + 6 = 10 $$
+
+Jadi, nilai yang tepat adalah **$10$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Jika $12{,}5\%$ dari $A$ adalah $15$ dan $30\%$ dari $B$ adalah $24$, maka nilai dari $0{,}25 A - \dfrac{1}{4} B$ adalah....
+A: $10$
+B: $15$
+C: $20$
+D: $30$
+E: $50$
+KUNCI: A
+PEMBAHASAN: Tentukan nilai $A$ dan $B$ terlebih dahulu menggunakan pecahan sederhana:
+- $\dfrac{1}{8} A = 15 \Rightarrow A = 15 \times 8 = 120$
+- $\dfrac{3}{10} B = 24 \Rightarrow B = 24 \times \dfrac{10}{3} = 80$
+
+Karena $0{,}25 = \dfrac{1}{4}$, gunakan sifat distributif untuk mempercepat perhitungan:
+$$ \frac{1}{4} A - \frac{1}{4} B = \frac{1}{4}(A - B) = \frac{1}{4}(120 - 80) = \frac{40}{4} = 10 $$
+
+Jadi, nilai yang tepat adalah **$10$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai yang **paling mendekati** hasil dari $\dfrac{83{,}3\% \times 359{,}8}{0{,}501}$ adalah....
+A: $150$
+B: $300$
+C: $420$
+D: $500$
+E: $600$
+KUNCI: E
+PEMBAHASAN: Gunakan teknik aproksimasi dengan membulatkan setiap komponen ke pecahan istimewa dan bilangan bulat terdekat:
+- $83{,}3\% \approx 83{,}33\% = \dfrac{5}{6}$
+- $359{,}8 \approx 360$
+- $0{,}501 \approx 0{,}5 = \dfrac{1}{2}$
+
+Substitusikan seluruh nilai pendekatan tersebut:
+$$ \frac{\frac{5}{6} \times 360}{\frac{1}{2}} = \frac{300}{\frac{1}{2}} = 300 \times 2 = 600 $$
+
+Jadi, nilai yang paling mendekati adalah **$600$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Di antara hasil operasi hitung berikut, manakah yang memiliki nilai **paling besar**?
+A: $45\%$ dari $84$
+B: $\dfrac{7}{12} \times 66$
+C: $0{,}375 \times 104$
+D: $62{,}5\%$ dari $60$
+E: $16\dfrac{2}{3}\%$ dari $228$
+KUNCI: C
+PEMBAHASAN: Hitung setiap opsi menggunakan konversi pecahan sederhana agar perbandingannya akurat:
+- Opsi A bernilai $\dfrac{9}{20} \times 84 = 9 \times 4{,}2 = 37{,}8$.
+- Opsi B bernilai $\dfrac{7}{12} \times 66 = 7 \times 5{,}5 = 38{,}5$.
+- Opsi C bernilai $\dfrac{3}{8} \times 104 = 3 \times 13 = 39$.
+- Opsi D bernilai $\dfrac{5}{8} \times 60 = \dfrac{300}{8} = 37{,}5$.
+- Opsi E bernilai $\dfrac{1}{6} \times 228 = 38$.
+
+Berdasarkan perbandingan tersebut, nilai yang paling besar adalah **$0{,}375 \times 104$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\sqrt{87^2 - 2 \times 87 \times 62 + 62^2} + \sqrt[3]{4.096}$ adalah....
+A: $29$
+B: $31$
+C: $35$
+D: $39$
+E: $41$
+KUNCI: E
+PEMBAHASAN: Kenali pola aljabar kuadrat selisih $a^2 - 2ab + b^2 = (a - b)^2$ di dalam akar kuadrat dengan $a = 87$ dan $b = 62$:
+$$ \sqrt{(87 - 62)^2} = 87 - 62 = 25 $$
+
+Tentukan nilai akar kubik dengan memisahkan tiga digit terakhir: angka ribuan $4$ berada di antara $1^3$ dan $2^3$ (puluhannya $1$) dan angka satuan $6$ berpasangan tetap dengan $6$:
+$$ \sqrt[3]{4.096} = 16 $$
+
+Jumlahkan kedua hasilnya:
+$$ 25 + 16 = 41 $$
+
+Jadi, hasil yang tepat adalah **$41$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $-18 + \left[(-36) \div 4 + 2\dfrac{1}{2} \times (-6)\right]$ adalah....
+A: $-42$
+B: $-24$
+C: $-12$
+D: $-6$
+E: $6$
+KUNCI: A
+PEMBAHASAN: Kerjakan operasi pembagian dan perkalian di dalam tanda kurung siku terlebih dahulu:
+$$ (-36) \div 4 = -9 $$
+$$ 2\frac{1}{2} \times (-6) = \frac{5}{2} \times (-6) = -15 $$
+
+Jumlahkan hasil di dalam tanda kurung siku, lalu operasikan dengan bilangan di luar kurung:
+$$ -18 + (-9 - 15) = -18 + (-24) = -42 $$
+
+Jadi, nilai yang tepat adalah **$-42$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{3}{8} \times 74 + 37{,}5\% \times 46 - 0{,}375 \times 20$ adalah....
+A: $22{,}5$
+B: $27{,}5$
+C: $32{,}5$
+D: $37{,}5$
+E: $42{,}5$
+KUNCI: D
+PEMBAHASAN: Kenali bahwa $\dfrac{3}{8}$, $37{,}5\%$, dan $0{,}375$ merupakan bentuk berbeda dari bilangan yang sama. Keluarkan faktor persekutuannya dengan sifat distributif:
+$$ 0{,}375 \times (74 + 46 - 20) = 0{,}375 \times (120 - 20) $$
+$$ 0{,}375 \times 100 = 37{,}5 $$
+
+Jadi, hasil yang tepat adalah **$37{,}5$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\sqrt{19^2 - 5 \times 24 + 144 \div 3} - \sqrt[3]{343}$ adalah....
+A: $6$
+B: $8$
+C: $10$
+D: $12$
+E: $14$
+KUNCI: C
+PEMBAHASAN: Hitung operasi di dalam akar kuadrat mengikuti urutan KABATAKU:
+$$ 19^2 - (5 \times 24) + (144 \div 3) = 361 - 120 + 48 = 289 $$
+
+Tentukan nilai masing-masing akar lalu kurangkan:
+$$ \sqrt{289} - \sqrt[3]{343} = 17 - 7 = 10 $$
+
+Jadi, nilai yang tepat adalah **$10$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{0{,}72 \times 4{,}5}{0{,}009 \times 1{,}5} - 40\% \times 350$ adalah....
+A: $60$
+B: $100$
+C: $140$
+D: $180$
+E: $220$
+KUNCI: B
+PEMBAHASAN: Perhatikan jumlah angka di belakang koma pada suku pertama: pembilang memiliki $2 + 1 = 3$ desimal, sedangkan penyebut memiliki $3 + 1 = 4$ desimal. Kalikan pembilang dan penyebut dengan $10.000$ agar seluruh koma hilang:
+$$ \frac{72 \times 45 \times 10}{9 \times 15} = 8 \times 3 \times 10 = 240 $$
+
+Hitung suku kedua menggunakan pecahan sederhana $40\% = \dfrac{2}{5}$:
+$$ \frac{2}{5} \times 350 = 2 \times 70 = 140 $$
+
+Kurangkan kedua hasilnya:
+$$ 240 - 140 = 100 $$
+
+Jadi, hasil yang tepat adalah **$100$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $22\dfrac{2}{9}\%$ dari $180$ ditambah $14\dfrac{2}{7}\%$ dari $84\%$ dari $250$ adalah....
+A: $50$
+B: $60$
+C: $70$
+D: $80$
+E: $90$
+KUNCI: C
+PEMBAHASAN: Konversikan persen pecahan istimewa ke pecahan biasa terlebih dahulu:
+- $22\dfrac{2}{9}\% = \dfrac{2}{9}$
+- $14\dfrac{2}{7}\% = \dfrac{1}{7}$
+
+Hitung masing-masing suku secara terpisah:
+$$ \frac{2}{9} \times 180 = 2 \times 20 = 40 $$
+$$ \frac{1}{7} \times \frac{84}{100} \times 250 = \frac{12}{100} \times 250 = 12 \times 2{,}5 = 30 $$
+
+Jumlahkan kedua hasil tersebut:
+$$ 40 + 30 = 70 $$
+
+Jadi, nilai yang tepat adalah **$70$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{2026^2 - 2024^2}{2026 + 2024} + \dfrac{73 \times 18 + 73 \times 32}{25}$ adalah....
+A: $75$
+B: $108$
+C: $124$
+D: $146$
+E: $148$
+KUNCI: E
+PEMBAHASAN: Sederhanakan pecahan pertama menggunakan sifat selisih dua kuadrat dan pecahan kedua menggunakan sifat distributif:
+$$ \frac{(2026 + 2024)(2026 - 2024)}{2026 + 2024} = 2026 - 2024 = 2 $$
+$$ \frac{73 \times (18 + 32)}{25} = \frac{73 \times 50}{25} = 73 \times 2 = 146 $$
+
+Jumlahkan kedua hasilnya:
+$$ 2 + 146 = 148 $$
+
+Jadi, hasil yang tepat adalah **$148$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai yang **paling mendekati** hasil dari $\sqrt{624{,}9} + 28{,}57\% \times 349{,}6$ adalah....
+A: $110$
+B: $125$
+C: $140$
+D: $155$
+E: $175$
+KUNCI: B
+PEMBAHASAN: Lakukan pembulatan ke bilangan kuadrat sempurna, pecahan istimewa, dan bilangan kelipatan $7$ terdekat:
+- $\sqrt{624{,}9} \approx \sqrt{625} = 25$
+- $28{,}57\% \approx \dfrac{2}{7}$
+- $349{,}6 \approx 350$
+
+Hitung nilai pendekatannya:
+$$ 25 + \left(\frac{2}{7} \times 350\right) = 25 + 100 = 125 $$
+
+Jadi, nilai yang paling mendekati adalah **$125$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $3\dfrac{1}{5} - 1{,}6 \times 75\% + (-4{,}8) \div 1{,}2$ adalah....
+A: $-2$
+B: $0$
+C: $2$
+D: $4$
+E: $6$
+KUNCI: A
+PEMBAHASAN: Kerjakan operasi perkalian dan pembagian terlebih dahulu sesuai aturan KABATAKU, lalu seragamkan ke bentuk desimal:
+- $3\dfrac{1}{5} = 3{,}2$
+- $1{,}6 \times 75\% = 1{,}6 \times \dfrac{3}{4} = 0{,}4 \times 3 = 1{,}2$
+- $(-4{,}8) \div 1{,}2 = -4$
+
+Substitusikan seluruh nilai ke operasi penjumlahan dan pengurangan:
+$$ 3{,}2 - 1{,}2 + (-4) = 2 - 4 = -2 $$
+
+Jadi, hasil yang tepat adalah **$-2$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\dfrac{5^4 \times 25^2}{125^2} \times 44\% + \dfrac{4^3 \times 8^2}{2^9}$ adalah....
+A: $13$
+B: $15$
+C: $17$
+D: $19$
+E: $23$
+KUNCI: D
+PEMBAHASAN: Ubah setiap suku berpangkat ke basis paling kecil ($5$ pada suku pertama dan $2$ pada suku kedua):
+$$ \frac{5^4 \times (5^2)^2}{(5^3)^2} \times \frac{44}{100} = \frac{5^4 \times 5^4}{5^6} \times \frac{44}{100} = 5^2 \times \frac{44}{100} = 25 \times \frac{44}{100} = 11 $$
+$$ \frac{(2^2)^3 \times (2^3)^2}{2^9} = \frac{2^6 \times 2^6}{2^9} = 2^{12 - 9} = 2^3 = 8 $$
+
+Jumlahkan kedua hasilnya:
+$$ 11 + 8 = 19 $$
+
+Jadi, nilai yang tepat adalah **$19$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $0{,}875 \times 144 - 62{,}5\% \times 144 + \dfrac{1}{4} \times (-72)$ adalah....
+A: $12$
+B: $16$
+C: $18$
+D: $24$
+E: $54$
+KUNCI: C
+PEMBAHASAN: Konversikan desimal dan persen ke bentuk pecahan istimewa ($0{,}875 = \dfrac{7}{8}$ dan $62{,}5\% = \dfrac{5}{8}$), lalu gunakan sifat distributif pada dua suku pertama:
+$$ \left(\frac{7}{8} - \frac{5}{8}\right) \times 144 + \frac{1}{4} \times (-72) = \frac{2}{8} \times 144 - 18 $$
+$$ = \frac{1}{4} \times 144 - 18 = 36 - 18 = 18 $$
+
+Jadi, nilai yang tepat adalah **$18$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{2026^2 - 2022^2}{2025^2 - 2023^2} \times 45\% \times 60$ adalah....
+A: $18$
+B: $27$
+C: $36$
+D: $48$
+E: $54$
+KUNCI: E
+PEMBAHASAN: Terapkan sifat pemfaktoran selisih dua kuadrat $a^2 - b^2 = (a + b)(a - b)$ pada pembilang dan penyebut tanpa menghitung kuadrat secara manual:
+$$ \frac{(2026 + 2022)(2026 - 2022)}{(2025 + 2023)(2025 - 2023)} = \frac{4048 \times 4}{4048 \times 2} = 2 $$
+
+Kalikan hasil penyederhanaan tersebut dengan persentase yang diminta:
+$$ 2 \times \frac{45}{100} \times 60 = 2 \times 27 = 54 $$
+
+Jadi, hasil yang tepat adalah **$54$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai yang **paling mendekati** hasil dari $\dfrac{7.196 \times 16{,}67\%}{3{,}99} - 49{,}8\%$ dari $201$ adalah....
+A: $180$
+B: $200$
+C: $215$
+D: $225$
+E: $250$
+KUNCI: B
+PEMBAHASAN: Gunakan teknik aproksimasi dengan membulatkan setiap bilangan ke angka bulat dan pecahan istimewa terdekat:
+- $7.196 \approx 7.200$ dan $16{,}67\% \approx \dfrac{1}{6}$ serta $3{,}99 \approx 4$
+- $49{,}8\% \approx \dfrac{1}{2}$ dan $201 \approx 200$
+
+Substitusikan seluruh nilai pendekatan tersebut:
+$$ \frac{7.200 \times \frac{1}{6}}{4} - \left(\frac{1}{2} \times 200\right) = \frac{1.200}{4} - 100 = 300 - 100 = 200 $$
+
+Jadi, nilai yang paling mendekati adalah **$200$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $44\dfrac{4}{9}\%$ dari $63\%$ dari $500$ dikurangi $28\dfrac{4}{7}\%$ dari $210$ adalah....
+A: $50$
+B: $65$
+C: $75$
+D: $80$
+E: $95$
+KUNCI: D
+PEMBAHASAN: Ubah persentase istimewa ke bentuk pecahan biasa ($44\dfrac{4}{9}\% = \dfrac{4}{9}$ dan $28\dfrac{4}{7}\% = \dfrac{2}{7}$), lalu hitung tiap bagian secara terpisah:
+$$ \frac{4}{9} \times \frac{63}{100} \times 500 = 4 \times 7 \times 5 = 140 $$
+$$ \frac{2}{7} \times 210 = 2 \times 30 = 60 $$
+
+Kurangkan kedua hasilnya:
+$$ 140 - 60 = 80 $$
+
+Jadi, hasil yang tepat adalah **$80$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $-4\dfrac{2}{3} \div \left(-\dfrac{7}{9}\right) + (-1{,}25) \times 16 - 3\dfrac{1}{2} \times 4$ adalah....
+A: $-28$
+B: $-14$
+C: $0$
+D: $14$
+E: $28$
+KUNCI: A
+PEMBAHASAN: Kerjakan operasi pembagian dan perkalian terlebih dahulu sambil mengunci aturan tanda bilangan negatif:
+$$ -4\frac{2}{3} \div \left(-\frac{7}{9}\right) = -\frac{14}{3} \times \left(-\frac{9}{7}\right) = 2 \times 3 = 6 $$
+$$ (-1{,}25) \times 16 = -\frac{5}{4} \times 16 = -20 $$
+$$ -3\frac{1}{2} \times 4 = -\frac{7}{2} \times 4 = -14 $$
+
+Gabungkan hasil seluruh suku:
+$$ 6 - 20 - 14 = -14 - 14 = -28 $$
+
+Jadi, nilai yang tepat adalah **$-28$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\dfrac{83^2 - 2 \times 83 \times 33 + 33^2}{65^2 - 15^2} \times 160$ adalah....
+A: $60$
+B: $75$
+C: $80$
+D: $100$
+E: $125$
+KUNCI: D
+PEMBAHASAN: Gunakan pola aljabar kuadrat selisih $(a - b)^2$ pada pembilang dan selisih dua kuadrat $(a + b)(a - b)$ pada penyebut:
+$$ \frac{(83 - 33)^2}{(65 + 15)(65 - 15)} \times 160 = \frac{50^2}{80 \times 50} \times 160 $$
+
+Sederhanakan pecahan dengan mencoret faktor $50$ dan $80$:
+$$ \frac{50}{80} \times 160 = 50 \times 2 = 100 $$
+
+Jadi, nilai yang tepat adalah **$100$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{0{,}084 \times 1{,}25}{0{,}007 \times 0{,}5} - \dfrac{0{,}96}{0{,}06}$ adalah....
+A: $12$
+B: $14$
+C: $16$
+D: $18$
+E: $24$
+KUNCI: B
+PEMBAHASAN: Pisahkan pasangan pembagian desimal pada suku pertama agar pergeseran tanda koma lebih cepat dan minim kesalahan:
+$$ \left(\frac{0{,}084}{0{,}007}\right) \times \left(\frac{1{,}25}{0{,}5}\right) = \frac{84}{7} \times \frac{12{,}5}{5} = 12 \times 2{,}5 = 30 $$
+
+Hitung suku kedua dengan menggeser dua angka koma pada pembilang dan penyebut:
+$$ \frac{0{,}96}{0{,}06} = \frac{96}{6} = 16 $$
+
+Kurangkan kedua hasilnya:
+$$ 30 - 16 = 14 $$
+
+Jadi, hasil yang tepat adalah **$14$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\sqrt{26^2 - 10^2} + \sqrt[3]{13.824} - \sqrt{0{,}0625} \times 16$ adalah....
+A: $32$
+B: $36$
+C: $38$
+D: $40$
+E: $44$
+KUNCI: E
+PEMBAHASAN: Hitung masing-masing suku akar secara strategis:
+- Suku pertama: $\sqrt{26^2 - 10^2} = \sqrt{(26 + 10)(26 - 10)} = \sqrt{36 \times 16} = 6 \times 4 = 24$.
+- Suku kedua: $\sqrt[3]{13.824} = 24$ (angka ribuan $13$ berada di antara $2^3$ dan $3^3$ sehingga puluhannya $2$, sedangkan satuan $4$ berpasangan tetap dengan $4$).
+- Suku ketiga: $\sqrt{0{,}0625} \times 16 = 0{,}25 \times 16 = \dfrac{1}{4} \times 16 = 4$.
+
+Gabungkan seluruh hasilnya:
+$$ 24 + 24 - 4 = 44 $$
+
+Jadi, nilai yang tepat adalah **$44$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $4{,}8 \times 37 + 9{,}6 \times 31{,}5 - 48 \times 9{,}5$ adalah....
+A: $24$
+B: $28{,}8$
+C: $36$
+D: $48$
+E: $72$
+KUNCI: A
+PEMBAHASAN: Perhatikan bahwa $9{,}6 = 2 \times 4{,}8$ dan $48 = 10 \times 4{,}8$. Seragamkan seluruh suku ke faktor persekutuan $4{,}8$:
+$$ 4{,}8 \times 37 + (4{,}8 \times 2) \times 31{,}5 - (4{,}8 \times 10) \times 9{,}5 $$
+$$ = 4{,}8 \times 37 + 4{,}8 \times 63 - 4{,}8 \times 95 $$
+
+Terapkan sifat distributif perkalian:
+$$ 4{,}8 \times (37 + 63 - 95) = 4{,}8 \times (100 - 95) = 4{,}8 \times 5 = 24 $$
+
+Jadi, nilai yang tepat adalah **$24$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Di antara hasil operasi hitung berikut, manakah yang memiliki nilai **paling kecil**?
+A: $55\%$ dari $82$
+B: $0{,}625 \times 72$
+C: $33\dfrac{1}{3}\%$ dari $132$
+D: $\dfrac{7}{12} \times 78$
+E: $18\dfrac{2}{11}\%$ dari $253$
+KUNCI: C
+PEMBAHASAN: Hitung nilai tiap opsi dengan konversi pecahan istimewa agar perbandingan lebih cepat dan presisi:
+- Opsi A bernilai $(50\% + 5\%) \times 82 = 41 + 4{,}1 = 45{,}1$.
+- Opsi B bernilai $\dfrac{5}{8} \times 72 = 5 \times 9 = 45$.
+- Opsi C bernilai $\dfrac{1}{3} \times 132 = 44$.
+- Opsi D bernilai $\dfrac{7}{12} \times 78 = 7 \times 6{,}5 = 45{,}5$.
+- Opsi E bernilai $\dfrac{2}{11} \times 253 = 2 \times 23 = 46$.
+
+Berdasarkan perbandingan tersebut, nilai yang paling kecil adalah **$33\dfrac{1}{3}\%$ dari $132$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{2\dfrac{1}{4} - 0{,}75}{1\dfrac{1}{8} + 37{,}5\%} + \left(\dfrac{5}{6} - \dfrac{1}{3}\right) \div 0{,}125$ adalah....
+A: $1{,}5$
+B: $2$
+C: $3$
+D: $4{,}5$
+E: $5$
+KUNCI: E
+PEMBAHASAN: Seragamkan bentuk bilangan pada suku pertama ke desimal, lalu sederhanakan suku kedua dengan pecahan biasa:
+$$ \frac{2{,}25 - 0{,}75}{1{,}125 + 0{,}375} = \frac{1{,}5}{1{,}5} = 1 $$
+$$ \left(\frac{5}{6} - \frac{2}{6}\right) \div \frac{1}{8} = \frac{3}{6} \times 8 = \frac{1}{2} \times 8 = 4 $$
+
+Jumlahkan kedua hasilnya:
+$$ 1 + 4 = 5 $$
+
+Jadi, hasil yang tepat adalah **$5$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\dfrac{5^{12} - 5^{10}}{5^{10} \times 6} + \dfrac{2^9 + 2^9 + 2^9 + 2^9}{2^8}$ adalah....
+A: $6$
+B: $8$
+C: $12$
+D: $16$
+E: $20$
+KUNCI: C
+PEMBAHASAN: Gunakan sifat distributif pemfaktoran pangkat pada suku pertama dan penjumlahan berulang pada suku kedua:
+$$ \frac{5^{10}(5^2 - 1)}{5^{10} \times 6} = \frac{25 - 1}{6} = \frac{24}{6} = 4 $$
+$$ \frac{4 \times 2^9}{2^8} = 4 \times 2^{9 - 8} = 4 \times 2 = 8 $$
+
+Jumlahkan kedua nilai tersebut:
+$$ 4 + 8 = 12 $$
+
+Jadi, nilai yang tepat adalah **$12$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Jika $x$ adalah $15\%$ dari $60\%$ dari $400$ dan $y$ adalah $\dfrac{5}{9}$ dari $108$, maka nilai dari $\dfrac{y^2 - x^2}{y + x}$ adalah....
+A: $24$
+B: $36$
+C: $48$
+D: $60$
+E: $96$
+KUNCI: A
+PEMBAHASAN: Tentukan nilai $x$ dan $y$ terlebih dahulu:
+$$ x = \frac{15}{100} \times \frac{60}{100} \times 400 = \frac{9}{100} \times 400 = 36 $$
+$$ y = \frac{5}{9} \times 108 = 5 \times 12 = 60 $$
+
+Sederhanakan bentuk yang ditanyakan menggunakan sifat selisih dua kuadrat sebelum memasukkan angka:
+$$ \frac{y^2 - x^2}{y + x} = \frac{(y + x)(y - x)}{y + x} = y - x = 60 - 36 = 24 $$
+
+Jadi, nilai yang tepat adalah **$24$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai yang **paling mendekati** hasil dari $\dfrac{37{,}48\% \times 799{,}5}{\sqrt{143{,}8}} + 11{,}12\% \times 899$ adalah....
+A: $105$
+B: $115$
+C: $120$
+D: $125$
+E: $135$
+KUNCI: D
+PEMBAHASAN: Bulatkan seluruh komponen ke pecahan istimewa, bilangan kuadrat sempurna, dan kelipatan terdekat:
+- $37{,}48\% \approx \dfrac{3}{8}$, $799{,}5 \approx 800$, dan $\sqrt{143{,}8} \approx \sqrt{144} = 12$
+- $11{,}12\% \approx 11{,}11\% = \dfrac{1}{9}$ dan $899 \approx 900$
+
+Hitung hasil pendekatannya:
+$$ \frac{\frac{3}{8} \times 800}{12} + \left(\frac{1}{9} \times 900\right) = \frac{300}{12} + 100 = 25 + 100 = 125 $$
+
+Jadi, nilai yang paling mendekati adalah **$125$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\left(1 - \dfrac{1}{3}\right)\left(1 - \dfrac{1}{4}\right)\left(1 - \dfrac{1}{5}\right)\left(1 - \dfrac{1}{6}\right) \times 180 - 12{,}5\% \times 240$ adalah....
+A: $20$
+B: $30$
+C: $40$
+D: $45$
+E: $60$
+KUNCI: B
+PEMBAHASAN: Ubah setiap tanda kurung menjadi pecahan biasa lalu coret silang pembilang dan penyebut yang berurutan (pola teleskopik):
+$$ \frac{2}{3} \times \frac{3}{4} \times \frac{4}{5} \times \frac{5}{6} = \frac{2}{6} = \frac{1}{3} $$
+
+Selesaikan sisa perkalian dan pengurangannya dengan $12{,}5\% = \dfrac{1}{8}$:
+$$ \left(\frac{1}{3} \times 180\right) - \left(\frac{1}{8} \times 240\right) = 60 - 30 = 30 $$
+
+Jadi, hasil yang tepat adalah **$30$**.
