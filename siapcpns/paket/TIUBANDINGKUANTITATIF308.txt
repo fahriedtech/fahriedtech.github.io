@@ -1,5 +1,5 @@
 JUDUL: Drilling TIU Perbandingan Kuantitatif 1
-DURASI: 30
+DURASI: 20
 IZINKAN_REVIEW: true
 ===
 KATEGORI: TIU
@@ -17,11 +17,20 @@ C: $P = Q$
 D: $P = 2Q$
 E: hubungan $P$ dan $Q$ tidak dapat ditentukan
 KUNCI: C
-PEMBAHASAN: Hitung masing-masing nilai $P$ dan $Q$ secara terpisah:
-$$ P = \frac{25}{100} \times 160 = \frac{1}{4} \times 160 = 40 $$
+PEMBAHASAN: **Konsep:** persen dan perkalian pecahan.
+
+**Langkah 1. Hitung $P$.**
+Persen berarti per seratus, sehingga $25\% = \dfrac{25}{100} = \dfrac{1}{4}$.
+$$ P = \frac{1}{4} \times 160 = 40 $$
+
+**Langkah 2. Hitung $Q$.**
+Bagi dulu $50$ dengan penyebut $5$, lalu kalikan dengan $4$.
 $$ Q = \frac{4}{5} \times 50 = 4 \times 10 = 40 $$
 
-Karena $P = 40$ dan $Q = 40$, maka hubungan yang paling tepat adalah **$P = Q$**.
+**Langkah 3. Bandingkan.**
+$P = 40$ dan $Q = 40$, sehingga **$P = Q$**.
+
+**Trik:** hafalkan $25\% = \dfrac{1}{4}$ agar tidak perlu mengalikan dengan $100$.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
@@ -38,35 +47,20 @@ C: $P = Q$
 D: $Q - P = 30$
 E: hubungan $P$ dan $Q$ tidak dapat ditentukan
 KUNCI: A
-PEMBAHASAN: Samakan satuan kedua besaran ke dalam menit terlebih dahulu:
-$$ P = 2{,}5 \times 60\text{ menit} = 150\text{ menit} $$
-$$ Q = 7.200 \div 60\text{ menit} = 120\text{ menit} $$
+PEMBAHASAN: **Konsep:** samakan satuan sebelum membandingkan.
 
-Karena $150\text{ menit} > 120\text{ menit}$, maka hubungan yang paling tepat adalah **$P > Q$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $x^2 = 36$. Perhatikan dua nilai kuantitatif berikut:
+**Langkah 1. Ubah $P$ ke menit.**
+$1\text{ jam} = 60\text{ menit}$, sehingga
+$$ P = 2{,}5 \times 60 = 150\text{ menit} $$
 
-| $P$ | $Q$ |
-| :---: | :---: |
-| $x$ | $6$ |
+**Langkah 2. Ubah $Q$ ke menit.**
+$60\text{ detik} = 1\text{ menit}$, sehingga
+$$ Q = \frac{7.200}{60} = 120\text{ menit} $$
 
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
-A: $P > Q$
-B: $P < Q$
-C: $P = Q$
-D: $P = -Q$
-E: hubungan $P$ dan $Q$ tidak dapat ditentukan
-KUNCI: E
-PEMBAHASAN: Selesaikan persamaan kuadrat untuk mencari semua nilai $x$ yang memenuhi:
-$$ x^2 = 36 \implies x = 6 \text{ atau } x = -6 $$
+**Langkah 3. Bandingkan.**
+$150 > 120$, sehingga **$P > Q$**. Selisihnya $P - Q = 30$, jadi pilihan $Q - P = 30$ salah karena urutannya terbalik.
 
-Uji kedua nilai yang mungkin terhadap $Q = 6$:
-- Jika $x = 6$, maka $P = 6$ sehingga $P = Q$.
-- Jika $x = -6$, maka $P = -6$ sehingga $P < Q$.
-
-Karena tidak ada syarat bahwa $x$ bilangan positif dan hasilnya tidak konsisten, maka **hubungan $P$ dan $Q$ tidak dapat ditentukan**.
+**Trik:** angka $7.200$ terlihat besar, tetapi satuannya detik.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
@@ -83,62 +77,21 @@ C: $Q < P < R$
 D: $R < Q < P$
 E: $P < R < Q$
 KUNCI: B
-PEMBAHASAN: Hitung masing-masing nilai secara terpisah:
-$$ P = \frac{6}{10} \times 45 = 27 $$
+PEMBAHASAN: **Konsep:** ubah desimal dan persen menjadi pecahan.
+
+**Langkah 1. Hitung $P$.**
+$0{,}6 = \dfrac{6}{10} = \dfrac{3}{5}$, sehingga
+$$ P = \frac{3}{5} \times 45 = 3 \times 9 = 27 $$
+
+**Langkah 2. Hitung $Q$.**
 $$ Q = \frac{3}{4} \times 40 = 3 \times 10 = 30 $$
-$$ R = \frac{40}{100} \times 80 = 32 $$
 
-Karena $27 < 30 < 32$, maka hubungan yang paling tepat adalah **$P < Q < R$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Sebuah mesin fotokopi mampu mencetak $120\text{ lembar}$ dokumen dalam waktu $4\text{ menit}$ dengan kecepatan konstan. Perhatikan dua nilai kuantitatif berikut:
+**Langkah 3. Hitung $R$.**
+$40\% = \dfrac{2}{5}$, sehingga
+$$ R = \frac{2}{5} \times 80 = 2 \times 16 = 32 $$
 
-| $P$ | $Q$ |
-| :---: | :---: |
-| Banyak lembar dokumen yang dicetak dalam $6\text{ menit}$ | $195$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
-A: $P - Q = 25$
-B: $P - Q = 15$
-C: $P = Q$
-D: $Q - P = 15$
-E: $Q - P = 25$
-KUNCI: D
-PEMBAHASAN: Masalah ini menggunakan perbandingan senilai. Tentukan kecepatan cetak per menit terlebih dahulu:
-$$ \text{Kecepatan} = \frac{120\text{ lembar}}{4\text{ menit}} = 30\text{ lembar/menit} $$
-
-Hitung nilai $P$ untuk waktu $6\text{ menit}$:
-$$ P = 30 \times 6 = 180 $$
-
-Bandingkan dengan $Q = 195$:
-$$ Q - P = 195 - 180 = 15 $$
-
-Jadi, hubungan yang paling tepat adalah **$Q - P = 15$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Suatu proyek perbaikan jalan direncanakan selesai dalam waktu $24\text{ hari}$ oleh $15\text{ pekerja}$. Karena ada percepatan jadwal, proyek tersebut harus diselesaikan dalam waktu $18\text{ hari}$. Perhatikan dua nilai kuantitatif berikut:
-
-| $P$ | $Q$ |
-| :---: | :---: |
-| Banyak pekerja **tambahan** yang diperlukan agar proyek selesai tepat waktu | $6$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
-A: $P > Q$
-B: $P < Q$
-C: $P = Q$
-D: $P = 2Q$
-E: hubungan $P$ dan $Q$ tidak dapat ditentukan
-KUNCI: B
-PEMBAHASAN: Hubungan antara jumlah pekerja dan waktu pengerjaan merupakan perbandingan berbalik nilai. Misalkan total pekerja yang dibutuhkan untuk $18\text{ hari}$ adalah $n$:
-$$ 24 \times 15 = 18 \times n $$
-$$ n = \frac{360}{18} = 20\text{ pekerja} $$
-
-Karena yang ditanyakan adalah pekerja **tambahan**, kurangkan dengan jumlah pekerja awal:
-$$ P = 20 - 15 = 5 $$
-
-Karena $P = 5$ dan $Q = 6$, maka hubungan yang paling tepat adalah **$P < Q$**.
+**Langkah 4. Urutkan.**
+$27 < 30 < 32$, sehingga **$P < Q < R$**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
@@ -155,42 +108,61 @@ C: $P = Q < R$
 D: $R < P = Q$
 E: $Q < R < P$
 KUNCI: D
-PEMBAHASAN: Hitung masing-masing nilai $P$, $Q$, dan $R$ secara terpisah:
-$$ P = (100\% - 20\%) \times 200 = 0{,}8 \times 200 = 160 $$
-$$ Q = 2 \times (45 + 35) = 2 \times 80 = 160 $$
+PEMBAHASAN: **Konsep:** diskon, keliling, dan rata-rata.
+
+**Langkah 1. Hitung $P$.**
+Diskon $20\%$ berarti yang dibayar $80\%$.
+$$ \frac{80}{100} \times 200.000 = 160.000 $$
+Dalam ribuan rupiah, $P = 160$.
+
+**Langkah 2. Hitung $Q$.**
+Keliling persegi panjang adalah $2 \times (\text{panjang} + \text{lebar})$.
+$$ Q = 2 \times (45 + 35) = 160 $$
+
+**Langkah 3. Hitung $R$.**
 $$ R = \frac{140 + 150 + 160 + 170}{4} = \frac{620}{4} = 155 $$
+Cara cepat: datanya berjarak sama, sehingga rata-ratanya $\dfrac{140 + 170}{2} = 155$.
 
-Karena $R = 155$ sementara $P = 160$ dan $Q = 160$, maka hubungan yang paling tepat adalah **$R < P = Q$**.
+**Langkah 4. Bandingkan.**
+$155 < 160 = 160$, sehingga **$R < P = Q$**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Perhatikan tiga nilai kuantitatif berikut:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| $4^5$ | $2^9$ | $8^3$ |
-
-Berdasarkan tabel di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P > Q = R$
-B: $P = Q > R$
-C: $P < Q = R$
-D: $Q < R < P$
-E: $P = Q = R$
-KUNCI: A
-PEMBAHASAN: Samakan seluruh bilangan berpangkat ke dalam basis $2$ agar tidak perlu menghitung nilai akhirnya:
-$$ P = 4^5 = (2^2)^5 = 2^{10} $$
-$$ Q = 2^9 $$
-$$ R = 8^3 = (2^3)^3 = 2^9 $$
-
-Karena pangkat $10 > 9 = 9$ dengan basis positif lebih dari $1$, maka hubungan yang paling tepat adalah **$P > Q = R$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $x > 0$ adalah bilangan real. Perhatikan dua nilai kuantitatif berikut:
+SOAL: Sebuah mesin fotokopi mampu mencetak $120\text{ lembar}$ dokumen dalam waktu $4\text{ menit}$ dengan kecepatan konstan. Perhatikan dua nilai kuantitatif berikut:
 
 | $P$ | $Q$ |
 | :---: | :---: |
-| $x^2$ | $x$ |
+| Banyak lembar dokumen yang dicetak dalam $6\text{ menit}$ | $195$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
+A: $P - Q = 25$
+B: $P - Q = 15$
+C: $P = Q$
+D: $Q - P = 15$
+E: $Q - P = 25$
+KUNCI: D
+PEMBAHASAN: **Konsep:** perbandingan senilai. Waktu bertambah, lembar ikut bertambah.
+
+**Langkah 1. Cari hasil per menit.**
+$$ \frac{120\text{ lembar}}{4\text{ menit}} = 30\text{ lembar per menit} $$
+
+**Langkah 2. Hitung $P$ untuk $6$ menit.**
+$$ P = 30 \times 6 = 180 $$
+
+**Langkah 3. Bandingkan dengan $Q = 195$.**
+$Q$ lebih besar, sehingga selisih yang benar adalah
+$$ Q - P = 195 - 180 = 15 $$
+Jadi hubungan yang tepat adalah **$Q - P = 15$**.
+
+**Trik:** $6$ menit adalah $1{,}5$ kali $4$ menit, sehingga $P = 1{,}5 \times 120 = 180$.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Suatu proyek perbaikan jalan direncanakan selesai dalam waktu $24\text{ hari}$ oleh $15\text{ pekerja}$. Karena ada percepatan jadwal, proyek tersebut harus diselesaikan dalam waktu $18\text{ hari}$. Perhatikan dua nilai kuantitatif berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| Banyak pekerja **tambahan** yang diperlukan agar proyek selesai tepat waktu | $6$ |
 
 Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
 A: $P > Q$
@@ -198,283 +170,22 @@ B: $P < Q$
 C: $P = Q$
 D: $P = 2Q$
 E: hubungan $P$ dan $Q$ tidak dapat ditentukan
-KUNCI: E
-PEMBAHASAN: Uji nilai $x > 0$ menggunakan bilangan pecahan antara $0$ dan $1$, bilangan $1$, serta bilangan lebih dari $1$:
-- Jika $x = 2$, maka $P = 2^2 = 4$ dan $Q = 2$ sehingga $P > Q$.
-- Jika $x = 1$, maka $P = 1^2 = 1$ dan $Q = 1$ sehingga $P = Q$.
-- Jika $x = 0{,}5$, maka $P = (0{,}5)^2 = 0{,}25$ dan $Q = 0{,}5$ sehingga $P < Q$.
-
-Karena hubungan antara $P$ dan $Q$ berubah-ubah bergantung pada nilai $x$, maka **hubungan $P$ dan $Q$ tidak dapat ditentukan**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $x$ dan $y$ adalah bilangan bulat. Berapakah nilai $x + y$?
-
-Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
-- (1) $2x + 3y = 19$
-- (2) $x + 2y = 11$
-A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
-B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
-C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.
-D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
-E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
-KUNCI: C
-PEMBAHASAN: Periksa kecukupan masing-masing pernyataan secara terpisah maupun bersama-sama:
-- Pernyataan (1) saja: persamaan $2x + 3y = 19$ memiliki lebih dari satu pasangan solusi bilangan bulat, misalnya $(x, y) = (2, 5)$ menghasilkan $x + y = 7$, sedangkan $(x, y) = (5, 3)$ menghasilkan $x + y = 8$. Jadi, pernyataan (1) saja **tidak cukup**.
-- Pernyataan (2) saja: persamaan $x + 2y = 11$ juga memiliki banyak pasangan solusi, misalnya $(x, y) = (1, 5)$ menghasilkan $x + y = 6$, sedangkan $(x, y) = (3, 4)$ menghasilkan $x + y = 7$. Jadi, pernyataan (2) saja **tidak cukup**.
-- Pernyataan (1) dan (2) bersama-sama: kurangkan persamaan (1) dengan persamaan (2):
-$$ (2x + 3y) - (x + 2y) = 19 - 11 $$
-$$ x + y = 8 $$
-
-Nilai tunggal $x + y = 8$ hanya dapat diperoleh jika kedua pernyataan digunakan bersama-sama. Jadi, jawaban yang tepat adalah **DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Suatu proyek pembangunan jembatan direncanakan selesai dalam waktu $30\text{ hari}$ oleh $20\text{ pekerja}$. Setelah berjalan $12\text{ hari}$, pekerjaan terhenti selama $6\text{ hari}$ akibat cuaca ekstrem. Perhatikan tiga nilai kuantitatif berikut:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| Banyak pekerja **tambahan** agar proyek selesai tepat waktu | Nilai $x$ yang memenuhi $\dfrac{3}{5}x + 4 = 10$ | Selisih antara $35\%$ dari $60$ dan $25\%$ dari $40$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P < Q < R$
-B: $P = Q = R$
-C: $R < P = Q$
-D: $P = Q < R$
-E: $Q < R < P$
-KUNCI: D
-PEMBAHASAN: Hitung masing-masing nilai $P$, $Q$, dan $R$ secara terpisah:
-
-1. Menentukan nilai $P$ (perbandingan berbalik nilai dengan jeda kerja):
-Sisa waktu normal setelah berjalan $12\text{ hari}$ adalah $30 - 12 = 18\text{ hari}$ untuk $20\text{ pekerja}$. Karena terhenti $6\text{ hari}$, sisa waktu aktual tinggal $18 - 6 = 12\text{ hari}$. Misalkan total pekerja yang dibutuhkan adalah $n$:
-$$ 18 \times 20 = 12 \times n $$
-$$ n = \frac{360}{12} = 30\text{ pekerja} $$
-Banyak pekerja tambahan adalah:
-$$ P = 30 - 20 = 10 $$
-
-2. Menentukan nilai $Q$:
-$$ \frac{3}{5}x + 4 = 10 \implies \frac{3}{5}x = 6 \implies x = 6 \times \frac{5}{3} = 10 $$
-Jadi, $Q = 10$.
-
-3. Menentukan nilai $R$:
-$$ R = (35\% \times 60) - (25\% \times 40) = 21 - 10 = 11 $$
-
-Karena $P = 10$, $Q = 10$, dan $R = 11$, maka hubungan yang paling tepat adalah **$P = Q < R$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Seorang kurir menempuh perjalanan dari Kota X ke Kota Y dengan kecepatan konstan $40\text{ km/jam}$, lalu langsung kembali ke Kota X melalui rute yang sama dengan kecepatan konstan $60\text{ km/jam}$. Perhatikan tiga nilai kuantitatif berikut:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| Kecepatan rata-rata kurir selama perjalanan pulang-pergi (dalam $\text{km/jam}$) | Persentase diskon tunggal yang setara dengan diskon bertingkat $20\% + 25\%$ (dalam $\%$) | Panjang sisi persegi yang memiliki luas $2.025\text{ cm}^2$ (dalam $\text{cm}$) |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $Q < R < P$
-B: $Q < P < R$
-C: $R < Q < P$
-D: $P < R < Q$
-E: $P = R > Q$
-KUNCI: A
-PEMBAHASAN: Hitung masing-masing nilai $P$, $Q$, dan $R$ secara terpisah:
-
-1. Menentukan nilai $P$ (rata-rata harmonik untuk jarak yang sama):
-$$ P = \frac{2 \times v_1 \times v_2}{v_1 + v_2} = \frac{2 \times 40 \times 60}{40 + 60} = \frac{4.800}{100} = 48 $$
-
-2. Menentukan nilai $Q$ (diskon bertingkat):
-Harga setelah diskon bertingkat $20\%$ lalu $25\%$ adalah:
-$$ (100\% - 20\%) \times (100\% - 25\%) = 0{,}8 \times 0{,}75 = 0{,}60 = 60\% $$
-Maka persentase diskon tunggalnya adalah $100\% - 60\% = 40\%$, sehingga $Q = 40$.
-
-3. Menentukan nilai $R$:
-$$ R = \sqrt{2.025} = 45 $$
-
-Karena $Q = 40$, $R = 45$, dan $P = 48$, maka hubungan yang paling tepat adalah **$Q < R < P$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $x$ dan $y$ adalah bilangan real yang memenuhi $-3 < x < 2$ dan $1 < y < 4$. Perhatikan dua nilai kuantitatif berikut:
-
-| $P$ | $Q$ |
-| :---: | :---: |
-| $x^2$ | $y$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
-A: $P > Q$
-B: $P < Q$
-C: $P = Q$
-D: $P = 2Q$
-E: hubungan $P$ dan $Q$ tidak dapat ditentukan
-KUNCI: E
-PEMBAHASAN: Uji beberapa pasang nilai bilangan real $x$ dan $y$ yang memenuhi syarat $-3 < x < 2$ dan $1 < y < 4$:
-- Jika $x = -2{,}5$ dan $y = 2$, maka $P = (-2{,}5)^2 = 6{,}25$ dan $Q = 2$, sehingga $P > Q$.
-- Jika $x = 0$ dan $y = 2$, maka $P = 0^2 = 0$ dan $Q = 2$, sehingga $P < Q$.
-- Jika $x = \sqrt{2}$ dan $y = 2$, maka $P = (\sqrt{2})^2 = 2$ dan $Q = 2$, sehingga $P = Q$.
-
-Karena hubungan antara $P$ dan $Q$ tidak konsisten untuk berbagai nilai yang memenuhi syarat, maka **hubungan $P$ dan $Q$ tidak dapat ditentukan**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $a + b = 12$ dan $a \times b = 27$ dengan syarat $a > b$. Perhatikan tiga nilai kuantitatif berikut:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| $a^2 + b^2$ | $3(a - b)^2$ | $a^2 - b^2$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P < R < Q$
-B: $R < P < Q$
-C: $R < Q < P$
-D: $Q < P < R$
-E: $P = R < Q$
 KUNCI: B
-PEMBAHASAN: Gunakan identitas aljabar tanpa perlu menebak nilai $a$ dan $b$ satu per satu:
+PEMBAHASAN: **Konsep:** perbandingan berbalik nilai. Hari berkurang, pekerja harus bertambah.
 
-1. Menentukan nilai $P$:
-$$ P = a^2 + b^2 = (a + b)^2 - 2ab = 12^2 - 2(27) = 144 - 54 = 90 $$
+**Langkah 1. Hitung total pekerjaan.**
+$$ 24\text{ hari} \times 15\text{ pekerja} = 360\text{ hari-orang} $$
 
-2. Menentukan nilai $Q$:
-Hitung terlebih dahulu $(a - b)^2$:
-$$ (a - b)^2 = (a + b)^2 - 4ab = 12^2 - 4(27) = 144 - 108 = 36 $$
-Maka:
-$$ Q = 3 \times 36 = 108 $$
+**Langkah 2. Cari pekerja yang dibutuhkan untuk $18$ hari.**
+$$ n = \frac{360}{18} = 20\text{ pekerja} $$
 
-3. Menentukan nilai $R$:
-Karena $a > b$, maka $a - b = \sqrt{36} = 6$.
-$$ R = a^2 - b^2 = (a + b)(a - b) = 12 \times 6 = 72 $$
+**Langkah 3. Hitung pekerja tambahan.**
+$$ P = 20 - 15 = 5 $$
 
-Karena $R = 72$, $P = 90$, dan $Q = 108$, maka hubungan yang paling tepat adalah **$R < P < Q$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Sebuah toko pakaian menjual sebuah jaket dan masih memperoleh keuntungan. Berapakah harga beli jaket tersebut?
+**Langkah 4. Bandingkan dengan $Q = 6$.**
+$5 < 6$, sehingga **$P < Q$**.
 
-Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
-- (1) Harga jual jaket setelah diberikan diskon $20\%$ adalah $\text{Rp}240.000$.
-- (2) Dengan harga jual setelah diskon tersebut, toko memperoleh keuntungan sebesar $20\%$ dari harga beli.
-A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
-B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
-C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.
-D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
-E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
-KUNCI: C
-PEMBAHASAN: Analisis kecukupan informasi dari masing-masing pernyataan:
-- Pernyataan (1) saja hanya memberikan informasi harga jual akhir setelah diskon ($\text{Rp}240.000$), tanpa informasi persentase maupun nominal keuntungan sehingga harga beli tidak dapat dihitung. Jadi, pernyataan (1) saja **tidak cukup**.
-- Pernyataan (2) saja hanya memberikan informasi persentase keuntungan ($20\%$ dari harga beli), tanpa ada satu pun nilai nominal dalam rupiah. Jadi, pernyataan (2) saja **tidak cukup**.
-- Pernyataan (1) dan (2) bersama-sama: karena keuntungan $20\%$ dari harga beli ($\text{HB}$), maka harga jual akhir setara dengan $120\% \times \text{HB}$:
-$$ 120\% \times \text{HB} = \text{Rp}240.000 $$
-$$ \text{HB} = \frac{100}{120} \times \text{Rp}240.000 = \text{Rp}200.000 $$
-
-Nilai tunggal harga beli hanya dapat ditentukan jika kedua pernyataan digunakan bersama-sama. Jadi, jawaban yang paling tepat adalah **DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Rata-rata nilai ujian matematika $18\text{ siswa}$ adalah $75$. Setelah $2\text{ siswa}$ yang mengikuti ujian susulan digabungkan, rata-rata nilai seluruh siswa naik menjadi $76$. Perhatikan tiga nilai kuantitatif berikut:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| Rata-rata nilai $2\text{ siswa}$ ujian susulan tersebut | $37{,}5\%$ dari $240$ | $\dfrac{5}{6} \times 108 - 5$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P < R < Q$
-B: $P = Q = R$
-C: $Q < P = R$
-D: $P = Q > R$
-E: $P = R < Q$
-KUNCI: E
-PEMBAHASAN: Hitung masing-masing nilai $P$, $Q$, dan $R$ secara terpisah:
-
-1. Menentukan nilai $P$:
-$$ \text{Jumlah nilai awal} = 18 \times 75 = 1.350 $$
-$$ \text{Jumlah nilai akhir} = 20 \times 76 = 1.520 $$
-$$ \text{Jumlah nilai 2 siswa susulan} = 1.520 - 1.350 = 170 $$
-$$ P = \frac{170}{2} = 85 $$
-
-2. Menentukan nilai $Q$ (ingat pecahan istimewa $37{,}5\% = \dfrac{3}{8}$):
-$$ Q = \frac{3}{8} \times 240 = 3 \times 30 = 90 $$
-
-3. Menentukan nilai $R$:
-$$ R = \left(\frac{5}{6} \times 108\right) - 5 = (5 \times 18) - 5 = 90 - 5 = 85 $$
-
-Karena $P = 85$, $R = 85$, dan $Q = 90$, maka hubungan yang paling tepat adalah **$P = R < Q$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $3^{2x - 1} = 243$ dan $2^{y + 3} = 128$. Perhatikan dua nilai kuantitatif berikut:
-
-| $P$ | $Q$ |
-| :---: | :---: |
-| $x^y$ | $y^x$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
-A: $P - Q = 15$
-B: $P - Q = 17$
-C: $P = Q$
-D: $Q - P = 17$
-E: $Q - P = 15$
-KUNCI: B
-PEMBAHASAN: Tentukan nilai $x$ dan $y$ terlebih dahulu dengan menyamakan basis bilangan berpangkat:
-$$ 3^{2x - 1} = 3^5 \implies 2x - 1 = 5 \implies 2x = 6 \implies x = 3 $$
-$$ 2^{y + 3} = 2^7 \implies y + 3 = 7 \implies y = 4 $$
-
-Substitusikan nilai $x = 3$ dan $y = 4$ ke dalam $P$ dan $Q$:
-$$ P = x^y = 3^4 = 81 $$
-$$ Q = y^x = 4^3 = 64 $$
-
-Hitung selisihnya:
-$$ P - Q = 81 - 64 = 17 $$
-
-Jadi, hubungan yang paling tepat adalah **$P - Q = 17$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Mesin A mampu menyelesaikan satu paket produksi dalam waktu $6\text{ jam}$, sedangkan Mesin B mampu menyelesaikan paket produksi yang sama dalam waktu $3\text{ jam}$. Perhatikan tiga besaran waktu berikut dalam satuan menit:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| Waktu penyelesaian satu paket produksi jika Mesin A dan Mesin B bekerja bersama-sama | Waktu tempuh kendaraan sejauh $150\text{ km}$ dengan kecepatan konstan $75\text{ km/jam}$ | Selisih waktu dari pukul $08.45$ hingga pukul $11.00$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P < Q < R$
-B: $R < P = Q$
-C: $P = Q = R$
-D: $P = Q < R$
-E: $Q < P < R$
-KUNCI: D
-PEMBAHASAN: Hitung masing-masing besaran lalu konversikan semuanya ke dalam satuan menit:
-
-1. Menentukan nilai $P$:
-$$ \frac{1}{t} = \frac{1}{6} + \frac{1}{3} = \frac{1 + 2}{6} = \frac{3}{6} = \frac{1}{2} \implies t = 2\text{ jam} $$
-$$ P = 2 \times 60 = 120\text{ menit} $$
-
-2. Menentukan nilai $Q$:
-$$ t = \frac{150\text{ km}}{75\text{ km/jam}} = 2\text{ jam} $$
-$$ Q = 2 \times 60 = 120\text{ menit} $$
-
-3. Menentukan nilai $R$:
-Selisih waktu dari pukul $08.45$ hingga pukul $11.00$ adalah $2\text{ jam } 15\text{ menit}$:
-$$ R = (2 \times 60) + 15 = 135\text{ menit} $$
-
-Karena $P = 120$, $Q = 120$, dan $R = 135$, maka hubungan yang paling tepat adalah **$P = Q < R$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $n$ adalah bilangan bulat positif. Apakah $n$ merupakan bilangan ganjil?
-
-Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
-- (1) $3n + 5$ adalah bilangan genap.
-- (2) $n^2 + n$ adalah bilangan genap.
-A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
-B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
-C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.
-D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
-E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
-KUNCI: A
-PEMBAHASAN: Analisis kecukupan masing-masing pernyataan secara terpisah:
-- Pernyataan (1) saja: diketahui $3n + 5$ genap. Karena $5$ adalah bilangan ganjil, agar jumlahnya genap maka $3n$ harus merupakan bilangan ganjil. Hasil kali $3$ (ganjil) dengan $n$ hanya akan bernilai ganjil jika $n$ pasti ganjil. Jadi, pernyataan (1) saja **cukup** untuk menjawab pertanyaan secara pasti.
-- Pernyataan (2) saja: perhatikan bahwa $n^2 + n = n(n + 1)$, yaitu hasil kali dua bilangan bulat berurutan. Salah satu dari dua bilangan berurutan pasti genap, sehingga $n^2 + n$ selalu genap baik saat $n$ genap maupun saat $n$ ganjil. Jadi, pernyataan (2) saja **tidak cukup**.
-
-Jadi, jawaban yang paling tepat adalah **Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup**.
+**Hati-hati:** $20$ adalah total pekerja, bukan tambahan.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
@@ -491,19 +202,57 @@ C: $Q < P = R$
 D: $P = R < Q$
 E: $Q < R < P$
 KUNCI: C
-PEMBAHASAN: Hitung masing-masing nilai persentase secara terpisah:
+PEMBAHASAN: **Konsep:** peluang serta persentase kenaikan dan penurunan.
 
-1. Menentukan nilai $P$:
-Total bola dalam kotak adalah $4 + 6 + 10 = 20\text{ bola}$.
+**Langkah 1. Hitung $P$.**
+Jumlah bola $4 + 6 + 10 = 20$, dengan $6$ bola biru.
 $$ P = \frac{6}{20} \times 100\% = 30\% $$
 
-2. Menentukan nilai $Q$:
-$$ Q = \frac{100.000 - 80.000}{80.000} \times 100\% = \frac{20.000}{80.000} \times 100\% = 25\% $$
+**Langkah 2. Hitung $Q$.**
+Kenaikan $100.000 - 80.000 = 20.000$, dibagi harga **awal**.
+$$ Q = \frac{20.000}{80.000} \times 100\% = 25\% $$
 
-3. Menentukan nilai $R$:
-$$ R = \frac{40 - 28}{40} \times 100\% = \frac{12}{40} \times 100\% = 30\% $$
+**Langkah 3. Hitung $R$.**
+Penurunan $40 - 28 = 12$, dibagi jumlah **awal**.
+$$ R = \frac{12}{40} \times 100\% = 30\% $$
 
-Karena $Q = 25\%$, sementara $P = 30\%$ dan $R = 30\%$, maka hubungan yang paling tepat adalah **$Q < P = R$**.
+**Langkah 4. Bandingkan.**
+$25\% < 30\% = 30\%$, sehingga **$Q < P = R$**.
+
+**Hati-hati:** persentase naik atau turun selalu dihitung dari nilai awal.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Rata-rata nilai ujian matematika $18\text{ siswa}$ adalah $75$. Setelah $2\text{ siswa}$ yang mengikuti ujian susulan digabungkan, rata-rata nilai seluruh siswa naik menjadi $76$. Perhatikan tiga nilai kuantitatif berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Rata-rata nilai $2\text{ siswa}$ ujian susulan tersebut | $37{,}5\%$ dari $240$ | $\dfrac{5}{6} \times 108 - 5$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $P < R < Q$
+B: $P = Q = R$
+C: $Q < P = R$
+D: $P = Q > R$
+E: $P = R < Q$
+KUNCI: E
+PEMBAHASAN: **Konsep:** jumlah nilai sama dengan rata-rata dikali banyak data.
+
+**Langkah 1. Hitung $P$.**
+Jumlah nilai $18$ siswa: $18 \times 75 = 1.350$.
+Jumlah nilai $20$ siswa: $20 \times 76 = 1.520$.
+$$ P = \frac{1.520 - 1.350}{2} = \frac{170}{2} = 85 $$
+
+**Langkah 2. Hitung $Q$.**
+$37{,}5\% = \dfrac{3}{8}$, sehingga
+$$ Q = \frac{3}{8} \times 240 = 90 $$
+
+**Langkah 3. Hitung $R$.**
+Kerjakan perkalian sebelum pengurangan.
+$$ R = \frac{5}{6} \times 108 - 5 = 90 - 5 = 85 $$
+
+**Langkah 4. Bandingkan.**
+$P = R = 85$ dan $Q = 90$, sehingga **$P = R < Q$**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
@@ -511,29 +260,150 @@ SOAL: Perhatikan tiga nilai kuantitatif berikut:
 
 | $P$ | $Q$ | $R$ |
 | :---: | :---: | :---: |
-| $\dfrac{1}{1 \times 2} + \dfrac{1}{2 \times 3} + \dfrac{1}{3 \times 4} + \dots + \dfrac{1}{99 \times 100}$ | $1 - \dfrac{1}{10^2}$ | $\dfrac{999}{1.000}$ |
+| $4^5$ | $2^9$ | $8^3$ |
 
 Berdasarkan tabel di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P < Q < R$
-B: $P = Q < R$
-C: $R < P = Q$
-D: $P = R < Q$
+A: $P > Q = R$
+B: $P = Q > R$
+C: $P < Q = R$
+D: $Q < R < P$
 E: $P = Q = R$
+KUNCI: A
+PEMBAHASAN: **Konsep:** samakan basis, lalu bandingkan pangkatnya.
+
+**Langkah 1. Ubah semua ke basis $2$.**
+Sifat yang dipakai: $(a^m)^n = a^{m \times n}$.
+$$ P = 4^5 = (2^2)^5 = 2^{10} $$
+$$ Q = 2^9 $$
+$$ R = 8^3 = (2^3)^3 = 2^9 $$
+
+**Langkah 2. Bandingkan pangkatnya.**
+Basisnya sama dan lebih dari $1$, sehingga pangkat lebih besar berarti nilainya lebih besar. Karena $10 > 9 = 9$, maka **$P > Q = R$**.
+
+**Trik:** tidak perlu menghitung $1.024$ dan $512$.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $3^{2x - 1} = 243$ dan $2^{y + 3} = 128$. Perhatikan dua nilai kuantitatif berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| $x^y$ | $y^x$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
+A: $P - Q = 15$
+B: $P - Q = 17$
+C: $P = Q$
+D: $Q - P = 17$
+E: $Q - P = 15$
 KUNCI: B
-PEMBAHASAN: Hitung masing-masing nilai $P$, $Q$, dan $R$ secara terpisah:
+PEMBAHASAN: **Konsep:** persamaan eksponen. Jika basis sama, pangkatnya sama.
 
-1. Menentukan nilai $P$ menggunakan sifat deret teleskopik $\dfrac{1}{n(n+1)} = \dfrac{1}{n} - \dfrac{1}{n+1}$:
-$$ P = \left(1 - \frac{1}{2}\right) + \left(\frac{1}{2} - \frac{1}{3}\right) + \left(\frac{1}{3} - \frac{1}{4}\right) + \dots + \left(\frac{1}{99} - \frac{1}{100}\right) $$
-Seluruh suku di tengah saling menghilangkan sehingga tersisa:
-$$ P = 1 - \frac{1}{100} = 0{,}99 $$
+**Langkah 1. Cari $x$.**
+$243 = 3^5$, sehingga
+$$ 3^{2x - 1} = 3^5 \implies 2x - 1 = 5 \implies x = 3 $$
 
-2. Menentukan nilai $Q$:
-$$ Q = 1 - \frac{1}{100} = 0{,}99 $$
+**Langkah 2. Cari $y$.**
+$128 = 2^7$, sehingga
+$$ 2^{y + 3} = 2^7 \implies y + 3 = 7 \implies y = 4 $$
 
-3. Menentukan nilai $R$:
-$$ R = \frac{999}{1.000} = 0{,}999 $$
+**Langkah 3. Hitung $P$ dan $Q$.**
+$$ P = x^y = 3^4 = 81 $$
+$$ Q = y^x = 4^3 = 64 $$
 
-Karena $P = 0{,}99$, $Q = 0{,}99$, dan $R = 0{,}999$, maka hubungan yang paling tepat adalah **$P = Q < R$**.
+**Langkah 4. Hitung selisih.**
+$P - Q = 81 - 64 = 17$, sehingga **$P - Q = 17$**.
+
+**Hati-hati:** $x^y$ dan $y^x$ tidak sama.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x^2 = 36$. Perhatikan dua nilai kuantitatif berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| $x$ | $6$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
+A: $P > Q$
+B: $P < Q$
+C: $P = Q$
+D: $P = -Q$
+E: hubungan $P$ dan $Q$ tidak dapat ditentukan
+KUNCI: E
+PEMBAHASAN: **Konsep:** persamaan kuadrat mempunyai dua akar.
+
+**Langkah 1. Cari semua nilai $x$.**
+$$ x^2 = 36 \implies x = 6 \text{ atau } x = -6 $$
+Keduanya benar karena $6^2 = 36$ dan $(-6)^2 = 36$.
+
+**Langkah 2. Uji setiap nilai terhadap $Q = 6$.**
+- Jika $x = 6$, maka $P = Q$.
+- Jika $x = -6$, maka $P < Q$.
+
+**Langkah 3. Simpulkan.**
+Hubungannya berubah, sehingga **hubungan $P$ dan $Q$ tidak dapat ditentukan**.
+
+**Trik:** tidak ada syarat $x > 0$, jadi nilai negatif wajib diuji.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x > 0$ adalah bilangan real. Perhatikan dua nilai kuantitatif berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| $x^2$ | $x$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
+A: $P > Q$
+B: $P < Q$
+C: $P = Q$
+D: $P = 2Q$
+E: hubungan $P$ dan $Q$ tidak dapat ditentukan
+KUNCI: E
+PEMBAHASAN: **Konsep:** uji nilai pada daerah yang diizinkan.
+
+**Langkah 1. Perhatikan syarat.**
+Hanya disebut $x > 0$, sehingga $x$ boleh pecahan.
+
+**Langkah 2. Uji tiga jenis nilai.**
+- $x = 2$: $P = 4$ dan $Q = 2$, sehingga $P > Q$.
+- $x = 1$: $P = 1$ dan $Q = 1$, sehingga $P = Q$.
+- $x = 0{,}5$: $P = 0{,}25$ dan $Q = 0{,}5$, sehingga $P < Q$.
+
+**Langkah 3. Simpulkan.**
+Hasilnya berbeda-beda, sehingga **hubungan $P$ dan $Q$ tidak dapat ditentukan**.
+
+**Trik:** kuadrat bilangan antara $0$ dan $1$ lebih kecil daripada bilangan itu sendiri.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ dan $y$ adalah bilangan real yang memenuhi $-3 < x < 2$ dan $1 < y < 4$. Perhatikan dua nilai kuantitatif berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| $x^2$ | $y$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
+A: $P > Q$
+B: $P < Q$
+C: $P = Q$
+D: $P = 2Q$
+E: hubungan $P$ dan $Q$ tidak dapat ditentukan
+KUNCI: E
+PEMBAHASAN: **Konsep:** uji nilai pada dua rentang.
+
+**Langkah 1. Lihat rentang $x^2$.**
+Karena $-3 < x < 2$, maka $0 \le x^2 < 9$. Sementara itu $1 < y < 4$. Kedua rentang saling tumpang tindih.
+
+**Langkah 2. Uji dengan $y = 2$.**
+- $x = -2{,}5$: $P = 6{,}25 > 2$, sehingga $P > Q$.
+- $x = 0$: $P = 0 < 2$, sehingga $P < Q$.
+
+**Langkah 3. Simpulkan.**
+Sudah ada dua hasil yang berbeda, sehingga **hubungan $P$ dan $Q$ tidak dapat ditentukan**.
+
+**Hati-hati:** $x$ negatif yang jauh dari nol menghasilkan kuadrat yang besar.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
@@ -550,198 +420,54 @@ C: $P = Q$
 D: $P = 2Q$
 E: hubungan $P$ dan $Q$ tidak dapat ditentukan
 KUNCI: E
-PEMBAHASAN: Syarat $xy < 0$ berarti $x$ dan $y$ berlainan tanda, sedangkan $x^2 > y^2$ berarti $|x| > |y|$. Uji dua pasangan nilai yang memenuhi kedua syarat tersebut:
-- Jika $x = 5$ dan $y = -2$, maka $x^2 = 25 > 4 = y^2$ dan $xy = -10 < 0$. Diperoleh $P = 5 + (-2) = 3 > 0$, sehingga $P > Q$.
-- Jika $x = -5$ dan $y = 2$, maka $x^2 = 25 > 4 = y^2$ dan $xy = -10 < 0$. Diperoleh $P = -5 + 2 = -3 < 0$, sehingga $P < Q$.
+PEMBAHASAN: **Konsep:** tanda bilangan dan nilai mutlak.
 
-Karena tanda $x + y$ bergantung pada tanda $x$ yang tidak diketahui, maka **hubungan $P$ dan $Q$ tidak dapat ditentukan**.
+**Langkah 1. Baca syarat.**
+- $xy < 0$ berarti $x$ dan $y$ berlawanan tanda.
+- $x^2 > y^2$ berarti $|x| > |y|$.
+
+Jadi tanda $x + y$ mengikuti tanda $x$, sedangkan tanda $x$ tidak diketahui.
+
+**Langkah 2. Uji dua pasangan.**
+- $x = 5$, $y = -2$: $P = 3 > 0$, sehingga $P > Q$.
+- $x = -5$, $y = 2$: $P = -3 < 0$, sehingga $P < Q$.
+
+**Langkah 3. Simpulkan.**
+**Hubungan $P$ dan $Q$ tidak dapat ditentukan**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Sebuah tangki berisi $40\text{ liter}$ larutan garam dengan kadar $25\%$, lalu sebanyak $10\text{ liter}$ air murni diuapkan dari tangki tersebut. Perhatikan tiga nilai persentase berikut:
+SOAL: Diketahui $a + b = 12$ dan $a \times b = 27$ dengan syarat $a > b$. Perhatikan tiga nilai kuantitatif berikut:
 
 | $P$ | $Q$ | $R$ |
 | :---: | :---: | :---: |
-| Persentase kadar garam larutan setelah penguapan | Persentase kenaikan luas persegi panjang jika panjang ditambah $25\%$ dan lebar ditambah $20\%$ | Persentase pengurangan waktu tempuh jika kecepatan dinaikkan $50\%$ untuk jarak yang sama |
+| $a^2 + b^2$ | $3(a - b)^2$ | $a^2 - b^2$ |
 
 Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P = R < Q$
-B: $P < R < Q$
-C: $Q < P = R$
-D: $P = Q < R$
-E: $R < P < Q$
-KUNCI: A
-PEMBAHASAN: Hitung masing-masing persentase $P$, $Q$, dan $R$ secara terpisah:
-
-1. Menentukan nilai $P$:
-Volume garam tetap, yaitu $25\% \times 40 = 10\text{ liter}$. Setelah $10\text{ liter}$ air menguap, volume total larutan menjadi $40 - 10 = 30\text{ liter}$.
-$$ P = \frac{10}{30} \times 100\% = 33\frac{1}{3}\% $$
-
-2. Menentukan nilai $Q$:
-$$ L_{\text{akhir}} = 1{,}25 \times 1{,}20 \times L_{\text{awal}} = 1{,}50 \times L_{\text{awal}} $$
-Persentase kenaikan luas adalah $150\% - 100\% = 50\%$, sehingga $Q = 50\%$.
-
-3. Menentukan nilai $R$:
-Kecepatan naik $50\%$ berarti $v_2 = 1{,}5v_1 = \dfrac{3}{2}v_1$. Karena waktu berbalik nilai dengan kecepatan, maka $t_2 = \dfrac{2}{3}t_1$. Pengurangan waktunya adalah:
-$$ R = \left(1 - \frac{2}{3}\right) \times 100\% = \frac{1}{3} \times 100\% = 33\frac{1}{3}\% $$
-
-Karena $P = 33\dfrac{1}{3}\%$, $R = 33\dfrac{1}{3}\%$, dan $Q = 50\%$, maka hubungan yang paling tepat adalah **$P = R < Q$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Perhatikan tiga bilangan berpangkat berikut:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| $2^{75}$ | $3^{45}$ | $5^{30}$ |
-
-Berdasarkan tabel di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P < Q < R$
-B: $Q < R < P$
-C: $R < P < Q$
-D: $R < Q < P$
-E: $P = Q > R$
-KUNCI: D
-PEMBAHASAN: Samakan pangkat ketiga bilangan dengan mencari $\text{FPB}(75, 45, 30) = 15$:
-$$ P = 2^{75} = \left(2^5\right)^{15} = 32^{15} $$
-$$ Q = 3^{45} = \left(3^3\right)^{15} = 27^{15} $$
-$$ R = 5^{30} = \left(5^2\right)^{15} = 25^{15} $$
-
-Karena ketiga bilangan memiliki pangkat positif yang sama ($15$) dan basisnya memenuhi $25 < 27 < 32$, maka hubungan yang paling tepat adalah **$R < Q < P$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $k$ adalah bilangan bulat positif. Apakah $k^2 - 1$ habis dibagi $24$?
-
-Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
-- (1) $k$ tidak habis dibagi $2$.
-- (2) $k$ tidak habis dibagi $3$.
-A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
-B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
-C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.
-D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
-E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
-KUNCI: C
-PEMBAHASAN: Faktorkan $k^2 - 1 = (k - 1)(k + 1)$ lalu uji kecukupan masing-masing pernyataan:
-- Pernyataan (1) saja ($k$ ganjil): jika $k = 3$, maka $k^2 - 1 = 8$ (tidak habis dibagi $24$); jika $k = 5$, maka $k^2 - 1 = 24$ (habis dibagi $24$). Jadi, pernyataan (1) saja **tidak cukup**.
-- Pernyataan (2) saja ($k$ bukan kelipatan $3$): jika $k = 2$, maka $k^2 - 1 = 3$ (tidak habis dibagi $24$); jika $k = 5$, maka $k^2 - 1 = 24$ (habis dibagi $24$). Jadi, pernyataan (2) saja **tidak cukup**.
-- Pernyataan (1) dan (2) bersama-sama: karena $k$ ganjil, $(k - 1)$ dan $(k + 1)$ adalah dua bilangan genap berurutan sehingga salah satunya kelipatan $2$ dan lainnya kelipatan $4$; akibatnya $(k - 1)(k + 1)$ pasti habis dibagi $8$. Selain itu, dari tiga bilangan berurutan $(k - 1), k, (k + 1)$, pasti ada satu kelipatan $3$. Karena $k$ bukan kelipatan $3$, maka $(k - 1)(k + 1)$ pasti habis dibagi $3$. Karena $\text{FPB}(8, 3) = 1$, maka $k^2 - 1$ pasti habis dibagi $8 \times 3 = 24$.
-
-Jadi, jawaban yang paling tepat adalah **DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui $a$, $b$, dan $c$ adalah bilangan bulat. Berapakah nilai $a + b + c$?
-
-Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
-- (1) $a^2 + b^2 + c^2 = 14$
-- (2) $ab + bc + ca = 11$
-A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
-B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
-C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.
-D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
-E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
-KUNCI: E
-PEMBAHASAN: Gunakan identitas kuadrat tiga suku ketika pernyataan (1) dan (2) digabungkan:
-$$ (a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca) $$
-$$ (a + b + c)^2 = 14 + 2(11) = 36 $$
-$$ a + b + c = 6 \quad \text{atau} \quad a + b + c = -6 $$
-
-Karena $a$, $b$, dan $c$ hanya disyaratkan sebagai bilangan bulat (bukan bilangan bulat positif), pasangan $(1, 2, 3)$ menghasilkan $a + b + c = 6$ dan pasangan $(-1, -2, -3)$ menghasilkan $a + b + c = -6$, keduanya memenuhi pernyataan (1) dan (2). Karena nilai tunggal $a + b + c$ tetap tidak dapat dipastikan, maka **Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Dari $6\text{ pria}$ dan $4\text{ wanita}$ akan dipilih sebuah tim beranggotakan $4\text{ orang}$. Perhatikan dua nilai kuantitatif berikut:
-
-| $P$ | $Q$ |
-| :---: | :---: |
-| Banyak cara memilih tim yang terdiri dari **minimal $3\text{ wanita}$** | Banyak bilangan ganjil $3\text{ angka}$ berbeda kurang dari $300$ yang dibentuk dari angka $1, 2, 3, 4, 5$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
-A: $P - Q = 10$
-B: $P - Q = 5$
-C: $P = Q$
-D: $Q - P = 5$
-E: $Q - P = 10$
-KUNCI: A
-PEMBAHASAN: Hitung masing-masing nilai $P$ dan $Q$ secara terpisah:
-
-1. Menentukan nilai $P$ (kombinasi):
-- Kasus $3\text{ wanita}$ dan $1\text{ pria}$: $C(4, 3) \times C(6, 1) = 4 \times 6 = 24$.
-- Kasus $4\text{ wanita}$ dan $0\text{ pria}$: $C(4, 4) \times C(6, 0) = 1 \times 1 = 1$.
-$$ P = 24 + 1 = 25 $$
-
-2. Menentukan nilai $Q$ (aturan pengisian tempat dengan angka berbeda dan kurang dari $300$, sehingga ratusan hanya $1$ atau $2$):
-- Jika angka ratusan $= 1$: satuan ganjil tersisa $\{3, 5\}$ ($2\text{ pilihan}$), puluhan tersisa $3\text{ pilihan}$, sehingga banyak bilangan $= 1 \times 3 \times 2 = 6$.
-- Jika angka ratusan $= 2$: satuan ganjil $\{1, 3, 5\}$ ($3\text{ pilihan}$), puluhan tersisa $3\text{ pilihan}$, sehingga banyak bilangan $= 1 \times 3 \times 3 = 9$.
-$$ Q = 6 + 9 = 15 $$
-
-Hitung selisihnya:
-$$ P - Q = 25 - 15 = 10 $$
-
-Jadi, hubungan yang paling tepat adalah **$P - Q = 10$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Diketahui fungsi $f(x) = 2x - 3$ dan $g(x) = x^2 + 1$. Perhatikan tiga nilai kuantitatif berikut:
-
-| $P$ | $Q$ | $R$ |
-| :---: | :---: | :---: |
-| $(g \circ f)(4)$ | $(f \circ g)(4)$ | Suku ke-$8$ barisan aritmetika dengan suku ke-$3$ adalah $11$ dan suku ke-$6$ adalah $23$ |
-
-Berdasarkan tabel di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
-A: $P = Q < R$
-B: $Q < P < R$
-C: $P < Q = R$
-D: $R < P < Q$
-E: $P = Q = R$
-KUNCI: C
-PEMBAHASAN: Hitung masing-masing nilai $P$, $Q$, dan $R$ secara terpisah:
-
-1. Menentukan nilai $P$:
-$$ f(4) = 2(4) - 3 = 5 $$
-$$ P = g(5) = 5^2 + 1 = 26 $$
-
-2. Menentukan nilai $Q$:
-$$ g(4) = 4^2 + 1 = 17 $$
-$$ Q = f(17) = 2(17) - 3 = 31 $$
-
-3. Menentukan nilai $R$:
-Beda barisan aritmetika adalah:
-$$ b = \frac{U_6 - U_3}{6 - 3} = \frac{23 - 11}{3} = 4 $$
-Maka suku ke-$8$ adalah:
-$$ R = U_8 = U_6 + 2b = 23 + 2(4) = 31 $$
-
-Karena $P = 26$, $Q = 31$, dan $R = 31$, maka hubungan yang paling tepat adalah **$P < Q = R$**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
-SOAL: Sebuah bak penampungan air dapat diisi penuh oleh Pipa A saja dalam $4\text{ jam}$ dan oleh Pipa B saja dalam $6\text{ jam}$, sedangkan Pipa C dapat menguras bak yang penuh hingga kosong dalam $12\text{ jam}$. Perhatikan dua nilai kuantitatif berikut:
-
-| $P$ | $Q$ |
-| :---: | :---: |
-| Waktu (dalam jam) hingga bak terisi penuh jika ketiga pipa dibuka bersamaan sejak kosong | Nilai $x$ yang memenuhi $\sqrt{x + \sqrt{x + \sqrt{x + \dots}}} = 3$ |
-
-Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$ dan $Q$ adalah....
-A: $P = 2Q$
-B: $Q = 2P$
-C: $P = Q$
-D: $P - Q = 1$
-E: $Q - P = 1$
+A: $P < R < Q$
+B: $R < P < Q$
+C: $R < Q < P$
+D: $Q < P < R$
+E: $P = R < Q$
 KUNCI: B
-PEMBAHASAN: Hitung masing-masing nilai $P$ dan $Q$ secara terpisah:
+PEMBAHASAN: **Konsep:** identitas aljabar.
 
-1. Menentukan nilai $P$ (laju pengisian bersih):
-$$ \frac{1}{P} = \frac{1}{4} + \frac{1}{6} - \frac{1}{12} = \frac{3 + 2 - 1}{12} = \frac{4}{12} = \frac{1}{3} \implies P = 3 $$
+**Langkah 1. Hitung $P$.**
+Dari $(a + b)^2 = a^2 + 2ab + b^2$ diperoleh
+$$ P = (a + b)^2 - 2ab = 144 - 54 = 90 $$
 
-2. Menentukan nilai $Q$ (akar bersarang tak hingga):
-Substitusikan bentuk tak hingga di dalam akar dengan nilai $3$:
-$$ \sqrt{x + 3} = 3 $$
-Kuadratkan kedua ruas:
-$$ x + 3 = 9 \implies x = 6 $$
-Sehingga $Q = 6$.
+**Langkah 2. Hitung $Q$.**
+$$ (a - b)^2 = (a + b)^2 - 4ab = 144 - 108 = 36 $$
+$$ Q = 3 \times 36 = 108 $$
 
-Karena $P = 3$ dan $Q = 6$, maka hubungan yang paling tepat adalah **$Q = 2P$**.
+**Langkah 3. Hitung $R$.**
+Karena $a > b$, maka $a - b = 6$ (bernilai positif).
+$$ R = (a + b)(a - b) = 12 \times 6 = 72 $$
+
+**Langkah 4. Urutkan.**
+$72 < 90 < 108$, sehingga **$R < P < Q$**.
+
+**Cek:** $a = 9$ dan $b = 3$ memenuhi kedua syarat.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
@@ -758,15 +484,148 @@ C: $Q < P = R$
 D: $P = R < Q$
 E: $P = Q = R$
 KUNCI: D
-PEMBAHASAN: Hitung masing-masing nilai $P$, $Q$, dan $R$ secara terpisah:
+PEMBAHASAN: **Konsep:** rata-rata gabungan, selisih kuadrat, dan keliling lingkaran.
 
-1. Menentukan nilai $P$ (aturan selisih silang rata-rata gabungan):
-$$ P = \frac{n_{\text{putra}}}{n_{\text{putri}}} = \frac{84 - 76{,}8}{76{,}8 - 72} = \frac{7{,}2}{4{,}8} = \frac{3}{2} = 1{,}5 $$
+**Langkah 1. Hitung $P$.**
+Misalkan banyak putra $m$ dan putri $f$.
+$$ 72m + 84f = 76{,}8(m + f) $$
+$$ 7{,}2f = 4{,}8m \implies \frac{m}{f} = \frac{7{,}2}{4{,}8} = 1{,}5 $$
+Jadi $P = 1{,}5$.
 
-2. Menentukan nilai $Q$ (identitas selisih kuadrat $a^2 - b^2 = (a - b)(a + b)$):
-$$ Q = \frac{(2.026 - 2.024)(2.026 + 2.024)}{4.050} = \frac{2 \times 4.050}{4.050} = 2 $$
+**Langkah 2. Hitung $Q$.**
+Gunakan $a^2 - b^2 = (a - b)(a + b)$.
+$$ Q = \frac{2 \times 4.050}{4.050} = 2 $$
 
-3. Menentukan nilai $R$:
-$$ R = \frac{2\pi(9)}{2\pi(6)} = \frac{9}{6} = 1{,}5 $$
+**Langkah 3. Hitung $R$.**
+Keliling sebanding dengan jari-jari.
+$$ R = \frac{9}{6} = 1{,}5 $$
 
-Karena $P = 1{,}5$, $R = 1{,}5$, dan $Q = 2$, maka hubungan yang paling tepat adalah **$P = R < Q$**.
+**Langkah 4. Bandingkan.**
+**$P = R < Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Mesin A mampu menyelesaikan satu paket produksi dalam waktu $6\text{ jam}$, sedangkan Mesin B mampu menyelesaikan paket produksi yang sama dalam waktu $3\text{ jam}$. Perhatikan tiga besaran waktu berikut dalam satuan menit:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Waktu penyelesaian satu paket produksi jika Mesin A dan Mesin B bekerja bersama-sama | Waktu tempuh kendaraan sejauh $150\text{ km}$ dengan kecepatan konstan $75\text{ km/jam}$ | Selisih waktu dari pukul $08.45$ hingga pukul $11.00$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $P < Q < R$
+B: $R < P = Q$
+C: $P = Q = R$
+D: $P = Q < R$
+E: $Q < P < R$
+KUNCI: D
+PEMBAHASAN: **Konsep:** kerja bersama, waktu tempuh, dan selisih jam.
+
+**Langkah 1. Hitung $P$.**
+Dalam $1$ jam, Mesin A menyelesaikan $\dfrac{1}{6}$ paket dan Mesin B $\dfrac{1}{3}$ paket.
+$$ \frac{1}{6} + \frac{1}{3} = \frac{1}{2} $$
+Satu paket selesai dalam $2$ jam, sehingga $P = 120$ menit.
+
+**Langkah 2. Hitung $Q$.**
+$$ Q = \frac{150}{75} = 2\text{ jam} = 120\text{ menit} $$
+
+**Langkah 3. Hitung $R$.**
+Dari $08.45$ ke $11.00$ adalah $2$ jam $15$ menit, sehingga $R = 135$ menit.
+
+**Langkah 4. Bandingkan.**
+**$P = Q < R$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Seorang kurir menempuh perjalanan dari Kota X ke Kota Y dengan kecepatan konstan $40\text{ km/jam}$, lalu langsung kembali ke Kota X melalui rute yang sama dengan kecepatan konstan $60\text{ km/jam}$. Perhatikan tiga nilai kuantitatif berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Kecepatan rata-rata kurir selama perjalanan pulang-pergi (dalam $\text{km/jam}$) | Persentase diskon tunggal yang setara dengan diskon bertingkat $20\% + 25\%$ (dalam $\%$) | Panjang sisi persegi yang memiliki luas $2.025\text{ cm}^2$ (dalam $\text{cm}$) |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $Q < R < P$
+B: $Q < P < R$
+C: $R < Q < P$
+D: $P < R < Q$
+E: $P = R > Q$
+KUNCI: A
+PEMBAHASAN: **Konsep:** kecepatan rata-rata, diskon bertingkat, dan akar kuadrat.
+
+**Langkah 1. Hitung $P$.**
+Misalkan jarak sekali jalan $120$ km. Waktu pergi $3$ jam dan pulang $2$ jam.
+$$ P = \frac{\text{total jarak}}{\text{total waktu}} = \frac{240}{5} = 48 $$
+
+**Langkah 2. Hitung $Q$.**
+Sisa bayar $80\% \times 75\% = 60\%$, sehingga diskon tunggalnya $40\%$ dan $Q = 40$.
+
+**Langkah 3. Hitung $R$.**
+$$ R = \sqrt{2.025} = 45 $$
+karena $45 \times 45 = 2.025$.
+
+**Langkah 4. Urutkan.**
+$40 < 45 < 48$, sehingga **$Q < R < P$**.
+
+**Hati-hati:** kecepatan rata-rata bukan $50$, dan diskonnya bukan $45\%$.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah tangki berisi $40\text{ liter}$ larutan garam dengan kadar $25\%$, lalu sebanyak $10\text{ liter}$ air murni diuapkan dari tangki tersebut. Perhatikan tiga nilai persentase berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Persentase kadar garam larutan setelah penguapan | Persentase kenaikan luas persegi panjang jika panjang ditambah $25\%$ dan lebar ditambah $20\%$ | Persentase pengurangan waktu tempuh jika kecepatan dinaikkan $50\%$ untuk jarak yang sama |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $P = R < Q$
+B: $P < R < Q$
+C: $Q < P = R$
+D: $P = Q < R$
+E: $R < P < Q$
+KUNCI: A
+PEMBAHASAN: **Konsep:** kadar larutan, kenaikan luas, dan kecepatan terhadap waktu.
+
+**Langkah 1. Hitung $P$.**
+Garam: $25\% \times 40 = 10$ liter. Garam tidak ikut menguap, sedangkan volume menjadi $30$ liter.
+$$ P = \frac{10}{30} \times 100\% = 33\tfrac{1}{3}\% $$
+
+**Langkah 2. Hitung $Q$.**
+$$ 1{,}25 \times 1{,}20 = 1{,}50 $$
+Luas naik $50\%$, sehingga $Q = 50\%$.
+
+**Langkah 3. Hitung $R$.**
+Kecepatan menjadi $\dfrac{3}{2}$ kali, sehingga waktu menjadi $\dfrac{2}{3}$ kali.
+$$ R = \left(1 - \frac{2}{3}\right) \times 100\% = 33\tfrac{1}{3}\% $$
+
+**Langkah 4. Bandingkan.**
+**$P = R < Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Suatu proyek pembangunan jembatan direncanakan selesai dalam waktu $30\text{ hari}$ oleh $20\text{ pekerja}$. Setelah berjalan $12\text{ hari}$, pekerjaan terhenti selama $6\text{ hari}$ akibat cuaca ekstrem. Perhatikan tiga nilai kuantitatif berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Banyak pekerja **tambahan** agar proyek selesai tepat waktu | Nilai $x$ yang memenuhi $\dfrac{3}{5}x + 4 = 10$ | Selisih antara $35\%$ dari $60$ dan $25\%$ dari $40$ |
+
+Berdasarkan informasi di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $P < Q < R$
+B: $P = Q = R$
+C: $R < P = Q$
+D: $P = Q < R$
+E: $Q < R < P$
+KUNCI: D
+PEMBAHASAN: **Konsep:** pekerja tambahan, persamaan linear, dan persen.
+
+**Langkah 1. Hitung $P$.**
+Setelah $12$ hari, sisa pekerjaan setara $(30 - 12) \times 20 = 360$ hari-orang.
+Karena terhenti $6$ hari, sisa waktu tinggal $30 - 12 - 6 = 12$ hari.
+$$ n = \frac{360}{12} = 30 \implies P = 30 - 20 = 10 $$
+
+**Langkah 2. Hitung $Q$.**
+$$ \frac{3}{5}x = 6 \implies x = 10 $$
+
+**Langkah 3. Hitung $R$.**
+$$ R = 21 - 10 = 11 $$
+
+**Langkah 4. Bandingkan.**
+$P = Q = 10$ dan $R = 11$, sehingga **$P = Q < R$**.
