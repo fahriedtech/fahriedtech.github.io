@@ -1338,347 +1338,248 @@ $$ t_{\text{total}} = 2\text{ jam} + 1\text{ jam } 12\text{ menit} = 3\text{ jam
 
 Jadi, total waktu yang dibutuhkan adalah **$3\text{ jam } 12\text{ menit}$**.
 ===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan rangkaian empat gambar abstrak berurutan berikut yang masing-masing berada di dalam bingkai persegi:
-
-[GAMBAR: tiu_figural_serial_26.webp]
-
-- Gambar 1: anak panah hitam di tengah menghadap Utara, lingkaran hitam di sudut kiri atas, dan $1$ garis pendek di sisi bawah.
-- Gambar 2: anak panah hitam di tengah menghadap Timur Laut, lingkaran putih di sudut kiri bawah, dan $2$ garis pendek di sisi bawah.
-- Gambar 3: anak panah hitam di tengah menghadap Timur, lingkaran hitam di sudut kanan bawah, dan $3$ garis pendek di sisi bawah.
-- Gambar 4: anak panah hitam di tengah menghadap Tenggara, lingkaran putih di sudut kanan atas, dan $4$ garis pendek di sisi bawah.
-
-Gambar kelima yang **paling tepat** untuk melanjutkan serial di atas adalah....
-A: anak panah hitam menghadap Selatan, lingkaran putih di sudut kiri atas, dan $5$ garis pendek di sisi bawah
-B: anak panah hitam menghadap Barat Daya, lingkaran hitam di sudut kiri atas, dan $5$ garis pendek di sisi bawah
-C: anak panah hitam menghadap Selatan, lingkaran hitam di sudut kiri bawah, dan $5$ garis pendek di sisi bawah
-D: anak panah hitam menghadap Selatan, lingkaran hitam di sudut kiri atas, dan $5$ garis pendek di sisi bawah
-E: anak panah hitam menghadap Selatan, lingkaran hitam di sudut kiri atas, dan $4$ garis pendek di sisi bawah
-KUNCI: D
-PEMBAHASAN: Pecah pola figural menjadi tiga elemen terpisah agar setiap perubahannya mudah dilacak secara akurat:
-
-1. **Arah anak panah hitam di tengah:**
-   Berotasi $45^\circ$ searah jarum jam pada setiap langkah:
-   $$\text{Utara} \rightarrow \text{Timur Laut} \rightarrow \text{Timur} \rightarrow \text{Tenggara} \rightarrow \textbf{Selatan}$$
-2. **Posisi dan warna lingkaran di sudut:**
-   - Posisi berpindah $1$ sudut berlawanan arah jarum jam: Kiri Atas $\rightarrow$ Kiri Bawah $\rightarrow$ Kanan Bawah $\rightarrow$ Kanan Atas $\rightarrow$ **Kiri Atas**.
-   - Warna bergantian antara hitam dan putih: Hitam $\rightarrow$ Putih $\rightarrow$ Hitam $\rightarrow$ Putih $\rightarrow$ **Hitam**.
-3. **Jumlah garis pendek di sisi bawah:**
-   Bertambah $+1$ pada setiap langkah: $1 \rightarrow 2 \rightarrow 3 \rightarrow 4 \rightarrow \mathbf{5}$.
-
-Menggabungkan ketiga elemen menghasilkan: anak panah hitam menghadap Selatan, lingkaran hitam di sudut kiri atas, dan $5$ garis pendek di sisi bawah.
-
-Jadi, gambar kelima yang paling tepat adalah **anak panah hitam menghadap Selatan, lingkaran hitam di sudut kiri atas, dan $5$ garis pendek di sisi bawah**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan pola perubahan empat gambar berikut secara berurutan:
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_27.webp]
+[GAMBAR: img/721TH/tiu_figural_serial_26.webp]
 
-- Gambar 1: segitiga berarsir penuh di tengah dengan satu titik hitam di sisi atas.
-- Gambar 2: persegi kosong (tanpa arsiran) di tengah dengan satu titik hitam di sisi kiri.
-- Gambar 3: segi lima berarsir penuh di tengah dengan satu titik hitam di sisi bawah.
-- Gambar 4: segi enam kosong (tanpa arsiran) di tengah dengan satu titik hitam di sisi kanan.
-
-Gambar kelima yang **paling tepat** untuk melengkapi serial tersebut adalah....
-A: segi tujuh berarsir penuh di tengah dengan satu titik hitam di sisi atas
-B: segi tujuh kosong (tanpa arsiran) di tengah dengan satu titik hitam di sisi atas
-C: segi tujuh berarsir penuh di tengah dengan satu titik hitam di sisi kiri
-D: segi delapan berarsir penuh di tengah dengan satu titik hitam di sisi atas
-E: segi tujuh kosong (tanpa arsiran) di tengah dengan satu titik hitam di sisi bawah
-KUNCI: A
-PEMBAHASAN: Analisis tiga komponen perubahan secara bertahap dari Gambar 1 hingga Gambar 4:
-
-1. **Jumlah sisi bangun di tengah:**
-   Bertambah $+1$ sisi pada setiap langkah:
-   $$3\text{ (segitiga)} \rightarrow 4\text{ (persegi)} \rightarrow 5\text{ (segi lima)} \rightarrow 6\text{ (segi enam)} \rightarrow \mathbf{7\text{ (segi tujuh)}}$$
-2. **Status arsiran bangun di tengah:**
-   Mengalami inversi (bergantian) setiap langkah: Arsir penuh $\rightarrow$ Kosong $\rightarrow$ Arsir penuh $\rightarrow$ Kosong $\rightarrow$ **Arsir penuh**.
-3. **Posisi titik hitam di luar bangun:**
-   Berotasi $90^\circ$ berlawanan arah jarum jam pada setiap langkah: Atas $\rightarrow$ Kiri $\rightarrow$ Bawah $\rightarrow$ Kanan $\rightarrow$ **Atas**.
-
-Menggabungkan ketiga hasil tersebut menghasilkan segi tujuh berarsir penuh di tengah dengan satu titik hitam di sisi atas.
-
-Jadi, gambar kelima yang paling tepat adalah **segi tujuh berarsir penuh di tengah dengan satu titik hitam di sisi atas**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan rangkaian empat gambar petak $3 \times 3$ berikut yang memuat sebuah bintang hitam pada $8$ petak tepi dan sebuah garis lurus pada petak tengah:
-
-[GAMBAR: tiu_figural_serial_28.webp]
-
-- Gambar 1: bintang hitam berada di petak kiri atas, sedangkan garis di petak tengah berbentuk vertikal.
-- Gambar 2: bintang hitam berada di petak tengah atas, sedangkan garis di petak tengah miring dari kiri atas ke kanan bawah.
-- Gambar 3: bintang hitam berada di petak kanan tengah, sedangkan garis di petak tengah berbentuk horizontal.
-- Gambar 4: bintang hitam berada di petak kiri bawah, sedangkan garis di petak tengah miring dari kanan atas ke kiri bawah.
-
-Gambar kelima yang **paling tepat** untuk melanjutkan serial di atas adalah....
-A: bintang hitam di petak kiri tengah dengan garis vertikal di petak tengah
-B: bintang hitam di petak kanan atas dengan garis horizontal di petak tengah
-C: bintang hitam di petak tengah atas dengan garis vertikal di petak tengah
-D: bintang hitam di petak kanan bawah dengan garis miring dari kiri atas ke kanan bawah di petak tengah
-E: bintang hitam di petak kanan atas dengan garis vertikal di petak tengah
-KUNCI: E
-PEMBAHASAN: Beri nomor pada $8$ petak tepi secara berurutan searah jarum jam: Kiri Atas ($1$), Tengah Atas ($2$), Kanan Atas ($3$), Kanan Tengah ($4$), Kanan Bawah ($5$), Tengah Bawah ($6$), Kiri Bawah ($7$), dan Kiri Tengah ($8$).
-
-1. **Pola perpindahan bintang hitam (loncatan bertingkat searah jarum jam):**
-   - Gambar 1: petak $1$ (Kiri Atas)
-   - Gambar 2: petak $2$ (Tengah Atas) $\rightarrow$ maju $+1$ petak
-   - Gambar 3: petak $4$ (Kanan Tengah) $\rightarrow$ maju $+2$ petak
-   - Gambar 4: petak $7$ (Kiri Bawah) $\rightarrow$ maju $+3$ petak
-   - Gambar 5: maju $+4$ petak dari petak $7$:
-   $$ 7 + 4 = 11 \equiv 3 \pmod{8} $$
-   Petak ke-$3$ adalah **Kanan Atas**.
-2. **Pola rotasi garis pada petak tengah:**
-   Garis berotasi $45^\circ$ berlawanan arah jarum jam pada setiap langkah:
-   - Gambar 1: vertikal ($0^\circ$)
-   - Gambar 2: miring kiri atas ke kanan bawah ($45^\circ$)
-   - Gambar 3: horizontal ($90^\circ$)
-   - Gambar 4: miring kanan atas ke kiri bawah ($135^\circ$)
-   - Gambar 5: kembali ke posisi **vertikal** ($180^\circ$).
-
-Jadi, gambar kelima yang paling tepat adalah **bintang hitam di petak kanan atas dengan garis vertikal di petak tengah**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan analogi gambar berikut:
-
-[GAMBAR: tiu_figural_analogi_29.webp]
-
-- Gambar 1 menunjukkan segitiga besar berwarna putih dengan puncak menghadap ke atas, yang di dalamnya memuat persegi kecil berwarna hitam.
-- Gambar 2 menunjukkan persegi besar berwarna hitam yang di dalamnya memuat segitiga kecil berwarna putih dengan puncak menghadap ke kanan.
-- Gambar 3 menunjukkan lingkaran besar berwarna hitam yang di dalamnya memuat segi lima kecil berwarna putih dengan puncak menghadap ke atas.
-
-Jika hubungan antara Gambar 3 dan Gambar 4 sama persis dengan hubungan antara Gambar 1 dan Gambar 2, maka Gambar 4 yang **paling tepat** adalah....
-A: segi lima besar berwarna hitam dengan puncak menghadap ke kanan dan memuat lingkaran kecil berwarna putih di tengahnya
-B: segi lima besar berwarna putih dengan puncak menghadap ke kanan dan memuat lingkaran kecil berwarna hitam di tengahnya
-C: segi lima besar berwarna putih dengan puncak menghadap ke kiri dan memuat lingkaran kecil berwarna hitam di tengahnya
-D: lingkaran besar berwarna putih yang memuat segi lima kecil berwarna hitam dengan puncak menghadap ke kanan
-E: segi lima besar berwarna putih dengan puncak menghadap ke bawah dan memuat lingkaran kecil berwarna hitam di tengahnya
+A: petir terbalik putih, kapak terbalik hitam, bendera terbalik putih; garis $3, 1, 2$
+B: petir terbalik putih, kapak menghadap kanan hitam, bendera terbalik putih; garis $3, 1, 2$
+C: petir terbalik putih, kapak menghadap kanan hitam, bendera menghadap kanan putih; garis $3, 1, 2$
+D: petir terbalik hitam, kapak menghadap kanan putih, bendera terbalik putih; garis $3, 1, 2$
+E: petir terbalik putih, kapak menghadap kanan hitam, bendera terbalik putih; garis $1, 3, 2$
 KUNCI: B
-PEMBAHASAN: Identifikasi aturan transformasi dari Gambar 1 ke Gambar 2 terlebih dahulu:
+PEMBAHASAN: Ada empat hal yang berubah. Arah putar dihitung dari bentuk awal pada Gambar 1.
 
-1. **Pertukaran ukuran dan posisi (luar $\leftrightarrow$ dalam):**
-   Bangun luar (segitiga besar) berubah menjadi bangun dalam (segitiga kecil), sedangkan bangun dalam (persegi kecil) berubah menjadi bangun luar (persegi besar).
-2. **Kekekalan warna masing-masing bangun:**
-   Segitiga tetap berwarna putih dan persegi tetap berwarna hitam (tidak terjadi inversi warna).
-3. **Rotasi $90^\circ$ searah jarum jam:**
-   Puncak segitiga yang semula menghadap ke atas kini menghadap ke kanan.
+1. **Posisi bentuk:** setiap bentuk bergeser satu tempat ke kanan, yang paling kanan pindah ke paling kiri.
+2. **Posisi warna hitam:** bergeser satu tempat ke kiri, yaitu kiri, kanan, tengah, kiri, kanan, lalu **tengah**.
+3. **Putaran:** bentuk yang baru saja hitam berputar $90^\circ$ searah jarum jam pada gambar berikutnya, dan putaran itu menetap. Sampai Gambar 6, bendera dan petir sudah dua kali hitam (berputar $180^\circ$), sedangkan kapak baru sekali (berputar $90^\circ$).
+4. **Garis:** jumlah garis bergeser satu kotak ke kiri: $1,2,3 \rightarrow 2,3,1 \rightarrow 3,1,2$, lalu berulang. Gambar 6 adalah $3,1,2$.
 
-Terapkan ketiga aturan tersebut pada Gambar 3 (lingkaran besar hitam memuat segi lima kecil putih berpuncak ke atas):
-- Segi lima kecil putih menjadi **segi lima besar putih** (bangun luar).
-- Lingkaran besar hitam menjadi **lingkaran kecil hitam** (bangun dalam).
-- Akibat rotasi $90^\circ$ searah jarum jam, puncak segi lima yang semula menghadap ke atas kini menghadap ke **kanan**.
+Jadi, Gambar 6 berisi petir $180^\circ$ putih, kapak $90^\circ$ hitam, bendera $180^\circ$ putih, dengan garis $3,1,2$.
 
-Jadi, Gambar 4 yang paling tepat adalah **segi lima besar berwarna putih dengan puncak menghadap ke kanan dan memuat lingkaran kecil berwarna hitam di tengahnya**.
+Pengecoh: A salah putaran kapak, C salah putaran bendera, D salah posisi hitam, E salah urutan garis.
 ===
 KATEGORI: TIU
-SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan analogi gambar berikut:
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_analogi_30.webp]
+[GAMBAR: img/721TH/tiu_figural_serial_27.webp]
 
-- Gambar 1 menunjukkan bangun huruf `F` menghadap kanan dengan $3$ garis potong di dalamnya dan satu tanda plus (`+`) di sudut kiri atas.
-- Gambar 2 menunjukkan bangun huruf `F` menghadap kiri dengan $2$ garis potong di dalamnya dan satu tanda silang (`×`) di sudut kanan bawah.
-- Gambar 3 menunjukkan bangun huruf `L` terbalik menghadap kanan dengan $4$ garis potong di dalamnya dan satu tanda plus (`+`) di sudut kiri atas.
-
-Jika hubungan antara Gambar 3 dan Gambar 4 sama persis dengan hubungan antara Gambar 1 dan Gambar 2, maka Gambar 4 yang **paling tepat** adalah....
-A: bangun huruf `L` terbalik menghadap kiri dengan $3$ garis potong di dalamnya dan satu tanda plus (`+`) di sudut kanan bawah
-B: bangun huruf `L` terbalik menghadap kanan dengan $3$ garis potong di dalamnya dan satu tanda silang (`×`) di sudut kanan bawah
-C: bangun huruf `L` terbalik menghadap kiri dengan $3$ garis potong di dalamnya dan satu tanda silang (`×`) di sudut kanan bawah
-D: bangun huruf `L` terbalik menghadap kiri dengan $5$ garis potong di dalamnya dan satu tanda silang (`×`) di sudut kanan bawah
-E: bangun huruf `L` terbalik menghadap kiri dengan $3$ garis potong di dalamnya dan satu tanda silang (`×`) di sudut kiri bawah
-KUNCI: C
-PEMBAHASAN: Temukan seluruh aturan perubahan dari Gambar 1 menjadi Gambar 2:
-
-1. **Pencerminan horizontal (kiri $\leftrightarrow$ kanan):**
-   Bangun huruf `F` yang semula menghadap kanan berubah menjadi menghadap kiri.
-2. **Pengurangan elemen internal:**
-   Jumlah garis potong di dalam bangun berkurang $1$ (dari $3$ garis menjadi $2$ garis).
-3. **Transformasi dan perpindahan diagonal simbol luar:**
-   Tanda plus (`+`) berotasi $45^\circ$ menjadi tanda silang (`×`) sekaligus berpindah secara diagonal dari sudut kiri atas ke sudut kanan bawah.
-
-Terapkan ketiga aturan tersebut secara identik pada Gambar 3:
-- Huruf `L` terbalik menghadap kanan dicerminkan secara horizontal menjadi menghadap **kiri**.
-- Jumlah garis potong berkurang $1$: dari $4$ garis menjadi **$3$ garis potong**.
-- Tanda plus (`+`) di sudut kiri atas berubah menjadi **tanda silang (`×`)** dan berpindah secara diagonal ke **sudut kanan bawah**.
-
-Jadi, Gambar 4 yang paling tepat adalah **bangun huruf `L` terbalik menghadap kiri dengan $3$ garis potong di dalamnya dan satu tanda silang (`×`) di sudut kanan bawah**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan analogi gambar abstrak berikut:
-
-[GAMBAR: tiu_figural_analogi_31.webp]
-
-- Gambar 1 menunjukkan sebuah persegi besar yang dibagi secara vertikal menjadi dua bagian sama besar, dengan bagian kiri berarsir hitam dan bagian kanan berwarna putih, serta sebuah lingkaran kecil hitam di tengah garis pemisah.
-- Gambar 2 menunjukkan sebuah persegi besar yang dibagi secara horizontal menjadi dua bagian sama besar, dengan bagian atas berwarna putih dan bagian bawah berarsir hitam, serta sebuah lingkaran kecil putih di tengah garis pemisah.
-- Gambar 3 menunjukkan sebuah lingkaran besar yang dibagi secara vertikal menjadi dua bagian sama besar, dengan bagian kiri berwarna putih dan bagian kanan berarsir hitam, serta sebuah segitiga kecil putih di tengah garis pemisah.
-
-Jika hubungan antara Gambar 3 dan Gambar 4 sama persis dengan hubungan antara Gambar 1 dan Gambar 2, maka Gambar 4 yang **paling tepat** adalah....
-A: lingkaran besar dibagi horizontal dengan bagian atas berwarna putih, bagian bawah berarsir hitam, dan segitiga kecil hitam di tengah garis pemisah
-B: lingkaran besar dibagi horizontal dengan bagian atas berarsir hitam, bagian bawah berwarna putih, dan segitiga kecil hitam di tengah garis pemisah
-C: lingkaran besar dibagi horizontal dengan bagian atas berarsir hitam, bagian bawah berwarna putih, dan segitiga kecil putih di tengah garis pemisah
-D: lingkaran besar dibagi vertikal dengan bagian kiri berarsir hitam, bagian kanan berwarna putih, dan segitiga kecil hitam di tengah garis pemisah
-E: persegi besar dibagi horizontal dengan bagian atas berarsir hitam, bagian bawah berwarna putih, dan segitiga kecil hitam di tengah garis pemisah
-KUNCI: B
-PEMBAHASAN: Identifikasi aturan transformasi dari Gambar 1 ke Gambar 2 secara cermat:
-
-1. **Rotasi $90^\circ$ berlawanan arah jarum jam:**
-   - Garis pembagi vertikal berubah menjadi horizontal.
-   - Bagian kiri (berarsir hitam) berpindah ke bagian bawah, sedangkan bagian kanan (berwarna putih) berpindah ke bagian atas.
-2. **Inversi warna elemen kecil di tengah:**
-   - Lingkaran kecil di tengah berubah warna dari hitam menjadi putih.
-3. **Kekekalan bangun utama:**
-   - Bangun luar tetap persegi besar.
-
-Terapkan ketiga aturan tersebut pada Gambar 3 (lingkaran besar dibagi vertikal, kiri putih, kanan hitam, segitiga kecil putih di tengah):
-- Bangun luar tetap **lingkaran besar** yang dibagi secara **horizontal** akibat rotasi $90^\circ$ berlawanan arah jarum jam.
-- Bagian kanan (berarsir hitam) berpindah ke **bagian atas**, sedangkan bagian kiri (berwarna putih) berpindah ke **bagian bawah**.
-- Elemen kecil di tengah mengalami inversi warna: segitiga kecil putih berubah menjadi **segitiga kecil hitam**.
-
-Jadi, Gambar 4 yang paling tepat adalah **lingkaran besar dibagi horizontal dengan bagian atas berarsir hitam, bagian bawah berwarna putih, dan segitiga kecil hitam di tengah garis pemisah**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang setiap kotaknya memuat satu bangun datar dengan pola arsiran tertentu:
-
-[GAMBAR: tiu_figural_matriks_32.webp]
-
-| Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: |
-| Segitiga (hitam penuh) | Persegi (garis miring) | Lingkaran (putih kosong) |
-| Persegi (putih kosong) | Lingkaran (hitam penuh) | Segitiga (garis miring) |
-| Lingkaran (garis miring) | Segitiga (putih kosong) | **?** |
-
-Gambar yang **paling tepat** untuk mengisi kotak kosong bertanda **?** pada baris ketiga kolom ketiga adalah....
-A: persegi dengan arsiran hitam penuh dan garis miring
-B: lingkaran dengan arsiran hitam penuh
-C: segitiga dengan arsiran hitam penuh
-D: persegi dengan arsiran putih kosong
-E: persegi dengan arsiran hitam penuh
-KUNCI: E
-PEMBAHASAN: Pada matriks distribusi (*Latin Square*), setiap baris dan setiap kolom harus memuat seluruh elemen tepat satu kali tanpa pengulangan:
-
-1. **Identifikasi jenis bangun datar pada Baris 3:**
-   - Baris 1 memuat: Segitiga, Persegi, Lingkaran.
-   - Baris 2 memuat: Persegi, Lingkaran, Segitiga.
-   - Baris 3 baru memuat: Lingkaran dan Segitiga. Maka bangun yang belum muncul adalah **Persegi** (konsisten pula dengan Kolom 3 yang baru memuat Lingkaran dan Segitiga).
-2. **Identifikasi pola arsiran pada Baris 3:**
-   - Baris 1 memuat: hitam penuh, garis miring, putih kosong.
-   - Baris 2 memuat: putih kosong, hitam penuh, garis miring.
-   - Baris 3 baru memuat: garis miring dan putih kosong. Maka arsiran yang belum muncul adalah **hitam penuh** (konsisten pula dengan Kolom 3 yang baru memuat putih kosong dan garis miring).
-
-Menggabungkan kedua hasil tersebut menghasilkan persegi dengan arsiran hitam penuh.
-
-Jadi, gambar yang paling tepat untuk mengisi kotak kosong adalah **persegi dengan arsiran hitam penuh**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks $3 \times 3$ berikut yang setiap kotaknya berisi kombinasi ruas garis di dalam persegi (atas, bawah, kiri, kanan, dan diagonal):
-
-[GAMBAR: tiu_figural_matriks_33.webp]
-
-- **Baris 1:** Kotak 1 berisi sisi atas dan sisi kiri; Kotak 2 berisi sisi kiri dan sisi bawah; Kotak 3 berisi sisi atas dan sisi bawah.
-- **Baris 2:** Kotak 1 berisi sisi kanan, sisi bawah, dan diagonal utama; Kotak 2 berisi sisi atas dan diagonal utama; Kotak 3 berisi sisi atas, sisi kanan, dan sisi bawah.
-- **Baris 3:** Kotak 1 berisi sisi atas, sisi kanan, dan sisi kiri; Kotak 2 berisi sisi kiri, sisi bawah, dan diagonal sekunder; Kotak 3 bertanda **?**.
-
-Gambar yang **paling tepat** untuk mengisi kotak bertanda **?** adalah....
-A: sisi atas, sisi kiri, sisi bawah, dan diagonal sekunder
-B: sisi atas, sisi kanan, sisi kiri, sisi bawah, dan diagonal sekunder
-C: sisi atas, sisi kanan, sisi bawah, dan diagonal sekunder
-D: sisi kanan, sisi bawah, dan diagonal sekunder
-E: sisi atas, sisi kanan, dan diagonal sekunder
-KUNCI: C
-PEMBAHASAN: Analisis hubungan antara Kotak 1, Kotak 2, dan Kotak 3 pada setiap baris:
-
-1. **Uji Baris 1:**
-   - Kotak 1: {atas, kiri}
-   - Kotak 2: {kiri, bawah}
-   - Kotak 3: {atas, bawah}
-   Terlihat bahwa garis yang muncul di **kedua** kotak (sisi kiri) saling menghilangkan, sedangkan garis yang hanya muncul di **salah satu** kotak tetap dipertahankan (aturan **XOR** / beda setangkup).
-2. **Verifikasi pada Baris 2:**
-   - Kotak 1: {kanan, bawah, diagonal utama}
-   - Kotak 2: {atas, diagonal utama}
-   - Garis yang sama (diagonal utama) hilang, sehingga Kotak 3 menyisakan {atas, kanan, bawah}. Pola **XOR** terbukti 100% konsisten.
-3. **Terapkan pada Baris 3:**
-   - Kotak 1: {atas, kanan, kiri}
-   - Kotak 2: {kiri, bawah, diagonal sekunder}
-   - Elemen yang sama pada keduanya adalah **sisi kiri** (dihapus).
-   - Elemen yang tersisa adalah: **sisi atas, sisi kanan, sisi bawah, dan diagonal sekunder**.
-
-Jadi, gambar yang paling tepat untuk mengisi kotak bertanda **?** adalah **sisi atas, sisi kanan, sisi bawah, dan diagonal sekunder**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang setiap kotaknya memuat sebuah anak panah dan sejumlah titik hitam:
-
-[GAMBAR: tiu_figural_matriks_34.webp]
-
-| Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: |
-| Panah Utara, $1$ titik | Panah Timur, $2$ titik | Panah Selatan, $3$ titik |
-| Panah Timur, $2$ titik | Panah Selatan, $4$ titik | Panah Barat, $6$ titik |
-| Panah Selatan, $3$ titik | Panah Barat, $6$ titik | **?** |
-
-Gambar yang **paling tepat** untuk mengisi kotak kosong bertanda **?** adalah....
-A: panah menghadap Utara dengan $9$ titik hitam
-B: panah menghadap Timur dengan $9$ titik hitam
-C: panah menghadap Utara dengan $8$ titik hitam
-D: panah menghadap Selatan dengan $9$ titik hitam
-E: panah menghadap Utara dengan $12$ titik hitam
-KUNCI: A
-PEMBAHASAN: Baca pola pergerakan arah panah dan jumlah titik secara terpisah dari kiri ke kanan (per baris) serta verifikasi dari atas ke bawah (per kolom):
-
-1. **Pola arah panah:**
-   - Pada setiap baris (kiri ke kanan), panah berotasi $90^\circ$ searah jarum jam:
-     - Baris 1: Utara $\rightarrow$ Timur $\rightarrow$ Selatan.
-     - Baris 2: Timur $\rightarrow$ Selatan $\rightarrow$ Barat.
-     - Baris 3: Selatan $\rightarrow$ Barat $\rightarrow$ **Utara**.
-   - Verifikasi Kolom 3 (atas ke bawah): Selatan $\rightarrow$ Barat $\rightarrow$ **Utara** (konsisten).
-2. **Pola jumlah titik hitam:**
-   - Baris 1: $1,\; 2,\; 3$ (selisih $+1$, atau $1 \times 1,\; 1 \times 2,\; 1 \times 3$).
-   - Baris 2: $2,\; 4,\; 6$ (selisih $+2$, atau $2 \times 1,\; 2 \times 2,\; 2 \times 3$).
-   - Baris 3: $3,\; 6,\; \dots$ (selisih $+3$, atau $3 \times 1,\; 3 \times 2,\; 3 \times 3 = \mathbf{9}$).
-   - Verifikasi Kolom 3 (atas ke bawah): $3,\; 6,\; \mathbf{9}$ (bertambah $+3$ setiap baris, konsisten).
-
-Jadi, gambar yang paling tepat untuk mengisi kotak kosong adalah **panah menghadap Utara dengan $9$ titik hitam**.
-===
-KATEGORI: TIU
-SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks $3 \times 3$ berikut yang setiap kotaknya memuat sejumlah lingkaran kecil berwarna hitam atau putih:
-
-[GAMBAR: tiu_figural_matriks_35.webp]
-
-| Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: |
-| $2$ lingkaran hitam | $3$ lingkaran hitam | $5$ lingkaran putih |
-| $4$ lingkaran putih | $2$ lingkaran putih | $6$ lingkaran hitam |
-| $3$ lingkaran hitam | $4$ lingkaran hitam | **?** |
-
-Gambar yang **paling tepat** untuk mengisi kotak kosong bertanda **?** adalah....
-A: $7$ lingkaran hitam
-B: $1$ lingkaran putih
-C: $8$ lingkaran putih
-D: $7$ lingkaran putih
-E: $6$ lingkaran putih
+A: titik hitam di Utara, titik putih di Barat, bentuk menghadap kanan berarsir
+B: titik hitam dan putih bertumpuk di Barat Laut, bentuk menghadap kanan berarsir
+C: titik hitam di Barat Laut, titik putih di Barat, bentuk menghadap kiri berarsir
+D: titik hitam di Barat Laut, titik putih di Barat, bentuk menghadap kanan berarsir
+E: titik hitam di Barat Laut, titik putih di Barat, bentuk menghadap kanan putih
 KUNCI: D
-PEMBAHASAN: Analisis pola jumlah dan warna lingkaran dari Kolom 1 dan Kolom 2 menuju Kolom 3 pada setiap baris:
+PEMBAHASAN: Cincin terbagi menjadi 8 posisi, masing-masing berjarak $45^\circ$.
 
-1. **Pola jumlah lingkaran (penjumlahan lintas baris):**
-   - Baris 1: $2 + 3 = 5$ lingkaran.
-   - Baris 2: $4 + 2 = 6$ lingkaran.
-   - Baris 3: $3 + 4 = \mathbf{7}$ lingkaran.
-2. **Pola warna lingkaran (inversi warna di Kolom 3):**
-   - Baris 1: Hitam $+$ Hitam $\rightarrow$ **Putih**.
-   - Baris 2: Putih $+$ Putih $\rightarrow$ **Hitam**.
-   - Baris 3: Hitam $+$ Hitam $\rightarrow$ **Putih**.
+1. **Titik hitam** maju searah jarum jam $+1, +2, +3, +4, +5$ posisi: Utara, Timur Laut, Tenggara, Barat, Timur, lalu **Barat Laut**.
+2. **Titik putih** mundur 3 posisi setiap langkah: Barat Daya, Timur, Barat Laut, Selatan, Timur Laut, lalu **Barat**.
+3. **Bentuk tengah** berputar $90^\circ$ searah jarum jam: atas, kanan, bawah, kiri, atas, lalu **kanan**.
+4. **Warna bentuk** berulang hitam, putih, arsir. Gambar 6 adalah **arsir**.
 
-Menggabungkan kedua pola tersebut menghasilkan $7$ lingkaran putih.
+Pengecoh: A salah posisi titik hitam, B salah posisi titik putih, C salah putaran, E salah warna.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-Jadi, gambar yang paling tepat untuk mengisi kotak kosong adalah **$7$ lingkaran putih**.
+[GAMBAR: img/721TH/tiu_figural_serial_28.webp]
+
+Keterangan opsi: juring dinomori $1$ sampai $6$ searah jarum jam, mulai dari juring atas.
+A: juring hitam $1,3,4,5,6$; bentuk tengah berputar $240^\circ$, putih
+B: juring hitam $3,4,5,6$; bentuk tengah berputar $240^\circ$, putih
+C: juring hitam $1,2,4,5,6$; bentuk tengah berputar $240^\circ$, putih
+D: juring hitam $1,3,4,5,6$; bentuk tengah berputar $180^\circ$, putih
+E: juring hitam $1,3,4,5,6$; bentuk tengah berputar $240^\circ$, hitam
+KUNCI: A
+PEMBAHASAN: 
+1. **Juring hitam** maju satu juring searah jarum jam, lalu warna juring atas (nomor 1) dibalik.
+   - Gambar 1: $\{1,2,4\}$
+   - Gambar 2: maju menjadi $\{2,3,5\}$, balik juring 1 menjadi $\{1,2,3,5\}$
+   - Gambar 3: $\{1,2,3,4,6\}$
+   - Gambar 4: $\{2,3,4,5\}$
+   - Gambar 5: maju menjadi $\{3,4,5,6\}$, balik juring 1 menjadi $\{1,3,4,5,6\}$
+2. **Bentuk tengah** berputar $60^\circ$ searah jarum jam setiap langkah, sehingga Gambar 5 sudah berputar $240^\circ$.
+3. **Warna bentuk tengah** hitam jika banyak juring hitam genap, putih jika ganjil. Gambar 5 memiliki 5 juring hitam, jadi **putih**.
+
+Pengecoh: B lupa membalik juring 1, C salah satu juring, D salah putaran, E salah warna.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan analogi gambar berikut, dengan urutan Gambar 1 : Gambar 2 = Gambar 3 : Gambar 4. Gambar yang **paling tepat** untuk mengisi Gambar 4 (kotak bergaris putus-putus) adalah....
+
+[GAMBAR: img/721TH/tiu_figural_analogi_29.webp]
+
+Keterangan opsi: urutan bentuk adalah atas, kanan, bawah, kiri.
+A: bendera hitam, petir hitam, balok putih, bintang putih; pusat $0^\circ$; titik di Barat
+B: bendera putih, balok putih, petir hitam, bintang putih; pusat $0^\circ$; titik di Barat
+C: bendera putih, petir hitam, balok putih, bintang putih; pusat $180^\circ$; titik di Barat
+D: bendera putih, petir hitam, balok putih, bintang putih; pusat $0^\circ$; titik di Barat Daya
+E: bendera putih, petir hitam, balok putih, bintang putih; pusat $0^\circ$; titik di Barat
+KUNCI: E
+PEMBAHASAN: Aturan dari Gambar 1 ke Gambar 2:
+
+1. Empat bentuk luar bergeser satu tempat searah jarum jam.
+2. Bentuk yang **tiba di posisi atas** berganti warna.
+3. Bentuk pusat berputar $90^\circ$ berlawanan arah jarum jam.
+4. Titik berpindah $135^\circ$ searah jarum jam.
+
+Terapkan pada Gambar 3 (petir hitam, balok putih, bintang putih, bendera hitam):
+- Setelah bergeser, urutannya bendera, petir, balok, bintang.
+- Bendera tiba di atas, sehingga berubah dari hitam menjadi **putih**.
+- Pusat berputar dari $90^\circ$ menjadi $0^\circ$.
+- Titik berpindah dari Tenggara ke **Barat**.
+
+Pengecoh: A lupa mengganti warna atas, B dua bentuk tertukar, C arah pusat salah, D posisi titik salah.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan analogi gambar berikut, dengan urutan Gambar 1 : Gambar 2 = Gambar 3 : Gambar 4. Gambar yang **paling tepat** untuk mengisi Gambar 4 (kotak bergaris putus-putus) adalah....
+
+[GAMBAR: img/721TH/tiu_figural_analogi_30.webp]
+
+Keterangan opsi: pasangan ditulis (kiri, kanan), dari baris atas ke bawah. H = hitam, P = putih.
+A: (bintang H, petir P); (bendera P, panah H); (kapak H, balok P)
+B: (kapak P, balok H); (bintang P, petir H); (bendera H, panah P)
+C: (bintang P, petir H); (bendera H, panah P); (kapak P, balok H)
+D: (bintang P, petir H); (bendera H, panah P); (balok P, kapak H)
+E: (bintang P, petir H tercermin); (bendera H, panah P); (kapak P, balok H)
+KUNCI: C
+PEMBAHASAN: Aturan dari Gambar 1 ke Gambar 2:
+
+1. Setiap pasangan turun satu baris, dan baris paling bawah naik ke atas.
+2. Bentuk kiri dan kanan bertukar tempat.
+3. **Warna tetap berada pada posisinya**, tidak ikut berpindah bersama bentuk. Pola warnanya selalu (H,P), (P,H), (H,P).
+
+Terapkan pada Gambar 3. Pola warna Gambar 3 adalah (P,H), (H,P), (P,H):
+- Baris 1 berasal dari baris 3 (petir, bintang), ditukar menjadi (bintang P, petir H).
+- Baris 2 berasal dari baris 1 (panah, bendera), ditukar menjadi (bendera H, panah P).
+- Baris 3 berasal dari baris 2 (balok, kapak), ditukar menjadi (kapak P, balok H).
+
+Pengecoh: A warna salah, B urutan baris salah, D satu pasangan tidak bertukar, E petir dicerminkan.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya tersusun menurut aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: img/721TH/tiu_figural_matriks_31.webp]
+
+Keterangan opsi: bentuk ditulis searah jarum jam mulai dari jari atas. H = hitam, P = putih.
+A: kapak P, bendera P, petir H, bintang H, panah H, balok P
+B: balok P, kapak H, bendera P, petir H, bintang H, panah H
+C: balok H, kapak H, bendera P, petir H, bintang H, panah H
+D: bendera H, petir H, bintang H, panah H, balok P, kapak H
+E: balok H, kapak H, bintang H, petir H, bendera P, panah H
+KUNCI: C
+PEMBAHASAN: Baca setiap baris dari kiri ke kanan. Besar putaran roda tidak tetap, tetapi ditentukan oleh isi kotak sebelumnya.
+
+1. **Putaran:** hitung bentuk hitam pada sebuah kotak. Untuk mendapatkan kotak di kanannya, putar roda searah jarum jam sebanyak jumlah itu (satu hitungan = $60^\circ$).
+2. **Warna:** setelah diputar, bentuk yang tiba di **jari atas** berganti warna.
+
+Cek pada Baris 1: kotak pertama memiliki 2 bentuk hitam (putar $120^\circ$), kotak kedua memiliki 3 (putar $180^\circ$). Baris 2 dengan 4 lalu 5 bentuk hitam juga sesuai.
+
+Terapkan pada Baris 3:
+- Kotak pertama memiliki 3 bentuk hitam, sehingga diputar $180^\circ$ menjadi kotak kedua.
+- Kotak kedua memiliki 4 bentuk hitam (bintang, panah, kapak, petir), sehingga diputar $240^\circ$.
+- Setelah diputar, balok berada di atas dan berubah dari putih menjadi **hitam**.
+
+Hasilnya, searah jarum jam dari atas: balok H, kapak H, bendera P, petir H, bintang H, panah H.
+
+Pengecoh: A memakai jumlah hitam kotak pertama ($180^\circ$), B lupa mengganti warna, D memutar berlawanan arah, E dua bentuk tertukar.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya tersusun menurut aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: img/721TH/tiu_figural_matriks_32.webp]
+
+Keterangan opsi: urutan posisi adalah kiri atas, kanan atas, kanan bawah, kiri bawah.
+A: kapak putih, bintang arsir, bendera putih, balok hitam
+B: kapak hitam, bintang putih, bendera arsir, balok putih
+C: kapak arsir, bintang putih, bendera hitam, balok putih
+D: bintang putih, kapak arsir, bendera putih, balok hitam
+E: kapak putih, bintang arsir, bendera putih, balok arsir
+KUNCI: A
+PEMBAHASAN: Baca setiap baris dari kiri ke kanan. Bentuk dan warna bergerak dengan arah yang berbeda.
+
+1. **Bentuk** berpindah satu posisi searah jarum jam.
+2. **Warna** berpindah satu posisi berlawanan arah jarum jam.
+
+Kotak pertama baris 3 berisi bintang hitam, bendera putih, balok arsir, dan kapak putih.
+- Bentuk setelah digeser: kapak, bintang, bendera, balok.
+- Warna setelah digeser: putih, arsir, putih, hitam.
+
+Hasilnya kapak putih, bintang arsir, bendera putih, balok hitam. Jika aturan yang sama diterapkan sekali lagi, hasilnya cocok dengan kotak ketiga.
+
+Pengecoh: B dan C susunan warnanya salah, D dua bentuk tertukar, E satu warna salah.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya tersusun menurut aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: img/721TH/tiu_figural_matriks_33.webp]
+
+A: kincir $5$ lengan berlawanan arah jarum jam; petir kiri atas, bintang kanan atas, bendera kiri bawah
+B: kincir $7$ lengan searah jarum jam; petir kiri atas, bintang kanan atas, bendera kiri bawah
+C: kincir $7$ lengan berlawanan arah jarum jam; bintang kiri atas, bendera kanan bawah, petir kiri bawah
+D: kincir $7$ lengan berlawanan arah jarum jam; petir kiri atas, bintang kanan atas, bendera kiri bawah
+E: kincir $7$ lengan berlawanan arah jarum jam; bintang kiri atas, petir kanan atas, bendera kiri bawah
+KUNCI: D
+PEMBAHASAN: Arah kincir dilihat dari lengkungan lengan, dari pusat ke ujung.
+
+1. **Jumlah lengan:** $3, 5, 7$ muncul tepat sekali pada setiap baris dan kolom. Baris 3 sudah memiliki $3$ dan $5$, jadi jawabannya **$7$**.
+2. **Arah lengkungan:** berselang-seling seperti papan catur. Kotak kosong sewarna petak dengan kotak pertama baris 1, yaitu **berlawanan arah jarum jam**.
+3. **Bentuk sudut:** berpindah satu sudut searah jarum jam setiap bergerak satu kotak ke kanan atau ke bawah. Dari kotak pertama ke kotak kosong turun dua langkah, sehingga hasilnya petir di kiri atas, bintang di kanan atas, dan bendera di kiri bawah.
+
+Pengecoh: A jumlah lengan salah, B arah salah, C posisi bentuk sudut salah, E dua bentuk tertukar.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya tersusun menurut aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: img/721TH/tiu_figural_matriks_34.webp]
+
+Keterangan opsi: juring dinomori $1$ sampai $6$ searah jarum jam, mulai dari juring atas.
+A: juring hitam $1,2,3,4,5,6$; pusat hitam
+B: juring hitam $1,3,4,5,6$; pusat hitam
+C: juring hitam $3,4,5,6$; pusat hitam
+D: juring hitam $1,2,3,4,5,6$; pusat arsir
+E: juring hitam $1,3,4,5,6$; pusat putih
+KUNCI: B
+PEMBAHASAN: 
+1. **Juring:** kotak 1 digabung kotak 2 menghasilkan kotak 3. Juring yang hitam pada keduanya menjadi putih (saling menghapus), sedangkan yang hitam pada salah satu saja tetap hitam.
+   - Baris 1: $\{1,3,5\}$ dan $\{1,2\}$ menghasilkan $\{2,3,5\}$.
+   - Baris 2: $\{2,5,6\}$ dan $\{3,5\}$ menghasilkan $\{2,3,6\}$.
+2. **Mencari kotak tengah baris 3:** balik operasinya, yaitu bandingkan kotak 1 $\{1,2,4\}$ dengan kotak 3 $\{2,3,5,6\}$. Juring yang berbeda adalah $\{1,3,4,5,6\}$.
+3. **Pusat:** hitam, putih, dan arsir muncul sekali pada setiap baris. Baris 3 sudah memiliki arsir dan putih, jadi jawabannya **hitam**.
+
+Pengecoh: A menggabungkan semua juring, C kurang satu juring, D salah juring dan pusat, E salah warna pusat.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya tersusun menurut aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: img/721TH/tiu_figural_matriks_35.webp]
+
+A: $5$ bendera putih dan $3$ balok hitam
+B: $3$ bendera hitam dan $5$ balok putih
+C: $4$ bendera hitam dan $3$ balok putih
+D: $5$ bendera hitam dan $4$ balok putih
+E: $5$ bendera hitam dan $3$ balok putih
+KUNCI: E
+PEMBAHASAN: Anggap bentuk **hitam bernilai positif** dan **putih bernilai negatif**. Kotak 1 ditambah kotak 2 sama dengan kotak 3, dihitung terpisah untuk bendera dan balok.
+
+- Baris 1: bendera $4 + (-1) = 3$; balok $(-1) + (-3) = -4$.
+- Baris 2: bendera $2 + (-5) = -3$; balok $4 + (-2) = 2$.
+- Baris 3: bendera $(-3) + x = 2$, sehingga $x = 5$; balok $2 + y = -1$, sehingga $y = -3$.
+
+Jadi, kotak kosong berisi $5$ bendera hitam dan $3$ balok putih.
+
+Pengecoh: A warna terbalik, B jumlah tertukar, C jumlah bendera salah, D jumlah balok salah.
 ===
 KATEGORI: TKP
 SUB_KATEGORI: Pelayanan Publik
