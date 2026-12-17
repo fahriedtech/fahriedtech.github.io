@@ -1,0 +1,557 @@
+JUDUL: Drilling TIU Figural
+DURASI: 20
+IZINKAN_REVIEW: true
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_01.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: A
+PEMBAHASAN: Aturan:
+1. Bangun panah di tengah berputar 90° searah jarum jam pada setiap langkah: tegak, kanan, bawah, kiri.
+2. Warnanya bergantian: hitam, putih, hitam, putih.
+
+Penerapan: setelah mengarah ke kiri, putaran berikutnya kembali tegak. Setelah putih, warna berikutnya hitam. Jadi gambar ke-5 adalah panah tegak berwarna hitam.
+
+Jadi, jawaban yang tepat adalah A.
+
+Mengapa opsi lain salah:
+- B: posisinya tegak, tetapi warnanya putih.
+- C: warnanya hitam, tetapi mengarah ke kanan.
+- D: warnanya hitam, tetapi masih mengarah ke kiri.
+- E: bangunnya hasil pencerminan, bukan hasil rotasi.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_02.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: C
+PEMBAHASAN: Aturan:
+1. Dua sektor hitam yang berdampingan bergeser 1 sektor searah jarum jam.
+2. Titik tengah bergantian hitam, putih.
+
+Penerapan: posisi sektor hitam pada gambar 1 sampai 5 adalah atas + kanan atas, kanan atas + kanan bawah, kanan bawah + bawah, bawah + kiri bawah, lalu kiri bawah + kiri atas. Pada gambar ke-6 sektor hitam berada di kiri atas + atas. Titik gambar ke-5 hitam, maka titik gambar ke-6 putih.
+
+Jadi, jawaban yang tepat adalah C.
+
+Mengapa opsi lain salah:
+- A: sektornya benar, tetapi titik tengah masih hitam.
+- B: sektor hitam belum bergeser dari posisi gambar ke-5.
+- D: sektor hitam bergeser 2 langkah dari gambar ke-5.
+- E: kedua sektor hitam tidak berdampingan.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_03.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: B
+PEMBAHASAN: Aturan (8 posisi pada lingkaran, 1 posisi = 45°):
+1. Titik hitam maju 1 posisi searah jarum jam.
+2. Titik putih maju 2 posisi searah jarum jam.
+3. Bintang di tengah tetap.
+
+Penerapan: titik hitam berada di atas, kanan atas, kanan, kanan bawah, bawah, maka berikutnya kiri bawah. Titik putih berada di kanan, bawah, kiri, atas, kanan, maka berikutnya bawah.
+
+Jadi, jawaban yang tepat adalah B.
+
+Mengapa opsi lain salah:
+- A: titik putih di kanan bawah, hanya maju 1 posisi.
+- C: titik hitam di kiri, maju 2 posisi.
+- D: titik hitam belum bergerak dan bertumpuk dengan titik putih di bawah.
+- E: titik putih di kiri, maju 3 posisi.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_04.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: E
+PEMBAHASAN: Aturan:
+1. Ketiga bangun bergeser 1 tempat ke kiri, dan bangun paling kiri pindah ke paling kanan.
+2. Posisi bangun hitam berpindah: kiri, tengah, kanan, lalu berulang.
+
+Penerapan: gambar ke-5 berisi petir, bangun bercakar (hitam), huruf L. Setelah digeser menjadi bangun bercakar, huruf L, petir. Warna hitam berpindah dari tengah ke kanan, sehingga petir berwarna hitam.
+
+Jadi, jawaban yang tepat adalah E.
+
+Mengapa opsi lain salah:
+- A: urutannya benar, tetapi yang hitam huruf L di tengah.
+- B: susunannya salah karena petir di kiri dan huruf L di kanan.
+- C: susunannya sama dengan gambar pertama, belum digeser dua tempat sesuai urutan.
+- D: urutannya benar, tetapi yang hitam bangun di kiri.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_05.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: A
+PEMBAHASAN: Aturan:
+1. Bintang pindah ke sudut berikutnya searah jarum jam.
+2. Bintang berputar 90° searah jarum jam setiap pindah.
+3. Jumlah titik bertambah 1.
+
+Penerapan: urutan sudut kiri atas, kanan atas, kanan bawah, kiri bawah, maka kembali ke kiri atas. Rotasi genap 360°, sehingga arah bintang sama dengan gambar pertama. Titik menjadi 5.
+
+Jadi, jawaban yang tepat adalah A.
+
+Mengapa opsi lain salah:
+- B: jumlah titik masih 4.
+- C: bintang berada di sudut kanan atas.
+- D: arah bintang berputar 90° dari yang seharusnya.
+- E: jumlah titik 6, bertambah terlalu banyak.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_06.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: D
+PEMBAHASAN: Ada tiga pola yang berjalan bersamaan:
+1. Sektor hitam maju 1 sektor searah jarum jam.
+2. Sektor arsir mundur 2 sektor (berlawanan jarum jam).
+3. Panah tengah berputar 45° searah jarum jam.
+
+Penerapan: sektor hitam dari kiri bawah menuju kiri atas. Sektor arsir dari kanan bawah mundur 2 langkah menuju atas. Panah dari arah bawah (180°) menjadi arah kiri bawah (225°).
+
+Jadi, jawaban yang tepat adalah D.
+
+Mengapa opsi lain salah:
+- A: sektor arsir berada di kanan bawah, belum bergeser.
+- B: panah mengarah ke bawah, belum berputar.
+- C: sektor hitam masih di kiri bawah.
+- E: panah berputar 90°, seharusnya 45°.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_07.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: E
+PEMBAHASAN: Aturan:
+1. Titik hitam maju 1, 2, 3, 4, lalu 5 posisi (lompatan bertambah).
+2. Titik putih mundur 1 posisi.
+3. Bangun tengah berputar 90° berlawanan jarum jam.
+4. Isi bangun berulang: hitam, putih, arsir.
+
+Penerapan: titik hitam dari kanan maju 5 posisi ke kiri atas. Titik putih dari kiri atas mundur ke kiri. Bangun berputar lagi 90° sehingga arahnya sama dengan gambar ke-2. Setelah hitam dan putih, isinya arsir.
+
+Jadi, jawaban yang tepat adalah E.
+
+Mengapa opsi lain salah:
+- A: titik hitam hanya maju 4 posisi dan bertumpuk dengan titik putih.
+- B: titik putih belum bergerak dan bertumpuk dengan titik hitam.
+- C: isi bangun putih, seharusnya arsir.
+- D: arah bangun sama dengan gambar pertama, belum berputar lagi 90°.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_08.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: D
+PEMBAHASAN: Aturan:
+1. Ketiga bangun bergeser 1 tempat ke kanan, dan bangun paling kanan pindah ke kiri.
+2. Bangun yang tiba di tengah berputar 90° searah jarum jam, lalu mempertahankan arahnya.
+3. Posisi warna hitam bergeser 1 tempat ke kiri.
+
+Penerapan: gambar ke-5 berisi petir, huruf L, bangun U. Setelah digeser menjadi U, petir, L. Petir tiba di tengah sehingga berputar 90° lagi (total 180°). L tetap 180° dan U tetap 90°. Warna hitam pindah dari tengah ke kiri, yaitu pada bangun U.
+
+Jadi, jawaban yang tepat adalah D.
+
+Mengapa opsi lain salah:
+- A: warna hitam berada di tengah, seharusnya di kiri.
+- B: petir berputar terlalu jauh (total 270°).
+- C: bangun U ikut berputar, padahal tidak berada di tengah.
+- E: susunannya belum digeser dari gambar ke-5.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_09.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: C
+PEMBAHASAN: Ada dua deret berselang-seling:
+1. Gambar 1, 3, 5: bintang hitam berputar 90° searah jarum jam, titik bertambah 1, 2, 3.
+2. Gambar 2, 4, 6: huruf L putih berputar 90° berlawanan jarum jam, titik berkurang 5, 4, 3.
+
+Penerapan: yang dicari gambar ke-6, sehingga mengikuti deret kedua. Huruf L putih berputar menjadi 180° dari posisi awal dengan 3 titik.
+
+Jadi, jawaban yang tepat adalah C.
+
+Mengapa opsi lain salah:
+- A: jumlah titik masih 4.
+- B: huruf L berputar ke arah yang salah.
+- D: mengikuti deret bintang, padahal giliran huruf L.
+- E: huruf L berwarna hitam, seharusnya putih.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_serial_10.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: B
+PEMBAHASAN: Aturan:
+1. Keempat bangun berpindah 1 posisi searah jarum jam.
+2. Pola isi (hitam, arsir, putih, putih) berpindah 1 posisi berlawanan jarum jam.
+Lacak bentuk dan isi secara terpisah.
+
+Penerapan: hasilnya kiri atas bangun bercakar arsir, kanan atas bintang putih, kanan bawah bangun U putih, dan kiri bawah petir hitam.
+
+Jadi, jawaban yang tepat adalah B.
+
+Mengapa opsi lain salah:
+- A: letak bentuk benar, tetapi letak warna salah.
+- C: letak warna benar, tetapi bentuk belum berpindah.
+- D: pola isi belum berpindah sesuai giliran.
+- E: bentuk berpindah terlalu jauh.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Matriks
+SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_matriks_11.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: C
+PEMBAHASAN: Aturan: pada setiap baris dan kolom, tiga unsur berikut muncul tepat satu kali:
+1. Bentuk: huruf L, bintang, bangun U.
+2. Isi: hitam, putih, arsir.
+3. Jumlah titik: 1, 2, 3.
+
+Penerapan pada baris ketiga: sudah ada bangun U dan L, maka sisanya bintang. Sudah ada arsir dan putih, maka sisanya hitam. Sudah ada 2 dan 3 titik, maka sisanya 1 titik.
+
+Jadi, jawaban yang tepat adalah C.
+
+Mengapa opsi lain salah:
+- A: jumlah titik 2, sudah dipakai di baris ketiga.
+- B: isi putih, sudah dipakai di baris ketiga.
+- D: bentuk U, sudah dipakai di baris ketiga.
+- E: jumlah titik 3, sudah dipakai di baris ketiga.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Matriks
+SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_matriks_12.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: E
+PEMBAHASAN: Aturan: kolom 1 + kolom 2 = kolom 3, dihitung per jenis bangun.
+Baris 1: (2 L + 1 U) + (1 L + 2 U) = 3 L + 3 U.
+Baris 2: (1 L + 3 U) + (2 L + 1 U) = 3 L + 4 U.
+Baris 3: (3 L + 1 U) + ? = 4 L + 2 U.
+
+Maka kotak kosong berisi (4 - 3) = 1 L hitam dan (2 - 1) = 1 U putih.
+
+Jadi, jawaban yang tepat adalah E.
+
+Mengapa opsi lain salah:
+- A: U berjumlah 2, hasil baris 3 menjadi 3 U.
+- B: L berjumlah 2, hasil baris 3 menjadi 5 L.
+- C: L dan U masing-masing 2, hasil baris 3 terlalu banyak.
+- D: tidak ada U, hasil baris 3 hanya 1 U.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Matriks
+SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_matriks_13.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: D
+PEMBAHASAN: Aturan: sebuah sektor di kolom 3 hitam jika hitam hanya pada salah satu dari kolom 1 atau kolom 2. Jika sama-sama hitam atau sama-sama putih, hasilnya putih.
+
+Penerapan pada baris ketiga:
+Kolom 1 hitam: kanan atas, kanan bawah, kiri bawah.
+Kolom 2 hitam: atas, kanan bawah, kiri atas.
+Kanan bawah hitam di keduanya sehingga menjadi putih. Hasilnya hitam pada atas, kanan atas, kiri bawah, dan kiri atas.
+
+Jadi, jawaban yang tepat adalah D.
+
+Mengapa opsi lain salah:
+- A: ini gabungan biasa, sektor kanan bawah seharusnya putih.
+- B: ini hanya irisan (sektor yang hitam di keduanya).
+- C: sektor kiri atas tidak dihitamkan.
+- E: sektor kanan bawah hitam dan sektor atas putih, keduanya terbalik.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Matriks
+SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_matriks_14.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: C
+PEMBAHASAN: Aturan:
+1. Jumlah bilah bertambah 1 ke kanan dan 1 ke bawah: baris 1 = 3, 4, 5; baris 2 = 4, 5, 6; baris 3 = 5, 6, 7.
+2. Huruf L dan bintang pindah 1 sudut searah jarum jam setiap langkah, selalu berseberangan diagonal.
+
+Penerapan: kotak kosong berisi 7 bilah, huruf L di kiri atas, dan bintang di kanan bawah.
+
+Jadi, jawaban yang tepat adalah C.
+
+Mengapa opsi lain salah:
+- A: jumlah bilah 6.
+- B: jumlah bilah 8.
+- D: bilah benar, tetapi L di kiri bawah dan bintang di kanan atas.
+- E: bilah benar, tetapi posisi L dan bintang tertukar.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Matriks
+SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_matriks_15.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: A
+PEMBAHASAN: Aturan:
+1. Setiap baris memakai satu bentuk.
+2. Ke kanan, bentuk berputar 90° searah jarum jam.
+3. Isi hitam, putih, arsir muncul sekali di setiap baris dan kolom.
+
+Penerapan: baris kedua memakai bangun bercakar. Kotak tengah adalah hasil putaran 90° dari kotak kiri. Baris kedua sudah memiliki arsir dan putih, sehingga isinya hitam.
+
+Jadi, jawaban yang tepat adalah A.
+
+Mengapa opsi lain salah:
+- B: warnanya benar, tetapi belum berputar.
+- C: isi putih, sudah ada di baris kedua.
+- D: isi arsir, sudah ada di baris kedua.
+- E: bentuknya panah, yaitu milik baris pertama.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_analogi_16.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: E
+PEMBAHASAN: Hubungan gambar 1 ke gambar 2: seluruh susunan diputar 90° searah jarum jam, lalu hitam dan putih ditukar.
+
+Penerapan pada gambar 3:
+Petir hitam di kiri atas pindah ke kanan atas dan menjadi putih.
+Mata panah putih di kanan atas pindah ke kanan bawah dan menjadi hitam.
+Bangun bercakar hitam di kanan bawah pindah ke kiri bawah dan menjadi putih.
+
+Jadi, jawaban yang tepat adalah E.
+
+Mengapa opsi lain salah:
+- A: sudah diputar, tetapi warna belum ditukar.
+- B: warna sudah ditukar, tetapi belum diputar.
+- C: diputar 90° ke arah berlawanan.
+- D: hasil pencerminan, bukan rotasi.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_analogi_17.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: B
+PEMBAHASAN: Hubungan gambar 1 ke gambar 2: pencerminan terhadap garis tegak di tengah. Posisi kiri dan kanan bertukar, bentuk ikut terbalik, sedangkan isi tetap.
+
+Penerapan pada gambar 3: mata panah arsir pindah ke kanan tengah, bangun U hitam ke kiri atas, dan bintang ke kiri bawah, semuanya terbalik kiri-kanan.
+
+Jadi, jawaban yang tepat adalah B.
+
+Mengapa opsi lain salah:
+- A: sama persis dengan gambar 3, belum dicerminkan.
+- C: diputar 180°, sehingga posisi atas-bawah ikut berubah.
+- D: posisi dicerminkan, tetapi bentuk bangun tidak ikut terbalik.
+- E: sudah dicerminkan, tetapi warna ikut ditukar.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_analogi_18.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: D
+PEMBAHASAN: Hubungan gambar 1 ke gambar 2:
+1. Setiap baris naik 1 tingkat, baris teratas pindah ke bawah.
+2. Bangun kiri dan kanan pada setiap baris bertukar tempat.
+
+Penerapan pada gambar 3, hasil dari atas ke bawah:
+Baris 1: bangun bercakar putih, bangun U hitam.
+Baris 2: bintang hitam, petir putih.
+Baris 3: huruf L hitam, mata panah putih.
+
+Jadi, jawaban yang tepat adalah D.
+
+Mengapa opsi lain salah:
+- A: baris sudah naik, tetapi kiri-kanan belum ditukar.
+- B: kiri-kanan ditukar, tetapi baris belum naik.
+- C: baris bergeser ke arah yang salah.
+- E: baris ketiga tidak ditukar kiri-kanannya.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_analogi_19.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: A
+PEMBAHASAN: Hubungan gambar 1 ke gambar 2:
+1. Empat bangun luar berpindah 1 posisi searah jarum jam.
+2. Bangun tengah berputar 90° berlawanan jarum jam.
+3. Titik pindah 1 sudut berlawanan jarum jam.
+
+Penerapan pada gambar 3: mata panah di atas, bangun U di kanan, huruf L di bawah, bintang di kiri. Bangun tengah kembali tegak. Titik pindah dari kanan bawah ke kanan atas.
+
+Jadi, jawaban yang tepat adalah A.
+
+Mengapa opsi lain salah:
+- B: bangun luar berpindah ke arah yang salah.
+- C: bangun tengah berputar terlalu jauh.
+- D: titik berada di sudut kiri bawah.
+- E: bangun tengah belum berputar.
+
+
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
+
+[GAMBAR: tiu_figural_analogi_20.webp]
+
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
+KUNCI: B
+PEMBAHASAN: Hubungan gambar 1 ke gambar 2:
+1. Segi enam diputar 2 sektor (120°) searah jarum jam.
+2. Warna setiap sektor ditukar.
+3. Panah tengah berputar 120° searah jarum jam.
+
+Penerapan pada gambar 3: sektor hitam di atas, kanan bawah, bawah, dan kiri bawah diputar menjadi kanan bawah, kiri bawah, kiri atas, dan atas. Setelah ditukar, yang hitam hanya kanan atas dan bawah. Panah dari 90° menjadi 210°.
+
+Jadi, jawaban yang tepat adalah B.
+
+Mengapa opsi lain salah:
+- A: sudah diputar, tetapi warna belum ditukar.
+- C: warna ditukar, tetapi segi enam belum diputar.
+- D: panah berputar terlalu jauh.
+- E: segi enam diputar 3 sektor, seharusnya 2.
