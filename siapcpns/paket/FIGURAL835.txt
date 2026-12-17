@@ -27,7 +27,7 @@ Mengapa opsi lain salah:
 - C: warnanya hitam, tetapi mengarah ke kanan.
 - D: warnanya hitam, tetapi masih mengarah ke kiri.
 - E: bangunnya hasil pencerminan, bukan hasil rotasi.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
@@ -54,7 +54,7 @@ Mengapa opsi lain salah:
 - B: sektor hitam belum bergeser dari posisi gambar ke-5.
 - D: sektor hitam bergeser 2 langkah dari gambar ke-5.
 - E: kedua sektor hitam tidak berdampingan.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
@@ -83,7 +83,7 @@ Mengapa opsi lain salah:
 - D: titik hitam belum bergerak dan bertumpuk dengan titik putih di bawah.
 - E: titik putih di kiri, maju 3 posisi.
 
-
+===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
@@ -110,7 +110,7 @@ Mengapa opsi lain salah:
 - C: susunannya sama dengan gambar pertama, belum digeser dua tempat sesuai urutan.
 - D: urutannya benar, tetapi yang hitam bangun di kiri.
 
-
+===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
@@ -137,7 +137,7 @@ Mengapa opsi lain salah:
 - C: bintang berada di sudut kanan atas.
 - D: arah bintang berputar 90° dari yang seharusnya.
 - E: jumlah titik 6, bertambah terlalu banyak.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
@@ -166,7 +166,7 @@ Mengapa opsi lain salah:
 - C: sektor hitam masih di kiri bawah.
 - E: panah berputar 90°, seharusnya 45°.
 
-
+===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
@@ -194,7 +194,7 @@ Mengapa opsi lain salah:
 - B: titik putih belum bergerak dan bertumpuk dengan titik hitam.
 - C: isi bangun putih, seharusnya arsir.
 - D: arah bangun sama dengan gambar pertama, belum berputar lagi 90°.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
@@ -222,7 +222,7 @@ Mengapa opsi lain salah:
 - B: petir berputar terlalu jauh (total 270°).
 - C: bangun U ikut berputar, padahal tidak berada di tengah.
 - E: susunannya belum digeser dari gambar ke-5.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
@@ -249,7 +249,7 @@ Mengapa opsi lain salah:
 - B: huruf L berputar ke arah yang salah.
 - D: mengikuti deret bintang, padahal giliran huruf L.
 - E: huruf L berwarna hitam, seharusnya putih.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
@@ -277,7 +277,7 @@ Mengapa opsi lain salah:
 - C: letak warna benar, tetapi bentuk belum berpindah.
 - D: pola isi belum berpindah sesuai giliran.
 - E: bentuk berpindah terlalu jauh.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
@@ -305,7 +305,7 @@ Mengapa opsi lain salah:
 - B: isi putih, sudah dipakai di baris ketiga.
 - D: bentuk U, sudah dipakai di baris ketiga.
 - E: jumlah titik 3, sudah dipakai di baris ketiga.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
@@ -333,7 +333,7 @@ Mengapa opsi lain salah:
 - B: L berjumlah 2, hasil baris 3 menjadi 5 L.
 - C: L dan U masing-masing 2, hasil baris 3 terlalu banyak.
 - D: tidak ada U, hasil baris 3 hanya 1 U.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
@@ -361,7 +361,7 @@ Mengapa opsi lain salah:
 - B: ini hanya irisan (sektor yang hitam di keduanya).
 - C: sektor kiri atas tidak dihitamkan.
 - E: sektor kanan bawah hitam dan sektor atas putih, keduanya terbalik.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
@@ -388,7 +388,7 @@ Mengapa opsi lain salah:
 - B: jumlah bilah 8.
 - D: bilah benar, tetapi L di kiri bawah dan bintang di kanan atas.
 - E: bilah benar, tetapi posisi L dan bintang tertukar.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
@@ -416,7 +416,7 @@ Mengapa opsi lain salah:
 - C: isi putih, sudah ada di baris kedua.
 - D: isi arsir, sudah ada di baris kedua.
 - E: bentuknya panah, yaitu milik baris pertama.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
@@ -444,7 +444,7 @@ Mengapa opsi lain salah:
 - B: warna sudah ditukar, tetapi belum diputar.
 - C: diputar 90° ke arah berlawanan.
 - D: hasil pencerminan, bukan rotasi.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
@@ -469,7 +469,7 @@ Mengapa opsi lain salah:
 - C: diputar 180°, sehingga posisi atas-bawah ikut berubah.
 - D: posisi dicerminkan, tetapi bentuk bangun tidak ikut terbalik.
 - E: sudah dicerminkan, tetapi warna ikut ditukar.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
@@ -499,7 +499,7 @@ Mengapa opsi lain salah:
 - B: kiri-kanan ditukar, tetapi baris belum naik.
 - C: baris bergeser ke arah yang salah.
 - E: baris ketiga tidak ditukar kiri-kanannya.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
@@ -527,7 +527,7 @@ Mengapa opsi lain salah:
 - C: bangun tengah berputar terlalu jauh.
 - D: titik berada di sudut kiri bawah.
 - E: bangun tengah belum berputar.
-
+===
 
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
