@@ -1345,11 +1345,11 @@ SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar seb
 
 [GAMBAR: img/721TH/tiu_figural_serial_26.webp]
 
-A: petir terbalik putih, kapak terbalik hitam, bendera terbalik putih; garis $3, 1, 2$
-B: petir terbalik putih, kapak menghadap kanan hitam, bendera terbalik putih; garis $3, 1, 2$
-C: petir terbalik putih, kapak menghadap kanan hitam, bendera menghadap kanan putih; garis $3, 1, 2$
-D: petir terbalik hitam, kapak menghadap kanan putih, bendera terbalik putih; garis $3, 1, 2$
-E: petir terbalik putih, kapak menghadap kanan hitam, bendera terbalik putih; garis $1, 3, 2$
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: B
 PEMBAHASAN: Ada empat hal yang berubah. Arah putar dihitung dari bentuk awal pada Gambar 1.
 
@@ -1368,11 +1368,11 @@ SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar seb
 
 [GAMBAR: img/721TH/tiu_figural_serial_27.webp]
 
-A: titik hitam di Utara, titik putih di Barat, bentuk menghadap kanan berarsir
-B: titik hitam dan putih bertumpuk di Barat Laut, bentuk menghadap kanan berarsir
-C: titik hitam di Barat Laut, titik putih di Barat, bentuk menghadap kiri berarsir
-D: titik hitam di Barat Laut, titik putih di Barat, bentuk menghadap kanan berarsir
-E: titik hitam di Barat Laut, titik putih di Barat, bentuk menghadap kanan putih
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: D
 PEMBAHASAN: Cincin terbagi menjadi 8 posisi, masing-masing berjarak $45^\circ$.
 
@@ -1390,11 +1390,11 @@ SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar seb
 [GAMBAR: img/721TH/tiu_figural_serial_28.webp]
 
 Keterangan opsi: juring dinomori $1$ sampai $6$ searah jarum jam, mulai dari juring atas.
-A: juring hitam $1,3,4,5,6$; bentuk tengah berputar $240^\circ$, putih
-B: juring hitam $3,4,5,6$; bentuk tengah berputar $240^\circ$, putih
-C: juring hitam $1,2,4,5,6$; bentuk tengah berputar $240^\circ$, putih
-D: juring hitam $1,3,4,5,6$; bentuk tengah berputar $180^\circ$, putih
-E: juring hitam $1,3,4,5,6$; bentuk tengah berputar $240^\circ$, hitam
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: A
 PEMBAHASAN: 
 1. **Juring hitam** maju satu juring searah jarum jam, lalu warna juring atas (nomor 1) dibalik.
@@ -1415,11 +1415,11 @@ SOAL: Perhatikan analogi gambar berikut, dengan urutan Gambar 1 : Gambar 2 = Gam
 [GAMBAR: img/721TH/tiu_figural_analogi_29.webp]
 
 Keterangan opsi: urutan bentuk adalah atas, kanan, bawah, kiri.
-A: bendera hitam, petir hitam, balok putih, bintang putih; pusat $0^\circ$; titik di Barat
-B: bendera putih, balok putih, petir hitam, bintang putih; pusat $0^\circ$; titik di Barat
-C: bendera putih, petir hitam, balok putih, bintang putih; pusat $180^\circ$; titik di Barat
-D: bendera putih, petir hitam, balok putih, bintang putih; pusat $0^\circ$; titik di Barat Daya
-E: bendera putih, petir hitam, balok putih, bintang putih; pusat $0^\circ$; titik di Barat
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: E
 PEMBAHASAN: Aturan dari Gambar 1 ke Gambar 2:
 
@@ -1443,11 +1443,11 @@ SOAL: Perhatikan analogi gambar berikut, dengan urutan Gambar 1 : Gambar 2 = Gam
 [GAMBAR: img/721TH/tiu_figural_analogi_30.webp]
 
 Keterangan opsi: pasangan ditulis (kiri, kanan), dari baris atas ke bawah. H = hitam, P = putih.
-A: (bintang H, petir P); (bendera P, panah H); (kapak H, balok P)
-B: (kapak P, balok H); (bintang P, petir H); (bendera H, panah P)
-C: (bintang P, petir H); (bendera H, panah P); (kapak P, balok H)
-D: (bintang P, petir H); (bendera H, panah P); (balok P, kapak H)
-E: (bintang P, petir H tercermin); (bendera H, panah P); (kapak P, balok H)
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: C
 PEMBAHASAN: Aturan dari Gambar 1 ke Gambar 2:
 
@@ -1469,11 +1469,11 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya te
 [GAMBAR: img/721TH/tiu_figural_matriks_31.webp]
 
 Keterangan opsi: bentuk ditulis searah jarum jam mulai dari jari atas. H = hitam, P = putih.
-A: kapak P, bendera P, petir H, bintang H, panah H, balok P
-B: balok P, kapak H, bendera P, petir H, bintang H, panah H
-C: balok H, kapak H, bendera P, petir H, bintang H, panah H
-D: bendera H, petir H, bintang H, panah H, balok P, kapak H
-E: balok H, kapak H, bintang H, petir H, bendera P, panah H
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: C
 PEMBAHASAN: Baca setiap baris dari kiri ke kanan. Besar putaran roda tidak tetap, tetapi ditentukan oleh isi kotak sebelumnya.
 
@@ -1498,11 +1498,11 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya te
 [GAMBAR: img/721TH/tiu_figural_matriks_32.webp]
 
 Keterangan opsi: urutan posisi adalah kiri atas, kanan atas, kanan bawah, kiri bawah.
-A: kapak putih, bintang arsir, bendera putih, balok hitam
-B: kapak hitam, bintang putih, bendera arsir, balok putih
-C: kapak arsir, bintang putih, bendera hitam, balok putih
-D: bintang putih, kapak arsir, bendera putih, balok hitam
-E: kapak putih, bintang arsir, bendera putih, balok arsir
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: A
 PEMBAHASAN: Baca setiap baris dari kiri ke kanan. Bentuk dan warna bergerak dengan arah yang berbeda.
 
@@ -1523,11 +1523,11 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya te
 
 [GAMBAR: img/721TH/tiu_figural_matriks_33.webp]
 
-A: kincir $5$ lengan berlawanan arah jarum jam; petir kiri atas, bintang kanan atas, bendera kiri bawah
-B: kincir $7$ lengan searah jarum jam; petir kiri atas, bintang kanan atas, bendera kiri bawah
-C: kincir $7$ lengan berlawanan arah jarum jam; bintang kiri atas, bendera kanan bawah, petir kiri bawah
-D: kincir $7$ lengan berlawanan arah jarum jam; petir kiri atas, bintang kanan atas, bendera kiri bawah
-E: kincir $7$ lengan berlawanan arah jarum jam; bintang kiri atas, petir kanan atas, bendera kiri bawah
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: D
 PEMBAHASAN: Arah kincir dilihat dari lengkungan lengan, dari pusat ke ujung.
 
@@ -1544,11 +1544,11 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya te
 [GAMBAR: img/721TH/tiu_figural_matriks_34.webp]
 
 Keterangan opsi: juring dinomori $1$ sampai $6$ searah jarum jam, mulai dari juring atas.
-A: juring hitam $1,2,3,4,5,6$; pusat hitam
-B: juring hitam $1,3,4,5,6$; pusat hitam
-C: juring hitam $3,4,5,6$; pusat hitam
-D: juring hitam $1,2,3,4,5,6$; pusat arsir
-E: juring hitam $1,3,4,5,6$; pusat putih
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: B
 PEMBAHASAN: 
 1. **Juring:** kotak 1 digabung kotak 2 menghasilkan kotak 3. Juring yang hitam pada keduanya menjadi putih (saling menghapus), sedangkan yang hitam pada salah satu saja tetap hitam.
@@ -1565,11 +1565,11 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Kotak-kotak di dalamnya te
 
 [GAMBAR: img/721TH/tiu_figural_matriks_35.webp]
 
-A: $5$ bendera putih dan $3$ balok hitam
-B: $3$ bendera hitam dan $5$ balok putih
-C: $4$ bendera hitam dan $3$ balok putih
-D: $5$ bendera hitam dan $4$ balok putih
-E: $5$ bendera hitam dan $3$ balok putih
+A: Opsi A
+B: Opsi B
+C: Opsi C
+D: Opsi D
+E: Opsi E
 KUNCI: E
 PEMBAHASAN: Anggap bentuk **hitam bernilai positif** dan **putih bernilai negatif**. Kotak 1 ditambah kotak 2 sama dengan kotak 3, dihitung terpisah untuk bendera dan balok.
 
