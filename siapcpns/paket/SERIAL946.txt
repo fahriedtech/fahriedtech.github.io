@@ -1,0 +1,419 @@
+JUDUL: Drilling Figural Serial 1
+DURASI: 20
+IZINKAN_REVIEW: TRUE
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Mudah
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_01.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: E
+PEMBAHASAN:
+1. Urutan bangun bergeser satu posisi ke kiri (yang paling kiri pindah ke kanan).
+2. Bangun yang berada paling kiri selalu hitam.
+- Opsi A keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi B keliru: warna bangun ke-2 salah.
+- Opsi C keliru: urutan bangun ke-1 dan ke-2 tertukar.
+- Opsi D keliru: cermin bangun ke-1 salah.
+Jadi, jawabannya **E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Mudah
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_02.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: A
+PEMBAHASAN:
+1. Bintang pindah satu sudut searah jarum jam dan berputar 90° searah jarum jam.
+2. Titik tengah bertambah satu.
+- Opsi B keliru: posisi objek salah.
+- Opsi C keliru: objek tengah tercermin.
+- Opsi D keliru: arah objek tengah salah.
+- Opsi E keliru: jumlah titik salah.
+Jadi, jawabannya **A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Mudah
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_03.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: A
+PEMBAHASAN:
+1. Dua juring hitam bergeser satu posisi searah jarum jam.
+2. Panah tengah berputar 90° searah jarum jam.
+- Opsi B keliru: arah objek tengah salah.
+- Opsi C keliru: posisi juring hitam salah.
+- Opsi D keliru: objek tengah tercermin.
+- Opsi E keliru: posisi juring hitam salah.
+Jadi, jawabannya **A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Mudah
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_04.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: A
+PEMBAHASAN:
+1. Titik hitam pindah 1 posisi searah jarum jam.
+2. Titik putih pindah 2 posisi searah jarum jam.
+3. Bintang tetap.
+- Opsi B keliru: warna objek tengah salah.
+- Opsi C keliru: posisi titik hitam salah.
+- Opsi D keliru: arah objek tengah salah.
+- Opsi E keliru: posisi titik putih salah.
+Jadi, jawabannya **A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sedang
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_05.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: B
+PEMBAHASAN:
+1. Posisi ganjil bintang hitam, posisi genap bentuk L putih; keenam gambar membentuk dua deret selang-seling.
+2. Masing-masing bangun berputar 90° searah jarum jam setiap kemunculan.
+3. Titik: posisi ganjil 1, 2, 3; posisi genap 5, 4, 3.
+- Opsi A keliru: jumlah titik salah.
+- Opsi C keliru: objek tengah tercermin.
+- Opsi D keliru: arah objek tengah salah.
+- Opsi E keliru: warna objek tengah salah.
+Jadi, jawabannya **B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sedang
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_06.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: D
+PEMBAHASAN:
+1. Urutan bangun bergeser satu posisi ke kiri (yang paling kiri pindah ke kanan).
+2. Warna hitam berganti pemilik: petir → L → bangun berlekuk → berulang.
+- Opsi A keliru: cermin bangun ke-1 salah.
+- Opsi B keliru: warna bangun ke-2 salah.
+- Opsi C keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi E keliru: urutan bangun ke-1 dan ke-2 tertukar.
+Jadi, jawabannya **D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sedang
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_07.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: D
+PEMBAHASAN:
+1. Juring hitam bergeser 1 posisi searah jarum jam.
+2. Juring arsir bergeser 2 posisi berlawanan arah jarum jam.
+3. Panah berputar 45° searah jarum jam.
+- Opsi A keliru: objek tengah tercermin.
+- Opsi B keliru: posisi juring hitam salah.
+- Opsi C keliru: arah objek tengah salah.
+- Opsi E keliru: posisi juring hitam salah.
+Jadi, jawabannya **D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sedang
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_08.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: B
+PEMBAHASAN:
+1. Titik hitam pindah 1 posisi searah jarum jam; titik putih 1 posisi berlawanan arah jarum jam.
+2. Panah berputar 90° searah jarum jam.
+3. Warna panah berulang: hitam → putih → arsir.
+- Opsi A keliru: arah objek tengah salah.
+- Opsi C keliru: objek tengah tercermin.
+- Opsi D keliru: warna objek tengah salah.
+- Opsi E keliru: arah objek tengah salah.
+Jadi, jawabannya **B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Agak Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_09.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: B
+PEMBAHASAN:
+1. Urutan bangun bergeser satu posisi ke kiri (yang paling kiri pindah ke kanan).
+2. Posisi hitam bergeser satu ke kiri (kiri → kanan → tengah).
+3. Kotak garis (I, II, III) bergeser satu posisi ke kiri.
+- Opsi A keliru: urutan bangun ke-1 dan ke-2 tertukar.
+- Opsi C keliru: warna bangun ke-2 salah.
+- Opsi D keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi E keliru: cermin bangun ke-1 salah.
+Jadi, jawabannya **B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Agak Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_10.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: E
+PEMBAHASAN:
+1. Keempat bangun pindah satu kuadran searah jarum jam.
+2. Warna tiap bangun ikut berpindah bersamanya (bintang hitam, bangun berlekuk arsir).
+- Opsi A keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi B keliru: urutan bangun ke-1 dan ke-2 tertukar.
+- Opsi C keliru: urutan bangun ke-3 dan ke-4 tertukar.
+- Opsi D keliru: warna bangun ke-1 salah.
+Jadi, jawabannya **E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Agak Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_11.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: A
+PEMBAHASAN:
+1. Bintang pindah satu sudut berlawanan arah jarum jam dan berputar 90° berlawanan arah jarum jam.
+2. Bintang tercermin pada setiap gambar genap.
+3. Jumlah titik: +2 lalu −1 bergantian.
+- Opsi B keliru: posisi objek salah.
+- Opsi C keliru: objek tengah tercermin.
+- Opsi D keliru: jumlah titik salah.
+- Opsi E keliru: arah objek tengah salah.
+Jadi, jawabannya **A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Agak Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_12.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: C
+PEMBAHASAN:
+1. Dua juring hitam yang berseberangan bergeser 1, 2, 3, 4, 5 posisi searah jarum jam.
+2. Juring arsir bergeser 1 posisi berlawanan arah jarum jam.
+3. Objek tengah berputar 90° searah jarum jam.
+- Opsi A keliru: posisi juring hitam salah.
+- Opsi B keliru: objek tengah tercermin.
+- Opsi D keliru: arah objek tengah salah.
+- Opsi E keliru: posisi juring hitam salah.
+Jadi, jawabannya **C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_13.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: D
+PEMBAHASAN:
+1. Pertukaran posisi bergantian: bangun 1↔2, lalu 2↔3, dan seterusnya.
+2. Posisi hitam bergeser satu ke kanan.
+3. Kotak garis bergeser satu posisi ke kanan.
+- Opsi A keliru: cermin bangun ke-1 salah.
+- Opsi B keliru: warna bangun ke-2 salah.
+- Opsi C keliru: urutan bangun ke-1 dan ke-2 tertukar.
+- Opsi E keliru: urutan bangun ke-2 dan ke-3 tertukar.
+Jadi, jawabannya **D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_14.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: C
+PEMBAHASAN:
+1. Bangun pindah satu kuadran searah jarum jam.
+2. Pola warna berpindah satu kuadran berlawanan arah jarum jam, tidak mengikuti bangunnya.
+- Opsi A keliru: urutan bangun ke-3 dan ke-4 tertukar.
+- Opsi B keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi D keliru: warna bangun ke-1 salah.
+- Opsi E keliru: urutan bangun ke-1 dan ke-2 tertukar.
+Jadi, jawabannya **C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_15.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: C
+PEMBAHASAN:
+1. Titik hitam pindah 1, 2, 3, 4, 5 posisi searah jarum jam.
+2. Titik putih pindah 2 posisi berlawanan arah jarum jam.
+3. Objek tengah berputar 45° searah jarum jam dan warnanya berulang hitam → putih → arsir.
+- Opsi A keliru: warna objek tengah salah.
+- Opsi B keliru: arah objek tengah salah.
+- Opsi D keliru: posisi titik hitam salah.
+- Opsi E keliru: posisi titik putih salah.
+Jadi, jawabannya **C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_16.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: B
+PEMBAHASAN:
+1. Urutan bangun bergeser satu posisi ke kiri (yang paling kiri pindah ke kanan).
+2. Posisi hitam melompat dua posisi ke kanan.
+3. L berputar 90° searah jarum jam, petir 90° berlawanan arah jarum jam, bangun berlekuk tidak berputar.
+- Opsi A keliru: warna bangun ke-2 salah.
+- Opsi C keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi D keliru: urutan bangun ke-1 dan ke-2 tertukar.
+- Opsi E keliru: cermin bangun ke-1 salah.
+Jadi, jawabannya **B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sangat Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_17.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: D
+PEMBAHASAN:
+1. Pertukaran posisi bergantian: bangun 1↔2, lalu 2↔3, dan seterusnya.
+2. Posisi hitam bergeser satu ke kiri.
+3. Mahkota berputar 90° searah jarum jam, bangun berlekuk 90° berlawanan arah jarum jam.
+4. L tercermin bergantian.
+- Opsi A keliru: urutan bangun ke-1 dan ke-2 tertukar.
+- Opsi B keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi C keliru: warna bangun ke-2 salah.
+- Opsi E keliru: cermin bangun ke-1 salah.
+Jadi, jawabannya **D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sangat Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_18.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: E
+PEMBAHASAN:
+1. Bangun pindah satu kuadran berlawanan arah jarum jam.
+2. Pola warna berpindah satu kuadran searah jarum jam.
+3. Bintang berputar 90° searah jarum jam, mahkota 90° berlawanan arah jarum jam.
+- Opsi A keliru: urutan bangun ke-2 dan ke-3 tertukar.
+- Opsi B keliru: urutan bangun ke-1 dan ke-2 tertukar.
+- Opsi C keliru: urutan bangun ke-3 dan ke-4 tertukar.
+- Opsi D keliru: warna bangun ke-1 salah.
+Jadi, jawabannya **E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sangat Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_19.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: C
+PEMBAHASAN:
+1. Juring hitam pertama bergeser 1 posisi searah jarum jam; jaraknya ke juring hitam kedua bergantian 2 dan 3.
+2. Juring arsir pindah 1, 2, 3, 4, 5 posisi searah jarum jam.
+3. Panah berputar bergantian +135° dan −45°.
+- Opsi A keliru: objek tengah tercermin.
+- Opsi B keliru: posisi juring hitam salah.
+- Opsi D keliru: arah objek tengah salah.
+- Opsi E keliru: posisi juring hitam salah.
+Jadi, jawabannya **C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+TINGKAT: Sangat Sulit
+SOAL: Perhatikan rangkaian gambar berikut. Gambar yang **paling tepat** untuk melanjutkan serial adalah....
+[GAMBAR: img/SERIAL946/tiu_figural_serial_20.webp]
+A: gambar A
+B: gambar B
+C: gambar C
+D: gambar D
+E: gambar E
+KUNCI: E
+PEMBAHASAN:
+1. Titik hitam pindah 1, 2, 3, 4, 5 posisi searah jarum jam.
+2. Titik putih bergantian +3 dan −1 posisi.
+3. Panah berputar bergantian +135° dan −90°.
+4. Warna berulang hitam → putih → arsir; pencerminan berulang normal → cermin → cermin.
+- Opsi A keliru: posisi titik putih salah.
+- Opsi B keliru: arah objek tengah salah.
+- Opsi C keliru: posisi titik hitam salah.
+- Opsi D keliru: warna objek tengah salah.
+Jadi, jawabannya **E**.
