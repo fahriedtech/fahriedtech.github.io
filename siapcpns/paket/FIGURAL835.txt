@@ -6,7 +6,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_01.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_01.webp]
 
 A: Opsi A
 B: Opsi B
@@ -33,7 +33,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_02.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_02.webp]
 
 A: Opsi A
 B: Opsi B
@@ -60,7 +60,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_03.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_03.webp]
 
 A: Opsi A
 B: Opsi B
@@ -88,7 +88,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_04.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_04.webp]
 
 A: Opsi A
 B: Opsi B
@@ -115,7 +115,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_05.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_05.webp]
 
 A: Opsi A
 B: Opsi B
@@ -143,7 +143,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_06.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_06.webp]
 
 A: Opsi A
 B: Opsi B
@@ -171,7 +171,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_07.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_07.webp]
 
 A: Opsi A
 B: Opsi B
@@ -200,7 +200,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_08.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_08.webp]
 
 A: Opsi A
 B: Opsi B
@@ -228,7 +228,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_09.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_09.webp]
 
 A: Opsi A
 B: Opsi B
@@ -255,7 +255,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
 SOAL: Perhatikan rangkaian gambar berikut. Setiap gambar berubah dari gambar sebelumnya menurut aturan tertentu yang berlaku tetap. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_serial_10.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_serial_10.webp]
 
 A: Opsi A
 B: Opsi B
@@ -283,7 +283,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
 SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_matriks_11.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_matriks_11.webp]
 
 A: Opsi A
 B: Opsi B
@@ -311,7 +311,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
 SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_matriks_12.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_matriks_12.webp]
 
 A: Opsi A
 B: Opsi B
@@ -339,7 +339,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
 SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_matriks_13.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_matriks_13.webp]
 
 A: Opsi A
 B: Opsi B
@@ -367,7 +367,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
 SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_matriks_14.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_matriks_14.webp]
 
 A: Opsi A
 B: Opsi B
@@ -394,7 +394,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Matriks
 SOAL: Perhatikan matriks gambar berikut. Susunan gambar pada setiap baris dan kolom mengikuti aturan tertentu. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_matriks_15.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_matriks_15.webp]
 
 A: Opsi A
 B: Opsi B
@@ -422,7 +422,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_analogi_16.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_analogi_16.webp]
 
 A: Opsi A
 B: Opsi B
@@ -450,7 +450,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_analogi_17.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_analogi_17.webp]
 
 A: Opsi A
 B: Opsi B
@@ -475,7 +475,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_analogi_18.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_analogi_18.webp]
 
 A: Opsi A
 B: Opsi B
@@ -505,7 +505,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_analogi_19.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_analogi_19.webp]
 
 A: Opsi A
 B: Opsi B
@@ -533,7 +533,7 @@ KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan antargambar berikut. Gambar pertama berhubungan dengan gambar kedua sebagaimana gambar ketiga berhubungan dengan gambar yang belum diketahui. Gambar yang **paling tepat** untuk mengisi kotak bergaris putus-putus adalah....
 
-[GAMBAR: tiu_figural_analogi_20.webp]
+[GAMBAR: img/FIGURAL835/tiu_figural_analogi_20.webp]
 
 A: Opsi A
 B: Opsi B
