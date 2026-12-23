@@ -1,0 +1,1050 @@
+JUDUL: Drilling Tabel Deret
+DURASI: 30
+IZINKAN_REVIEW: true
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan hubungan bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $12$ | $15$ | $27$ |
+| $19$ | $14$ | $33$ |
+| $25$ | $18$ | $43$ |
+| $16$ | $28$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $40$
+B: $42$
+C: $44$
+D: $46$
+E: $48$
+KUNCI: C
+PEMBAHASAN: Cara paling mudah membaca tabel seperti ini adalah melirik posisi angka terbesar di setiap baris. Di sini angka paling besar selalu berada di Kolom 3 (paling kanan), jadi kemungkinan besar Kolom 3 adalah hasil gabungan dari Kolom 1 dan Kolom 2.
+
+Setelah dicoba dijumlahkan, ternyata polanya sederhana:
+$$ \text{Kolom 3} = \text{Kolom 1} + \text{Kolom 2} $$
+
+Mari kita cek satu per satu tiga baris pertama:
+- Baris 1: $12 + 15 = 27$ (cocok)
+- Baris 2: $19 + 14 = 33$ (cocok)
+- Baris 3: $25 + 18 = 43$ (cocok)
+
+Sekarang terapkan pola yang sama pada Baris 4:
+$$ ? = 16 + 28 = 44 $$
+
+Tips hitung cepat di kepala: pecah saja menjadi puluhan dan satuan, yaitu $(10 + 20) + (6 + 8) = 30 + 14 = 44$.
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$44$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati pola bilangan yang tersusun pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $45$ | $18$ | $27$ |
+| $62$ | $25$ | $37$ |
+| $54$ | $19$ | $35$ |
+| $73$ | $28$ | $?$ |
+
+Nilai yang **paling tepat** untuk mengisi sel bertanda $?$ adalah....
+A: $45$
+B: $47$
+C: $49$
+D: $51$
+E: $53$
+KUNCI: A
+PEMBAHASAN: Coba perhatikan ukuran angkanya. Di setiap baris, Kolom 1 (paling kiri) selalu paling besar, sedangkan Kolom 3 jauh lebih kecil daripada Kolom 1. Ini tanda bahwa kita perlu mencoba operasi pengurangan.
+
+Pola yang terbentuk adalah:
+$$ \text{Kolom 3} = \text{Kolom 1} - \text{Kolom 2} $$
+
+Mari kita pastikan pada tiga baris pertama:
+- Baris 1: $45 - 18 = 27$ (cocok)
+- Baris 2: $62 - 25 = 37$ (cocok)
+- Baris 3: $54 - 19 = 35$ (cocok)
+
+Gunakan pola yang sama untuk Baris 4:
+$$ ? = 73 - 28 = 45 $$
+
+Tips hitung cepat di kepala: karena $28$ sangat dekat dengan $30$, kurangi dulu dengan $30$ lalu kembalikan kelebihannya $2$, yaitu $73 - 30 + 2 = 43 + 2 = 45$.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$45$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan angka pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $12$ | $23$ | $15$ |
+| $19$ | $11$ | $20$ |
+| $24$ | $17$ | $9$ |
+| $14$ | $13$ | $?$ |
+
+Angka yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: $15$
+B: $17$
+C: $19$
+D: $21$
+E: $23$
+KUNCI: E
+PEMBAHASAN: Perhatikan hal menarik di tabel ini: angka paling besar berpindah-pindah tempat! Pada Baris 1 terbesar di tengah ($23$), pada Baris 2 di kanan ($20$), dan pada Baris 3 di kiri ($24$). Kalau menemukan tabel seperti ini, coba jumlahkan semua angka dalam satu baris.
+
+Ternyata, total setiap baris selalu sama:
+$$ \text{Kolom 1} + \text{Kolom 2} + \text{Kolom 3} = 50 $$
+
+Mari kita buktikan pada tiga baris pertama:
+- Baris 1: $12 + 23 + 15 = 50$ (cocok)
+- Baris 2: $19 + 11 + 20 = 50$ (cocok)
+- Baris 3: $24 + 17 + 9 = 50$ (cocok)
+
+Maka, jumlah Baris 4 juga harus $50$:
+$$ 14 + 13 + ? = 50 $$
+$$ 27 + ? = 50 $$
+$$ ? = 50 - 27 = 23 $$
+
+Jadi, angka yang tepat untuk menggantikan tanda $?$ adalah **$23$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati keteraturan bilangan pada tabel tiga kolom di bawah ini:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $5$ | $20$ | $11$ |
+| $9$ | $18$ | $17$ |
+| $13$ | $16$ | $23$ |
+| $17$ | $14$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel tersebut adalah....
+A: $27$
+B: $29$
+C: $31$
+D: $33$
+E: $35$
+KUNCI: B
+PEMBAHASAN: Pola tabel tidak selalu dibaca dari kiri ke kanan! Kadang justru lebih rapi kalau dibaca lurus dari atas ke bawah pada setiap kolom.
+
+Mari kita cek loncatan angka ke bawah di masing-masing kolom:
+- Kolom 1: dari $5 \to 9 \to 13 \to 17$ (selalu bertambah $4$)
+- Kolom 2: dari $20 \to 18 \to 16 \to 14$ (selalu berkurang $2$)
+- Kolom 3: dari $11 \to 17 \to 23 \to ?$ (selalu bertambah $6$)
+
+Cek lompatan pada Kolom 3:
+- Dari $11$ ke $17$: naik $6$
+- Dari $17$ ke $23$: naik $6$
+
+Artinya, untuk mendapatkan angka berikutnya tinggal tambahkan $6$ lagi:
+$$ ? = 23 + 6 = 29 $$
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$29$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $14$ | $31$ | $17$ |
+| $23$ | $38$ | $15$ |
+| $19$ | $45$ | $26$ |
+| $28$ | $?$ | $19$ |
+
+Nilai yang **paling tepat** untuk mengisi tanda $?$ pada tabel di atas adalah....
+A: $41$
+B: $43$
+C: $45$
+D: $47$
+E: $49$
+KUNCI: D
+PEMBAHASAN: Jangan terpaku mengira hasil hitungan selalu ditaruh di kolom paling kanan. Pada tabel ini, lihat posisi angka terbesar di tiga baris pertama: $31$, $38$, dan $45$ semuanya ada di **Kolom 2 (tengah)**.
+
+Artinya, Kolom 2 adalah hasil penjumlahan angka di kiri dan angka di kanan:
+$$ \text{Kolom 2} = \text{Kolom 1} + \text{Kolom 3} $$
+
+Mari kita cek tiga baris pertama:
+- Baris 1: $14 + 17 = 31$ (cocok)
+- Baris 2: $23 + 15 = 38$ (cocok)
+- Baris 3: $19 + 26 = 45$ (cocok)
+
+Sekarang hitung tanda $?$ di Baris 4:
+$$ ? = 28 + 19 = 47 $$
+
+Tips hitung cepat di kepala: karena $19$ hampir sama dengan $20$, hitung saja $28 + 20 = 48$, lalu kurangi $1$ menjadi $47$.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$47$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan hubungan bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $6$ | $7$ | $42$ |
+| $8$ | $5$ | $40$ |
+| $9$ | $6$ | $54$ |
+| $7$ | $8$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $54$
+B: $56$
+C: $58$
+D: $60$
+E: $62$
+KUNCI: B
+PEMBAHASAN: Coba bandingkan besar angka di Kolom 3 dengan Kolom 1 dan Kolom 2. Di Baris 1, jumlah $6 + 7$ hanya $13$, padahal Kolom 3 langsung melonjak jauh ke $42$. Kalau hasilnya melonjak besar seperti ini, hampir pasti polanya melibatkan **perkalian**, bukan penjumlahan biasa.
+
+Ternyata, polanya adalah perkalian langsung antara dua kolom pertama:
+$$ \text{Kolom 3} = \text{Kolom 1} \times \text{Kolom 2} $$
+
+Mari kita cek satu per satu tiga baris pertama:
+- Baris 1: $6 \times 7 = 42$ (cocok)
+- Baris 2: $8 \times 5 = 40$ (cocok)
+- Baris 3: $9 \times 6 = 54$ (cocok)
+
+Sekarang terapkan pola yang sama pada Baris 4:
+$$ ? = 7 \times 8 = 56 $$
+
+Tips hitung cepat kalau lupa perkalian $7 \times 8$: ingat saja angka kembar $7 \times 7 = 49$, lalu tambahkan $7$ sekali lagi sehingga menjadi $49 + 7 = 56$.
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$56$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati pola bilangan yang tersusun pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $42$ | $6$ | $7$ |
+| $45$ | $5$ | $9$ |
+| $64$ | $8$ | $8$ |
+| $84$ | $7$ | $?$ |
+
+Nilai yang **paling tepat** untuk mengisi sel bertanda $?$ pada tabel di atas adalah....
+A: $9$
+B: $10$
+C: $11$
+D: $12$
+E: $13$
+KUNCI: D
+PEMBAHASAN: Lihat ukuran angkanya terlebih dahulu. Kolom 1 berisi angka puluhan yang jauh lebih besar ($42, 45, 64, 84$), sedangkan Kolom 2 dan Kolom 3 berisi angka kecil satuan. Kalau ada angka besar yang "mengecil drastis", coba cek apakah Kolom 1 habis dibagi Kolom 2.
+
+Pola yang terbentuk adalah **pembagian langsung**:
+$$ \text{Kolom 3} = \text{Kolom 1} \div \text{Kolom 2} $$
+
+Mari kita buktikan pada tiga baris pertama:
+- Baris 1: $42 \div 6 = 7$ (cocok)
+- Baris 2: $45 \div 5 = 9$ (cocok)
+- Baris 3: $64 \div 8 = 8$ (cocok)
+
+Gunakan pola yang sama untuk Baris 4:
+$$ ? = 84 \div 7 = 12 $$
+
+Tips hitung cepat di kepala: pecah $84$ menjadi bagian yang gampang dibagi $7$, yaitu $70 + 14$. Bagi masing-masing dengan $7$: $70 \div 7 = 10$ dan $14 \div 7 = 2$, lalu jumlahkan $10 + 2 = 12$.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$12$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan angka pada tabel tiga kolom di bawah ini:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $4$ | $36$ | $9$ |
+| $7$ | $56$ | $8$ |
+| $8$ | $40$ | $5$ |
+| $9$ | $?$ | $7$ |
+
+Angka yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: $63$
+B: $65$
+C: $67$
+D: $69$
+E: $71$
+KUNCI: A
+PEMBAHASAN: Sama seperti soal penjumlahan sebelumnya, hasil perkalian juga tidak selalu ditaruh di kolom paling kanan. Pada tabel ini, angka paling besar di setiap baris ($36, 56,$ dan $40$) selalu berada di **Kolom 2 (tengah)** dan nilainya melonjak jauh dari dua angka di pinggirnya.
+
+Artinya, Kolom 2 adalah hasil perkalian angka di kiri dan angka di kanan:
+$$ \text{Kolom 2} = \text{Kolom 1} \times \text{Kolom 3} $$
+
+Mari kita cek tiga baris pertama:
+- Baris 1: $4 \times 9 = 36$ (cocok)
+- Baris 2: $7 \times 8 = 56$ (cocok)
+- Baris 3: $8 \times 5 = 40$ (cocok)
+
+Sekarang hitung tanda $?$ pada Baris 4:
+$$ ? = 9 \times 7 = 63 $$
+
+Tips cepat perkalian $9$: kalikan dulu dengan $10$, lalu kurangi angkanya sendiri satu kali, yaitu $(10 \times 7) - 7 = 70 - 7 = 63$.
+
+Jadi, angka yang tepat untuk menggantikan tanda $?$ adalah **$63$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati keteraturan bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $5$ | $8$ | $20$ |
+| $4$ | $7$ | $14$ |
+| $6$ | $9$ | $27$ |
+| $8$ | $9$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel tersebut adalah....
+A: $28$
+B: $30$
+C: $32$
+D: $34$
+E: $36$
+KUNCI: E
+PEMBAHASAN: Di Baris 1, kalau kita kalikan langsung $5 \times 8$ hasilnya $40$, sedangkan di Kolom 3 tertulis $20$ (tepat **setengahnya**!). Kalau menemukan hasil hitungan yang selalu tepat setengah dari perkalian dua angka pertama, berarti ada langkah **dibagi dua** setelah dikali.
+
+Polanya adalah:
+$$ \text{Kolom 3} = (\text{Kolom 1} \times \text{Kolom 2}) \div 2 $$
+
+Mari kita pastikan pada tiga baris pertama:
+- Baris 1: $(5 \times 8) \div 2 = 40 \div 2 = 20$ (cocok)
+- Baris 2: $(4 \times 7) \div 2 = 28 \div 2 = 14$ (cocok)
+- Baris 3: $(6 \times 9) \div 2 = 54 \div 2 = 27$ (cocok)
+
+Terapkan pola yang sama pada Baris 4:
+$$ ? = (8 \times 9) \div 2 = 72 \div 2 = 36 $$
+
+Tips hitung cepat agar angka tidak telanjur besar: **bagi dua dulu salah satu angka yang genap**, baru dikalikan! Pada Baris 4, angka $8$ bisa dibagi $2$ menjadi $4$, lalu kalikan $4 \times 9 = 36$. Lebih ringan di kepala, kan?
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$36$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $3$ | $80$ | $2$ |
+| $6$ | $40$ | $6$ |
+| $12$ | $20$ | $18$ |
+| $24$ | $10$ | $?$ |
+
+Nilai yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $48$
+B: $51$
+C: $54$
+D: $57$
+E: $60$
+KUNCI: C
+PEMBAHASAN: Kalau hubungan antarangka dari kiri ke kanan tampak tidak nyambung (lihat Baris 1: $3, 80, 2$, lalu Baris 3 berubah menjadi $12, 20, 18$), segera alihkan pandangan lurus **dari atas ke bawah** pada setiap kolom.
+
+Ternyata, tiap kolom punya pola kali atau bagi yang sangat rapi:
+- Kolom 1: $3 \rightarrow 6 \rightarrow 12 \rightarrow 24$ (selalu **dikali $2$**)
+- Kolom 2: $80 \rightarrow 40 \rightarrow 20 \rightarrow 10$ (selalu **dibagi $2$**)
+- Kolom 3: $2 \rightarrow 6 \rightarrow 18 \rightarrow ?$ (selalu **dikali $3$**)
+
+Cek pengali pada Kolom 3:
+- Dari $2$ ke $6$: dikali $3$ (karena $2 \times 3 = 6$)
+- Dari $6$ ke $18$: dikali $3$ (karena $6 \times 3 = 18$)
+
+Maka, untuk mendapatkan angka paling bawah di Kolom 3, kalikan $18$ dengan $3$:
+$$ ? = 18 \times 3 = 54 $$
+
+Tips hitung cepat di kepala: pecah $18$ menjadi $10 + 8$, lalu kalikan masing-masing dengan $3$, yaitu $(10 \times 3) + (8 \times 3) = 30 + 24 = 54$.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$54$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $11$ | $14$ | $30$ |
+| $18$ | $13$ | $36$ |
+| $9$ | $24$ | $38$ |
+| $15$ | $22$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $36$
+B: $38$
+C: $40$
+D: $42$
+E: $44$
+KUNCI: D
+PEMBAHASAN: Pertama, lihat angka terbesar di setiap baris: semuanya berada di Kolom 3 (paling kanan). Langkah awalnya, coba jumlahkan dulu Kolom 1 dan Kolom 2, lalu bandingkan hasilnya dengan Kolom 3:
+- Baris 1: $11 + 14 = 25$, padahal Kolom 3 bernilai $30$ (kurang $5$)
+- Baris 2: $18 + 13 = 31$, padahal Kolom 3 bernilai $36$ (kurang $5$)
+- Baris 3: $9 + 24 = 33$, padahal Kolom 3 bernilai $38$ (kurang $5$)
+
+Nah, kelihatan jelas bahwa setiap hasil penjumlahan selalu perlu **ditambah $5$** supaya sama dengan Kolom 3. Polanya adalah:
+$$ \text{Kolom 3} = (\text{Kolom 1} + \text{Kolom 2}) + 5 $$
+
+Sekarang terapkan pada Baris 4:
+$$ ? = (15 + 22) + 5 = 37 + 5 = 42 $$
+
+Tips agar tidak terjebak: kalau hanya berhenti di $15 + 22 = 37$, jawaban itu belum lengkap karena angka tambahan tetap ($+5$) belum ikut dihitung.
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$42$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati hubungan bilangan yang tersusun pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $16$ | $15$ | $27$ |
+| $23$ | $12$ | $31$ |
+| $14$ | $27$ | $37$ |
+| $21$ | $18$ | $?$ |
+
+Nilai yang **paling tepat** untuk mengisi sel bertanda $?$ adalah....
+A: $31$
+B: $35$
+C: $39$
+D: $43$
+E: $47$
+KUNCI: B
+PEMBAHASAN: Kolom 3 masih selalu sedikit lebih besar daripada angka terbesar di kiri dan tengah, tetapi tidak sebesar jumlah keduanya. Mari kita coba jumlahkan Kolom 1 dan Kolom 2, lalu lihat seberapa jauh selisihnya dengan Kolom 3:
+- Baris 1: $16 + 15 = 31$, sedangkan Kolom 3 bernilai $27$ (berlebih $4$)
+- Baris 2: $23 + 12 = 35$, sedangkan Kolom 3 bernilai $31$ (berlebih $4$)
+- Baris 3: $14 + 27 = 41$, sedangkan Kolom 3 bernilai $37$ (berlebih $4$)
+
+Karena hasil penjumlahan selalu lebih besar $4$ dari Kolom 3, artinya setiap baris menggunakan pengurang tetap sebesar $4$:
+$$ \text{Kolom 3} = (\text{Kolom 1} + \text{Kolom 2}) - 4 $$
+
+Terapkan pola yang sama pada Baris 4:
+$$ ? = (21 + 18) - 4 = 39 - 4 = 35 $$
+
+Hati-hati dengan opsi C ($39$): angka itu muncul kalau kamu lupa mengurangkan $4$ di langkah terakhir.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$35$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan angka pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $34$ | $15$ | $25$ |
+| $48$ | $21$ | $33$ |
+| $39$ | $24$ | $21$ |
+| $53$ | $27$ | $?$ |
+
+Angka yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: $24$
+B: $26$
+C: $28$
+D: $30$
+E: $32$
+KUNCI: E
+PEMBAHASAN: Di setiap baris, Kolom 1 (paling kiri) selalu paling besar, sedangkan Kolom 2 dan Kolom 3 jauh lebih kecil. Kalau cirinya seperti ini, jangan dijumlahkan dulu—coba kurangkan Kolom 1 dengan Kolom 2:
+- Baris 1: $34 - 15 = 19$, padahal Kolom 3 bernilai $25$ (kurang $6$)
+- Baris 2: $48 - 21 = 27$, padahal Kolom 3 bernilai $33$ (kurang $6$)
+- Baris 3: $39 - 24 = 15$, padahal Kolom 3 bernilai $21$ (kurang $6$)
+
+Selalu kurang $6$! Berarti pola lengkapnya adalah hasil pengurangan lalu **ditambah $6$**:
+$$ \text{Kolom 3} = (\text{Kolom 1} - \text{Kolom 2}) + 6 $$
+
+Sekarang hitung untuk Baris 4:
+$$ ? = (53 - 27) + 6 = 26 + 6 = 32 $$
+
+Tips hitung cepat di kepala: untuk menghitung $53 - 27$, kurangi dulu $53 - 30 = 23$, lalu kembalikan kelebihannya $3$ sehingga menjadi $26$. Setelah itu tambahkan $6$, dapatlah $32$. (Jangan terkecoh opsi B yaitu $26$ karena belum ditambah $6$.)
+
+Jadi, angka yang tepat untuk menggantikan tanda $?$ adalah **$32$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati keteraturan bilangan pada tabel tiga kolom di bawah ini:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $45$ | $19$ | $23$ |
+| $37$ | $15$ | $19$ |
+| $62$ | $29$ | $30$ |
+| $58$ | $24$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel tersebut adalah....
+A: $31$
+B: $34$
+C: $37$
+D: $40$
+E: $43$
+KUNCI: A
+PEMBAHASAN: Sama seperti soal sebelumnya, Kolom 1 selalu paling besar dibanding dua kolom lain. Mari kita cari dulu hasil pengurangan Kolom 1 oleh Kolom 2, lalu bandingkan dengan Kolom 3:
+- Baris 1: $45 - 19 = 26$, sedangkan Kolom 3 bernilai $23$ (lebih besar $3$)
+- Baris 2: $37 - 15 = 22$, sedangkan Kolom 3 bernilai $19$ (lebih besar $3$)
+- Baris 3: $62 - 29 = 33$, sedangkan Kolom 3 bernilai $30$ (lebih besar $3$)
+
+Terlihat konsisten: setiap hasil pengurangan selalu **dikurangi lagi dengan $3$** untuk mendapatkan Kolom 3. Polanya:
+$$ \text{Kolom 3} = (\text{Kolom 1} - \text{Kolom 2}) - 3 $$
+
+Terapkan pada Baris 4:
+$$ ? = (58 - 24) - 3 = 34 - 3 = 31 $$
+
+Waspadai dua pengecoh yang paling sering mengecoh pemula: opsi B ($34$) muncul jika lupa dikurangi $3$, sedangkan opsi C ($37$) muncul jika salah tanda menjadi ditambah $3$.
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$31$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $14$ | $16$ | $23$ |
+| $31$ | $20$ | $18$ |
+| $24$ | $19$ | $36$ |
+| $45$ | $?$ | $27$ |
+
+Nilai yang **paling tepat** untuk mengisi tanda $?$ pada tabel di atas adalah....
+A: $21$
+B: $23$
+C: $25$
+D: $27$
+E: $29$
+KUNCI: C
+PEMBAHASAN: Perhatikan bahwa tanda $?$ sekarang berada di **Kolom 2 (tengah)**, dan angka paling besar di dua kolom luar (Kolom 1 dan Kolom 3) selalu bergantian posisi—kadang di kanan ($23$, $36$), kadang di kiri ($31$). Kalau menghadapi pola seperti ini, cobalah hitung **selisihnya** (angka yang lebih besar dikurangi angka yang lebih kecil), lalu bandingkan dengan Kolom 2:
+- Baris 1: $23 - 14 = 9$, padahal Kolom 2 bernilai $16$ (kurang $7$)
+- Baris 2: $31 - 18 = 13$, padahal Kolom 2 bernilai $20$ (kurang $7$)
+- Baris 3: $36 - 24 = 12$, padahal Kolom 2 bernilai $19$ (kurang $7$)
+
+Ternyata selalu kurang $7$! Jadi polanya adalah selisih antara Kolom 1 dan Kolom 3, lalu **ditambah $7$**:
+$$ \text{Kolom 2} = (\text{angka besar} - \text{angka kecil dari Kolom 1 dan Kolom 3}) + 7 $$
+
+Sekarang terapkan pada Baris 4 (antara $45$ dan $27$, angka yang lebih besar adalah $45$):
+$$ ? = (45 - 27) + 7 = 18 + 7 = 25 $$
+
+Tips hitung cepat di kepala: pecah $18 + 7$ menjadi $(18 + 2) + 5 = 20 + 5 = 25$.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$25$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $7$ | $11$ | $25$ |
+| $12$ | $9$ | $33$ |
+| $8$ | $21$ | $37$ |
+| $15$ | $13$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $35$
+B: $37$
+C: $39$
+D: $41$
+E: $43$
+KUNCI: E
+PEMBAHASAN: Lihat dulu posisi angka terbesar di setiap baris: semuanya ada di Kolom 3 (paling kanan). Kalau kita coba jumlahkan biasa Kolom 1 dan Kolom 2, ternyata hasilnya masih kurang dari Kolom 3:
+- Baris 1: $7 + 11 = 18$, padahal Kolom 3 bernilai $25$ (kurang $7$ — sama persis dengan Kolom 1!)
+- Baris 2: $12 + 9 = 21$, padahal Kolom 3 bernilai $33$ (kurang $12$ — sama persis dengan Kolom 1!)
+- Baris 3: $8 + 21 = 29$, padahal Kolom 3 bernilai $37$ (kurang $8$ — sama persis dengan Kolom 1!)
+
+Karena selalu kurang sebesar Kolom 1 sendiri, artinya Kolom 1 dihitung **dua kali** lalu ditambah Kolom 2:
+$$ \text{Kolom 3} = (2 \times \text{Kolom 1}) + \text{Kolom 2} $$
+
+Mari kita pastikan pada tiga baris pertama:
+- Baris 1: $(2 \times 7) + 11 = 14 + 11 = 25$ (cocok)
+- Baris 2: $(2 \times 12) + 9 = 24 + 9 = 33$ (cocok)
+- Baris 3: $(2 \times 8) + 21 = 16 + 21 = 37$ (cocok)
+
+Sekarang terapkan pada Baris 4:
+$$ ? = (2 \times 15) + 13 = 30 + 13 = 43 $$
+
+Hati-hati dengan opsi D ($41$): angka itu muncul kalau kamu salah menggandakan Kolom 2 ($15 + 2 \times 13 = 41$), padahal yang dikali dua adalah Kolom 1.
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$43$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati hubungan bilangan yang tersusun pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $13$ | $6$ | $25$ |
+| $9$ | $11$ | $31$ |
+| $18$ | $8$ | $34$ |
+| $15$ | $13$ | $?$ |
+
+Nilai yang **paling tepat** untuk mengisi sel bertanda $?$ adalah....
+A: $37$
+B: $39$
+C: $41$
+D: $43$
+E: $45$
+KUNCI: C
+PEMBAHASAN: Angka terbesar tetap ada di Kolom 3, jadi kita cek dulu penjumlahan biasa Kolom 1 dan Kolom 2:
+- Baris 1: $13 + 6 = 19$, padahal Kolom 3 bernilai $25$ (kurang $6$ — persis sama dengan Kolom 2!)
+- Baris 2: $9 + 11 = 20$, padahal Kolom 3 bernilai $31$ (kurang $11$ — persis sama dengan Kolom 2!)
+- Baris 3: $18 + 8 = 26$, padahal Kolom 3 bernilai $34$ (kurang $8$ — persis sama dengan Kolom 2!)
+
+Nah, kali ini yang muncul dua kali adalah **Kolom 2 (kolom tengah)**. Jadi polanya:
+$$ \text{Kolom 3} = \text{Kolom 1} + (2 \times \text{Kolom 2}) $$
+
+Mari kita buktikan pada tiga baris pertama:
+- Baris 1: $13 + (2 \times 6) = 13 + 12 = 25$ (cocok)
+- Baris 2: $9 + (2 \times 11) = 9 + 22 = 31$ (cocok)
+- Baris 3: $18 + (2 \times 8) = 18 + 16 = 34$ (cocok)
+
+Sekarang hitung untuk Baris 4:
+$$ ? = 15 + (2 \times 13) = 15 + 26 = 41 $$
+
+Jangan tertukar dengan opsi D ($43$), karena $43$ adalah hasil jika kamu menggandakan Kolom 1 ($2 \times 15 + 13 = 43$). Selalu cek minimal dua baris untuk memastikan kolom mana yang dikali $2$.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$41$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan angka pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $14$ | $9$ | $19$ |
+| $18$ | $13$ | $23$ |
+| $11$ | $7$ | $15$ |
+| $21$ | $15$ | $?$ |
+
+Angka yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: $27$
+B: $30$
+C: $33$
+D: $36$
+E: $39$
+KUNCI: A
+PEMBAHASAN: Coba bandingkan Kolom 3 dengan hasil penjumlahan Kolom 1 dan Kolom 2: pada Baris 1, $14 + 9 = 23$, padahal Kolom 3 hanya $19$ (lebih kecil daripada jumlahnya, tetapi tetap lebih besar daripada $14$). Kalau hasilnya berada di tengah-tengah seperti ini, coba gandakan Kolom 1 dulu lalu kurangi Kolom 2:
+$$ \text{Kolom 3} = (2 \times \text{Kolom 1}) - \text{Kolom 2} $$
+
+Mari kita uji pada tiga baris pertama:
+- Baris 1: $(2 \times 14) - 9 = 28 - 9 = 19$ (cocok)
+- Baris 2: $(2 \times 18) - 13 = 36 - 13 = 23$ (cocok)
+- Baris 3: $(2 \times 11) - 7 = 22 - 7 = 15$ (cocok)
+
+Sekarang terapkan pada Baris 4:
+$$ ? = (2 \times 21) - 15 = 42 - 15 = 27 $$
+
+Tips hitung cepat di kepala: hitung $42 - 10 = 32$, lalu kurangi lagi $5$ sehingga menjadi $27$. (Opsi D yaitu $36$ adalah jebakan jika langsung menjumlahkan $21 + 15$.)
+
+Jadi, angka yang tepat untuk menggantikan tanda $?$ adalah **$27$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati keteraturan bilangan pada tabel tiga kolom di bawah ini:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $11$ | $27$ | $8$ |
+| $15$ | $39$ | $12$ |
+| $9$ | $31$ | $11$ |
+| $12$ | $?$ | $15$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel tersebut adalah....
+A: $33$
+B: $36$
+C: $39$
+D: $42$
+E: $45$
+KUNCI: D
+PEMBAHASAN: Perhatikan bahwa posisi angka terbesar selalu berada di **Kolom 2 (tengah)**, yaitu $27$, $39$, dan $31$. Artinya, Kolom 2 adalah hasil olahan dari Kolom 1 (kiri) dan Kolom 3 (kanan).
+
+Coba jumlahkan dulu kolom kiri dan kolom kanan, lalu lihat kekurangannya terhadap Kolom 2:
+- Baris 1: $11 + 8 = 19$, padahal Kolom 2 bernilai $27$ (kurang $8$ — sama persis dengan Kolom 3!)
+- Baris 2: $15 + 12 = 27$, padahal Kolom 2 bernilai $39$ (kurang $12$ — sama persis dengan Kolom 3!)
+- Baris 3: $9 + 11 = 20$, padahal Kolom 2 bernilai $31$ (kurang $11$ — sama persis dengan Kolom 3!)
+
+Jelas terlihat bahwa **Kolom 3** digandakan lalu ditambah Kolom 1:
+$$ \text{Kolom 2} = \text{Kolom 1} + (2 \times \text{Kolom 3}) $$
+
+Terapkan pola yang sama pada Baris 4:
+$$ ? = 12 + (2 \times 15) = 12 + 30 = 42 $$
+
+Hati-hati dengan opsi C ($39$): itu adalah jebakan bila kamu keliru menggandakan Kolom 1 ($2 \times 12 + 15 = 39$).
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$42$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $23$ | $9$ | $16$ |
+| $26$ | $12$ | $19$ |
+| $19$ | $11$ | $15$ |
+| $?$ | $13$ | $22$ |
+
+Nilai yang **paling tepat** untuk mengisi tanda $?$ pada tabel di atas adalah....
+A: $29$
+B: $31$
+C: $33$
+D: $35$
+E: $37$
+KUNCI: B
+PEMBAHASAN: Di tabel ini, angka paling besar selalu ada di **Kolom 1 (paling kiri)**, yaitu $23$, $26$, dan $19$. Jadi Kolom 1 merupakan hasil gabungan dari Kolom 2 dan Kolom 3.
+
+Coba kita cek: kalau Kolom 2 dan Kolom 3 langsung dijumlahkan pada Baris 1 ($9 + 16 = 25$), hasilnya terlalu besar dibanding $23$, tetapi tidak terlalu jauh. Coba kalikan $2$ angka yang lebih besar di kanan (Kolom 3), lalu kurangi dengan Kolom 2:
+$$ \text{Kolom 1} = (2 \times \text{Kolom 3}) - \text{Kolom 2} $$
+
+Mari kita uji pada tiga baris pertama:
+- Baris 1: $(2 \times 16) - 9 = 32 - 9 = 23$ (cocok)
+- Baris 2: $(2 \times 19) - 12 = 38 - 12 = 26$ (cocok)
+- Baris 3: $(2 \times 15) - 11 = 30 - 11 = 19$ (cocok)
+
+Sekarang gunakan pola yang sama untuk Baris 4:
+$$ ? = (2 \times 22) - 13 = 44 - 13 = 31 $$
+
+Catatan tambahan yang menyenangkan: pola ini juga bisa dicek balik lewat penjumlahan, yaitu $\text{Kolom 1} + \text{Kolom 2} = 2 \times \text{Kolom 3}$. Cek di Baris 4: $31 + 13 = 44$, dan $2 \times 22$ juga $44$! (Jangan terjebak opsi D yaitu $35$ yang berasal dari $13 + 22$.)
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$31$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $17$ | $14$ | $31$ |
+| $24$ | $19$ | $43$ |
+| $15$ | $27$ | $42$ |
+| $?$ | $23$ | $52$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $29$
+B: $31$
+C: $33$
+D: $35$
+E: $37$
+KUNCI: A
+PEMBAHASAN: Meskipun tanda $?$ berada di Kolom 1 (paling kiri), tetap lihat dulu tiga baris pertama yang angkanya lengkap. Angka paling besar selalu ada di Kolom 3 (kanan), jadi kita cek penjumlahan dari kiri ke kanan:
+- Baris 1: $17 + 14 = 31$ (cocok)
+- Baris 2: $24 + 19 = 43$ (cocok)
+- Baris 3: $15 + 27 = 42$ (cocok)
+
+Artinya, polanya adalah:
+$$ \text{Kolom 1} + \text{Kolom 2} = \text{Kolom 3} $$
+
+Sekarang masukkan angka Baris 4, lalu hitung mundur (lawan dari penjumlahan adalah pengurangan):
+$$ ? + 23 = 52 $$
+$$ ? = 52 - 23 = 29 $$
+
+Cek balik agar 100% yakin: $29 + 23 = 52$ (pas!).
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$29$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati hubungan bilangan yang tersusun pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $54$ | $18$ | $36$ |
+| $47$ | $23$ | $24$ |
+| $65$ | $27$ | $38$ |
+| $71$ | $?$ | $43$ |
+
+Nilai yang **paling tepat** untuk mengisi sel bertanda $?$ adalah....
+A: $22$
+B: $24$
+C: $26$
+D: $28$
+E: $30$
+KUNCI: D
+PEMBAHASAN: Amati dulu tiga baris pertama yang sudah lengkap. Kolom 1 (paling kiri) selalu paling besar, sedangkan Kolom 3 jauh lebih kecil daripada Kolom 1. Coba cek operasi pengurangan:
+- Baris 1: $54 - 18 = 36$ (cocok)
+- Baris 2: $47 - 23 = 24$ (cocok)
+- Baris 3: $65 - 27 = 38$ (cocok)
+
+Polanya jelas:
+$$ \text{Kolom 1} - \text{Kolom 2} = \text{Kolom 3} $$
+
+Pada Baris 4, yang hilang adalah Kolom 2 (angka pengurangnya):
+$$ 71 - ? = 43 $$
+
+Bayangkan kalimat sederhananya: *"71 dikurangi berapa supaya sisanya 43?"* Jawabannya tinggal mencari selisih $71$ dan $43$:
+$$ ? = 71 - 43 = 28 $$
+
+Cek balik: $71 - 28 = 43$ (cocok!).
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$28$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan angka pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $6$ | $8$ | $48$ |
+| $9$ | $7$ | $63$ |
+| $8$ | $?$ | $72$ |
+| $12$ | $5$ | $60$ |
+
+Angka yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: $8$
+B: $9$
+C: $10$
+D: $11$
+E: $12$
+KUNCI: B
+PEMBAHASAN: Jangan kaget kalau tanda $?$ tiba-tiba muncul di tengah tabel (Baris 3), bukan di baris terakhir. Lewati dulu Baris 3, lalu perhatikan tiga baris lain yang angkanya lengkap (Baris 1, Baris 2, dan Baris 4).
+
+Terlihat angka di Kolom 3 melonjak jauh lebih besar daripada dua kolom lainnya—ini ciri khas perkalian:
+- Baris 1: $6 \times 8 = 48$ (cocok)
+- Baris 2: $9 \times 7 = 63$ (cocok)
+- Baris 4: $12 \times 5 = 60$ (cocok)
+
+Jadi polanya adalah:
+$$ \text{Kolom 1} \times \text{Kolom 2} = \text{Kolom 3} $$
+
+Sekarang kembali ke Baris 3 dan hitung mundur memakai pembagian (lawan dari perkalian):
+$$ 8 \times ? = 72 $$
+$$ ? = 72 \div 8 = 9 $$
+
+Cek balik: $8 \times 9 = 72$ (tepat!).
+
+Jadi, angka yang tepat untuk menggantikan tanda $?$ adalah **$9$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati keteraturan bilangan pada tabel tiga kolom di bawah ini:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $12$ | $15$ | $31$ |
+| $19$ | $14$ | $37$ |
+| $?$ | $18$ | $45$ |
+| $25$ | $13$ | $42$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel tersebut adalah....
+A: $15$
+B: $17$
+C: $19$
+D: $21$
+E: $23$
+KUNCI: E
+PEMBAHASAN: Pertama, fokus ke tiga baris yang sudah lengkap (Baris 1, Baris 2, dan Baris 4). Coba jumlahkan Kolom 1 dan Kolom 2, lalu bandingkan dengan Kolom 3:
+- Baris 1: $12 + 15 = 27$, padahal Kolom 3 bernilai $31$ (kurang $4$)
+- Baris 2: $19 + 14 = 33$, padahal Kolom 3 bernilai $37$ (kurang $4$)
+- Baris 4: $25 + 13 = 38$, padahal Kolom 3 bernilai $42$ (kurang $4$)
+
+Ternyata setiap baris selalu menggunakan tambahan tetap $+4$:
+$$ \text{Kolom 1} + \text{Kolom 2} + 4 = \text{Kolom 3} $$
+
+Sekarang terapkan pada Baris 3:
+$$ ? + 18 + 4 = 45 $$
+
+Cara termudah untuk pemula: gabungkan dulu angka yang sudah diketahui di sisi kiri ($18 + 4 = 22$), baru hitung mundur dengan pengurangan:
+$$ ? + 22 = 45 $$
+$$ ? = 45 - 22 = 23 $$
+
+Cek balik: $(23 + 18) + 4 = 41 + 4 = 45$ (cocok!).
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$23$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $9$ | $13$ | $31$ |
+| $14$ | $11$ | $39$ |
+| $8$ | $19$ | $35$ |
+| $?$ | $17$ | $49$ |
+
+Nilai yang **paling tepat** untuk mengisi tanda $?$ pada tabel di atas adalah....
+A: $12$
+B: $14$
+C: $16$
+D: $18$
+E: $20$
+KUNCI: C
+PEMBAHASAN: Cek dulu tiga baris pertama yang lengkap. Kalau Kolom 1 dan Kolom 2 langsung dijumlahkan:
+- Baris 1: $9 + 13 = 22$, padahal Kolom 3 bernilai $31$ (kurang $9$ — sama persis dengan Kolom 1!)
+- Baris 2: $14 + 11 = 25$, padahal Kolom 3 bernilai $39$ (kurang $14$ — sama persis dengan Kolom 1!)
+- Baris 3: $8 + 19 = 27$, padahal Kolom 3 bernilai $35$ (kurang $8$ — sama persis dengan Kolom 1!)
+
+Berarti polanya adalah Kolom 1 dikali $2$, lalu ditambah Kolom 2:
+$$ (2 \times \text{Kolom 1}) + \text{Kolom 2} = \text{Kolom 3} $$
+
+Sekarang hitung mundur pada Baris 4 secara bertahap (lepas satu per satu dari luar):
+$$ (2 \times ?) + 17 = 49 $$
+
+1. Buang dulu $+17$ dengan mengurangkan $49 - 17$:
+$$ 2 \times ? = 49 - 17 = 32 $$
+
+2. Karena $2$ dikali $?$ hasilnya $32$, bagi $32$ dengan $2$:
+$$ ? = 32 \div 2 = 16 $$
+
+Cek balik: $(2 \times 16) + 17 = 32 + 17 = 49$ (tepat!).
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$16$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $12$ | $20$ | $16$ |
+| $27$ | $15$ | $21$ |
+| $14$ | $32$ | $23$ |
+| $38$ | $18$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $26$
+B: $28$
+C: $30$
+D: $32$
+E: $34$
+KUNCI: B
+PEMBAHASAN: Coba perhatikan besar angka di Kolom 3 pada tiga baris pertama: $16$ ada di antara $12$ dan $20$; $21$ ada di antara $27$ dan $15$; serta $23$ ada di antara $14$ dan $32$. Kalau angka di Kolom 3 selalu berada **di tengah-tengah** Kolom 1 dan Kolom 2, langsung curigai pola **rata-rata** (dijumlahkan lalu dibagi $2$).
+
+Polanya adalah:
+$$ \text{Kolom 3} = (\text{Kolom 1} + \text{Kolom 2}) \div 2 $$
+
+Mari kita buktikan pada tiga baris pertama:
+- Baris 1: $(12 + 20) \div 2 = 32 \div 2 = 16$ (cocok)
+- Baris 2: $(27 + 15) \div 2 = 42 \div 2 = 21$ (cocok)
+- Baris 3: $(14 + 32) \div 2 = 46 \div 2 = 23$ (cocok)
+
+Sekarang terapkan pada Baris 4:
+$$ ? = (38 + 18) \div 2 = 56 \div 2 = 28 $$
+
+Cara cepat mengeceknya: jarak dari $18$ ke $28$ adalah $10$, dan jarak dari $28$ ke $38$ juga $10$—artinya $28$ benar-benar pas di tengah!
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$28$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati hubungan bilangan yang tersusun pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $3$ | $7$ | $16$ |
+| $5$ | $8$ | $33$ |
+| $4$ | $11$ | $27$ |
+| $6$ | $9$ | $?$ |
+
+Nilai yang **paling tepat** untuk mengisi sel bertanda $?$ adalah....
+A: $37$
+B: $39$
+C: $41$
+D: $43$
+E: $45$
+KUNCI: E
+PEMBAHASAN: Perhatikan petunjuk menarik di tabel ini: angka di Kolom 1 selalu kecil ($3, 5, 4, 6$), tetapi ketika Kolom 1 naik sedikit dari $3$ ke $5$, Kolom 3 langsung melonjak drastis dari $16$ ke $33$.
+
+Coba kita kurangi dulu Kolom 3 dengan Kolom 2 untuk melihat "sumbangan" dari Kolom 1:
+- Baris 1: $16 - 7 = 9$, padahal Kolom 1 bernilai $3$ ($3 \times 3 = 9$)
+- Baris 2: $33 - 8 = 25$, padahal Kolom 1 bernilai $5$ ($5 \times 5 = 25$)
+- Baris 3: $27 - 11 = 16$, padahal Kolom 1 bernilai $4$ ($4 \times 4 = 16$)
+
+Nah, langsung kelihatan! Kolom 1 selalu **dikuadratkan** (dikalikan dengan dirinya sendiri), lalu ditambah Kolom 2:
+$$ \text{Kolom 3} = \text{Kolom 1}^2 + \text{Kolom 2} $$
+
+Terapkan pola yang sama pada Baris 4:
+$$ ? = 6^2 + 9 = (6 \times 6) + 9 = 36 + 9 = 45 $$
+
+Tips latihan: biasakan menghafal kuadrat angka kecil $1^2$ sampai $10^2$ ($1, 4, 9, 16, 25, 36, 49, 64, 81, 100$) karena sangat sering muncul di soal TIU.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$45$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan susunan angka pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $4$ | $6$ | $27$ |
+| $7$ | $5$ | $38$ |
+| $3$ | $9$ | $30$ |
+| $8$ | $6$ | $?$ |
+
+Angka yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: $45$
+B: $48$
+C: $51$
+D: $54$
+E: $57$
+KUNCI: C
+PEMBAHASAN: Kolom 3 jauh lebih besar daripada hasil penjumlahan biasa ($4 + 6 = 10$, masih jauh dari $27$), jadi langkah wajar berikutnya adalah mencoba **perkalian** antara Kolom 1 dan Kolom 2, lalu lihat selisihnya dengan Kolom 3:
+- Baris 1: $4 \times 6 = 24$, padahal Kolom 3 bernilai $27$ (kurang $3$)
+- Baris 2: $7 \times 5 = 35$, padahal Kolom 3 bernilai $38$ (kurang $3$)
+- Baris 3: $3 \times 9 = 27$, padahal Kolom 3 bernilai $30$ (kurang $3$)
+
+Selalu kurang $3$ secara konsisten! Jadi polanya adalah hasil perkalian lalu **ditambah $3$**:
+$$ \text{Kolom 3} = (\text{Kolom 1} \times \text{Kolom 2}) + 3 $$
+
+Sekarang hitung untuk Baris 4:
+$$ ? = (8 \times 6) + 3 = 48 + 3 = 51 $$
+
+Hati-hati dengan opsi B ($48$): angka itu adalah jebakan kalau kamu lupa menambahkan $3$ setelah mengalikan $8 \times 6$.
+
+Jadi, angka yang tepat untuk menggantikan tanda $?$ adalah **$51$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Amati keteraturan bilangan pada tabel tiga kolom di bawah ini:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $6$ | $9$ | $30$ |
+| $11$ | $7$ | $36$ |
+| $8$ | $15$ | $46$ |
+| $13$ | $9$ | $?$ |
+
+Bilangan yang **paling tepat** untuk menggantikan tanda $?$ pada tabel tersebut adalah....
+A: $44$
+B: $46$
+C: $48$
+D: $50$
+E: $52$
+KUNCI: A
+PEMBAHASAN: Coba jumlahkan dulu Kolom 1 dan Kolom 2 di tiga baris pertama, lalu bandingkan hasilnya dengan Kolom 3:
+- Baris 1: $6 + 9 = 15$, sedangkan Kolom 3 bernilai $30$ (tepat $2 \times 15$)
+- Baris 2: $11 + 7 = 18$, sedangkan Kolom 3 bernilai $36$ (tepat $2 \times 18$)
+- Baris 3: $8 + 15 = 23$, sedangkan Kolom 3 bernilai $46$ (tepat $2 \times 23$)
+
+Ternyata semua hasil penjumlahan selalu **digandakan (dikali $2$)** untuk menghasilkan Kolom 3:
+$$ \text{Kolom 3} = 2 \times (\text{Kolom 1} + \text{Kolom 2}) $$
+
+Sekarang terapkan pola yang sama pada Baris 4:
+$$ ? = 2 \times (13 + 9) = 2 \times 22 = 44 $$
+
+Tips hitung cepat: jumlahkan dulu di dalam kurung ($13 + 9 = 22$), baru gandakan ($22 + 22 = 44$).
+
+Jadi, bilangan yang tepat untuk menggantikan tanda $?$ adalah **$44$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $24$ | $4$ | $10$ |
+| $35$ | $5$ | $11$ |
+| $36$ | $3$ | $16$ |
+| $48$ | $6$ | $?$ |
+
+Nilai yang **paling tepat** untuk mengisi tanda $?$ pada tabel di atas adalah....
+A: $6$
+B: $8$
+C: $10$
+D: $12$
+E: $14$
+KUNCI: D
+PEMBAHASAN: Lihat ciri khas yang langsung mencolok pada Kolom 1 dan Kolom 2: semua angka di Kolom 1 **habis dibagi tanpa sisa** oleh angka di Kolom 2 ($24$ habis dibagi $4$, $35$ habis dibagi $5$, $36$ habis dibagi $3$, dan $48$ habis dibagi $6$).
+
+Mari kita bagi dulu Kolom 1 dengan Kolom 2, lalu bandingkan dengan Kolom 3:
+- Baris 1: $24 \div 4 = 6$, padahal Kolom 3 bernilai $10$ (kurang $4$)
+- Baris 2: $35 \div 5 = 7$, padahal Kolom 3 bernilai $11$ (kurang $4$)
+- Baris 3: $36 \div 3 = 12$, padahal Kolom 3 bernilai $16$ (kurang $4$)
+
+Terlihat rapi sekali: hasil pembagian selalu **ditambah $4$** untuk mendapatkan Kolom 3:
+$$ \text{Kolom 3} = (\text{Kolom 1} \div \text{Kolom 2}) + 4 $$
+
+Sekarang terapkan pada Baris 4:
+$$ ? = (48 \div 6) + 4 = 8 + 4 = 12 $$
+
+Waspadai opsi B ($8$): itu hasil dari $48 \div 6$ saja sebelum ditambah angka tetap $4$.
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$12$**.
