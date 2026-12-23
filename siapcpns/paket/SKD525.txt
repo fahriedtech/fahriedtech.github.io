@@ -1,4 +1,6 @@
-
+JUDUL: Try Out Akbar SKD CPNS Paket 7
+DURASI: 100
+IZINKAN_REVIEW: TRUE
 ===
 KATEGORI: TWK
 SUB_KATEGORI: Nasionalisme
@@ -1619,392 +1621,158 @@ Jadi, kombinasi pembelian yang paling hemat dan memenuhi seluruh syarat adalah *
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan transformasi gambar berikut (Gambar 1 berubah menjadi Gambar 2, terapkan pola transformasi yang sama pada Gambar 3 untuk memperoleh Gambar 4):
+SOAL: Gambar 1 berubah menjadi Gambar 2. Dengan pola yang sama, Gambar 3 berubah menjadi ....
 
-[GAMBAR: figural_27.webp]
+[GAMBAR: img/SKD525/figural_27.webp]
 
-Spesifikasi komponen visual pada stimulus:
-
-- **Gambar 1:** Segitiga sama sisi besar berwarna putih memuat $2$ lingkaran kecil hitam di dalamnya, serta $1$ panah lurus di sisi kanan yang menunjuk ke atas ($0^\circ$).
-- **Gambar 2:** Persegi besar berwarna hitam memuat $3$ lingkaran kecil putih di dalamnya, serta $1$ panah lurus di sisi bawah yang menunjuk ke kanan ($90^\circ$).
-- **Gambar 3:** Segilima beraturan besar berwarna hitam memuat $3$ belah ketupat kecil putih di dalamnya, serta $1$ panah lurus di sisi bawah yang menunjuk ke kanan ($90^\circ$).
-
-Berdasarkan pola perubahan tersebut, gambar yang **paling tepat** untuk menggantikan tanda $?$ pada Gambar 4 adalah....
-A: segienam putih, 4 belah ketupat hitam, panah di sisi kiri menunjuk ke atas
-B: segienam putih, 4 belah ketupat hitam, panah di sisi kiri menunjuk ke bawah
-C: segienam putih, 4 belah ketupat putih, panah di sisi kiri menunjuk ke bawah
-D: segienam hitam, 4 belah ketupat hitam, panah di sisi kiri menunjuk ke bawah
-E: segienam putih, 3 belah ketupat hitam, panah di sisi kiri menunjuk ke bawah
+A: pusaran 6 bilah putih, 4 ikon L hitam, ujung panah di kiri menunjuk ke atas
+B: pusaran 6 bilah putih, 4 ikon L hitam, ujung panah di kiri menunjuk ke bawah
+C: pusaran 6 bilah putih, 4 ikon L putih, ujung panah di kiri menunjuk ke bawah
+D: pusaran 6 bilah hitam, 4 ikon L hitam, ujung panah di kiri menunjuk ke bawah
+E: pusaran 6 bilah putih, 3 ikon L hitam, ujung panah di kiri menunjuk ke bawah
 KUNCI: B
-PEMBAHASAN: Uraikan tiga aturan transformasi yang bekerja secara simultan dari Gambar 1 menuju Gambar 2, lalu terapkan satu per satu pada Gambar 3:
-
-1. **Aturan Bangun Utama (Jumlah Sisi & Inversi Warna):**
-- Pada pasangan pertama: Segitiga ($3$ sisi, putih) $\to$ Persegi ($4$ sisi, hitam). Artinya, jumlah sisi bertambah $+1$ dan warna isian berbalik (putih $\leftrightarrow$ hitam).
-- Penerapan pada Gambar 3: Segilima ($5$ sisi, hitam) berubah menjadi **segienam beraturan ($6$ sisi) berwarna putih**. (Opsi D gugur karena tetap hitam).
-
-2. **Aturan Elemen Kecil di Dalam (Jumlah & Inversi Warna):**
-- Pada pasangan pertama: $2$ lingkaran hitam $\to$ $3$ lingkaran putih. Artinya, bentuk elemen kecil tetap, jumlahnya bertambah $+1$, dan warnanya berbalik (hitam $\leftrightarrow$ putih).
-- Penerapan pada Gambar 3: $3$ belah ketupat putih berubah menjadi **$4$ belah ketupat hitam**. (Opsi C gugur karena warnanya tetap putih; Opsi E gugur karena jumlahnya tetap $3$).
-
-3. **Aturan Panah Eksternal (Rotasi $90^\circ$ Searah Jarum Jam):**
-- Pada pasangan pertama: posisi sisi kanan bergeser $90^\circ$ searah jarum jam ke sisi bawah, dan arah mata panah ikut berotasi $90^\circ$ searah jarum jam dari atas ($0^\circ$) menjadi ke kanan ($90^\circ$).
-- Penerapan pada Gambar 3: posisi sisi bawah bergeser $90^\circ$ searah jarum jam ke **sisi kiri**, dan arah mata panah berotasi $90^\circ$ searah jarum jam dari kanan ($90^\circ$) menjadi menunjuk ke **bawah ($180^\circ$)**. (Opsi A gugur karena panah menunjuk ke atas).
-
-Jadi, gambar yang paling tepat untuk menggantikan tanda $?$ adalah **segienam putih, 4 belah ketupat hitam, panah di sisi kiri menunjuk ke bawah**.
+PEMBAHASAN:
+1. Bilah pusaran bertambah 1 dan warnanya berbalik: 5 hitam menjadi 6 putih.
+2. Ikon dalam bertambah 1 dan warnanya berbalik: 3 L putih menjadi 4 L hitam.
+3. Posisi dan arah ujung panah berputar 90° searah jarum jam: dari bawah ke kiri, arah kanan menjadi bawah.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan transformasi gambar berikut (Gambar 1 berubah menjadi Gambar 2, terapkan pola transformasi yang sama pada Gambar 3 untuk memperoleh Gambar 4):
+SOAL: Gambar 1 berubah menjadi Gambar 2. Dengan pola yang sama, Gambar 3 berubah menjadi ....
 
-[GAMBAR: figural_28.webp]
+[GAMBAR: img/SKD525/figural_28.webp]
 
-Spesifikasi komponen visual pada stimulus:
-
-- **Gambar 1:** Persegi besar berarsir miring memuat lingkaran kecil polos (putih) di dalamnya, disertai titik hitam di sudut kiri atas bingkai luar dan garis pendek menjulur dari sisi kanan.
-- **Gambar 2:** Lingkaran besar polos (putih) memuat persegi kecil berarsir miring di dalamnya, disertai titik hitam di sudut kanan atas bingkai luar dan garis pendek menjulur dari sisi kiri.
-- **Gambar 3:** Belah ketupat besar polos (putih) memuat segitiga kecil berarsir vertikal di dalamnya, disertai titik hitam di sudut kanan bawah bingkai luar dan garis pendek menjulur dari sisi kiri.
-
-Berdasarkan pola perubahan tersebut, gambar yang **paling tepat** untuk menggantikan tanda $?$ pada Gambar 4 adalah....
-A: segitiga besar polos memuat belah ketupat kecil berarsir vertikal, titik di kiri bawah, garis di sisi kanan
-B: segitiga besar berarsir vertikal memuat belah ketupat kecil polos, titik di kiri atas, garis di sisi kanan
-C: segitiga besar berarsir vertikal memuat belah ketupat kecil polos, titik di kiri bawah, garis di sisi kiri
-D: belah ketupat besar berarsir vertikal memuat segitiga kecil polos, titik di kiri bawah, garis di sisi kanan
-E: segitiga besar berarsir vertikal memuat belah ketupat kecil polos, titik di kiri bawah, garis di sisi kanan
+A: serpihan besar polos berisi gerigi berarsir, titik kiri bawah, garis kanan
+B: serpihan besar berarsir berisi gerigi polos, titik kiri atas, garis kanan
+C: serpihan besar berarsir berisi gerigi polos, titik kiri bawah, garis kiri
+D: gerigi besar berarsir berisi serpihan polos, titik kiri bawah, garis kanan
+E: serpihan besar berarsir berisi gerigi polos, titik kiri bawah, garis kanan
 KUNCI: E
-PEMBAHASAN: Identifikasi ketiga aturan transformasi simultan dari Gambar 1 ke Gambar 2 secara cermat:
-
-1. **Aturan Pertukaran Posisi & Ukuran (Luar $\leftrightarrow$ Dalam):**
-- Pada pasangan pertama: persegi (luar) mengecil masuk ke dalam, sedangkan lingkaran (dalam) membesar membungkus di luar.
-- Penerapan pada Gambar 3: belah ketupat (luar) masuk ke dalam sebagai bangun kecil, sedangkan segitiga (dalam) membesar menjadi bangun luar. Maka diperoleh **segitiga besar memuat belah ketupat kecil**. (Opsi D gugur karena tidak menukar bentuk luar-dalam).
-
-2. **Aturan Pelestarian Arsiran Melekat pada Bentuk:**
-- Pada pasangan pertama: arsiran garis miring tetap melekat pada persegi (bukan menetap di bangun luar), dan sifat polos tetap melekat pada lingkaran.
-- Penerapan pada Gambar 3: arsiran vertikal tetap melekat pada **segitiga** (kini di luar), sedangkan sifat polos tetap melekat pada **belah ketupat** (kini di dalam). (Opsi A gugur karena membiarkan arsiran tertinggal di bagian dalam).
-
-3. **Aturan Pencerminan Horizontal (Terhadap Sumbu Vertikal):**
-- Pada pasangan pertama: penanda di sisi kiri berpindah ke sisi kanan dan sebaliknya (titik kiri atas $\to$ kanan atas; garis sisi kanan $\to$ sisi kiri), sedangkan posisi atas–bawah tidak berubah.
-- Penerapan pada Gambar 3: titik hitam di sudut kanan bawah dicerminkan mendatar menjadi di sudut **kiri bawah**, dan garis pendek di sisi kiri dicerminkan mendatar menjadi di **sisi kanan**. (Opsi B gugur karena titik ikut dicerminkan vertikal ke kiri atas; Opsi C gugur karena garis tidak dicerminkan).
-
-Jadi, gambar yang paling tepat untuk menggantikan tanda $?$ adalah **segitiga besar berarsir vertikal memuat belah ketupat kecil polos, titik di kiri bawah, garis di sisi kanan**.
+PEMBAHASAN:
+1. Bangun luar dan dalam bertukar: serpihan menjadi besar, gerigi menjadi kecil.
+2. Arsiran tetap melekat pada bentuknya: serpihan berarsir, gerigi polos.
+3. Titik dan garis dicerminkan mendatar: titik ke kiri bawah, garis ke kanan.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan transformasi gambar berikut (Gambar 1 berubah menjadi Gambar 2, terapkan pola transformasi yang sama pada Gambar 3 untuk memperoleh Gambar 4):
+SOAL: Gambar 1 berubah menjadi Gambar 2. Dengan pola yang sama, Gambar 3 berubah menjadi ....
 
-[GAMBAR: figural_29.webp]
+[GAMBAR: img/SKD525/figural_29.webp]
 
-Spesifikasi komponen visual pada stimulus:
-
-- **Gambar 1:** Sebuah panah pusat menunjuk ke kanan ($90^\circ$), terdapat $5$ ruas garis sejajar di sisi bingkai, dan sebuah bintang kecil berwarna hitam di sudut kiri atas.
-- **Gambar 2:** Panah pusat menunjuk ke kiri atas ($315^\circ$), terdapat $3$ ruas garis sejajar di sisi bingkai, dan sebuah bintang kecil berwarna putih di sudut kanan atas.
-- **Gambar 3:** Panah pusat menunjuk ke kanan bawah ($135^\circ$), terdapat $6$ ruas garis sejajar di sisi bingkai, dan sebuah bintang kecil berwarna putih di sudut kanan bawah.
-
-Berdasarkan pola perubahan tersebut, gambar yang **paling tepat** untuk melengkapi pasangan kedua pada Gambar 4 adalah....
-A: panah menunjuk ke atas, 4 garis sejajar, bintang hitam di sudut kiri bawah
-B: panah menunjuk ke kiri, 4 garis sejajar, bintang hitam di sudut kiri bawah
-C: panah menunjuk ke atas, 4 garis sejajar, bintang hitam di sudut kanan atas
-D: panah menunjuk ke atas, 4 garis sejajar, bintang putih di sudut kiri bawah
-E: panah menunjuk ke atas, 5 garis sejajar, bintang hitam di sudut kiri bawah
+A: ujung panah ke atas, 4 garis, bintang hitam kiri bawah
+B: ujung panah ke kiri, 4 garis, bintang hitam kiri bawah
+C: ujung panah ke atas, 4 garis, bintang hitam kanan atas
+D: ujung panah ke atas, 4 garis, bintang putih kiri bawah
+E: ujung panah ke atas, 5 garis, bintang hitam kiri bawah
 KUNCI: A
-PEMBAHASAN: Pecah pola analogi ke dalam tiga aturan independen yang terjadi secara bersamaan:
-
-1. **Aturan Rotasi Panah Pusat ($135^\circ$ Berlawanan Arah Jarum Jam):**
-- Pada pasangan pertama: dari arah kanan ($90^\circ$) menuju kiri atas ($315^\circ$), selisih sudutnya adalah:
-$$ 90^\circ - 135^\circ = -45^\circ \equiv 315^\circ \text{ (berlawanan arah jarum jam)} $$
-- Penerapan pada Gambar 3: dari kanan bawah ($135^\circ$) diputar $135^\circ$ berlawanan arah jarum jam:
-$$ 135^\circ - 135^\circ = 0^\circ \text{ (menunjuk tepat ke atas)} $$
-- Opsi B gugur karena keliru memutar $135^\circ$ searah jarum jam ($135^\circ + 135^\circ = 270^\circ$, menunjuk ke kiri).
-
-2. **Aturan Pengurangan Ruas Garis Sejajar ($-2$):**
-- Pada pasangan pertama: jumlah ruas garis berkurang dari $5$ menjadi $3$ ($5 - 2 = 3$).
-- Penerapan pada Gambar 3: $6 - 2 = \mathbf{4\text{ garis sejajar}}$. (Opsi E gugur karena hanya berkurang $1$).
-
-3. **Aturan Pergeseran Sudut & Inversi Warna Bintang:**
-- Pada pasangan pertama: bintang berpindah $1$ sudut **searah jarum jam** (kiri atas $\to$ kanan atas) disertai pembalikan warna (hitam $\to$ putih).
-- Penerapan pada Gambar 3: bintang putih di sudut kanan bawah bergeser $1$ sudut searah jarum jam ke sudut **kiri bawah** dan berubah warna menjadi **hitam**. (Opsi C gugur karena bergeser berlawanan arah jarum jam; Opsi D gugur karena warna tidak berbalik).
-
-Jadi, gambar yang paling tepat untuk melengkapi pasangan kedua adalah **panah menunjuk ke atas, 4 garis sejajar, bintang hitam di sudut kiri bawah**.
+PEMBAHASAN:
+1. Ujung panah berputar 135° berlawanan jarum jam: dari 135° menjadi 0° (atas).
+2. Garis berkurang 2: 6 menjadi 4.
+3. Bintang pindah 1 sudut searah jarum jam dan berbalik warna: kiri bawah, hitam.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan rangkaian empat gambar berurutan pada kisi persegi $3 \times 3$ berikut yang mengikuti tiga aturan perubahan secara bersamaan:
+SOAL: Gambar ke-5 yang tepat untuk melanjutkan pola berikut adalah ....
 
-[GAMBAR: figural_30.webp]
+[GAMBAR: img/SKD525/figural_30.webp]
 
-Spesifikasi posisi elemen pada keempat gambar secara berurutan (petak tepi kisi $3 \times 3$ diurutkan searah jarum jam mulai dari kiri atas, tengah atas, kanan atas, tengah kanan, kanan bawah, tengah bawah, kiri bawah, hingga tengah kiri):
-
-- **Gambar 1:** Lingkaran kecil **hitam** di petak kiri atas; panah di petak tengah menghadap ke atas ($0^\circ$).
-- **Gambar 2:** Lingkaran kecil **berarsir** di petak tengah atas; panah di petak tengah menghadap ke kiri atas ($315^\circ$).
-- **Gambar 3:** Lingkaran kecil **putih** di petak tengah kanan; panah di petak tengah menghadap ke kiri ($270^\circ$).
-- **Gambar 4:** Lingkaran kecil **hitam** di petak kiri bawah; panah di petak tengah menghadap ke kiri bawah ($225^\circ$).
-
-Berdasarkan pola perubahan beruntun tersebut, gambar ke-$5$ yang **paling tepat** untuk melanjutkan pola serial di atas adalah....
-A: lingkaran berarsir di petak tengah atas, panah pusat menghadap ke bawah
-B: lingkaran putih di petak kanan atas, panah pusat menghadap ke bawah
-C: lingkaran berarsir di petak kanan atas, panah pusat menghadap ke bawah
-D: lingkaran berarsir di petak kanan atas, panah pusat menghadap ke kanan bawah
-E: lingkaran hitam di petak kanan atas, panah pusat menghadap ke bawah
+A: bintang berarsir di tengah atas, ujung panah ke bawah
+B: bintang putih di kanan atas, ujung panah ke bawah
+C: bintang berarsir di kanan atas, ujung panah ke bawah
+D: bintang berarsir di kanan atas, ujung panah ke kanan bawah
+E: bintang hitam di kanan atas, ujung panah ke bawah
 KUNCI: C
-PEMBAHASAN: Analisis setiap komponen secara terpisah dari Gambar 1 hingga Gambar 4, lalu proyeksikan ke Gambar 5:
-
-1. **Pola Pergeseran Posisi Lingkaran Kecil (Akselerasi Searah Jarum Jam):**
-Berikan nomor indeks $0$ sampai $7$ pada $8$ petak tepi searah jarum jam ($0 =$ kiri atas, $1 =$ tengah atas, $2 =$ kanan atas, $3 =$ tengah kanan, $4 =$ kanan bawah, $5 =$ tengah bawah, $6 =$ kiri bawah, $7 =$ tengah kiri):
-- Gambar 1 $\to$ Gambar 2: indeks $0 \to 1$ ($+1$ langkah)
-- Gambar 2 $\to$ Gambar 3: indeks $1 \to 3$ ($+2$ langkah)
-- Gambar 3 $\to$ Gambar 4: indeks $3 \to 6$ ($+3$ langkah)
-Loncatan bertambah $+1$ setiap tahap, sehingga dari Gambar 4 ke Gambar 5 bergeser **$+4$ langkah searah jarum jam**:
-$$ (6 + 4) \bmod 8 = 10 \bmod 8 = 2 \text{ (petak kanan atas)} $$
-(Opsi A gugur karena hanya melangkah $+3$ menjadi indeks $1$ di tengah atas).
-
-2. **Pola Siklus Isian Warna Lingkaran Kecil (Siklus 3 Tahap):**
-Urutan isian pada Gambar 1 hingga Gambar 4 adalah:
-$$ \text{Hitam} \to \text{Berarsir} \to \text{Putih} \to \text{Hitam} \to \dots $$
-Karena siklus $3$ tahap mulai berulang pada Gambar 4 (Hitam), maka isian pada Gambar 5 adalah **berarsir**. (Opsi B dan Opsi E gugur karena warna isiannya salah).
-
-3. **Pola Rotasi Panah di Petak Tengah ($45^\circ$ Berlawanan Arah Jarum Jam):**
-Arah panah berputar konstan $-45^\circ$ tiap gambar:
-- Gambar 1: atas ($0^\circ$)
-- Gambar 2: kiri atas ($315^\circ$)
-- Gambar 3: kiri ($270^\circ$)
-- Gambar 4: kiri bawah ($225^\circ$)
-- Gambar 5: $225^\circ - 45^\circ = \mathbf{180^\circ}$ (**menghadap ke bawah**). (Opsi D gugur karena berputar $90^\circ$ ke kanan bawah).
-
-Jadi, gambar ke-$5$ yang paling tepat untuk melanjutkan pola serial di atas adalah **lingkaran berarsir di petak kanan atas, panah pusat menghadap ke bawah**.
+PEMBAHASAN:
+1. Bintang bergerak searah jarum jam 1, 2, 3, lalu 4 petak: tiba di kanan atas.
+2. Isian berulang hitam, arsir, putih, hitam: berikutnya arsir.
+3. Ujung panah berputar 45° berlawanan jarum jam: dari 225° menjadi 180° (bawah).
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan rangkaian empat gambar berurutan berikut yang masing-masing memuat tiga elemen dengan aturan perubahan independen:
+SOAL: Gambar ke-5 yang tepat untuk melanjutkan pola berikut adalah ....
 
-[GAMBAR: figural_31.webp]
+[GAMBAR: img/SKD525/figural_31.webp]
 
-Spesifikasi posisi dan jumlah elemen pada keempat gambar secara berurutan:
-
-- **Gambar 1:** Segitiga sama kaki di pusat berpuncak ke atas ($0^\circ$), persegi kecil **hitam** di sudut kiri atas, dan $2$ garis vertikal di tepi bawah.
-- **Gambar 2:** Segitiga sama kaki di pusat berpuncak ke kanan atas ($45^\circ$), persegi kecil **putih** di sudut kiri bawah, dan $4$ garis vertikal di tepi bawah.
-- **Gambar 3:** Segitiga sama kaki di pusat berpuncak ke kanan bawah ($135^\circ$), persegi kecil **hitam** di sudut kanan bawah, dan $3$ garis vertikal di tepi bawah.
-- **Gambar 4:** Segitiga sama kaki di pusat berpuncak ke kiri ($270^\circ$), persegi kecil **putih** di sudut kanan atas, dan $5$ garis vertikal di tepi bawah.
-
-Berdasarkan pola perubahan beruntun tersebut, gambar ke-$5$ yang **paling tepat** untuk melanjutkan serial di atas adalah....
-A: segitiga berpuncak ke atas, persegi hitam di sudut kiri atas, dan 4 garis vertikal
-B: segitiga berpuncak ke kanan, persegi putih di sudut kiri atas, dan 4 garis vertikal
-C: segitiga berpuncak ke kanan, persegi hitam di sudut kiri bawah, dan 4 garis vertikal
-D: segitiga berpuncak ke kanan, persegi hitam di sudut kiri atas, dan 6 garis vertikal
-E: segitiga berpuncak ke kanan, persegi hitam di sudut kiri atas, dan 4 garis vertikal
+A: ujung panah ke atas, L hitam kiri atas, 4 garis
+B: ujung panah ke kanan, L putih kiri atas, 4 garis
+C: ujung panah ke kanan, L hitam kiri bawah, 4 garis
+D: ujung panah ke kanan, L hitam kiri atas, 6 garis
+E: ujung panah ke kanan, L hitam kiri atas, 4 garis
 KUNCI: E
-PEMBAHASAN: Uraikan tiga pola perubahan yang bekerja secara bersamaan dari Gambar 1 hingga Gambar 4, lalu proyeksikan ke Gambar 5:
-
-1. **Pola Rotasi Segitiga Pusat (Akselerasi Sudut Searah Jarum Jam):**
-Hitung besar perputaran searah jarum jam pada setiap transisi:
-- Gambar 1 $\to$ Gambar 2: $0^\circ \to 45^\circ$ ($+45^\circ$)
-- Gambar 2 $\to$ Gambar 3: $45^\circ \to 135^\circ$ ($+90^\circ$)
-- Gambar 3 $\to$ Gambar 4: $135^\circ \to 270^\circ$ ($+135^\circ$)
-Besar sudut putar selalu bertambah $+45^\circ$ pada setiap langkah, sehingga dari Gambar 4 ke Gambar 5 segitiga berputar **$+180^\circ$ searah jarum jam**:
-$$ (270^\circ + 180^\circ) \bmod 360^\circ = 450^\circ \bmod 360^\circ = 90^\circ \text{ (berpuncak ke kanan)} $$
-(Opsi A gugur karena hanya memutar $+90^\circ$ menjadi ke atas).
-
-2. **Pola Pergeseran Sudut & Inversi Warna Persegi Kecil:**
-- Posisi persegi bergerak $1$ sudut **berlawanan arah jarum jam** tiap tahap: kiri atas $\to$ kiri bawah $\to$ kanan bawah $\to$ kanan atas $\to$ kembali ke **sudut kiri atas**. (Opsi C gugur karena keliru menempatkannya di kiri bawah).
-- Warna persegi berganti selang-seling setiap tahap: hitam $\to$ putih $\to$ hitam $\to$ putih $\to$ **hitam**. (Opsi B gugur karena warnanya putih).
-
-3. **Pola Jumlah Garis Vertikal di Tepi Bawah (Selang-seling $+2,\; -1$):**
-Amati deret jumlah garis pada Gambar 1 hingga Gambar 4:
-$$ 2 \xrightarrow{+2} 4 \xrightarrow{-1} 3 \xrightarrow{+2} 5 \xrightarrow{-1} 4 $$
-Karena langkah terakhir dari Gambar 3 ke Gambar 4 adalah $+2$, maka langkah berikutnya adalah $-1$, menghasilkan **$4$ garis vertikal**. (Opsi D gugur karena keliru menambahkan garis menjadi $6$).
-
-Jadi, gambar ke-$5$ yang paling tepat untuk melanjutkan serial di atas adalah **segitiga berpuncak ke kanan, persegi hitam di sudut kiri atas, dan 4 garis vertikal**.
+PEMBAHASAN:
+1. Ujung panah berputar searah jarum jam 45°, 90°, 135°, lalu 180°: menghadap kanan.
+2. Ikon L pindah 1 sudut berlawanan jarum jam dan berganti warna: kiri atas, hitam.
+3. Jumlah garis berpola +2, -1: 5 menjadi 4.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan rangkaian empat gambar berurutan yang masing-masing menampilkan $4$ simbol berderet dari kiri ke kanan (Posisi $1$ hingga Posisi $4$) disertai $1$ tanda panah penanda di atas salah satu posisi:
+SOAL: Susunan ikon dan letak penanda pada Gambar 5 adalah ....
 
-[GAMBAR: figural_32.webp]
+[GAMBAR: img/SKD525/figural_32.webp]
 
-Spesifikasi urutan simbol (beserta warnanya) dan letak panah penanda pada Gambar 1 hingga Gambar 4:
-
-| Gambar | Posisi 1 | Posisi 2 | Posisi 3 | Posisi 4 | Letak Panah |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Gambar 1 | Lingkaran hitam | Segitiga putih | Persegi hitam | Belah ketupat putih | Posisi 4 |
-| Gambar 2 | Belah ketupat putih | Lingkaran putih | Segitiga putih | Persegi hitam | Posisi 3 |
-| Gambar 3 | Persegi hitam | Belah ketupat hitam | Lingkaran putih | Segitiga putih | Posisi 2 |
-| Gambar 4 | Segitiga putih | Persegi putih | Belah ketupat hitam | Lingkaran putih | Posisi 1 |
-
-Berdasarkan pola perubahan yang konsisten pada tabel di atas, susunan simbol dan letak panah penanda pada **Gambar 5** yang **paling tepat** adalah....
-A: Lingkaran putih, Segitiga hitam, Persegi putih, Belah ketupat hitam; panah di Posisi 4
-B: Lingkaran putih, Segitiga putih, Persegi putih, Belah ketupat hitam; panah di Posisi 4
-C: Lingkaran hitam, Segitiga hitam, Persegi putih, Belah ketupat hitam; panah di Posisi 4
-D: Lingkaran putih, Segitiga hitam, Persegi putih, Belah ketupat hitam; panah di Posisi 2
-E: Belah ketupat hitam, Lingkaran putih, Segitiga hitam, Persegi putih; panah di Posisi 4
+A: petir putih, bintang hitam, L putih, takik hitam; penanda posisi 4
+B: petir putih, bintang putih, L putih, takik hitam; penanda posisi 4
+C: petir hitam, bintang hitam, L putih, takik hitam; penanda posisi 4
+D: petir putih, bintang hitam, L putih, takik hitam; penanda posisi 2
+E: takik hitam, petir putih, bintang hitam, L putih; penanda posisi 4
 KUNCI: A
-PEMBAHASAN: Identifikasi tiga aturan transformasi yang berlangsung serentak dari satu gambar ke gambar berikutnya:
-
-1. **Aturan Pergeseran Siklis Simbol ($1$ Langkah ke Kanan):**
-Bandingkan urutan bentuk dari Gambar 1 hingga Gambar 4 (Posisi $1 \to 2 \to 3 \to 4 \to 1$):
-- Gambar 1: Lingkaran, Segitiga, Persegi, Belah ketupat
-- Gambar 2: Belah ketupat, Lingkaran, Segitiga, Persegi
-- Gambar 3: Persegi, Belah ketupat, Lingkaran, Segitiga
-- Gambar 4: Segitiga, Persegi, Belah ketupat, Lingkaran
-Dengan menggeser Gambar 4 satu langkah ke kanan secara siklis, urutan bentuk pada **Gambar 5** menjadi:
-**Posisi 1: Lingkaran | Posisi 2: Segitiga | Posisi 3: Persegi | Posisi 4: Belah ketupat**. (Opsi E gugur karena menggeser dua langkah atau salah arah).
-
-2. **Aturan Perubahan Warna Simbol (Inversi Khusus di Posisi 2):**
-Lacak simbol mana yang berubah warna pada setiap transisi:
-- Gambar 1 $\to$ Gambar 2: Lingkaran (hitam $\to$ **putih** saat tiba di Posisi 2); tiga simbol lain tetap warnanya.
-- Gambar 2 $\to$ Gambar 3: Belah ketupat (putih $\to$ **hitam** saat tiba di Posisi 2); tiga simbol lain tetap warnanya.
-- Gambar 3 $\to$ Gambar 4: Persegi (hitam $\to$ **putih** saat tiba di Posisi 2); tiga simbol lain tetap warnanya.
-Terapkan aturan yang sama dari Gambar 4 ke Gambar 5:
-- Lingkaran (dari Posisi 4 ke Posisi 1): warna tetap **putih**. (Opsi C gugur).
-- Segitiga (dari Posisi 1 ke **Posisi 2**): warna **berbalik** dari putih menjadi **hitam**. (Opsi B gugur karena gagal membalik warna di Posisi 2).
-- Persegi (dari Posisi 2 ke Posisi 3): warna tetap **putih**.
-- Belah ketupat (dari Posisi 3 ke Posisi 4): warna tetap **hitam**.
-
-3. **Aturan Pergeseran Panah Penanda ($1$ Langkah ke Kiri secara Siklis):**
-Posisi panah bergerak mundur: Posisi $4 \to$ Posisi $3 \to$ Posisi $2 \to$ Posisi $1 \to$ kembali ke **Posisi 4**. (Opsi D gugur karena memantulkan panah ke Posisi 2).
-
-Jadi, susunan simbol dan letak panah penanda pada Gambar 5 yang paling tepat adalah **Lingkaran putih, Segitiga hitam, Persegi putih, Belah ketupat hitam; panah di Posisi 4**.
+PEMBAHASAN:
+1. Ikon bergeser 1 langkah ke kanan secara melingkar: petir, bintang, L, takik.
+2. Ikon yang masuk posisi 2 berbalik warna: bintang menjadi hitam.
+3. Penanda bergeser 1 langkah ke kiri: dari posisi 1 kembali ke posisi 4.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang mengikuti aturan distribusi bentuk, isian warna, jumlah titik, serta rotasi panah sudut secara simultan pada setiap baris dan kolom:
+SOAL: Gambar yang tepat untuk mengisi tanda tanya adalah ....
 
-[GAMBAR: figural_33.webp]
+[GAMBAR: img/SKD525/figural_33.webp]
 
-Spesifikasi lengkap kedelapan kotak matriks yang telah terisi:
-
-| Baris / Kolom | Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: | :---: |
-| **Baris 1** | Lingkaran putih, $1$ titik, panah ke atas ($0^\circ$) | Persegi berarsir, $2$ titik, panah ke kanan ($90^\circ$) | Segitiga hitam, $3$ titik, panah ke bawah ($180^\circ$) |
-| **Baris 2** | Persegi hitam, $2$ titik, panah ke kanan ($90^\circ$) | Segitiga putih, $3$ titik, panah ke bawah ($180^\circ$) | Lingkaran berarsir, $5$ titik, panah ke kiri ($270^\circ$) |
-| **Baris 3** | Segitiga berarsir, $3$ titik, panah ke bawah ($180^\circ$) | Lingkaran hitam, $5$ titik, panah ke kiri ($270^\circ$) | $?$ |
-
-Berdasarkan keseluruhan aturan matriks $3 \times 3$ tersebut, gambar yang **paling tepat** untuk mengisi kotak Baris 3 Kolom 3 ($?$) adalah....
-A: persegi putih, 7 titik, dan panah ke atas
-B: persegi berarsir, 8 titik, dan panah ke atas
-C: persegi putih, 8 titik, dan panah ke kanan
-D: persegi putih, 8 titik, dan panah ke atas
-E: segitiga putih, 8 titik, dan panah ke atas
+A: takik putih, 7 titik, ujung panah ke atas
+B: takik berarsir, 8 titik, ujung panah ke atas
+C: takik putih, 8 titik, ujung panah ke kanan
+D: takik putih, 8 titik, ujung panah ke atas
+E: bintang putih, 8 titik, ujung panah ke atas
 KUNCI: D
-PEMBAHASAN: Analisis keempat atribut pada matriks $3 \times 3$ secara terpisah, lalu silang-cek konsistensinya baik secara mendatar (baris) maupun menurun (kolom):
-
-1. **Aturan Bentuk Bangun Luar (Distribusi Lengkap per Baris & Kolom):**
-Setiap baris dan setiap kolom selalu memuat tepat satu **Lingkaran**, satu **Persegi**, dan satu **Segitiga**.
-- Pada Baris 3 sudah terdapat Segitiga (Kolom 1) dan Lingkaran (Kolom 2).
-- Pada Kolom 3 sudah terdapat Segitiga (Baris 1) dan Lingkaran (Baris 2).
-- Maka bangun yang belum muncul adalah **Persegi**. (Opsi E gugur).
-
-2. **Aturan Isian Warna (Distribusi Lengkap per Baris & Kolom):**
-Setiap baris dan setiap kolom memuat tepat satu isian **Putih**, satu **Berarsir**, dan satu **Hitam** (tanpa terikat pada bentuk tertentu).
-- Pada Baris 3 sudah terdapat Berarsir dan Hitam; pada Kolom 3 sudah terdapat Hitam dan Berarsir.
-- Maka isian yang belum muncul adalah **Putih**. (Opsi B gugur).
-
-3. **Aturan Jumlah Titik (Penjumlahan Baris & Penjumlahan Kolom):**
-Periksa operasi penjumlahan dua kotak pertama terhadap kotak ketiga:
-- Secara mendatar (Baris): Baris 1 ($1 + 2 = 3$), Baris 2 ($2 + 3 = 5$), sehingga Baris 3 adalah $3 + 5 = \mathbf{8\text{ titik}}$.
-- Verifikasi secara menurun (Kolom): Kolom 1 ($1 + 2 = 3$), Kolom 2 ($2 + 3 = 5$), sehingga Kolom 3 adalah $3 + 5 = \mathbf{8\text{ titik}}$ (konsisten).
-- Opsi A gugur karena keliru menduga selisih konstan $+2$ ($3, 5, 7$).
-
-4. **Aturan Rotasi Panah Sudut ($+90^\circ$ Searah Jarum Jam):**
-- Secara mendatar pada Baris 3: bawah ($180^\circ$) $\xrightarrow{+90^\circ}$ kiri ($270^\circ$) $\xrightarrow{+90^\circ}$ **atas ($0^\circ$)**.
-- Verifikasi secara menurun pada Kolom 3: bawah ($180^\circ$) $\xrightarrow{+90^\circ}$ kiri ($270^\circ$) $\xrightarrow{+90^\circ}$ **atas ($0^\circ$)**.
-- Opsi C gugur karena keliru mengarahkan panah ke kanan ($90^\circ$).
-
-Jadi, gambar yang paling tepat untuk mengisi kotak Baris 3 Kolom 3 adalah **persegi putih, 8 titik, dan panah ke atas**.
+PEMBAHASAN:
+1. Tiap baris dan kolom memuat petir, takik, bintang: yang kurang takik.
+2. Tiap baris dan kolom memuat putih, arsir, hitam: yang kurang putih.
+3. Titik kotak ketiga = jumlah dua kotak sebelumnya: 3 + 5 = 8.
+4. Ujung panah berputar 90° searah jarum jam: dari 270° menjadi atas.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut. Setiap kotak memuat sebuah kisi mini $2 \times 2$ (terdiri atas $4$ petak: Kiri Atas `KA`, Kanan Atas `KnA`, Kiri Bawah `KB`, dan Kanan Bawah `KnB` yang masing-masing berwarna hitam atau putih) serta sebuah segitiga penanda arah di atas kisi:
+SOAL: Isi kotak yang tepat untuk mengganti tanda tanya adalah ....
 
-[GAMBAR: figural_34.webp]
+[GAMBAR: img/SKD525/figural_34.webp]
 
-Spesifikasi petak berwarna **hitam** dan arah segitiga penanda pada delapan kotak yang diketahui:
-
-| Baris / Kolom | Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: | :---: |
-| **Baris 1** | Hitam: `KA, KB`; segitiga ke atas ($0^\circ$) | Hitam: `KA, KnA`; segitiga ke kiri ($270^\circ$) | Hitam: `KnA, KB`; segitiga ke bawah ($180^\circ$) |
-| **Baris 2** | Hitam: `KnA, KB`; segitiga ke kanan ($90^\circ$) | Hitam: `KA, KnB`; segitiga ke atas ($0^\circ$) | Hitam: `KA, KnA, KB, KnB`; segitiga ke kiri ($270^\circ$) |
-| **Baris 3** | Hitam: `KA, KnA`; segitiga ke bawah ($180^\circ$) | Hitam: `KnA, KnB`; segitiga ke kanan ($90^\circ$) | $?$ |
-
-Berdasarkan pola operasi superposisi dan rotasi pada matriks tersebut, isi kotak Baris 3 Kolom 3 ($?$) yang **paling tepat** adalah....
-A: petak hitam di KA dan KnA; segitiga penanda menghadap ke atas
-B: petak hitam di KA dan KnB; segitiga penanda menghadap ke atas
-C: petak hitam di KA dan KnB; segitiga penanda menghadap ke bawah
-D: petak hitam di KnA dan KB; segitiga penanda menghadap ke atas
-E: petak hitam di KA, KnA, dan KnB; segitiga penanda menghadap ke atas
+A: hitam di KA dan KnA; penanda ke atas
+B: hitam di KA dan KnB; penanda ke atas
+C: hitam di KA dan KnB; penanda ke bawah
+D: hitam di KnA dan KB; penanda ke atas
+E: hitam di KA, KnA, KnB; penanda ke atas
 KUNCI: B
-PEMBAHASAN: Identifikasi aturan superposisi pada kisi mini $2 \times 2$ dan aturan rotasi pada segitiga penanda, lalu verifikasi silang melalui baris dan kolom:
-
-1. **Aturan Superposisi XOR (*Exclusive OR*) pada Kisi Mini $2 \times 2$:**
-Bandingkan Kolom 1 dan Kolom 2 terhadap Kolom 3 pada Baris 1 dan Baris 2:
-- **Baris 1:** `{KA, KB}` digabung dengan `{KA, KnA}` menghasilkan `{KnA, KB}`. Terlihat bahwa petak `KA` yang **sama-sama hitam** saling menghilangkan (menjadi putih), petak `KnB` yang sama-sama putih tetap putih, sedangkan petak yang **berbeda** (`KnA` dan `KB`) menjadi **hitam**.
-- **Baris 2:** `{KnA, KB}` digabung dengan `{KA, KnB}` tidak memiliki irisan petak hitam yang sama, sehingga seluruh $4$ petak berbeda dan menjadi hitam (`KA, KnA, KB, KnB`).
-- **Terapkan aturan XOR pada Baris 3** antara Kolom 1 (`KA, KnA`) dan Kolom 2 (`KnA, KnB`):
-  - `KA`: Hitam $+$ Putih $\to$ **Hitam**
-  - `KnA`: Hitam $+$ Hitam $\to$ Putih (saling menghilangkan)
-  - `KB`: Putih $+$ Putih $\to$ Putih
-  - `KnB`: Putih $+$ Hitam $\to$ **Hitam**
-  Diperoleh petak hitam pada **`KA` dan `KnB`**.
-- **Verifikasi silang secara vertikal pada Kolom 3** antara Baris 1 (`KnA, KB`) dan Baris 2 (`KA, KnA, KB, KnB`):
-  Petak yang sama-sama hitam (`KnA` dan `KB`) saling menghilangkan, menyisakan petak hitam tepat pada **`KA` dan `KnB`** (100% konsisten).
-- Opsi A, D, dan E gugur (Opsi E keliru memakai operasi gabungan biasa/OR tanpa menghilangkan `KnA` yang tumpang tindih).
-
-2. **Aturan Rotasi Segitiga Penanda:**
-- Secara mendatar ke kanan (per kolom), segitiga berotasi **$90^\circ$ berlawanan arah jarum jam** ($-90^\circ$):
-  - Baris 1: atas ($0^\circ$) $\to$ kiri ($270^\circ$) $\to$ bawah ($180^\circ$)
-  - Baris 2: kanan ($90^\circ$) $\to$ atas ($0^\circ$) $\to$ kiri ($270^\circ$)
-  - Baris 3: bawah ($180^\circ$) $\to$ kanan ($90^\circ$) $\to$ **atas ($0^\circ$)**.
-- Verifikasi secara menurun ke bawah (per baris), segitiga berotasi **$90^\circ$ searah jarum jam** ($+90^\circ$):
-  - Kolom 3: bawah ($180^\circ$) $\to$ kiri ($270^\circ$) $\to$ **atas ($0^\circ$)**.
-- Opsi C gugur karena membalik arah rotasi ke bawah ($180^\circ$).
-
-Jadi, isi kotak Baris 3 Kolom 3 yang paling tepat adalah **petak hitam di KA dan KnB; segitiga penanda menghadap ke atas**.
+PEMBAHASAN:
+(KA = kiri atas, KnA = kanan atas, KB = kiri bawah, KnB = kanan bawah)
+1. Kolom 1 dan 2 digabung; petak hitam yang bertumpuk menjadi putih. Hasil baris 3: KA dan KnB.
+2. Penanda berputar 90° berlawanan jarum jam tiap ke kanan: dari 90° menjadi atas.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang memuat tiga atribut sekaligus di setiap kotak, yaitu bentuk bingkai dalam, pasangan jumlah lingkaran hitam (`H`) dan lingkaran putih (`P`), serta arah jarum di pusat bangun:
+SOAL: Isi kotak yang tepat untuk mengganti tanda tanya adalah ....
 
-[GAMBAR: figural_35.webp]
+[GAMBAR: img/SKD525/figural_35.webp]
 
-Spesifikasi lengkap kedelapan kotak matriks yang telah diketahui:
-
-| Baris / Kolom | Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: | :---: |
-| **Baris 1** | Segienam; $2\text{H},\; 5\text{P}$; jarum atas ($0^\circ$) | Belah ketupat; $1\text{H},\; 2\text{P}$; jarum kanan atas ($45^\circ$) | Lingkaran; $3\text{H},\; 6\text{P}$; jarum kanan ($90^\circ$) |
-| **Baris 2** | Lingkaran; $1\text{H},\; 2\text{P}$; jarum kanan ($90^\circ$) | Segienam; $4\text{H},\; 5\text{P}$; jarum kanan bawah ($135^\circ$) | Belah ketupat; $2\text{H},\; 2\text{P}$; jarum bawah ($180^\circ$) |
-| **Baris 3** | Belah ketupat; $3\text{H},\; 3\text{P}$; jarum bawah ($180^\circ$) | Lingkaran; $5\text{H},\; 3\text{P}$; jarum kiri bawah ($225^\circ$) | $?$ |
-
-Berdasarkan pola diagonal, operasi aritmetika kolom, dan rotasi jarum pada matriks di atas, isi kotak Baris 3 Kolom 3 ($?$) yang **paling tepat** adalah....
-A: segienam; 5 lingkaran hitam dan 8 lingkaran putih; jarum ke kiri
-B: segienam; 5 lingkaran hitam dan 4 lingkaran putih; jarum ke kiri atas
-C: segienam; 5 lingkaran hitam dan 4 lingkaran putih; jarum ke kiri
-D: lingkaran; 5 lingkaran hitam dan 4 lingkaran putih; jarum ke kiri
-E: segienam; 1 lingkaran hitam dan 4 lingkaran putih; jarum ke kiri
+A: perisai; 5 hitam, 8 putih; jarum ke kiri
+B: perisai; 5 hitam, 4 putih; jarum ke kiri atas
+C: perisai; 5 hitam, 4 putih; jarum ke kiri
+D: gerigi; 5 hitam, 4 putih; jarum ke kiri
+E: perisai; 1 hitam, 4 putih; jarum ke kiri
 KUNCI: C
-PEMBAHASAN: Pisahkan analisis matriks $3 \times 3$ ke dalam empat sub-aturan agar eliminasi berlangsung akurat:
-
-1. **Aturan Bentuk Bingkai Dalam (Pola Diagonal Utama / Geser Siklis ke Kanan):**
-Setiap turun satu baris, urutan tiga bentuk (**Segienam, Belah ketupat, Lingkaran**) bergeser satu kolom ke kanan, sehingga diagonal utama memuat bentuk yang seragam (Segienam pada Baris 1 Kolom 1 dan Baris 2 Kolom 2). Selain itu, Baris 3 telah memuat Belah ketupat dan Lingkaran, sementara Kolom 3 telah memuat Lingkaran dan Belah ketupat. Maka bentuk pada Baris 3 Kolom 3 adalah **Segienam**. (Opsi D gugur).
-
-2. **Aturan Jumlah Lingkaran Hitam (`H`) — Penjumlahan per Kolom ($\text{Baris 3} = \text{Baris 1} + \text{Baris 2}$):**
-Verifikasi pola menurun pada dua kolom pertama:
-- Kolom 1: $2 + 1 = 3\text{H}$
-- Kolom 2: $1 + 4 = 5\text{H}$
-Terapkan pada Kolom 3:
-$$ 3 + 2 = \mathbf{5\text{ lingkaran hitam}} $$
-(Opsi E gugur karena keliru mengurangkan $3 - 2 = 1$).
-
-3. **Aturan Jumlah Lingkaran Putih (`P`) — Selisih Mutlak per Kolom ($\text{Baris 3} = |\text{Baris 1} - \text{Baris 2}|$):**
-Verifikasi pola menurun pada dua kolom pertama:
-- Kolom 1: $|5 - 2| = 3\text{P}$
-- Kolom 2: $|2 - 5| = 3\text{P}$
-Terapkan pada Kolom 3:
-$$ |6 - 2| = \mathbf{4\text{ lingkaran putih}} $$
-(Opsi A gugur karena keliru menjumlahkan $6 + 2 = 8$).
-
-4. **Aturan Rotasi Jarum Pusat ($+45^\circ$ per Kolom ke Kanan dan $+90^\circ$ per Baris ke Bawah):**
-- Amati Baris 3 dari kiri ke kanan ($+45^\circ$ searah jarum jam): bawah ($180^\circ$) $\xrightarrow{+45^\circ}$ kiri bawah ($225^\circ$) $\xrightarrow{+45^\circ}$ **kiri ($270^\circ$)**.
-- Verifikasi silang pada Kolom 3 dari atas ke bawah ($+90^\circ$ searah jarum jam): kanan ($90^\circ$) $\xrightarrow{+90^\circ}$ bawah ($180^\circ$) $\xrightarrow{+90^\circ}$ **kiri ($270^\circ$)**.
-- Opsi B gugur karena memutar $+90^\circ$ secara mendatar menjadi kiri atas ($315^\circ$).
-
-Jadi, isi kotak Baris 3 Kolom 3 yang paling tepat adalah **segienam; 5 lingkaran hitam dan 4 lingkaran putih; jarum ke kiri**.
+PEMBAHASAN:
+1. Tiap baris dan kolom memuat perisai, kristal, gerigi: yang kurang perisai.
+2. Titik hitam dijumlah per kolom: 3 + 2 = 5.
+3. Titik putih adalah selisih per kolom: 6 - 2 = 4.
+4. Jarum berputar 45° searah jarum jam tiap ke kanan: dari 225° menjadi 270° (kiri).
 ===
 KATEGORI: TKP
 SUB_KATEGORI: Pelayanan Publik
