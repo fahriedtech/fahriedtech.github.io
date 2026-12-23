@@ -1,0 +1,915 @@
+
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Berapakah nilai $x$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x + y = 10$
+- (2) $3x - 6 = 12$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): $x + y = 10$ memuat dua variabel dalam satu persamaan. Jika $y = 2$ maka $x = 8$, sedangkan jika $y = 4$ maka $x = 6$. Nilai $x$ tidak tunggal, sehingga pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Selesaikan persamaan satu variabel:
+$$ 3x - 6 = 12 \implies 3x = 18 \implies x = 6 $$
+Nilai $x$ tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Berapakah nilai $2a + 2b$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $a + b = 7$
+- (2) $4a + 4b = 28$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Perhatikan bahwa $2a + 2b = 2(a + b)$, sehingga kita tidak perlu mengetahui nilai $a$ dan $b$ satu per satu.
+
+- Pernyataan (1): Dari $a + b = 7$, diperoleh:
+$$ 2a + 2b = 2 \times 7 = 14 $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Bagi kedua ruas persamaan $4a + 4b = 28$ dengan $2$:
+$$ 2a + 2b = 14 $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Berapakah nilai $p - q$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $p = q + 9$
+- (2) $p + q = 15$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Pindahkan $q$ ke ruas kiri dari persamaan $p = q + 9$:
+$$ p - q = 9 $$
+Nilai $p - q$ tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Dari $p + q = 15$, terdapat banyak pasangan nilai yang memenuhi. Misalnya, jika $p = 10$ dan $q = 5$ maka $p - q = 5$; jika $p = 8$ dan $q = 7$ maka $p - q = 1$. Nilai $p - q$ tidak tunggal, sehingga pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Berapakah nilai $m$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $m + n = 12$
+- (2) $2m + 2n = 24$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): $m + n = 12$ memiliki banyak solusi, misalnya $(m, n) = (5, 7)$ atau $(4, 8)$. Nilai $m$ tidak tunggal, sehingga pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Jika kedua ruas $2m + 2n = 24$ dibagi $2$, diperoleh $m + n = 12$. Persamaan ini sama persis dengan pernyataan (1), sehingga pernyataan (2) saja **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Karena kedua persamaan identik, kita hanya memiliki satu persamaan dengan dua variabel sehingga nilai $m$ tetap tidak tunggal (**tidak cukup**).
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Berapakah nilai $x$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x + y = 14$
+- (2) $x - y = 4$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): $x + y = 14$ memiliki banyak kemungkinan nilai $x$ (misalnya $x = 10, y = 4$ atau $x = 8, y = 6$), sehingga **belum cukup**.
+- Pernyataan (2): $x - y = 4$ juga memiliki banyak kemungkinan nilai $x$ (misalnya $x = 6, y = 2$ atau $x = 9, y = 5$), sehingga **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Jumlahkan kedua persamaan untuk mengeliminasi $y$:
+$$ (x + y) + (x - y) = 14 + 4 \implies 2x = 18 \implies x = 9 $$
+Nilai $x$ tunggal (dengan $y = 5$), sehingga keduanya bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $n$ adalah suatu bilangan real. Apakah $n > 5$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $n = 8$
+- (2) $n > 10$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Pada pertanyaan "Apakah ...?", suatu pernyataan dikatakan cukup jika mampu memberikan jawaban tunggal yang pasti (**Ya** atau **Tidak**).
+
+- Pernyataan (1): $n = 8$. Karena $8 > 5$, jawabannya pasti **Ya**. Pernyataan (1) saja **cukup**.
+- Pernyataan (2): $n > 10$. Setiap bilangan yang lebih besar dari $10$ pasti juga lebih besar dari $5$, sehingga jawabannya pasti **Ya**. Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Berapakah nilai $y$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $2y + 5 = 19$
+- (2) $y > 6$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Selesaikan persamaan linear berikut:
+$$ 2y + 5 = 19 \implies 2y = 14 \implies y = 7 $$
+Nilai $y$ tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Pertidaksamaan $y > 6$ mencakup banyak nilai (misalnya $y = 7$, $y = 8$, atau $y = 10{,}5$), sehingga pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $a$ dan $b$ adalah bilangan bulat positif. Berapakah nilai $\dfrac{a}{b}$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $a + b = 9$
+- (2) $a = 3b$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan dengan syarat $a, b$ bilangan bulat positif (sehingga $b \neq 0$):
+
+- Pernyataan (1): Dari $a + b = 9$, jika $a = 6$ dan $b = 3$ maka $\dfrac{a}{b} = 2$, sedangkan jika $a = 5$ dan $b = 4$ maka $\dfrac{a}{b} = \dfrac{5}{4}$. Nilai tidak tunggal, sehingga pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Bagi kedua ruas persamaan $a = 3b$ dengan $b$:
+$$ \frac{a}{b} = 3 $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $p$ dan $q$ adalah bilangan real. Apakah $p > q$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $p > 3$
+- (2) $q > 3$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Hanya diketahui $p > 3$ tanpa informasi tentang $q$, sehingga **belum cukup**.
+- Pernyataan (2): Hanya diketahui $q > 3$ tanpa informasi tentang $p$, sehingga **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Kedua bilangan memang lebih besar dari $3$, tetapi urutan besarnya tetap tidak pasti. Jika $p = 5$ dan $q = 4$, jawabannya **Ya** ($p > q$). Namun, jika $p = 4$ dan $q = 6$, jawabannya **Tidak** ($p < q$). Jadi, kedua pernyataan **tidak cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Berapakah nilai $2r + s$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $r + s = 11$
+- (2) $r = 3$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Dari $r + s = 11$, nilai $2r + s$ masih bergantung pada $r$. Misalnya jika $r = 1, s = 10$ hasilnya $12$, sedangkan jika $r = 2, s = 9$ hasilnya $13$. Pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Dari $r = 3$, nilai $s$ tidak diketahui sehingga $2r + s = 6 + s$ tidak tunggal. Pernyataan (2) saja **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Substitusi $r = 3$ ke $r + s = 11$ menghasilkan $s = 8$. Maka:
+$$ 2r + s = 2(3) + 8 = 6 + 8 = 14 $$
+Nilai tunggal, sehingga kedua pernyataan bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $n$ adalah bilangan bulat. Apakah $n$ merupakan bilangan genap?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $n$ habis dibagi $4$.
+- (2) $n$ lebih besar dari $10$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Jika bilangan bulat $n$ habis dibagi $4$, maka $n$ dapat ditulis sebagai $n = 4k = 2(2k)$ untuk suatu bilangan bulat $k$ (termasuk $0$ dan kelipatan negatif seperti $-4$). Karena selalu berbentuk kelipatan $2$, maka $n$ pasti bilangan genap (**Ya**). Pernyataan (1) saja **cukup**.
+- Pernyataan (2): Bilangan bulat yang lebih besar dari $10$ bisa bernilai $11$ (ganjil, **Tidak**) atau $12$ (genap, **Ya**). Jawabannya tidak pasti, sehingga pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $k$ adalah bilangan bulat positif. Apakah $k$ merupakan kelipatan $6$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $k$ bernilai $12$.
+- (2) $k$ habis dibagi $18$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Diketahui $k = 12 = 6 \times 2$. Nilai $12$ habis dibagi $6$, sehingga jawabannya pasti **Ya**. Pernyataan (1) saja **cukup**.
+- Pernyataan (2): Karena $k$ habis dibagi $18$, maka $k = 18m = 6(3m)$ untuk suatu bilangan bulat positif $m$. Setiap bilangan yang habis dibagi $18$ otomatis merupakan kelipatan $6$, sehingga jawabannya pasti **Ya**. Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $p$ adalah bilangan bulat positif. Apakah $p$ merupakan bilangan prima?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $p$ adalah bilangan ganjil antara $2$ dan $10$.
+- (2) $p$ adalah bilangan genap yang kurang dari $4$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan dengan syarat $p$ bilangan bulat positif:
+
+- Pernyataan (1): Bilangan ganjil antara $2$ dan $10$ adalah $3, 5, 7,$ dan $9$. Jika $p = 3$, jawabannya **Ya** (prima); namun jika $p = 9$, jawabannya **Tidak** (karena $9 = 3 \times 3$). Jadi, pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Satu-satunya bilangan bulat positif genap yang kurang dari $4$ adalah $p = 2$. Karena $2$ merupakan bilangan prima, jawabannya pasti **Ya**. Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $m$ adalah bilangan bulat positif yang kurang dari $20$. Berapakah nilai $m$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $m$ habis dibagi $3$.
+- (2) $m$ habis dibagi $2$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk bilangan bulat positif $m < 20$:
+
+- Pernyataan (1): Nilai $m$ yang habis dibagi $3$ adalah $3, 6, 9, 12, 15,$ atau $18$. Tidak tunggal, sehingga **belum cukup**.
+- Pernyataan (2): Nilai $m$ yang habis dibagi $2$ adalah $2, 4, 6, 8, 10, 12, 14, 16,$ atau $18$. Tidak tunggal, sehingga **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Bilangan yang habis dibagi $2$ dan $3$ harus habis dibagi $\text{KPK}(2, 3) = 6$. Untuk $m < 20$, masih terdapat tiga nilai yang memenuhi, yaitu $6, 12,$ dan $18$. Karena nilainya tidak tunggal, kedua pernyataan **tidak cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $a$ adalah bilangan bulat. Berapakah nilai $a$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Nilai $a$ memenuhi $10 < a < 20$.
+- (2) Nilai $a$ merupakan kelipatan $7$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Bilangan bulat antara $10$ dan $20$ terdiri dari $11, 12, 13, \dots, 19$, sehingga nilai $a$ tidak tunggal (**belum cukup**).
+- Pernyataan (2): Kelipatan $7$ mencakup banyak bilangan bulat seperti $\dots, 0, 7, 14, 21, \dots$, sehingga nilai $a$ tidak tunggal (**belum cukup**).
+- Pernyataan (1) dan (2) bersama-sama: Daftar kelipatan $7$ di sekitar rentang tersebut adalah $7, 14,$ dan $21$. Satu-satunya nilai yang memenuhi $10 < a < 20$ adalah $a = 14$. Nilai tunggal, sehingga keduanya bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $a$ dan $b$ adalah bilangan bulat. Apakah hasil kali $a \times b$ merupakan bilangan genap?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $a$ adalah bilangan ganjil.
+- (2) $b$ adalah bilangan genap.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Hanya diketahui $a$ ganjil tanpa informasi tentang $b$. Jika $a = 3$ dan $b = 2$, maka $a \times b = 6$ (genap, **Ya**). Namun, jika $a = 3$ dan $b = 5$, maka $a \times b = 15$ (ganjil, **Tidak**). Jadi, pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Karena $b$ genap, kita dapat menulis $b = 2k$ untuk suatu bilangan bulat $k$. Untuk sembarang bilangan bulat $a$ (baik genap, ganjil, positif, negatif, maupun $0$), berlaku:
+$$ a \times b = a \times 2k = 2(ak) $$
+Hasilnya selalu bilangan genap (**Ya**), sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $d$ adalah bilangan bulat positif. Berapakah nilai $d$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $d$ adalah faktor positif dari $12$ yang lebih besar dari $6$.
+- (2) $d$ adalah faktor positif dari $12$ yang lebih kecil dari $6$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Seluruh faktor positif dari $12$ adalah $1, 2, 3, 4, 6,$ dan $12$.
+
+- Pernyataan (1): Faktor positif dari $12$ yang lebih besar dari $6$ hanya ada satu, yaitu $d = 12$. Nilai $d$ tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Faktor positif dari $12$ yang lebih kecil dari $6$ terdiri dari empat nilai ($1, 2, 3,$ dan $4$). Nilai $d$ tidak tunggal, sehingga pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ adalah bilangan bulat. Apakah $x$ merupakan bilangan positif?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x^2 > 0$
+- (2) $x \neq 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Kuadrat dari bilangan positif maupun negatif selalu bernilai lebih dari $0$. Jika $x = 2$, maka $x^2 = 4 > 0$ (**Ya**). Jika $x = -2$, maka $x^2 = 4 > 0$ (**Tidak**). Pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Syarat $x \neq 0$ tetap mengizinkan $x = 2$ (positif, **Ya**) maupun $x = -2$ (negatif, **Tidak**). Pernyataan (2) saja **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Kedua pernyataan memberikan informasi yang sama (bahwa $x$ bukan $0$), sehingga $x$ masih bisa positif atau negatif. Jadi, kedua pernyataan **tidak cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $b$ adalah bilangan bulat positif. Berapakah angka satuan dari $b$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $b$ adalah kelipatan $10$.
+- (2) $b$ habis dibagi $2$ dan $5$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Setiap bilangan bulat positif kelipatan $10$ ($10, 20, 30, \dots$) selalu memiliki angka satuan $0$. Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Bilangan yang habis dibagi $2$ selalu berakhiran $0, 2, 4, 6,$ atau $8$, sedangkan bilangan yang habis dibagi $5$ selalu berakhiran $0$ atau $5$. Irisan keduanya hanya $0$ (karena $\text{KPK}(2, 5) = 10$). Jadi, pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $k$ adalah bilangan kuadrat sempurna positif (seperti $1, 4, 9, \dots$). Berapakah nilai $k$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Nilai $k$ lebih dari $10$ dan kurang dari $30$.
+- (2) Nilai $k$ merupakan bilangan ganjil.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk bilangan kuadrat sempurna positif ($1, 4, 9, 16, 25, 36, \dots$):
+
+- Pernyataan (1): Bilangan kuadrat sempurna yang berada di antara $10$ dan $30$ adalah $16$ ($4^2$) dan $25$ ($5^2$). Karena ada dua kemungkinan, pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Bilangan kuadrat sempurna ganjil jumlahnya tak hingga ($1, 9, 25, 49, \dots$), sehingga pernyataan (2) saja **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Dari $16$ dan $25$, satu-satunya yang ganjil adalah $k = 25$. Nilai $k$ tunggal, sehingga kedua pernyataan bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah taman berbentuk persegi memiliki panjang sisi $s\text{ meter}$. Berapakah luas taman tersebut?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Keliling taman tersebut adalah $24\text{ m}$.
+- (2) Panjang sisi taman tersebut adalah $6\text{ m}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk taman berbentuk persegi:
+
+- Pernyataan (1): Keliling persegi adalah $4s$. Dari $4s = 24$, diperoleh $s = 6\text{ m}$, sehingga:
+$$ \text{Luas} = s \times s = 6 \times 6 = 36\text{ m}^2 $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Diketahui langsung $s = 6\text{ m}$, sehingga:
+$$ \text{Luas} = 6 \times 6 = 36\text{ m}^2 $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Ani membeli sebuah tas di toko dengan harga setelah diskon. Berapakah harga tas yang harus dibayar Ani?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Tas tersebut mendapat potongan harga sebesar $20\%$.
+- (2) Harga awal tas adalah $\text{Rp}200.000$ dan besar potongan harganya adalah $\text{Rp}40.000$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Hanya diketahui persentase diskon sebesar $20\%$ tanpa harga awal tas, sehingga besar uang yang harus dibayar tidak dapat dihitung. Pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Harga awal dan nominal potongan diketahui keduanya, sehingga:
+$$ \text{Harga bayar} = \text{Rp}200.000 - \text{Rp}40.000 = \text{Rp}160.000 $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Selisih umur Budi dan adiknya saat ini adalah $4$ tahun. Berapakah umur Budi saat ini?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Budi lebih tua daripada adiknya.
+- (2) Umur Budi saat ini lebih dari $10$ tahun.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Informasi bahwa Budi lebih tua hanya memastikan selisih $\text{Budi} - \text{Adik} = 4$, yang masih memiliki banyak kemungkinan (misalnya $12$ dan $8$ tahun, atau $15$ dan $11$ tahun). Pernyataan (1) saja **belum cukup**.
+- Pernyataan (2): Informasi umur Budi lebih dari $10$ tahun tidak menghasilkan satu angka pasti, sehingga **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Gabungan kedua syarat masih memungkinkan banyak nilai untuk umur Budi, misalnya $12$ tahun (adik $8$ tahun) maupun $15$ tahun (adik $11$ tahun). Jadi, kedua pernyataan **tidak cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah mobil menempuh perjalanan lurus dari Kota X ke Kota Y dengan kecepatan tetap. Berapakah jarak antara Kota X dan Kota Y?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Mobil tersebut melaju dengan kecepatan $60\text{ km/jam}$ selama $2\text{ jam}$ perjalanan.
+- (2) Waktu tempuh perjalanan mobil tersebut adalah $2\text{ jam}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Hubungan jarak ($s$), kecepatan ($v$), dan waktu ($t$) dinyatakan dengan $s = v \times t$.
+
+- Pernyataan (1): Baik kecepatan maupun waktu tempuh diketahui, sehingga:
+$$ s = 60 \times 2 = 120\text{ km} $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Hanya diketahui waktu tempuh $t = 2\text{ jam}$ tanpa kecepatan mobil, sehingga jarak tidak dapat ditentukan. Pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah papan tulis berbentuk persegi panjang akan dipasangi bingkai di seluruh tepinya. Berapakah keliling papan tulis tersebut?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Panjang papan tulis tersebut adalah $200\text{ cm}$.
+- (2) Lebar papan tulis tersebut adalah $100\text{ cm}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Keliling persegi panjang dirumuskan dengan $K = 2(p + l)$.
+
+- Pernyataan (1): Hanya diketahui panjang $p = 200\text{ cm}$ tanpa ukuran lebar, sehingga **belum cukup**.
+- Pernyataan (2): Hanya diketahui lebar $l = 100\text{ cm}$ tanpa ukuran panjang, sehingga **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Substitusi kedua nilai ke rumus keliling:
+$$ K = 2(200 + 100) = 2 \times 300 = 600\text{ cm} $$
+Nilai tunggal, sehingga kedua pernyataan bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Di dalam sebuah kelas hanya terdapat siswa laki-laki dan siswa perempuan. Berapakah jumlah seluruh siswa di kelas tersebut?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Jumlah siswa laki-laki di kelas tersebut adalah $15$ orang.
+- (2) Jumlah siswa perempuan adalah $18$ orang, yaitu $3$ orang lebih banyak daripada jumlah siswa laki-laki.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Hanya diketahui jumlah siswa laki-laki ($15$ orang) tanpa informasi jumlah siswa perempuan, sehingga total siswa tidak dapat ditentukan (**belum cukup**).
+- Pernyataan (2): Jumlah siswa perempuan adalah $18$ orang, sehingga jumlah siswa laki-laki adalah $18 - 3 = 15$ orang. Total siswa di kelas:
+$$ 18 + 15 = 33\text{ orang} $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah mesin cetak beroperasi dengan kecepatan konstan untuk mencetak dokumen. Berapa menit waktu yang dibutuhkan mesin tersebut untuk mencetak $100$ lembar dokumen?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Mesin tersebut memiliki $2$ baki kertas yang masing-masing mampu menampung $250$ lembar.
+- (2) Biaya cetak per lembar untuk dokumen hitam putih adalah $\text{Rp}500$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Untuk menghitung waktu cetak $100$ lembar dokumen, diperlukan informasi kecepatan cetak mesin (jumlah lembar per menit).
+
+- Pernyataan (1): Hanya menyebutkan kapasitas penyimpanan baki kertas, tidak memuat informasi kecepatan cetak (**belum cukup**).
+- Pernyataan (2): Hanya menyebutkan tarif biaya cetak per lembar, tidak memuat informasi kecepatan cetak (**belum cukup**).
+- Pernyataan (1) dan (2) bersama-sama: Tidak satu pun pernyataan memberikan data laju pencetakan per satuan waktu, sehingga waktu yang dibutuhkan tetap tidak dapat dihitung (**tidak cukup**).
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Rina mengikuti $3$ kali ulangan matematika dan memperoleh nilai $70$, $80$, serta $x$. Berapakah rata-rata nilai ulangan Rina?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Nilai $x$ adalah $90$.
+- (2) Jumlah seluruh nilai dari ketiga ulangan Rina adalah $240$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Rata-rata dihitung dengan membagi jumlah seluruh nilai dengan banyaknya ulangan ($3$).
+
+- Pernyataan (1): Dengan $x = 90$, diperoleh:
+$$ \text{Rata-rata} = \frac{70 + 80 + 90}{3} = \frac{240}{3} = 80 $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Karena jumlah seluruh nilai sudah diketahui sebesar $240$, diperoleh:
+$$ \text{Rata-rata} = \frac{240}{3} = 80 $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Pak Dedi membeli $2$ buku tulis dan $1$ pulpen dengan harga normal di koperasi sekolah. Berapakah total harga yang harus dibayar Pak Dedi?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Harga $1$ buku tulis adalah $\text{Rp}5.000$.
+- (2) Harga $1$ pulpen adalah $\text{Rp}3.000$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Total harga yang harus dibayar adalah $(2 \times \text{harga buku tulis}) + \text{harga pulpen}$.
+
+- Pernyataan (1): Hanya diketahui harga $1$ buku tulis tanpa harga pulpen, sehingga **belum cukup**.
+- Pernyataan (2): Hanya diketahui harga $1$ pulpen tanpa harga buku tulis, sehingga **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Substitusi kedua harga satuan menghasilkan:
+$$ (2 \times \text{Rp}5.000) + \text{Rp}3.000 = \text{Rp}10.000 + \text{Rp}3.000 = \text{Rp}13.000 $$
+Nilai tunggal, sehingga kedua pernyataan bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah bak mandi mula-mula dalam keadaan kosong dan mulai diisi air melalui sebuah keran dengan debit tetap. Berapa menit waktu yang dibutuhkan agar bak mandi tersebut terisi penuh?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Volume bak mandi adalah $120\text{ liter}$ dan debit air dari keran adalah $12\text{ liter/menit}$.
+- (2) Volume bak mandi adalah $120\text{ liter}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Waktu pengisian bak mandi dihitung dengan membagi volume bak dengan debit air.
+
+- Pernyataan (1): Volume dan debit air sama-sama diketahui, sehingga:
+$$ \text{Waktu} = \frac{120}{12} = 10\text{ menit} $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Hanya diketahui volume bak ($120\text{ liter}$) tanpa debit keran, sehingga waktu pengisian tidak dapat dihitung. Pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Seorang pedagang buah menjual satu kotak jeruk dan memperoleh keuntungan dari penjualan tersebut. Berapakah besar keuntungan (dalam rupiah) yang diperoleh pedagang itu?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Harga beli satu kotak jeruk adalah $\text{Rp}80.000$.
+- (2) Harga jual satu kotak jeruk adalah $\text{Rp}95.000$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Besar keuntungan diperoleh dari selisih harga jual dan harga beli ($\text{Untung} = \text{Harga jual} - \text{Harga beli}$).
+
+- Pernyataan (1): Hanya diketahui harga beli sebesar $\text{Rp}80.000$ tanpa harga jual, sehingga keuntungan belum dapat dihitung (**belum cukup**).
+- Pernyataan (2): Hanya diketahui harga jual sebesar $\text{Rp}95.000$ tanpa harga beli, sehingga keuntungan belum dapat dihitung (**belum cukup**).
+- Pernyataan (1) dan (2) bersama-sama: Kedua nilai diketahui, sehingga:
+$$ \text{Untung} = \text{Rp}95.000 - \text{Rp}80.000 = \text{Rp}15.000 $$
+Nilai tunggal, sehingga kedua pernyataan bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Selembar kain hiasan berbentuk segitiga memiliki alas $a\text{ cm}$ dan tinggi $t\text{ cm}$. Berapakah luas kain hiasan tersebut?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Panjang alas kain adalah $16\text{ cm}$ dan tingginya adalah $15\text{ cm}$.
+- (2) Keliling kain segitiga tersebut adalah $50\text{ cm}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Luas segitiga dihitung dengan rumus $L = \dfrac{1}{2} \times a \times t$.
+
+- Pernyataan (1): Baik alas maupun tinggi sudah diketahui, sehingga:
+$$ L = \frac{1}{2} \times 16 \times 15 = 120\text{ cm}^2 $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Keliling $50\text{ cm}$ dapat membentuk segitiga sama kaki bersisi $16\text{ cm}, 17\text{ cm}, 17\text{ cm}$ (tinggi $15\text{ cm}$, luas $120\text{ cm}^2$) maupun bersisi $24\text{ cm}, 13\text{ cm}, 13\text{ cm}$ (tinggi $5\text{ cm}$, luas $60\text{ cm}^2$). Karena luasnya tidak tunggal, pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Di dalam sebuah keranjang terdapat buah apel dan buah jeruk. Berapakah jumlah buah apel di dalam keranjang tersebut?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Perbandingan banyak buah apel dan jeruk adalah $2 : 3$.
+- (2) Banyak buah jeruk lebih banyak daripada banyak buah apel.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Perbandingan $2 : 3$ hanya menyatakan rasio tanpa jumlah total atau selisih pasti. Banyak buah (apel, jeruk) bisa $(2, 3)$, $(4, 6)$, atau $(6, 9)$, sehingga jumlah apel tidak tunggal (**belum cukup**).
+- Pernyataan (2): Informasi bahwa jeruk lebih banyak daripada apel tidak membatasi angka pasti sehingga masih memiliki banyak kemungkinan (**belum cukup**).
+- Pernyataan (1) dan (2) bersama-sama: Pernyataan (2) sudah termuat di dalam rasio $2 : 3$, sehingga tidak menambah informasi kuantitatif baru. Jumlah buah apel tetap tidak tunggal (**tidak cukup**).
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Seorang tukang cat mengecat sebuah dinding ruangan dengan kecepatan konstan. Berapa jam waktu yang dibutuhkan tukang tersebut untuk menyelesaikan seluruh pengecatan dinding?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Luas dinding ruangan tersebut adalah $40\text{ m}^2$.
+- (2) Ia berhasil mengecat $\dfrac{1}{2}$ bagian dinding tersebut dalam waktu $3\text{ jam}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan dengan laju kerja konstan:
+
+- Pernyataan (1): Hanya diketahui luas dinding tanpa informasi laju pengecatan per jam, sehingga waktu penyelesaian belum dapat dihitung (**belum cukup**).
+- Pernyataan (2): Karena $\dfrac{1}{2}$ bagian selesai dalam $3\text{ jam}$ dengan kecepatan tetap, waktu untuk seluruh ($1$ bagian) dinding adalah:
+$$ 2 \times 3 = 6\text{ jam} $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Saat ini, jumlah umur Sari dan ibunya adalah $50$ tahun. Berapakah umur Sari saat ini?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Umur ibu Sari saat ini adalah $35$ tahun.
+- (2) Selisih umur ibu Sari dan Sari saat ini adalah $20$ tahun (ibu lebih tua daripada Sari).
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Misalkan umur Sari adalah $s$ dan umur ibunya adalah $i$, dengan diketahui $i + s = 50$.
+
+- Pernyataan (1): Substitusi $i = 35$ ke persamaan awal menghasilkan:
+$$ s = 50 - 35 = 15\text{ tahun} $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Diketahui $i - s = 20$. Kurangkan persamaan ini dari $i + s = 50$:
+$$ (i + s) - (i - s) = 50 - 20 \implies 2s = 30 \implies s = 15\text{ tahun} $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Deni bersepeda dari rumahnya menuju sekolah yang berjarak $6\text{ km}$ dengan kecepatan konstan. Berapakah kecepatan sepeda Deni?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Deni membutuhkan waktu $30\text{ menit}$ untuk sampai di sekolah.
+- (2) Deni berangkat dari rumah pukul 06.30.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Kecepatan dihitung dengan rumus $v = \dfrac{s}{t}$, dengan jarak $s = 6\text{ km}$.
+
+- Pernyataan (1): Ubah waktu $t = 30\text{ menit} = 0{,}5\text{ jam}$, lalu hitung kecepatan:
+$$ v = 6 \div 0{,}5 = 12\text{ km/jam} $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Hanya diketahui waktu keberangkatan tanpa waktu tiba atau lama perjalanan, sehingga kecepatan tidak dapat ditentukan (**belum cukup**).
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Raka menabung uang saku dalam jumlah yang sama setiap hari selama beberapa hari berturut-turut, dimulai dari saldo tabungan nol. Berapakah jumlah uang yang ditabung Raka setiap hari?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Total uang tabungan Raka setelah selesai menabung adalah $\text{Rp}120.000$.
+- (2) Raka menabung selama $8$ hari berturut-turut.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Jumlah tabungan harian diperoleh dengan membagi total tabungan dengan banyak hari menabung.
+
+- Pernyataan (1): Hanya diketahui total tabungan $\text{Rp}120.000$ tanpa jumlah hari, sehingga nominal harian tidak dapat ditentukan (**belum cukup**).
+- Pernyataan (2): Hanya diketahui lama menabung $8$ hari tanpa total uang yang terkumpul, sehingga nominal harian tidak dapat ditentukan (**belum cukup**).
+- Pernyataan (1) dan (2) bersama-sama: Bagi total tabungan dengan banyak hari:
+$$ \text{Rp}120.000 \div 8 = \text{Rp}15.000 $$
+Nilai tunggal, sehingga kedua pernyataan bersama-sama **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah akuarium berbentuk balok dengan panjang $p$, lebar $l$, dan tinggi $t$ akan diisi air hingga penuh. Berapakah volume akuarium tersebut?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Luas alas akuarium tersebut adalah $1.200\text{ cm}^2$.
+- (2) Panjang akuarium tersebut adalah $40\text{ cm}$ dan lebarnya adalah $30\text{ cm}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Volume balok dirumuskan dengan $V = p \times l \times t = \text{Luas alas} \times t$.
+
+- Pernyataan (1): Hanya diketahui luas alas sebesar $1.200\text{ cm}^2$ tanpa ukuran tinggi $t$, sehingga **belum cukup**.
+- Pernyataan (2): Hanya diketahui panjang $p = 40\text{ cm}$ dan lebar $l = 30\text{ cm}$ (yang juga menghasilkan luas alas $40 \times 30 = 1.200\text{ cm}^2$) tanpa ukuran tinggi $t$, sehingga **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Tidak satu pun pernyataan memberikan informasi tinggi akuarium, sehingga volume tetap tidak dapat dihitung (**tidak cukup**).
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Di sebuah toko alat tulis, harga semua pensil sama. Berapakah harga $1$ batang pensil?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Harga $5$ batang pensil adalah $\text{Rp}15.000$.
+- (2) Seseorang membayar $\text{Rp}20.000$ untuk membeli $4$ batang pensil dan menerima uang kembalian sebesar $\text{Rp}8.000$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Harga $1$ batang pensil diperoleh langsung dengan membagi total harga dengan $5$:
+$$ \text{Rp}15.000 \div 5 = \text{Rp}3.000 $$
+Nilai tunggal, sehingga pernyataan (1) saja **cukup**.
+- Pernyataan (2): Total harga $4$ batang pensil adalah $\text{Rp}20.000 - \text{Rp}8.000 = \text{Rp}12.000$, sehingga harga $1$ batang pensil adalah:
+$$ \text{Rp}12.000 \div 4 = \text{Rp}3.000 $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah kemeja mendapat potongan harga di sebuah toko. Berapakah harga awal kemeja sebelum diskon?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Harga kemeja setelah didiskon adalah $\text{Rp}150.000$.
+- (2) Potongan harga sebesar $25\%$ setara dengan $\text{Rp}50.000$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1): Hanya diketahui harga akhir setelah diskon tanpa persentase maupun nominal potongan, sehingga harga awal belum dapat ditentukan (**belum cukup**).
+- Pernyataan (2): Diketahui $25\%$ dari harga awal adalah $\text{Rp}50.000$, sehingga:
+$$ \text{Harga awal} = \frac{100}{25} \times \text{Rp}50.000 = 4 \times \text{Rp}50.000 = \text{Rp}200.000 $$
+Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
