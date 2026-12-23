@@ -1,4 +1,6 @@
-
+JUDUL: Drilling TIU Kecukupan Data
+DURASI: 45
+IZINKAN_REVIEW: true
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
