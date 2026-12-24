@@ -126,7 +126,7 @@ SOAL: Diketahui $n$ adalah suatu bilangan real. Apakah $n > 5$?
 
 Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
 
-- (1) $n = 8$
+- (1) $n = 12$
 - (2) $n > 10$
 A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
 B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
@@ -136,7 +136,7 @@ E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
 KUNCI: D
 PEMBAHASAN: Pada pertanyaan "Apakah ...?", suatu pernyataan dikatakan cukup jika mampu memberikan jawaban tunggal yang pasti (**Ya** atau **Tidak**).
 
-- Pernyataan (1): $n = 8$. Karena $8 > 5$, jawabannya pasti **Ya**. Pernyataan (1) saja **cukup**.
+- Pernyataan (1): $n = 12$. Karena $12 > 5$, jawabannya pasti **Ya**. Pernyataan (1) saja **cukup**.
 - Pernyataan (2): $n > 10$. Setiap bilangan yang lebih besar dari $10$ pasti juga lebih besar dari $5$, sehingga jawabannya pasti **Ya**. Pernyataan (2) saja **cukup**.
 
 Jadi, jawaban yang tepat adalah **opsi D**.
@@ -170,7 +170,7 @@ SOAL: Diketahui $a$ dan $b$ adalah bilangan bulat positif. Berapakah nilai $\dfr
 
 Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
 
-- (1) $a + b = 9$
+- (1) $a + b = 12$
 - (2) $a = 3b$
 A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
 B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
@@ -180,7 +180,7 @@ E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
 KUNCI: B
 PEMBAHASAN: Analisis kecukupan masing-masing pernyataan dengan syarat $a, b$ bilangan bulat positif (sehingga $b \neq 0$):
 
-- Pernyataan (1): Dari $a + b = 9$, jika $a = 6$ dan $b = 3$ maka $\dfrac{a}{b} = 2$, sedangkan jika $a = 5$ dan $b = 4$ maka $\dfrac{a}{b} = \dfrac{5}{4}$. Nilai tidak tunggal, sehingga pernyataan (1) saja **belum cukup**.
+- Pernyataan (1): Dari $a + b = 12$, jika $a = 8$ dan $b = 4$ maka $\dfrac{a}{b} = 2$, sedangkan jika $a = 7$ dan $b = 5$ maka $\dfrac{a}{b} = \dfrac{7}{5}$. Nilai tidak tunggal, sehingga pernyataan (1) saja **belum cukup**.
 - Pernyataan (2): Bagi kedua ruas persamaan $a = 3b$ dengan $b$:
 $$ \frac{a}{b} = 3 $$
 Nilai tunggal, sehingga pernyataan (2) saja **cukup**.
