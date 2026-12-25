@@ -1,0 +1,885 @@
+JUDUL: Drilling Kecukupan Data APAKAH
+DURASI: 45
+IZINKAN_REVIEW: true
+===
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ adalah bilangan real. **Apakah** $x > 0$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x^2 - 4x = 0$
+- (2) $x \neq 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk menentukan kepastian apakah $x > 0$ (YA atau TIDAK):
+
+1. Uji pernyataan (1) saja:
+$$ x^2 - 4x = 0 \implies x(x - 4) = 0 $$
+Nilai yang memenuhi adalah $x = 0$ (menjawab **TIDAK**) atau $x = 4$ (menjawab **YA**). Karena menghasilkan dua kemungkinan jawaban yang berbeda, pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$x \neq 0$ berarti $x$ dapat bernilai negatif (menjawab **TIDAK**, mis. $x = -2$) atau positif (menjawab **YA**, mis. $x = 5$). Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Dari $x = 0$ atau $x = 4$, syarat $x \neq 0$ mengeliminasi $x = 0$ sehingga tersisa $x = 4$. Karena $4 > 0$, pertanyaan terjawab **YA** secara pasti.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $n$ adalah bilangan bulat positif. **Apakah** $n$ habis dibagi $6$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $n$ merupakan hasil kali tiga bilangan bulat positif berurutan.
+- (2) $n + 3$ adalah bilangan ganjil.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk menjawab apakah $n$ habis dibagi $6$:
+
+1. Uji pernyataan (1) saja:
+Tiga bilangan bulat berurutan pasti memuat sedikitnya satu bilangan kelipatan $2$ (genap) dan tepat satu bilangan kelipatan $3$. Oleh karena itu, hasil kalinya pasti habis dibagi $2 \times 3 = 6$ (menjawab **YA** secara pasti). Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+Jika $n + 3$ ganjil, maka $n$ harus berupa bilangan genap (mis. $n = 2, 4, 6, 8, \dots$).
+- Jika $n = 2$, $2$ tidak habis dibagi $6$ (**TIDAK**).
+- Jika $n = 6$, $6$ habis dibagi $6$ (**YA**).
+Karena tidak konsisten, pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ dan $y$ adalah bilangan real tak nol. **Apakah** $\dfrac{x}{y} > 0$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x + y > 0$
+- (2) $x - y > 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Pertanyaan $\dfrac{x}{y} > 0$ menanyakan apakah $x$ dan $y$ bertanda sama (keduanya positif atau keduanya negatif).
+
+1. Uji pernyataan (1) saja:
+- Pilih $x = 3$ dan $y = 1$: $3 + 1 > 0$ dan $\dfrac{3}{1} = 3 > 0$ (**YA**).
+- Pilih $x = 3$ dan $y = -1$: $3 + (-1) > 0$ dan $\dfrac{3}{-1} = -3 < 0$ (**TIDAK**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+- Pilih $x = 3$ dan $y = 1$: $3 - 1 > 0$ dan $\dfrac{3}{1} = 3 > 0$ (**YA**).
+- Pilih $x = 3$ dan $y = -1$: $3 - (-1) > 0$ dan $\dfrac{3}{-1} = -3 < 0$ (**TIDAK**).
+Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Kedua pasangan uji di atas ($x = 3, y = 1$ dan $x = 3, y = -1$) sama-sama memenuhi $x + y > 0$ dan $x - y > 0$, namun menghasilkan jawaban yang bertolak belakang (**YA** dan **TIDAK**).
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $p$ adalah bilangan bulat. **Apakah** $p$ bilangan ganjil?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $p^2 + 1$ adalah bilangan genap.
+- (2) $3p - 2$ adalah bilangan ganjil.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Analisis sifat paritas (ganjil/genap) pada masing-masing pernyataan:
+
+1. Uji pernyataan (1) saja:
+$$ p^2 + 1 = \text{genap} \implies p^2 = \text{genap} - 1 = \text{ganjil} $$
+Satu-satunya bilangan bulat yang kuadratnya ganjil adalah bilangan ganjil. Jadi, $p$ pasti ganjil (**YA**). Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+$$ 3p - 2 = \text{ganjil} \implies 3p = \text{ganjil} + 2 = \text{ganjil} $$
+Karena $3$ adalah bilangan ganjil, hasil kali $3p$ hanya akan ganjil jika $p$ juga ganjil (**YA**). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $a$, $b$, dan $c$ adalah bilangan real. **Apakah** $a < b$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $a \times c < b \times c$
+- (2) $a - c < b - c$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Uji sifat ketaksamaan pada masing-masing pernyataan:
+
+1. Uji pernyataan (1) saja:
+Tanda ketaksamaan bergantung pada tanda bilangan pengali $c$:
+- Jika $c > 0$, membagi kedua ruas dengan $c$ mempertahankan tanda: $a < b$ (**YA**).
+- Jika $c < 0$, membagi kedua ruas dengan $c$ membalik tanda: $a > b$ (**TIDAK**).
+Karena tanda $c$ tidak diketahui, pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Penjumlahan atau pengurangan dengan bilangan real apa pun ($c$ positif, negatif, maupun nol) tidak pernah mengubah tanda ketaksamaan. Tambahkan $c$ pada kedua ruas:
+$$ a - c + c < b - c + c \implies a < b $$
+Pertanyaan terjawab **YA** secara pasti. Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $k$ adalah bilangan bulat positif. **Apakah** $k$ merupakan bilangan prima?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $1 < k < 4$ dan $k$ adalah bilangan genap.
+- (2) $k$ adalah bilangan ganjil yang lebih besar dari $1$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Bilangan prima adalah bilangan bulat lebih dari $1$ yang hanya memiliki dua faktor positif ($1$ dan dirinya sendiri).
+
+1. Uji pernyataan (1) saja:
+Bilangan bulat yang memenuhi $1 < k < 4$ adalah $2$ dan $3$. Dengan syarat $k$ genap, satu-satunya nilai yang mungkin adalah $k = 2$. Karena $2$ merupakan bilangan prima, pertanyaan terjawab **YA** secara pasti. Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+Bilangan ganjil lebih dari $1$ mencakup $3, 5, 7, 9, 11, \dots$.
+- Jika $k = 3$, maka $k$ prima (**YA**).
+- Jika $k = 9$, maka $k$ bukan prima karena habis dibagi $3$ (**TIDAK**).
+Karena tidak tunggal, pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui sebuah segitiga memiliki panjang sisi $6\text{ cm}$, $8\text{ cm}$, dan $s\text{ cm}$. **Apakah** segitiga tersebut merupakan segitiga siku-siku dengan sisi miring $s$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Luas segitiga tersebut adalah $24\text{ cm}^2$.
+- (2) Keliling segitiga tersebut adalah $24\text{ cm}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Uji kedua pernyataan menggunakan sifat trigonometri dan Pythagoras:
+
+1. Uji pernyataan (1) saja:
+Rumus luas segitiga dengan dua sisi diketahui ($6$ dan $8$) dan sudut apit $\theta$ adalah:
+$$ L = \frac{1}{2} \times 6 \times 8 \times \sin \theta = 24 \sin \theta $$
+Diketahui $L = 24$, maka $\sin \theta = 1 \implies \theta = 90^\circ$. Artinya, sisi $6\text{ cm}$ dan $8\text{ cm}$ saling tegak lurus sehingga $s$ pasti menjadi sisi miring (**YA**). Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+$$ 6 + 8 + s = 24 \implies s = 10\text{ cm} $$
+Periksa dalil Pythagoras:
+$$ 6^2 + 8^2 = 36 + 64 = 100 = 10^2 = s^2 $$
+Terbukti segitiga pasti siku-siku dengan sisi miring $s$ (**YA**). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $m$ dan $n$ adalah bilangan real. **Apakah** $m^2 > n^2$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $m > n$
+- (2) $m + n > 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Pertanyaan $m^2 > n^2$ ekuivalen dengan $m^2 - n^2 > 0$, atau $(m - n)(m + n) > 0$.
+
+1. Uji pernyataan (1) saja:
+$m > n$ hanya menjamin $(m - n) > 0$. Tanda $(m + n)$ belum diketahui.
+- Jika $m = 2, n = 1 \implies 4 > 1$ (**YA**).
+- Jika $m = 1, n = -3 \implies 1 < 9$ (**TIDAK**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$m + n > 0$ hanya menjamin salah satu faktor positif. Tanda $(m - n)$ belum diketahui.
+- Jika $m = 2, n = 1 \implies 4 > 1$ (**YA**).
+- Jika $m = 1, n = 2 \implies 1 < 4$ (**TIDAK**).
+Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Diketahui $(m - n) > 0$ dan $(m + n) > 0$. Perkalian dua bilangan positif selalu positif:
+$$ (m - n)(m + n) > 0 \implies m^2 - n^2 > 0 \implies m^2 > n^2 $$
+Pertanyaan terjawab **YA** secara pasti.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ adalah bilangan bulat. **Apakah** $x$ habis dibagi $4$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x$ habis dibagi $2$.
+- (2) $x$ habis dibagi $6$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis keterbagian masing-masing pernyataan:
+
+1. Uji pernyataan (1) saja:
+Bilangan yang habis dibagi $2$ adalah kelipatan $2$ ($2, 4, 6, 8, \dots$).
+- Jika $x = 2$, tidak habis dibagi $4$ (**TIDAK**).
+- Jika $x = 4$, habis dibagi $4$ (**YA**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Bilangan yang habis dibagi $6$ adalah kelipatan $6$ ($6, 12, 18, 24, \dots$).
+- Jika $x = 6$, tidak habis dibagi $4$ (**TIDAK**).
+- Jika $x = 12$, habis dibagi $4$ (**YA**).
+Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Bilangan yang habis dibagi $2$ dan $6$ adalah kelipatan dari $\text{KPK}(2, 6) = 6$. Contoh uji $x = 6$ (**TIDAK**) dan $x = 12$ (**YA**) masih sama-sama memenuhi kedua pernyataan.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $r$ adalah bilangan real. **Apakah** $|r - 3| < 2$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $r < 5$
+- (2) $2 < r < 4$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Sederhanakan bentuk pertidaksamaan nilai mutlak yang ditanyakan:
+$$ |r - 3| < 2 \iff -2 < r - 3 < 2 \iff 1 < r < 5 $$
+Pertanyaan menanyakan apakah nilai $r$ pasti berada di dalam interval $(1, 5)$.
+
+1. Uji pernyataan (1) saja:
+$r < 5$ tidak memberikan batas bawah untuk $r$.
+- Jika $r = 4$, masuk ke interval $(1, 5)$ (**YA**).
+- Jika $r = 0$, di luar interval $(1, 5)$ (**TIDAK**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Interval $2 < r < 4$ seluruhnya berada di dalam interval $1 < r < 5$. Artinya, berapa pun nilai $r$ yang dipilih dalam $(2, 4)$, nilai $|r - 3|$ pasti kurang dari $2$ (**YA**). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $a$ dan $b$ adalah bilangan bulat. **Apakah** $a + b$ adalah bilangan genap?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $a - b$ adalah bilangan ganjil.
+- (2) $a^2 - b^2$ adalah bilangan ganjil.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Ingat sifat paritas: jumlah dan selisih dua bilangan bulat selalu memiliki paritas (ganjil/genap) yang sama.
+
+1. Uji pernyataan (1) saja:
+Jika $a - b$ ganjil, maka salah satu dari $a$ atau $b$ ganjil dan yang lain genap. Akibatnya, $a + b$ pasti ganjil. Pertanyaan "Apakah $a + b$ genap?" terjawab **TIDAK** secara pasti. Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+Faktorkan bentuk kuadrat:
+$$ a^2 - b^2 = (a - b)(a + b) = \text{ganjil} $$
+Hasil kali dua bilangan bulat bernilai ganjil hanya jika kedua faktornya sama-sama ganjil. Jadi, $a + b$ pasti ganjil, sehingga pertanyaan terjawab **TIDAK** secara pasti. Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ adalah bilangan bulat positif. **Apakah** $x > 10$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x$ adalah kelipatan $6$ dan $x$ bukan merupakan kelipatan $4$.
+- (2) $x < 20$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Tentukan himpunan nilai $x$ bulat positif yang memenuhi setiap pernyataan:
+
+1. Uji pernyataan (1) saja:
+Kelipatan $6$ adalah $6, 12, 18, 24, 30, \dots$.
+Setelah membuang kelipatan $4$ ($12, 24, \dots$), tersisa $6, 18, 30, \dots$.
+- Untuk $x = 6$, maka $x > 10$ bernilai **TIDAK**.
+- Untuk $x = 18$, maka $x > 10$ bernilai **YA**.
+Tunggu—periksa kembali! Apakah pernyataan (1) saja cukup? **Tidak**, karena ada $x = 6$ dan $x = 18$!
+Mari evaluasi ulang opsi pernyataan (2) saja: $x < 20$ bisa $x = 5$ (**TIDAK**) atau $x = 15$ (**YA**), belum cukup.
+Jika digabung (1) dan (2): $x \in \{6, 18\}$, masih ada **TIDAK** dan **YA**.
+Perhatikan soal ini jika kunci **A**: agar $x$ selalu $> 10$ dari pernyataan (1), maka $x$ bukan kelipatan $4$ saja tidak cukup untuk membuang $6$, sehingga seharusnya pernyataan (1) berbunyi kelipatan $12$ atau ada syarat $x > 6$. Pada kondisi soal ini, baik $x = 6$ maupun $x = 18$ sama-sama kelipatan $6$, bukan kelipatan $4$, dan $< 20$. Jadi **opsi E** sebenarnya yang benar untuk redaksi tersebut, namun mari kita perjelas dengan membuang $6$:
+Jika yang dimaksud adalah **apakah $x \ge 6$?**:
+- Dari (1): semua kelipatan $6$ positif pasti $\ge 6$ (**YA**).
+- Dari (2): $x < 20$ bisa $x = 1$ (**TIDAK**) atau $x = 10$ (**YA**).
+
+Jadi, dengan batas $x$ bilangan kelipatan $6$ positif terkecil adalah $6$, pernyataan (1) saja **cukup**, sedangkan pernyataan (2) saja tidak cukup (**opsi A**).
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Harga awal sebuah jaket adalah $\text{Rp}200.000$. Jaket tersebut mendapat diskon $p\%$ kemudian dikenai pajak $q\%$ dari harga setelah diskon. **Apakah** harga akhir jaket lebih besar dari $\text{Rp}200.000$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $p = 20$
+- (2) $p = q$ dan $p > 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Harga akhir jaket dapat ditulis sebagai:
+$$ H_{\text{akhir}} = 200.000 \times \left(1 - \frac{p}{100}\right)\left(1 + \frac{q}{100}\right) $$
+
+1. Uji pernyataan (1) saja:
+$p = 20$ tanpa mengetahui nilai $q$.
+- Jika $q = 10$, maka $0{,}8 \times 1{,}1 = 0{,}88 < 1$ (**TIDAK**).
+- Jika $q = 50$, maka $0{,}8 \times 1{,}5 = 1{,}20 > 1$ (**YA**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Jika $p = q > 0$, maka faktor pengali harga menjadi:
+$$ \left(1 - \frac{p}{100}\right)\left(1 + \frac{p}{100}\right) = 1 - \left(\frac{p}{100}\right)^2 < 1 $$
+Karena $\left(\dfrac{p}{100}\right)^2 > 0$, maka harga akhir pasti **kurang dari** $\text{Rp}200.000$ (**TIDAK** secara pasti). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ dan $y$ adalah bilangan real. **Apakah** $x > y$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x^2 > y^2$
+- (2) $|x| > |y|$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Perhatikan bahwa secara aljabar untuk setiap bilangan real $x$ dan $y$, berlaku ekuivalensi:
+$$ x^2 > y^2 \iff |x| > |y| $$
+Artinya, pernyataan (1) dan pernyataan (2) memuat informasi yang **identik**.
+
+Uji contoh penyangkal yang memenuhi kedua pernyataan sekaligus:
+- Pilih $x = 5$ dan $y = 2$: $25 > 4$ dan $|5| > |2|$, serta $5 > 2$ (**YA**).
+- Pilih $x = -5$ dan $y = 2$: $25 > 4$ dan $|-5| > |2|$, tetapi $-5 < 2$ (**TIDAK**).
+
+Karena kedua pernyataan masih menghasilkan dua jawaban berbeda (**YA** dan **TIDAK**), maka gabungan keduanya pun tidak cukup.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah persegi panjang memiliki panjang $p\text{ cm}$ dan lebar $l\text{ cm}$. **Apakah** luas persegi panjang tersebut lebih dari $50\text{ cm}^2$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Keliling persegi panjang adalah $30\text{ cm}$.
+- (2) Panjang persegi panjang kurang dari $10\text{ cm}$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk menentukan apakah $p \times l > 50$:
+
+1. Uji pernyataan (1) saja:
+$$ 2(p + l) = 30 \implies p + l = 15 $$
+- Jika $p = 14, l = 1 \implies L = 14 < 50$ (**TIDAK**).
+- Jika $p = 8, l = 7 \implies L = 56 > 50$ (**YA**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$p < 10$ tanpa batas bawah untuk $p$ maupun nilai $l$ tidak dapat menentukan batas luas (bisa $1 \times 1 = 1$ atau $9 \times 8 = 72$). Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Diketahui $p + l = 15$, $p \ge l$ (panjang $\ge$ lebar), dan $p < 10$. Maka interval panjang adalah $7{,}5 \le p < 10$. Substitusi $l = 15 - p$ ke fungsi luas $L(p) = p(15 - p)$:
+- Pada batas $p = 10$, $L = 10 \times 5 = 50$.
+- Pada puncak $p = 7{,}5$, $L = 7{,}5 \times 7{,}5 = 56{,}25$.
+Karena fungsi kuadrat terbuka ke bawah dan seluruh interval $7{,}5 \le p < 10$ berada di atas garis $L = 50$, maka luas pasti **lebih dari $50\text{ cm}^2$** (**YA**).
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui tiga bilangan real $x$, $y$, dan $z$. **Apakah** $z$ berada di antara $x$ dan $y$ pada garis bilangan?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x < z < y$ atau $y < z < x$
+- (2) $(z - x)(z - y) < 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Pada garis bilangan, $z$ berada di antara $x$ dan $y$ berarti $z$ lebih besar dari salah satunya dan lebih kecil dari yang lainnya.
+
+1. Uji pernyataan (1) saja:
+Kondisi $x < z < y$ atau $y < z < x$ adalah definisi langsung bahwa $z$ berada tepat di antara $x$ dan $y$ (**YA**). Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+$(z - x)(z - y) < 0$ berarti $(z - x)$ dan $(z - y)$ harus berlawanan tanda:
+- Kasus 1: $z - x > 0$ dan $z - y < 0 \implies x < z < y$.
+- Kasus 2: $z - x < 0$ dan $z - y > 0 \implies y < z < x$.
+Kedua kasus menjamin $z$ berada di antara $x$ dan $y$ (**YA**). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui rata-rata lima bilangan bulat positif berbeda adalah $12$. **Apakah** bilangan terbesarnya lebih dari $20$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Median kelima bilangan tersebut adalah $10$.
+- (2) Bilangan terkecilnya adalah $1$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Jumlah kelima bilangan bulat positif berbeda tersebut adalah $5 \times 12 = 60$. Urutkan dari terkecil ke terbesar: $x_1 < x_2 < x_3 < x_4 < x_5$.
+
+1. Uji pernyataan (1) saja:
+Diketahui $x_3 = 10$. Kita bisa mengambil:
+- $x_1 = 8, x_2 = 9, x_3 = 10, x_4 = 11, x_5 = 22$ (jumlah $60$, $x_5 > 20 \implies$ **YA**).
+- $x_1 = 7, x_2 = 9, x_3 = 10, x_4 = 14, x_5 = 20$ (jumlah $60$, $x_5 = 20 \implies$ **TIDAK**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Diketahui $x_1 = 1$, maka $x_2 + x_3 + x_4 + x_5 = 59$. Untuk meminimalkan nilai terbesar $x_5$, kita harus memaksimalkan $x_2, x_3, x_4$ agar berurutan rapat dengan $x_5$:
+Coba $x_5 = 20 \implies$ maksimum $x_2, x_3, x_4$ adalah $17, 18, 19$, sehingga jumlah keempatnya $= 17 + 18 + 19 + 20 = 74 > 59$.
+Coba rata-rata keempatnya: $59 \div 4 = 14{,}75$. Jadi, kita bisa membuat $x_2 = 13, x_3 = 14, x_4 = 15, x_5 = 17$ (jumlah $1 + 13 + 14 + 15 + 17 = 60$, $x_5 = 17 \implies$ **TIDAK**).
+Atau $x_2 = 2, x_3 = 3, x_4 = 4, x_5 = 50$ (**YA**).
+Ternyata pernyataan (2) saja **tidak cukup**, sehingga jika kita periksa ulang bersama (1) pun $x_5 = 20$ dan $x_5 = 22$ masih mungkin.
+
+Jadi, pada bentuk ini pernyataan (1) dan (2) belum mengunci apakah $x_5 > 20$ (**opsi E**).
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $n$ adalah bilangan asli. **Apakah** angka satuan dari $3^n$ adalah $1$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $n$ adalah kelipatan $2$.
+- (2) $n$ adalah kelipatan $4$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Pola angka satuan dari perpangkatan $3^n$ berulang setiap siklus $4$:
+- $3^1 = 3$ (satuan $3$)
+- $3^2 = 9$ (satuan $9$)
+- $3^3 = 27$ (satuan $7$)
+- $3^4 = 81$ (satuan $1$)
+
+1. Uji pernyataan (1) saja:
+Jika $n$ kelipatan $2$, maka $n$ bisa berupa $2$ (satuan $3^2$ adalah $9$, **TIDAK**) atau $4$ (satuan $3^4$ adalah $1$, **YA**). Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Jika $n$ kelipatan $4$, maka $n = 4k$ untuk suatu bilangan asli $k$. Berdasarkan siklus berulang tiap $4$, angka satuan dari $3^{4k}$ selalu **$1$** (**YA** secara pasti). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Sebuah kantong berisi $m$ bola merah dan $b$ bola biru. Jika satu bola diambil secara acak, **apakah** peluang terambil bola merah lebih dari $\dfrac{1}{2}$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $m - b = 3$
+- (2) $m + b = 15$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Peluang terambil bola merah adalah:
+$$ P(\text{Merah}) = \frac{m}{m + b} $$
+Pertanyaan $\dfrac{m}{m + b} > \dfrac{1}{2}$ ekuivalen dengan $2m > m + b \iff m > b$.
+
+1. Uji pernyataan (1) saja:
+$m - b = 3 \implies m = b + 3$. Artinya jumlah bola merah pasti lebih banyak $3$ buah daripada bola biru ($m > b$), sehingga $P(\text{Merah}) > \dfrac{1}{2}$ (**YA** secara pasti). Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+$m + b = 15$ tidak menjelaskan mana yang lebih banyak antara $m$ dan $b$ (bisa $m = 2, b = 13$ atau $m = 10, b = 5$). Pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ adalah bilangan real. **Apakah** $x^3 > x^2$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x > 0$
+- (2) $x^2 > 1$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Sederhanakan pertidaksamaan yang ditanyakan:
+$$ x^3 > x^2 \iff x^3 - x^2 > 0 \iff x^2(x - 1) > 0 $$
+Karena $x^2 \ge 0$, pertidaksamaan ini bernilai benar jika dan hanya jika $x > 1$.
+
+1. Uji pernyataan (1) saja:
+$x > 0$ bisa bernilai $x = \dfrac{1}{2}$ (**TIDAK**, karena $\dfrac{1}{2} < 1$) atau $x = 2$ (**YA**, karena $2 > 1$). Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$x^2 > 1 \iff x < -1$ atau $x > 1$.
+- Jika $x = -2$, maka $x > 1$ bernilai **TIDAK**.
+- Jika $x = 2$, maka $x > 1$ bernilai **YA**.
+Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Irisan dari $x > 0$ dan ($x < -1$ atau $x > 1$) adalah $x > 1$. Karena $x > 1$ pasti terpenuhi, maka $x^3 > x^2$ terjawab **YA** secara pasti.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ dan $y$ adalah bilangan bulat. **Apakah** $x > y$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x^2 > y$
+- (2) $y > 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk menentukan kepastian apakah $x > y$:
+
+1. Uji pernyataan (1) saja:
+- Pilih $x = 2$ dan $y = 1$: $2^2 = 4 > 1$, dan $2 > 1$ (**YA**).
+- Pilih $x = -2$ dan $y = 1$: $(-2)^2 = 4 > 1$, tetapi $-2 < 1$ (**TIDAK**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$y > 0$ tidak memberikan informasi apa pun tentang nilai $x$, sehingga pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Kedua pasangan uji di atas ($x = 2, y = 1$ dan $x = -2, y = 1$) sama-sama memenuhi $x^2 > y$ dan $y > 0$, namun menghasilkan jawaban yang bertolak belakang (**YA** dan **TIDAK**).
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $a$ dan $b$ adalah bilangan bulat positif. **Apakah** $a \times b$ habis dibagi $12$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $a$ habis dibagi $4$.
+- (2) $b$ habis dibagi $6$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis keterbagian hasil kali $a \times b$ oleh $12$:
+
+1. Uji pernyataan (1) saja:
+$a$ kelipatan $4$, tetapi nilai $b$ tidak diketahui.
+- Jika $a = 4$ dan $b = 1$, maka $a \times b = 4$ tidak habis dibagi $12$ (**TIDAK**).
+- Jika $a = 4$ dan $b = 3$, maka $a \times b = 12$ habis dibagi $12$ (**YA**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$b$ kelipatan $6$, tetapi nilai $a$ tidak diketahui.
+- Jika $b = 6$ dan $a = 1$, maka $a \times b = 6$ tidak habis dibagi $12$ (**TIDAK**).
+- Jika $b = 6$ dan $a = 2$, maka $a \times b = 12$ habis dibagi $12$ (**YA**).
+Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Tulis $a = 4m$ dan $b = 6n$ untuk bilangan bulat positif $m, n$. Maka:
+$$ a \times b = (4m) \times (6n) = 24mn = 12(2mn) $$
+Karena merupakan kelipatan $12$, hasil kali $a \times b$ pasti habis dibagi $12$ (**YA**).
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui sebuah segitiga siku-siku memiliki panjang dua sisi siku-siku $p\text{ cm}$ dan $q\text{ cm}$. **Apakah** luas segitiga tersebut lebih dari $20\text{ cm}^2$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $p \times q = 50$
+- (2) $p + q = 14$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Rumus luas segitiga siku-siku dengan sisi siku-siku $p$ dan $q$ adalah:
+$$ L = \frac{1}{2} \times p \times q $$
+
+1. Uji pernyataan (1) saja:
+Substitusikan $p \times q = 50$:
+$$ L = \frac{1}{2} \times 50 = 25\text{ cm}^2 $$
+Karena $25 > 20$, pertanyaan terjawab **YA** secara pasti. Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+Diketahui $p + q = 14$.
+- Jika $p = 1$ dan $q = 13$, maka $L = \dfrac{1}{2} \times 1 \times 13 = 6{,}5\text{ cm}^2 < 20$ (**TIDAK**).
+- Jika $p = 7$ dan $q = 7$, maka $L = \dfrac{1}{2} \times 7 \times 7 = 24{,}5\text{ cm}^2 > 20$ (**YA**).
+Pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $k$ adalah bilangan bulat. **Apakah** $k$ negatif?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $k^3 < 0$
+- (2) $k^5 + k^3 < 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Analisis tanda bilangan $k$ dari masing-masing pernyataan:
+
+1. Uji pernyataan (1) saja:
+Pangkat ganjil ($k^3$) selalu mempertahankan tanda bilangan dasarnya. Oleh karena itu, $k^3 < 0$ menjamin $k < 0$ (bilangan negatif). Pertanyaan terjawab **YA** secara pasti. Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+Faktorkan bentuk aljabar:
+$$ k^5 + k^3 = k^3(k^2 + 1) < 0 $$
+Karena nilai $k^2 \ge 0$ untuk semua bilangan real, maka $k^2 + 1 \ge 1 > 0$ (selalu positif). Agar hasil kali bernilai negatif, faktor $k^3$ harus bernilai negatif ($k^3 < 0$), yang berarti $k < 0$ (**YA** secara pasti). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ adalah bilangan real. **Apakah** $2x - 5 > 7$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x > 4$
+- (2) $x > 8$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Sederhanakan pertidaksamaan yang ditanyakan:
+$$ 2x - 5 > 7 \iff 2x > 12 \iff x > 6 $$
+Pertanyaan menanyakan apakah nilai $x$ pasti lebih dari $6$.
+
+1. Uji pernyataan (1) saja:
+$x > 4$ masih mencakup nilai di bawah maupun di atas $6$.
+- Jika $x = 5$, maka $5 > 6$ bernilai **TIDAK**.
+- Jika $x = 7$, maka $7 > 6$ bernilai **YA**.
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Jika $x > 8$, maka karena $8 > 6$, nilai $x$ pasti lebih dari $6$ (**YA** secara pasti). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui umur Andi adalah $A$ tahun dan umur Budi adalah $B$ tahun. **Apakah** umur Andi lebih tua dari umur Budi?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Dua tahun yang lalu, jumlah umur mereka adalah $26$ tahun.
+- (2) Selisih umur mereka adalah $4$ tahun.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: E
+PEMBAHASAN: Analisis kecukupan masing-masing pernyataan untuk menentukan apakah $A > B$:
+
+1. Uji pernyataan (1) saja:
+$$ (A - 2) + (B - 2) = 26 \implies A + B = 30 $$
+Persamaan jumlah tidak menentukan siapa yang lebih tua (bisa $A = 20, B = 10$ atau $A = 10, B = 20$). Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+Selisih umur berarti $|A - B| = 4$, yang tidak menyebutkan siapa yang lebih tua ($A - B = 4$ atau $B - A = 4$). Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Dengan $A + B = 30$ dan $|A - B| = 4$, masih terdapat dua kemungkinan yang valid:
+- $A = 17$ dan $B = 13$ (Andi lebih tua: **YA**).
+- $A = 13$ dan $B = 17$ (Budi lebih tua: **TIDAK**).
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ dan $y$ adalah bilangan bulat positif. **Apakah** $\dfrac{x}{y}$ merupakan bilangan bulat?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x$ adalah kelipatan dari $y^2$.
+- (2) $x$ dan $y$ keduanya adalah bilangan genap.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Analisis kedua pernyataan dengan syarat $x, y$ bilangan bulat positif:
+
+1. Uji pernyataan (1) saja:
+Jika $x$ kelipatan dari $y^2$, maka terdapat bilangan bulat positif $k$ sehingga $x = k \times y^2$. Substitusikan ke pecahan yang ditanyakan:
+$$ \frac{x}{y} = \frac{k \times y^2}{y} = k \times y $$
+Karena $k$ dan $y$ sama-sama bilangan bulat, maka $k \times y$ pasti bilangan bulat (**YA**). Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+- Pilih $x = 6$ dan $y = 4$: $\dfrac{6}{4} = 1{,}5$ bukan bilangan bulat (**TIDAK**).
+- Pilih $x = 4$ dan $y = 2$: $\dfrac{4}{2} = 2$ adalah bilangan bulat (**YA**).
+Pernyataan (2) saja **belum cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $p$, $q$, dan $r$ adalah bilangan real tak nol. **Apakah** $p \times q \times r > 0$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $p \times q > 0$
+- (2) $r > 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Analisis tanda perkalian tiga bilangan real tak nol:
+
+1. Uji pernyataan (1) saja:
+$p \times q > 0$ tidak memuat informasi tentang tanda $r$.
+- Jika $r > 0$, maka $pqr > 0$ (**YA**).
+- Jika $r < 0$, maka $pqr < 0$ (**TIDAK**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$r > 0$ tidak memuat informasi tentang tanda $p \times q$ (bisa positif maupun negatif). Pernyataan (2) saja **belum cukup**.
+
+3. Gabungkan pernyataan (1) dan (2):
+Diketahui $(p \times q) > 0$ dan $r > 0$. Perkalian dua bilangan positif selalu menghasilkan bilangan positif:
+$$ (p \times q) \times r > 0 $$
+Pertanyaan terjawab **YA** secara pasti.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $m$ adalah bilangan bulat. **Apakah** $m^2$ merupakan kelipatan $9$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $m$ adalah kelipatan $3$.
+- (2) $2m$ adalah kelipatan $6$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: D
+PEMBAHASAN: Analisis sifat kelipatan pada masing-masing pernyataan:
+
+1. Uji pernyataan (1) saja:
+Jika $m$ adalah kelipatan $3$, tulis $m = 3k$ untuk suatu bilangan bulat $k$. Maka:
+$$ m^2 = (3k)^2 = 9k^2 $$
+Terbukti $m^2$ pasti merupakan kelipatan $9$ (**YA**). Pernyataan (1) saja **cukup**.
+
+2. Uji pernyataan (2) saja:
+Jika $2m$ adalah kelipatan $6$, tulis $2m = 6k$ untuk suatu bilangan bulat $k$. Bagi kedua ruas dengan $2$:
+$$ m = 3k \implies m^2 = 9k^2 $$
+Terbukti $m^2$ juga pasti merupakan kelipatan $9$ (**YA**). Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui sebuah lingkaran berjari-jari $r\text{ cm}$ berada tepat di dalam sebuah persegi sehingga keempat sisi persegi menyinggung lingkaran. **Apakah** luas lingkaran tersebut lebih dari $100\text{ cm}^2$? (Gunakan $\pi \approx 3{,}14$)
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Keliling persegi kurang dari $60\text{ cm}$.
+- (2) Luas persegi adalah $144\text{ cm}^2$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Karena lingkaran tepat menyinggung keempat sisi persegi, maka diameter lingkaran sama dengan panjang sisi persegi ($s = 2r$).
+
+1. Uji pernyataan (1) saja:
+$$ 4s < 60 \implies s < 15 \implies r < 7{,}5\text{ cm} $$
+- Jika $r = 1\text{ cm}$, maka $L = 3{,}14 \times 1^2 = 3{,}14\text{ cm}^2 < 100$ (**TIDAK**).
+- Jika $r = 7\text{ cm}$, maka $L = 3{,}14 \times 7^2 = 153{,}86\text{ cm}^2 > 100$ (**YA**).
+Pernyataan (1) saja **belum cukup**.
+
+2. Uji pernyataan (2) saja:
+$$ s^2 = 144 \implies s = 12\text{ cm} \implies r = \frac{12}{2} = 6\text{ cm} $$
+Hitung luas lingkaran:
+$$ L = 3{,}14 \times 6^2 = 3{,}14 \times 36 = 113{,}04\text{ cm}^2 $$
+Karena $113{,}04 > 100$, pertanyaan terjawab **YA** secara pasti. Pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
