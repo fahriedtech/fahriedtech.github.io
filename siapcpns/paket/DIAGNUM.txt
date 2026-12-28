@@ -1,3 +1,6 @@
+JUDUL: Diagnostik TIU Numerik (30 Soal)
+DURASI: 30
+IZINKAN_REVIEW: false
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Numerik - Berhitung
