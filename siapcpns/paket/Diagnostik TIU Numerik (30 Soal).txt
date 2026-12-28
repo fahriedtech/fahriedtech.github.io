@@ -1,0 +1,795 @@
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $24 - 12 \div 3 \times 2 + 6$ adalah....
+A: $10$
+B: $14$
+C: $22$
+D: $28$
+E: $32$
+KUNCI: C
+PEMBAHASAN: Berdasarkan urutan operasi hitung baku, perkalian dan pembagian dikerjakan lebih dahulu dari **kiri ke kanan**, kemudian penjumlahan dan pengurangan dikerjakan dari **kiri ke kanan**:
+
+$$ 24 - (12 \div 3) \times 2 + 6 = 24 - (4 \times 2) + 6 $$
+$$ = 24 - 8 + 6 = 16 + 6 = 22 $$
+
+- Opsi A keliru karena menganggap penjumlahan lebih kuat daripada pengurangan sehingga menghitung $24 - (8 + 6) = 10$.
+- Opsi B keliru karena menghitung urut dari kiri ke kanan tanpa prioritas operasi sehingga memperoleh $((24 - 12) \div 3) \times 2 + 6 = 14$.
+- Opsi D keliru karena menganggap perkalian lebih kuat daripada pembagian sehingga menghitung $24 - 12 \div (3 \times 2) + 6 = 28$.
+- Opsi E keliru karena mengerjakan pengurangan dan penjumlahan sebelum pembagian dan perkalian sehingga memperoleh $(24 - 12) \div 3 \times (2 + 6) = 32$.
+
+Jadi, nilai yang tepat adalah **$22$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $(-12) - (-18) + (-4) \times (-3)$ adalah....
+A: $18$
+B: $6$
+C: $-6$
+D: $-18$
+E: $-42$
+KUNCI: A
+PEMBAHASAN: Kerjakan perkalian bilangan bertanda terlebih dahulu, lalu ubah pengurangan bilangan negatif menjadi penjumlahan:
+- Perkalian dua bilangan negatif menghasilkan bilangan positif: $(-4) \times (-3) = 12$.
+- Pengurangan bilangan negatif setara dengan penjumlahan lawannya: $(-12) - (-18) = -12 + 18 = 6$.
+
+Gabungkan hasilnya:
+
+$$ 6 + 12 = 18 $$
+
+- Opsi B keliru karena salah menentukan tanda pada $-12 + 18$ menjadi $-6$, lalu $-6 + 12 = 6$.
+- Opsi C keliru karena mengira $(-4) \times (-3) = -12$, sehingga memperoleh $6 - 12 = -6$.
+- Opsi D keliru karena mengubah $-(-18)$ menjadi $-18$, sehingga memperoleh $-12 - 18 + 12 = -18$.
+- Opsi E keliru karena salah menentukan tanda pada kedua bagian sehingga menghitung $-12 - 18 - 12 = -42$.
+
+Jadi, nilai yang tepat adalah **$18$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $25 \times 43 + 25 \times 37 - 25 \times 60$ adalah....
+A: $3.500$
+B: $1.940$
+C: $1.000$
+D: $750$
+E: $500$
+KUNCI: E
+PEMBAHASAN: Gunakan sifat distributif perkalian terhadap penjumlahan dan pengurangan dengan mengeluarkan faktor persekutuan $25$:
+
+$$ 25 \times (43 + 37 - 60) = 25 \times (80 - 60) = 25 \times 20 = 500 $$
+
+- Opsi A keliru karena mengubah tanda suku terakhir menjadi positif: $25 \times (43 + 37 + 60) = 3.500$.
+- Opsi B keliru karena hanya memfaktorkan dua suku pertama lalu mengurangkan $60$ tanpa mengalikannya dengan $25$: $25 \times 80 - 60 = 1.940$.
+- Opsi C keliru karena menjumlahkan faktor persekutuan menjadi $(25 + 25) \times (43 + 37 - 60) = 1.000$.
+- Opsi D keliru karena salah menyimpan saat menjumlahkan $43 + 37$ menjadi $90$, sehingga memperoleh $25 \times (90 - 60) = 750$.
+
+Jadi, nilai yang tepat adalah **$500$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{5}{6} + \dfrac{2}{3} - \dfrac{1}{4}$ adalah....
+A: $\dfrac{1}{2}$
+B: $\dfrac{3}{4}$
+C: $\dfrac{6}{5}$
+D: $\dfrac{5}{4}$
+E: $\dfrac{17}{12}$
+KUNCI: D
+PEMBAHASAN: Samakan penyebut ketiga pecahan menggunakan KPK dari $6$, $3$, dan $4$, yaitu $12$, lalu sesuaikan setiap pembilangnya:
+
+$$ \frac{5}{6} = \frac{10}{12}, \qquad \frac{2}{3} = \frac{8}{12}, \qquad \frac{1}{4} = \frac{3}{12} $$
+
+Hitung dan sederhanakan hasilnya:
+
+$$ \frac{10 + 8 - 3}{12} = \frac{15}{12} = \frac{5}{4} $$
+
+- Opsi A keliru karena menyamakan penyebut ke $12$ tanpa menyesuaikan ketiga pembilang: $\dfrac{5 + 2 - 1}{12} = \dfrac{6}{12} = \dfrac{1}{2}$.
+- Opsi B keliru karena lupa mengalikan pembilang pecahan kedua dengan $4$: $\dfrac{10 + 2 - 3}{12} = \dfrac{9}{12} = \dfrac{3}{4}$.
+- Opsi C keliru karena langsung menjumlahkan dan mengurangkan pembilang dengan pembilang serta penyebut dengan penyebut: $\dfrac{5 + 2 - 1}{6 + 3 - 4} = \dfrac{6}{5}$.
+- Opsi E keliru karena lupa mengalikan pembilang pecahan ketiga dengan $3$: $\dfrac{10 + 8 - 1}{12} = \dfrac{17}{12}$.
+
+Jadi, hasil yang tepat adalah **$\dfrac{5}{4}$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $\dfrac{3}{5} \div \dfrac{6}{5} \times \dfrac{4}{3}$ adalah....
+A: $\dfrac{3}{8}$
+B: $\dfrac{2}{3}$
+C: $\dfrac{24}{25}$
+D: $\dfrac{3}{2}$
+E: $\dfrac{8}{3}$
+KUNCI: B
+PEMBAHASAN: Pembagian dan perkalian memiliki derajat setara sehingga dikerjakan berurutan dari kiri ke kanan. Ubah pembagian pecahan menjadi perkalian dengan **membalik pecahan pembaginya** ($\dfrac{6}{5}$ menjadi $\dfrac{5}{6}$):
+
+$$ \left(\frac{3}{5} \times \frac{5}{6}\right) \times \frac{4}{3} = \frac{1}{2} \times \frac{4}{3} = \frac{2}{3} $$
+
+- Opsi A keliru karena mengerjakan perkalian terlebih dahulu baru membagi: $\dfrac{3}{5} \div \left(\dfrac{6}{5} \times \dfrac{4}{3}\right) = \dfrac{3}{5} \div \dfrac{8}{5} = \dfrac{3}{8}$.
+- Opsi C keliru karena lupa membalik pecahan pembagi $\dfrac{6}{5}$: $\dfrac{3}{5} \times \dfrac{6}{5} \times \dfrac{4}{3} = \dfrac{24}{25}$.
+- Opsi D keliru karena membalik hasil akhir ($\dfrac{2}{3}$ tertukar menjadi $\dfrac{3}{2}$).
+- Opsi E keliru karena membalik pecahan pertama $\dfrac{3}{5}$ (bukan pembaginya) atau salah menghitung $\dfrac{3}{5} \div \dfrac{6}{5} = 2$ lalu mengalikannya dengan $\dfrac{4}{3}$.
+
+Jadi, hasil yang tepat adalah **$\dfrac{2}{3}$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari $0{,}45 \times 0{,}08 \div 0{,}006$ adalah....
+A: $0{,}006$
+B: $0{,}06$
+C: $0{,}6$
+D: $6$
+E: $60$
+KUNCI: D
+PEMBAHASAN: Kerjakan perkalian desimal terlebih dahulu dengan menghitung total angka di belakang koma ($2 + 2 = 4$ angka di belakang koma):
+
+$$ 45 \times 8 = 360 \implies 0{,}45 \times 0{,}08 = 0{,}0360 = 0{,}036 $$
+
+Selanjutnya lakukan pembagian $0{,}036 \div 0{,}006$ dengan menggeser koma desimal $3$ langkah ke kanan pada kedua bilangan (dikalikan $1.000$) agar pembaginya menjadi bilangan bulat:
+
+$$ \frac{0{,}036 \times 1.000}{0{,}006 \times 1.000} = \frac{36}{6} = 6 $$
+
+- Opsi A keliru karena membagi $0{,}036$ langsung dengan $6$ tanpa menggeser koma pada pembagi $0{,}006$.
+- Opsi B keliru karena hanya menggeser koma $1$ langkah ke kanan.
+- Opsi C keliru karena hanya menggeser koma $2$ langkah ke kanan.
+- Opsi E keliru karena kelebihan $1$ langkah menggeser koma akibat tidak menghapus angka nol di belakang $0{,}0360$.
+
+Jadi, hasil yang tepat adalah **$6$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $62{,}5\% \times 64$ adalah....
+A: $24$
+B: $32$
+C: $40$
+D: $48$
+E: $56$
+KUNCI: C
+PEMBAHASAN: Ubah persen istimewa $62{,}5\%$ ke bentuk desimal lalu ke pecahan biasa yang paling sederhana:
+
+$$ 62{,}5\% = 0{,}625 = \frac{625}{1.000} = \frac{5}{8} $$
+
+Kalikan langsung dengan $64$ menggunakan penyederhanaan:
+
+$$ \frac{5}{8} \times 64 = 5 \times 8 = 40 $$
+
+- Opsi A keliru karena tertukar dengan nilai $37{,}5\% = \dfrac{3}{8}$ ($\dfrac{3}{8} \times 64 = 24$).
+- Opsi B keliru karena tertukar dengan nilai $50\% = \dfrac{1}{2}$ ($\dfrac{1}{2} \times 64 = 32$).
+- Opsi D keliru karena menyamakan $62{,}5\%$ dengan $75\% = \dfrac{3}{4}$ ($\dfrac{3}{4} \times 64 = 48$).
+- Opsi E keliru karena tertukar dengan nilai $87{,}5\% = \dfrac{7}{8}$ ($\dfrac{7}{8} \times 64 = 56$).
+
+Jadi, nilai yang tepat adalah **$40$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Nilai dari $\sqrt{53^2 - 28^2}$ adalah....
+A: $25$
+B: $45$
+C: $81$
+D: $225$
+E: $625$
+KUNCI: B
+PEMBAHASAN: Gunakan identitas selisih kuadrat $a^2 - b^2 = (a - b)(a + b)$ terlebih dahulu di dalam tanda akar, kemudian terapkan sifat akar perkalian $\sqrt{p \times q} = \sqrt{p} \times \sqrt{q}$:
+
+$$ 53^2 - 28^2 = (53 - 28)(53 + 28) = 25 \times 81 $$
+$$ \sqrt{25 \times 81} = \sqrt{25} \times \sqrt{81} = 5 \times 9 = 45 $$
+
+- Opsi A keliru karena mencoret tanda akar langsung terhadap pangkat pada pengurangan ($\sqrt{53^2 - 28^2} \neq 53 - 28 = 25$).
+- Opsi C keliru karena hanya menghitung bagian penjumlahan $(53 + 28) = 81$.
+- Opsi D keliru karena hanya menarik akar dari $81$ dan lupa menarik akar dari $25$ ($25 \times 9 = 225$).
+- Opsi E keliru karena menggunakan bentuk yang salah $(53 - 28)^2 = 25^2 = 625$ sekaligus lupa menarik akar.
+
+Jadi, nilai yang tepat adalah **$45$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Di antara pilihan berikut, manakah operasi hitung yang hasilnya **paling mendekati** $200$?
+A: $19{,}8\% \times 1.005$
+B: $25{,}1\% \times 760$
+C: $49{,}6 \times 4{,}2$
+D: $37{,}6\% \times 560$
+E: $12{,}4\% \times 1.480$
+KUNCI: A
+PEMBAHASAN: Gunakan taksiran persen istimewa dan pembulatan angka terdekat untuk menyaring tiap opsi secara cepat, lalu cek selisihnya terhadap $200$:
+- Opsi A: $19{,}8\% \approx 20\% = \dfrac{1}{5}$ dan $1.005 \approx 1.000 \implies \dfrac{1}{5} \times 1.000 = 200$. Nilai eksaknya: $(0{,}2 - 0{,}002) \times 1.005 = 201 - 2{,}01 = 198{,}99$ (selisih **$1{,}01$**).
+- Opsi B: $25{,}1\% \approx \dfrac{1}{4} \implies \dfrac{1}{4} \times 760 = 190$. Nilai eksaknya: $190 + 0{,}76 = 190{,}76$ (selisih $9{,}24$).
+- Opsi C: $49{,}6 \approx 50 \implies 50 \times 4{,}2 = 210$. Nilai eksaknya: $210 - (0{,}4 \times 4{,}2) = 210 - 1{,}68 = 208{,}32$ (selisih $8{,}32$).
+- Opsi D: $37{,}6\% \approx \dfrac{3}{8} \implies \dfrac{3}{8} \times 560 = 210$. Nilai eksaknya: $210 + 0{,}56 = 210{,}56$ (selisih $10{,}56$).
+- Opsi E: $12{,}4\% \approx \dfrac{1}{8} \implies \dfrac{1}{8} \times 1.480 = 185$. Nilai eksaknya: $185 - 1{,}48 = 183{,}52$ (selisih $16{,}48$).
+
+Jadi, operasi hitung yang hasilnya paling mendekati $200$ adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan barisan bilangan berikut:
+
+$$ 15,\; 18,\; 24,\; 33,\; 45,\; \dots $$
+
+Bilangan yang **paling tepat** untuk melanjutkan barisan tersebut adalah....
+A: $54$
+B: $57$
+C: $60$
+D: $63$
+E: $69$
+KUNCI: C
+PEMBAHASAN: Hitung selisih antar-suku berurutan (pola tingkat pertama):
+- $18 - 15 = +3$
+- $24 - 18 = +6$
+- $33 - 24 = +9$
+- $45 - 33 = +12$
+
+Terlihat selisih antar-suku membentuk barisan aritmetika dengan beda tetap $+3$ ($3, 6, 9, 12$). Dengan demikian, selisih berikutnya adalah $12 + 3 = +15$:
+
+$$ 45 + 15 = 60 $$
+
+- Opsi A keliru karena menggunakan selisih dua langkah sebelumnya ($45 + 9 = 54$).
+- Opsi B keliru karena mengulang selisih terakhir tanpa melihat kenaikan tingkat kedua ($45 + 12 = 57$).
+- Opsi D keliru karena melompati satu kelipatan $3$ sehingga menambahkan $+18$ ($45 + 18 = 63$).
+- Opsi E keliru karena mengira selisih dikalikan $2$ dari $12$ menjadi $24$ ($45 + 24 = 69$).
+
+Jadi, bilangan yang tepat untuk melanjutkan barisan tersebut adalah **$60$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan barisan bilangan berikut:
+
+$$ 32,\; 48,\; 72,\; 108,\; 162,\; \dots $$
+
+Bilangan yang **paling tepat** untuk melengkapi barisan tersebut adalah....
+A: $198$
+B: $216$
+C: $234$
+D: $243$
+E: $324$
+KUNCI: D
+PEMBAHASAN: Periksa perbandingan (rasio) antar-suku berurutan:
+$$ \frac{48}{32} = \frac{3}{2}, \quad \frac{72}{48} = \frac{3}{2}, \quad \frac{108}{72} = \frac{3}{2}, \quad \frac{162}{108} = \frac{3}{2} $$
+
+Barisan ini merupakan barisan geometri dengan rasio tetap $\dfrac{3}{2}$ (atau $1{,}5$). Maka suku berikutnya adalah:
+
+$$ 162 \times \frac{3}{2} = 81 \times 3 = 243 $$
+
+- Opsi A keliru karena mengulang selisih $+36$ dari dua langkah sebelumnya ($162 + 36 = 198$).
+- Opsi B keliru karena mengulang selisih terakhir $+54$ ($162 + 54 = 216$).
+- Opsi C keliru karena melihat selisih tingkat pertama ($16, 24, 36, 54$) naik sebesar $8, 12, 18$ lalu sekadar mengulang penambahan $+18$ ke $54$ ($162 + 72 = 234$) tanpa mengenali rasio tetap $\dfrac{3}{2}$.
+- Opsi E keliru karena mengira rasio pengali adalah $2$ ($162 \times 2 = 324$).
+
+Jadi, bilangan yang tepat untuk melengkapi barisan tersebut adalah **$243$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan barisan bilangan berikut:
+
+$$ 5,\; 10,\; 7,\; 14,\; 11,\; 22,\; 19,\; \dots $$
+
+Bilangan yang **paling tepat** untuk mengisi titik-titik tersebut adalah....
+A: $41$
+B: $38$
+C: $35$
+D: $30$
+E: $16$
+KUNCI: B
+PEMBAHASAN: Barisan ini mengikuti pola dua operasi bergantian, yaitu $\times 2$ lalu $-3$ secara berulang:
+- $5 \times 2 = 10$
+- $10 - 3 = 7$
+- $7 \times 2 = 14$
+- $14 - 3 = 11$
+- $11 \times 2 = 22$
+- $22 - 3 = 19$
+
+Operasi selanjutnya setelah $-3$ adalah $\times 2$:
+
+$$ 19 \times 2 = 38 $$
+
+Verifikasi melalui pola larik juga memberikan hasil identik: suku genap ($10, 14, 22, \dots$) memiliki selisih $+4, +8, +16$, sehingga $22 + 16 = 38$.
+- Opsi A keliru karena mengalikan $2$ lalu keliru menambah $3$ ($19 \times 2 + 3 = 41$).
+- Opsi C keliru karena langsung menggabungkan operasi $\times 2$ dan $-3$ dalam satu langkah ($19 \times 2 - 3 = 35$).
+- Opsi D keliru karena hanya meniru selisih $+11$ dari pasangan $11$ ke $22$ ($19 + 11 = 30$).
+- Opsi E keliru karena mengulang operasi $-3$ dua kali berturut-turut ($19 - 3 = 16$).
+
+Jadi, bilangan yang tepat adalah **$38$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan barisan bilangan berikut:
+
+$$ 12,\; 40,\; 15,\; 37,\; 19,\; 33,\; \dots,\; \dots $$
+
+Dua bilangan yang **paling tepat** secara berurutan untuk melengkapi barisan tersebut adalah....
+A: $23$ dan $28$
+B: $23$ dan $29$
+C: $24$ dan $28$
+D: $24$ dan $29$
+E: $28$ dan $24$
+KUNCI: C
+PEMBAHASAN: Pisahkan barisan menjadi dua sub-barisan selang-seling (pola larik) karena nilai antar-suku berurutan naik dan turun secara drastis:
+- Larik ganjil ($U_1, U_3, U_5, U_7$): $12,\; 15,\; 19,\; \dots$ dengan selisih $+3, +4$, sehingga selisih berikutnya $+5$. Maka $U_7 = 19 + 5 = 24$.
+- Larik genap ($U_2, U_4, U_6, U_8$): $40,\; 37,\; 33,\; \dots$ dengan selisih $-3, -4$, sehingga selisih berikutnya $-5$. Maka $U_8 = 33 - 5 = 28$.
+
+Verifikasi selisih berurutan ($+28, -25, +22, -18, +14, -9, +4$) juga mengonfirmasi pasangan akhir $33 - 9 = 24$ dan $24 + 4 = 28$.
+- Opsi A keliru karena lupa menaikkan selisih larik ganjil ($19 + 4 = 23$).
+- Opsi B keliru karena mengulang selisih $+4$ dan $-4$ pada kedua larik.
+- Opsi D keliru karena lupa menaikkan selisih pengurangan larik genap ($33 - 4 = 29$).
+- Opsi E keliru karena menukar urutan suku ke-7 dan suku ke-8.
+
+Jadi, dua bilangan yang tepat secara berurutan adalah **$24$ dan $28$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan barisan bilangan berikut:
+
+$$ 3,\; 4,\; 7,\; 11,\; 18,\; 29,\; \dots $$
+
+Bilangan yang **paling tepat** untuk melanjutkan barisan tersebut adalah....
+A: $58$
+B: $47$
+C: $45$
+D: $40$
+E: $36$
+KUNCI: B
+PEMBAHASAN: Barisan ini mengikuti aturan **pola Fibonacci**, yakni setiap suku (mulai suku ketiga) merupakan hasil penjumlahan dua suku tepat sebelumnya ($U_n = U_{n-1} + U_{n-2}$):
+- $3 + 4 = 7$
+- $4 + 7 = 11$
+- $7 + 11 = 18$
+- $11 + 18 = 29$
+
+Dengan aturan yang sama, suku ketujuh adalah:
+
+$$ 18 + 29 = 47 $$
+
+- Opsi A keliru karena menggandakan suku terakhir ($29 \times 2 = 58$) atau menjumlahkan tiga suku sebelumnya ($11 + 18 + 29 = 58$).
+- Opsi C keliru karena menebak selisih berikutnya naik menjadi $+16$ tanpa mengikuti aturan penjumlahan dua suku ($29 + 16 = 45$).
+- Opsi D keliru karena menjumlahkan $29$ dengan suku keempat ($29 + 11 = 40$).
+- Opsi E keliru karena menjumlahkan $29$ dengan suku ketiga ($29 + 7 = 36$).
+
+Jadi, bilangan yang tepat untuk melanjutkan barisan tersebut adalah **$47$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola hubungan bilangan antar-kolom pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $5$ | $8$ | $18$ |
+| $7$ | $4$ | $18$ |
+| $6$ | $9$ | $21$ |
+| $9$ | $7$ | $?$ |
+
+Nilai yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: $16$
+B: $23$
+C: $24$
+D: $25$
+E: $32$
+KUNCI: D
+PEMBAHASAN: Amati selisih antara nilai Kolom 3 dan jumlah Kolom 1 serta Kolom 2 pada setiap baris:
+- Baris 1: $18 - (5 + 8) = 5$ (sama dengan nilai Kolom 1).
+- Baris 2: $18 - (7 + 4) = 7$ (sama dengan nilai Kolom 1).
+- Baris 3: $21 - (6 + 9) = 6$ (sama dengan nilai Kolom 1).
+
+Artinya, aturan fungsi yang konsisten pada setiap baris adalah:
+
+$$ \text{Kolom 3} = (2 \times \text{Kolom 1}) + \text{Kolom 2} $$
+
+Terapkan pola tersebut pada baris keempat:
+
+$$ ? = (2 \times 9) + 7 = 18 + 7 = 25 $$
+
+- Opsi A keliru karena hanya menjumlahkan Kolom 1 dan Kolom 2 ($9 + 7 = 16$).
+- Opsi B keliru karena tertukar mengalikan Kolom 2 dengan $2$ ($9 + 2 \times 7 = 23$).
+- Opsi C keliru karena menebak pola vertikal Kolom 3 ($18, 18, 21 \to 24$) dengan mengabaikan data Kolom 1 dan Kolom 2.
+- Opsi E keliru karena mengalikan jumlah kedua kolom dengan $2$ ($2 \times (9 + 7) = 32$).
+
+Jadi, nilai yang tepat untuk menggantikan tanda $?$ adalah **$25$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Perhatikan empat bilangan berikut: $-\dfrac{3}{4}$, $-0{,}6$, $-\dfrac{2}{3}$, dan $-0{,}8$.
+
+Urutan keempat bilangan tersebut dari nilai **terkecil ke terbesar** yang tepat adalah....
+A: $-0{,}6$, $-\dfrac{2}{3}$, $-\dfrac{3}{4}$, $-0{,}8$
+B: $-0{,}6$, $-\dfrac{3}{4}$, $-\dfrac{2}{3}$, $-0{,}8$
+C: $-0{,}8$, $-\dfrac{2}{3}$, $-\dfrac{3}{4}$, $-0{,}6$
+D: $-0{,}8$, $-\dfrac{3}{4}$, $-0{,}6$, $-\dfrac{2}{3}$
+E: $-0{,}8$, $-\dfrac{3}{4}$, $-\dfrac{2}{3}$, $-0{,}6$
+KUNCI: E
+PEMBAHASAN: Ubah seluruh bilangan ke bentuk desimal agar mudah dibandingkan pada garis bilangan:
+- $-\dfrac{3}{4} = -0{,}75$
+- $-0{,}6 = -0{,}60$
+- $-\dfrac{2}{3} \approx -0{,}667$
+- $-0{,}8 = -0{,}80$
+
+Pada bilangan negatif, semakin **besar** nilai mutlak (angkanya), semakin ke kiri posisinya pada garis bilangan sehingga nilainya semakin **kecil**:
+
+$$ -0{,}80 < -0{,}75 < -0{,}667 < -0{,}60 $$
+
+Dengan mengembalikan ke bentuk awal, urutan dari terkecil ke terbesar adalah $-0{,}8$, $-\dfrac{3}{4}$, $-\dfrac{2}{3}$, dan $-0{,}6$.
+- Opsi A keliru karena mengurutkan dari terbesar ke terkecil (terbalik).
+- Opsi B keliru karena memperlakukan bilangan negatif seperti bilangan positif sekaligus tertukar membandingkan $-\dfrac{2}{3}$ dan $-\dfrac{3}{4}$.
+- Opsi C keliru karena tertukar meletakkan $-\dfrac{2}{3} \approx -0{,}667$ lebih kecil daripada $-\dfrac{3}{4} = -0{,}75$.
+- Opsi D keliru karena mengira $-0{,}6$ lebih kecil daripada $-\dfrac{2}{3} \approx -0{,}667$.
+
+Jadi, urutan yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $0 < x < 1$. Perhatikan tiga nilai kuantitatif pada tabel berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| $x$ | $x^2$ | $\sqrt{x}$ |
+
+Hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $Q < P < R$
+B: $Q < R < P$
+C: $P < Q < R$
+D: $R < Q < P$
+E: $R < P < Q$
+KUNCI: A
+PEMBAHASAN: Untuk setiap pecahan positif di antara $0$ dan $1$ ($0 < x < 1$), sifat perkalian menunjukkan kebalikan dari bilangan lebih besar dari $1$:
+- Kalikan kedua ruas $x < 1$ dengan $x > 0$ sehingga diperoleh $x^2 < x$, artinya $Q < P$.
+- Karena $0 < \sqrt{x} < 1$, kalikan kedua ruas $\sqrt{x} < 1$ dengan $\sqrt{x} > 0$ sehingga diperoleh $x < \sqrt{x}$, artinya $P < R$.
+
+Uji cepat dengan contoh nilai $x = \dfrac{1}{4} = 0{,}25$:
+$$ Q = x^2 = \left(\frac{1}{4}\right)^2 = \frac{1}{16} = 0{,}0625 $$
+$$ P = x = \frac{1}{4} = 0{,}25 $$
+$$ R = \sqrt{x} = \sqrt{\frac{1}{4}} = \frac{1}{2} = 0{,}5 $$
+
+Karena $0{,}0625 < 0{,}25 < 0{,}5$, maka berlaku **$Q < P < R$**.
+- Opsi E merupakan miskonsepsi paling umum karena menyamaratakan aturan bilangan $x > 1$ ($\sqrt{x} < x < x^2$) ke pecahan antara $0$ dan $1$.
+- Opsi B, C, dan D tidak sesuai dengan sifat ketidaksamaan untuk $0 < x < 1$.
+
+Jadi, hubungan yang paling tepat adalah **$Q < P < R$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui persamaan linear $4 - 2(x - 3) = 2x - 6$. Perhatikan tabel perbandingan berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| $x$ | $4$ |
+
+Manakah hubungan yang **paling tepat** antara $P$ dan $Q$?
+A: $P > Q$
+B: $P < Q$
+C: $P = Q$
+D: $P = Q + 2$
+E: Hubungan antara $P$ dan $Q$ tidak dapat ditentukan.
+KUNCI: C
+PEMBAHASAN: Selesaikan persamaan dengan menerapkan prioritas perkalian dan distribusi tanda negatif ($-2$ dikalikan ke $x$ dan $-3$):
+
+$$ 4 - 2(x - 3) = 2x - 6 $$
+$$ 4 - 2x + 6 = 2x - 6 $$
+$$ 10 - 2x = 2x - 6 $$
+$$ 10 + 6 = 2x + 2x $$
+$$ 16 = 4x \implies x = 4 $$
+
+Uji substitusi $x = 4$: ruas kiri $4 - 2(4 - 3) = 4 - 2 = 2$, ruas kanan $2(4) - 6 = 2$ (cocok). Dengan demikian, $P = 4$ dan $Q = 4$, sehingga $P = Q$.
+- Opsi B merupakan jebakan klasik bila lupa mengalikan dua tanda negatif ($-2 \times (-3)$ ditulis $-6$), yang menghasilkan $4 - 2x - 6 = 2x - 6 \implies x = 1$.
+- Opsi E merupakan jebakan bila melanggar urutan operasi dengan menghitung $4 - 2 = 2$ terlebih dahulu sehingga memperoleh identitas $2x - 6 = 2x - 6$.
+
+Jadi, hubungan yang paling tepat adalah **$P = Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Himpunan nilai $x$ yang memenuhi pertidaksamaan $5 - 2x \ge 13$ adalah....
+A: $x \ge 4$
+B: $x \le 4$
+C: $x \ge -4$
+D: $x \le -9$
+E: $x \le -4$
+KUNCI: E
+PEMBAHASAN: Pindahkan konstanta $5$ ke ruas kanan terlebih dahulu, kemudian bagi kedua ruas dengan $-2$. Ingat aturan dasar pertidaksamaan: **tanda pertidaksamaan wajib dibalik** apabila kedua ruas dikali atau dibagi dengan bilangan negatif:
+
+$$ 5 - 2x \ge 13 $$
+$$ -2x \ge 13 - 5 $$
+$$ -2x \ge 8 $$
+$$ x \le \frac{8}{-2} $$
+$$ x \le -4 $$
+
+Uji titik untuk verifikasi: untuk $x = -5$, diperoleh $5 - 2(-5) = 15 \ge 13$ (benar). Untuk $x = 0$, diperoleh $5 - 0 = 5 \ge 13$ (salah).
+- Opsi A keliru karena lupa membalik tanda sekaligus menghilangkan tanda negatif pembagi.
+- Opsi B keliru karena lupa membagi dengan bilangan negatif $-2$ (menulis $4$ bukan $-4$).
+- Opsi C merupakan miskonsepsi paling umum: lupa membalik tanda $\ge$ menjadi $\le$ saat membagi kedua ruas dengan $-2$.
+- Opsi D keliru karena salah tanda saat memindahkan $5$ ke ruas kanan ($13 + 5 = 18$).
+
+Jadi, himpunan nilai $x$ yang memenuhi adalah **$x \le -4$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui sistem persamaan linear dua variabel berikut:
+
+- $2x + 3y = 16$
+- $x - y = 3$
+
+Perhatikan nilai kuantitatif $P$ dan $Q$ pada tabel berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| $x$ | $2y$ |
+
+Manakah hubungan yang **paling tepat** antara $P$ dan $Q$?
+A: $P > Q$
+B: $P < Q$
+C: $P = Q$
+D: $P = 2Q$
+E: Hubungan antara $P$ dan $Q$ tidak dapat ditentukan.
+KUNCI: A
+PEMBAHASAN: Nyatakan $x$ dalam bentuk $y$ dari persamaan kedua, lalu substitusikan ke persamaan pertama:
+
+$$ x - y = 3 \implies x = y + 3 $$
+$$ 2(y + 3) + 3y = 16 $$
+$$ 2y + 6 + 3y = 16 $$
+$$ 5y = 10 \implies y = 2 $$
+
+Substitusikan $y = 2$ kembali ke $x = y + 3$:
+
+$$ x = 2 + 3 = 5 $$
+
+Uji ke kedua persamaan awal: $2(5) + 3(2) = 16$ dan $5 - 2 = 3$ (tepat). Hitung $P$ dan $Q$:
+$$ P = x = 5, \qquad Q = 2y = 2(2) = 4 $$
+
+Karena $5 > 4$ (dan $5 \neq 2 \times 4$), maka hubungan yang tepat adalah **$P > Q$**.
+- Opsi B umumnya muncul jika keliru memindahkan $-y$ menjadi $x = 3 - y$ (sehingga mendapat $y = 10$ dan $x = -7$).
+
+Jadi, hubungan yang paling tepat adalah **$P > Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x^2 = 25$ dan $y = 5$. Perhatikan tabel perbandingan berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| $x$ | $y$ |
+
+Manakah hubungan yang **paling tepat** antara $P$ dan $Q$?
+A: $P > Q$
+B: $P < Q$
+C: $P = Q$
+D: $P = -Q$
+E: Hubungan antara $P$ dan $Q$ tidak dapat ditentukan.
+KUNCI: E
+PEMBAHASAN: Persamaan kuadrat $x^2 = 25$ memiliki **dua akar real** (berbeda dengan notasi akar kuadrat utama $\sqrt{25} = 5$ yang selalu non-negatif), yaitu:
+
+$$ x = 5 \quad \text{atau} \quad x = -5 $$
+
+Karena tidak ada syarat tambahan mengenai tanda bilangan $x$, kedua kemungkinan harus diuji terhadap $y = 5$:
+- Jika $x = 5$, maka $P = 5$ dan $Q = 5$, sehingga $P = Q$.
+- Jika $x = -5$, maka $P = -5$ dan $Q = 5$, sehingga $P < Q$ (serta $P = -Q$).
+
+Karena terdapat dua hubungan berbeda yang sama-sama sah, hubungan tunggal antara $P$ dan $Q$ tidak dapat ditetapkan.
+- Opsi C adalah jebakan paling sering terjadi karena melupakan akar negatif $x = -5$.
+- Opsi B dan D hanya benar apabila $x = -5$, tetapi gugur apabila $x = 5$.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ adalah bilangan bulat. Apakah $x > 5$?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $x > 2$
+- (2) $x < 4$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: B
+PEMBAHASAN: Pada soal kecukupan data berbentuk pertanyaan **Ya/Tidak**, suatu pernyataan dinyatakan **cukup** apabila secara pasti selalu menghasilkan satu jawaban tunggal yang konsisten (baik selalu **Ya** maupun selalu **Tidak**).
+
+- Pernyataan (1) saja ($x > 2$): nilai $x$ bisa berupa $3$ (menghasilkan jawaban **Tidak**, karena $3$ tidak lebih dari $5$) atau berupa $7$ (menghasilkan jawaban **Ya**, karena $7 > 5$). Karena jawabannya tidak tunggal, pernyataan (1) saja **tidak cukup**.
+- Pernyataan (2) saja ($x < 4$): seluruh bilangan bulat yang kurang dari $4$ ($3, 2, 1, 0, -1, \dots$) dipastikan tidak ada yang lebih besar dari $5$. Artinya, jawaban atas pertanyaan *"Apakah $x > 5$?"* selalu tunggal, yakni pasti **Tidak**. Oleh karena itu, pernyataan (2) saja **cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Saat ini, jumlah umur Raka dan Dita adalah $40\text{ tahun}$. Empat tahun yang lalu, umur Raka sama dengan tiga kali umur Dita. Berapakah umur Raka saat ini?
+A: $12\text{ tahun}$
+B: $24\text{ tahun}$
+C: $27\text{ tahun}$
+D: $28\text{ tahun}$
+E: $30\text{ tahun}$
+KUNCI: D
+PEMBAHASAN: Misalkan umur Raka saat ini adalah $R$ dan umur Dita saat ini adalah $D$. Terjemahkan kedua kalimat menjadi sistem persamaan:
+
+- Jumlah umur saat ini: $R + D = 40$.
+- Empat tahun yang lalu, **kedua** umur berkurang $4\text{ tahun}$: $R - 4 = 3(D - 4) \implies R = 3D - 8$.
+
+Substitusikan $R = 3D - 8$ ke persamaan pertama:
+
+$$ (3D - 8) + D = 40 $$
+$$ 4D = 48 \implies D = 12 $$
+
+Hitung umur Raka saat ini:
+
+$$ R = 40 - 12 = 28 $$
+
+Verifikasi: empat tahun yang lalu umur Raka $24\text{ tahun}$ dan Dita $8\text{ tahun}$, tepat memenuhi $24 = 3 \times 8$.
+
+- Opsi A keliru karena menjawab umur Dita saat ini ($12\text{ tahun}$), bukan umur Raka.
+- Opsi B keliru karena berhenti pada umur Raka empat tahun lalu ($24\text{ tahun}$) dan lupa menambahkan kembali $4\text{ tahun}$.
+- Opsi C keliru karena hanya mengurangi jumlah umur sekali ($40 - 4 = 36$), lalu langsung mengambil $\dfrac{3}{4} \times 36 = 27$.
+- Opsi E keliru karena langsung menerapkan rasio $3 : 1$ pada jumlah umur saat ini ($\dfrac{3}{4} \times 40 = 30$).
+
+Jadi, umur Raka saat ini adalah **$28\text{ tahun}$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Sebuah pekerjaan perbaikan saluran air direncanakan selesai dalam waktu $24\text{ hari}$ jika dikerjakan oleh $12\text{ pekerja}$ dengan kecepatan kerja yang sama. Apabila pimpinan proyek menargetkan pekerjaan tersebut selesai dalam waktu $18\text{ hari}$, berapa **tambahan pekerja** yang diperlukan?
+A: $4\text{ pekerja}$
+B: $6\text{ pekerja}$
+C: $9\text{ pekerja}$
+D: $16\text{ pekerja}$
+E: $18\text{ pekerja}$
+KUNCI: A
+PEMBAHASAN: Hubungan antara jumlah pekerja dan waktu penyelesaian merupakan **perbandingan berbalik nilai** (semakin singkat waktu target, semakin banyak pekerja yang dibutuhkan). Hitung total beban kerja terlebih dahulu:
+
+$$ \text{Total beban kerja} = 12\text{ pekerja} \times 24\text{ hari} = 288\text{ orang-hari} $$
+
+Hitung total pekerja yang diperlukan agar selesai dalam $18\text{ hari}$:
+
+$$ \text{Total pekerja} = \frac{288}{18} = 16\text{ pekerja} $$
+
+Karena yang ditanyakan adalah **tambahan pekerja**, kurangkan dengan jumlah pekerja awal:
+
+$$ \text{Tambahan pekerja} = 16 - 12 = 4\text{ pekerja} $$
+
+- Opsi B keliru karena menganggap selisih $6\text{ hari}$ selalu diganti dengan tambahan tepat $6\text{ pekerja}$.
+- Opsi C keliru karena memakai rumus perbandingan senilai ($\dfrac{18}{24} \times 12 = 9$).
+- Opsi D keliru karena berhenti pada total pekerja yang diperlukan ($16\text{ pekerja}$) tanpa mengurangkan $12$ pekerja awal.
+- Opsi E keliru karena menambahkan selisih hari ke pekerja awal ($12 + 6 = 18$).
+
+Jadi, tambahan pekerja yang diperlukan adalah **$4\text{ pekerja}$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Jumlah laporan pengaduan yang masuk ke sebuah unit layanan turun dari $200\text{ laporan}$ pada bulan April menjadi $120\text{ laporan}$ pada bulan Mei. Berapakah persentase penurunan jumlah laporan pengaduan tersebut dari bulan April ke bulan Mei?
+A: $80\%$
+B: $66\dfrac{2}{3}\%$
+C: $60\%$
+D: $50\%$
+E: $40\%$
+KUNCI: E
+PEMBAHASAN: Persentase perubahan (kenaikan atau penurunan) wajib dihitung dengan membagi besar selisih perubahan terhadap **nilai awal** (bukan nilai akhir):
+
+$$ \text{Besar penurunan} = 200 - 120 = 80\text{ laporan} $$
+$$ \text{Persentase penurunan} = \frac{80}{200} \times 100\% = 40\% $$
+
+- Opsi A keliru karena langsung menjadikan selisih mentah ($80$) sebagai nilai persen tanpa membaginya dengan nilai awal.
+- Opsi B merupakan miskonsepsi klasik karena membagi selisih dengan **nilai akhir** ($\dfrac{80}{120} \times 100\% = 66\dfrac{2}{3}\%$), bukan nilai awal.
+- Opsi C keliru karena menghitung persentase sisa laporan ($\dfrac{120}{200} \times 100\% = 60\%$), bukan persentase penurunannya.
+- Opsi D keliru karena membagi selisih dengan rata-rata nilai awal dan akhir ($\dfrac{80}{160} \times 100\% = 50\%$).
+
+Jadi, persentase penurunan jumlah laporan pengaduan tersebut adalah **$40\%$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Setelah memperoleh diskon sebesar $20\%$, harga sebuah tas kerja yang harus dibayar adalah $\text{Rp}240.000$. Berapakah harga awal tas kerja tersebut sebelum diskon?
+A: $\text{Rp}260.000$
+B: $\text{Rp}288.000$
+C: $\text{Rp}300.000$
+D: $\text{Rp}320.000$
+E: $\text{Rp}360.000$
+KUNCI: C
+PEMBAHASAN: Diskon $20\%$ dihitung dari **harga awal** ($H_0$), bukan dari harga setelah diskon. Oleh karena itu, harga bayar sebesar $\text{Rp}240.000$ merepresentasikan $100\% - 20\% = 80\%$ dari harga awal:
+
+$$ 80\% \times H_0 = \text{Rp}240.000 $$
+$$ \frac{4}{5} H_0 = \text{Rp}240.000 \implies H_0 = \text{Rp}240.000 \times \frac{5}{4} = \text{Rp}300.000 $$
+
+Verifikasi: $20\% \times \text{Rp}300.000 = \text{Rp}60.000$, sehingga harga setelah diskon adalah $\text{Rp}300.000 - \text{Rp}60.000 = \text{Rp}240.000$.
+
+- Opsi A keliru karena menganggap diskon $20\%$ setara dengan potongan nominal tetap $\text{Rp}20.000$.
+- Opsi B merupakan miskonsepsi paling umum karena menambahkan $20\%$ langsung dari harga akhir ($\text{Rp}240.000 + \text{Rp}48.000 = \text{Rp}288.000$).
+- Opsi D keliru karena membagi harga akhir dengan $75\%$ (tertukar dengan diskon $25\%$).
+- Opsi E keliru karena mengira diskon $20\%$ memotong $\dfrac{1}{3}$ dari harga awal sehingga mengalikan $\text{Rp}240.000 \times \dfrac{3}{2}$.
+
+Jadi, harga awal tas kerja tersebut sebelum diskon adalah **$\text{Rp}300.000$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Sebuah printer berharga normal $\text{Rp}400.000$ dijual dengan promo diskon bertingkat sebesar $20\% + 20\%$ (diskon kedua dihitung dari harga setelah diskon pertama). Berapakah persentase diskon tunggal yang **setara** dengan promo diskon bertingkat tersebut?
+A: $36\%$
+B: $40\%$
+C: $44\%$
+D: $60\%$
+E: $64\%$
+KUNCI: A
+PEMBAHASAN: Hitung harga printer secara bertahap untuk memastikan total potongan tidak sekadar menjumlahkan $20\% + 20\%$:
+
+- Diskon pertama ($20\%$ dari harga normal): $20\% \times \text{Rp}400.000 = \text{Rp}80.000$. Harga sisa menjadi $\text{Rp}320.000$.
+- Diskon kedua ($20\%$ dari harga sisa): $20\% \times \text{Rp}320.000 = \text{Rp}64.000$. Harga akhir menjadi $\text{Rp}256.000$.
+- Total potongan harga: $\text{Rp}80.000 + \text{Rp}64.000 = \text{Rp}144.000$.
+
+Ubah total potongan menjadi persentase terhadap harga normal (atau gunakan rumus cepat $d_1 + d_2 - \dfrac{d_1 \times d_2}{100}$):
+
+$$ \text{Total diskon} = \frac{144.000}{400.000} \times 100\% = 36\% $$
+
+- Opsi B merupakan miskonsepsi klasik karena langsung menjumlahkan kedua persen diskon ($20\% + 20\% = 40\%$).
+- Opsi C keliru karena menggunakan tanda tambah pada suku koreksi ($20\% + 20\% + \dfrac{20 \times 20}{100}\% = 44\%$).
+- Opsi D keliru karena menghitung sisa dari diskon salah $40\%$ ($100\% - 40\% = 60\%$).
+- Opsi E keliru karena menjawab persentase harga yang harus dibayar ($80\% \times 80\% = 64\%$), lupa mengurangkannya dari $100\%$.
+
+Jadi, persentase diskon tunggal yang setara adalah **$36\%$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Seorang pegawai menempuh perjalanan dinas sejauh $75\text{ km}$ dengan kecepatan rata-rata $60\text{ km/jam}$. Jika ia berangkat tepat pukul 08.15, pukul berapakah ia tiba di lokasi tujuan?
+A: Pukul 10.00
+B: Pukul 09.45
+C: Pukul 09.40
+D: Pukul 09.35
+E: Pukul 09.30
+KUNCI: E
+PEMBAHASAN: Hitung waktu tempuh perjalanan dengan membagi jarak terhadap kecepatan rata-rata:
+
+$$ t = \frac{J}{K} = \frac{75\text{ km}}{60\text{ km/jam}} = \frac{5}{4}\text{ jam} = 1{,}25\text{ jam} $$
+
+Konversikan bagian desimal jam ke satuan menit dengan mengalikannya dengan $60$ (bukan membacanya langsung sebagai menit):
+
+$$ 0{,}25\text{ jam} = 0{,}25 \times 60\text{ menit} = 15\text{ menit} $$
+
+Maka total waktu tempuh adalah $1\text{ jam } 15\text{ menit}$. Tambahkan ke waktu keberangkatan:
+
+$$ 08.15 + 01.15 = 09.30 $$
+
+- Opsi A keliru karena tertukar antara $\dfrac{1}{4}\text{ jam}$ ($15\text{ menit}$) dan $\dfrac{3}{4}\text{ jam}$ ($45\text{ menit}$).
+- Opsi B keliru karena menyamakan $1{,}25\text{ jam}$ dengan $1{,}5\text{ jam}$ ($1\text{ jam } 30\text{ menit}$).
+- Opsi C merupakan miskonsepsi paling umum karena membaca $1{,}25\text{ jam}$ langsung sebagai $1\text{ jam } 25\text{ menit}$.
+- Opsi D keliru karena mengira $0{,}25\text{ jam}$ setara dengan $20\text{ menit}$.
+
+Jadi, ia tiba di lokasi tujuan pada **pukul 09.30**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Budi mampu menyelesaikan penginputan seluruh berkas arsip dalam waktu $6\text{ hari}$, sedangkan Andi mampu menyelesaikan pekerjaan yang sama dalam waktu $3\text{ hari}$. Jika keduanya bekerja bersama-sama dengan kecepatan kerja masing-masing, berapa hari waktu yang dibutuhkan untuk menyelesaikan seluruh pekerjaan tersebut?
+A: $\dfrac{1}{2}\text{ hari}$
+B: $2\text{ hari}$
+C: $3\text{ hari}$
+D: $4{,}5\text{ hari}$
+E: $9\text{ hari}$
+KUNCI: B
+PEMBAHASAN: Pada persoalan kerja bersama, yang dijumlahkan adalah **laju kerja** (bagian pekerjaan per hari), bukan waktunya secara langsung:
+
+- Laju kerja Budi: $\dfrac{1}{6}$ bagian/hari.
+- Laju kerja Andi: $\dfrac{1}{3} = \dfrac{2}{6}$ bagian/hari.
+
+Jumlahkan kedua laju kerja lalu balik hasilnya untuk memperoleh waktu total ($t$):
+
+$$ \frac{1}{t} = \frac{1}{6} + \frac{2}{6} = \frac{3}{6} = \frac{1}{2} \implies t = 2\text{ hari} $$
+
+Verifikasi: selama $2\text{ hari}$, Budi menyelesaikan $\dfrac{2}{6} = \dfrac{1}{3}$ bagian dan Andi menyelesaikan $\dfrac{2}{3}$ bagian, tepat menjadi $1$ pekerjaan utuh.
+
+- Opsi A keliru karena lupa membalik nilai laju gabungan $\dfrac{1}{t} = \dfrac{1}{2}$ menjadi waktu $t = 2$.
+- Opsi C keliru karena hanya mengurangkan waktu keduanya ($6 - 3 = 3\text{ hari}$), padahal bekerja bersama harus lebih cepat daripada pekerja tercepat (Andi: $3\text{ hari}$).
+- Opsi D merupakan miskonsepsi paling umum karena merata-ratakan waktu pengerjaan ($\dfrac{6 + 3}{2} = 4{,}5\text{ hari}$).
+- Opsi E keliru karena menjumlahkan langsung kedua waktu ($6 + 3 = 9\text{ hari}$).
+
+Jadi, waktu yang dibutuhkan jika keduanya bekerja bersama-sama adalah **$2\text{ hari}$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Sebuah unit kerja memiliki anggaran **paling banyak** $\text{Rp}500.000$ untuk membeli tepat **satu** paket perlengkapan rapat bagi **minimal** $20\text{ peserta}$. Perhatikan tabel penawaran lima paket berikut:
+
+| Paket | Harga Normal | Isi Paket | Ketentuan Diskon |
+| :---: | :---: | :---: | :---: |
+| P | $\text{Rp}480.000$ | $18\text{ set}$ | Tidak ada diskon |
+| Q | $\text{Rp}530.000$ | $20\text{ set}$ | Potongan langsung $\text{Rp}20.000$ tanpa syarat |
+| R | $\text{Rp}540.000$ | $24\text{ set}$ | Diskon $10\%$ khusus pembelian minimal $25\text{ set}$ |
+| S | $\text{Rp}550.000$ | $22\text{ set}$ | Diskon $10\%$ tanpa syarat minimal |
+| T | $\text{Rp}520.000$ | $20\text{ set}$ | Diskon $10\%$ khusus anggota tahunan (unit kerja bukan anggota) |
+
+Berdasarkan data tabel di atas, paket manakah yang **memenuhi seluruh syarat** anggaran dan jumlah peserta?
+A: Paket P
+B: Paket Q
+C: Paket R
+D: Paket S
+E: Paket T
+KUNCI: D
+PEMBAHASAN: Terjemahkan kedua syarat wajib menjadi batas inklusif: **harga akhir $\le \text{Rp}500.000$** dan **isi paket $\ge 20\text{ set}$**. Evaluasi setiap paket dengan memeriksa keberlakuan syarat diskonnya:
+
+- Paket P: harga akhir $\text{Rp}480.000$ (memenuhi anggaran), tetapi isi hanya $18\text{ set} < 20\text{ set}$ (**tidak memenuhi** syarat peserta).
+- Paket Q: isi $20\text{ set}$ (memenuhi peserta), potongan berlaku sehingga harga akhir $\text{Rp}530.000 - \text{Rp}20.000 = \text{Rp}510.000 > \text{Rp}500.000$ (**tidak memenuhi** anggaran).
+- Paket R: isi $24\text{ set}$ (memenuhi peserta), tetapi diskon $10\%$ **tidak berlaku** karena $24\text{ set} < 25\text{ set}$. Harga akhir tetap $\text{Rp}540.000 > \text{Rp}500.000$ (**tidak memenuhi** anggaran; jebakan terjadi jika diskon dipaksakan berlaku menjadi $\text{Rp}486.000$).
+- Paket S: isi $22\text{ set} \ge 20\text{ set}$ (memenuhi peserta) dan diskon $10\%$ berlaku tanpa syarat. Besar diskon $10\% \times \text{Rp}550.000 = \text{Rp}55.000$, sehingga harga akhir $\text{Rp}550.000 - \text{Rp}55.000 = \text{Rp}495.000 \le \text{Rp}500.000$ (**memenuhi seluruh syarat**).
+- Paket T: isi $20\text{ set}$ (memenuhi peserta), tetapi diskon $10\%$ **tidak berlaku** karena unit kerja bukan anggota tahunan. Harga akhir tetap $\text{Rp}520.000 > \text{Rp}500.000$ (**tidak memenuhi** anggaran).
+
+Jadi, paket yang memenuhi seluruh syarat adalah **Paket S**.

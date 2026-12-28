@@ -1,0 +1,667 @@
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan dua pernyataan berikut:
+
+- Semua peserta magang di kantor wilayah adalah lulusan perguruan tinggi negeri.
+- Di ruang aula saat ini terdapat sepuluh peserta magang kantor wilayah bersama dua orang pembimbing.
+
+Manakah simpulan yang **sah** berdasarkan kedua pernyataan tersebut?
+A: Semua lulusan perguruan tinggi negeri merupakan peserta magang di kantor wilayah.
+B: Sebagian lulusan perguruan tinggi negeri bukan peserta magang di kantor wilayah.
+C: Semua orang yang berada di ruang aula adalah lulusan perguruan tinggi negeri.
+D: Semua peserta magang yang berada di ruang aula adalah lulusan perguruan tinggi negeri.
+E: Sebagian peserta magang yang berada di ruang aula bukan lulusan perguruan tinggi negeri.
+KUNCI: D
+PEMBAHASAN: Premis pertama menyatakan hubungan himpunan bahwa setiap anggota himpunan **peserta magang di kantor wilayah** merupakan anggota himpunan **lulusan perguruan tinggi negeri**. Karena sepuluh peserta magang di ruang aula merupakan bagian dari peserta magang kantor wilayah, maka seluruhnya pasti lulusan perguruan tinggi negeri.
+
+- Opsi A keliru karena membalik arah himpunan (*semua A adalah B* tidak berarti *semua B adalah A*).
+- Opsi B tidak pasti benar karena premis tidak memberikan informasi tentang keberadaan lulusan perguruan tinggi negeri di luar kantor wilayah.
+- Opsi C keliru karena latar belakang pendidikan dua orang pembimbing di ruang aula tidak diketahui.
+- Opsi E bertentangan langsung dengan premis pertama.
+
+Jadi, simpulan yang sah adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Diketahui pernyataan berikut: "Sebagian pegawai divisi arsip telah mengikuti pelatihan keamanan siber."
+
+Berdasarkan pernyataan tersebut, manakah pernyataan yang **pasti benar** secara logika?
+A: Sebagian pegawai divisi arsip belum mengikuti pelatihan keamanan siber.
+B: Sekurang-kurangnya satu pegawai divisi arsip telah mengikuti pelatihan keamanan siber.
+C: Lebih dari separuh pegawai divisi arsip telah mengikuti pelatihan keamanan siber.
+D: Kurang dari separuh pegawai divisi arsip telah mengikuti pelatihan keamanan siber.
+E: Semua peserta pelatihan keamanan siber berasal dari pegawai divisi arsip.
+KUNCI: B
+PEMBAHASAN: Dalam logika formal, kuantor partikular **sebagian** (atau *ada*) bermakna **sekurang-kurangnya satu** ($\exists x$) dan tidak otomatis menyiratkan bahwa sisanya tidak memenuhi syarat tersebut.
+
+- Opsi A adalah miskonsepsi paling umum; pernyataan *"sebagian A adalah B"* tetap bernilai benar meskipun pada kenyataannya seluruh A adalah B.
+- Opsi C dan D keliru karena kuantor *sebagian* tidak menentukan proporsi mayoritas atau minoritas.
+- Opsi E keliru karena membalik subjek dan predikat pernyataan.
+
+Jadi, pernyataan yang pasti benar secara logika adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Diketahui pernyataan berikut: "Semua dokumen pengadaan barang memiliki nomor registrasi."
+
+Ingkaran (negasi) yang **tepat** dari pernyataan tersebut adalah....
+A: tidak ada dokumen pengadaan barang yang memiliki nomor registrasi
+B: semua dokumen pengadaan barang tidak memiliki nomor registrasi
+C: sebagian dokumen pengadaan barang memiliki nomor registrasi
+D: ada dokumen bukan pengadaan barang yang tidak memiliki nomor registrasi
+E: ada dokumen pengadaan barang yang tidak memiliki nomor registrasi
+KUNCI: E
+PEMBAHASAN: Ingkaran dari pernyataan berkuantor universal **Semua $A$ adalah $B$** ($\forall x (A \to B)$) adalah **Ada/Sebagian $A$ yang bukan $B$** ($\exists x (A \land \neg B)$). Cukup ada satu dokumen pengadaan barang tanpa nomor registrasi untuk membatalkan klaim *"semua"*.
+
+- Opsi A dan B keliru karena merupakan pernyataan berlawanan ekstrem (*kontraris*), bukan ingkaran; jika hanya satu dokumen yang tidak bernomor registrasi, pernyataan awal sekaligus opsi A dan B sama-sama salah.
+- Opsi C keliru karena tidak menegasikan predikat dan dapat bernilai benar bersamaan dengan pernyataan awal.
+- Opsi D keliru karena mengubah subjek menjadi *dokumen bukan pengadaan barang*.
+
+Jadi, ingkaran yang tepat adalah **ada dokumen pengadaan barang yang tidak memiliki nomor registrasi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Diketahui pernyataan berikut: "Tidak ada pelamar formasi teknis yang berusia lebih dari 35 tahun."
+
+Ingkaran (negasi) yang **tepat** dari pernyataan tersebut adalah....
+A: ada pelamar formasi teknis yang berusia lebih dari 35 tahun
+B: semua pelamar formasi teknis berusia lebih dari 35 tahun
+C: ada pelamar formasi teknis yang berusia kurang dari 35 tahun
+D: semua pelamar formasi teknis berusia paling tinggi 35 tahun
+E: tidak ada pelamar formasi teknis yang berusia paling tinggi 35 tahun
+KUNCI: A
+PEMBAHASAN: Pernyataan *"Tidak ada $A$ yang $B$"* ($\neg \exists x (A \land B)$) diingkari dengan memunculkan minimal satu anggota $A$ yang memenuhi sifat $B$, yaitu **Ada $A$ yang $B$** ($\exists x (A \land B)$).
+
+- Opsi B dan E terlalu kuat (*kontraris*), sebab cukup satu pelamar berusia lebih dari 35 tahun untuk mengingkari pernyataan awal tanpa harus seluruh pelamar berusia lebih dari 35 tahun.
+- Opsi C keliru karena mengubah batas predikat menjadi *kurang dari 35 tahun* yang tidak bertentangan dengan pernyataan awal.
+- Opsi D justru ekuivalen dengan pernyataan awal, bukan ingkarannya.
+
+Jadi, ingkaran yang tepat adalah **ada pelamar formasi teknis yang berusia lebih dari 35 tahun**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Diketahui pernyataan majemuk berikut: "Rapat evaluasi anggaran dihadiri oleh kepala dinas dan dilaksanakan secara luring."
+
+Ingkaran (negasi) yang **tepat** dari pernyataan tersebut adalah bahwa rapat evaluasi anggaran....
+A: tidak dihadiri oleh kepala dinas dan tidak dilaksanakan secara luring
+B: tidak dihadiri oleh kepala dinas atau dilaksanakan secara luring
+C: tidak dihadiri oleh kepala dinas atau tidak dilaksanakan secara luring
+D: dihadiri oleh kepala dinas atau tidak dilaksanakan secara luring
+E: dihadiri oleh kepala dinas dan tidak dilaksanakan secara luring
+KUNCI: C
+PEMBAHASAN: Misalkan $p$ menyatakan *rapat evaluasi anggaran dihadiri oleh kepala dinas* dan $q$ menyatakan *rapat evaluasi anggaran dilaksanakan secara luring*. Berdasarkan Hukum De Morgan untuk ingkaran konjungsi:
+$$ \neg (p \land q) \equiv \neg p \lor \neg q $$
+
+Kedua pernyataan diingkari sekaligus kata hubung **dan** berubah menjadi **atau**.
+- Opsi A keliru karena tetap mempertahankan kata hubung *dan*.
+- Opsi B dan D keliru karena hanya mengingkari salah satu pernyataan.
+- Opsi E hanya mencakup satu kemungkinan kondisi salah, bukan keseluruhan ingkaran.
+
+Jadi, ingkaran yang tepat adalah **tidak dihadiri oleh kepala dinas atau tidak dilaksanakan secara luring**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan dua premis berikut:
+
+- Jika seorang pegawai menyelesaikan seluruh target kinerja bulanan tepat waktu, maka ia berhak menerima tunjangan kinerja penuh pada bulan tersebut.
+- Pada bulan Oktober, Dimas menyelesaikan seluruh target kinerja bulanan tepat waktu.
+
+Manakah simpulan yang **sah** berdasarkan kedua premis tersebut?
+A: Hanya Dimas yang berhak menerima tunjangan kinerja penuh pada bulan Oktober.
+B: Semua pegawai di unit kerja Dimas berhak menerima tunjangan kinerja penuh.
+C: Pegawai yang menerima tunjangan kinerja penuh pasti menyelesaikan target tepat waktu.
+D: Pegawai yang terlambat menyelesaikan target pasti tidak menerima tunjangan kinerja penuh.
+E: Dimas berhak menerima tunjangan kinerja penuh pada bulan Oktober.
+KUNCI: E
+PEMBAHASAN: Pola penalaran pada soal ini mengikuti kaidah **Modus Ponens**:
+$$ p \to q $$
+$$ p $$
+$$ \therefore q $$
+
+Dengan $p$ adalah *menyelesaikan seluruh target kinerja bulanan tepat waktu* dan $q$ adalah *berhak menerima tunjangan kinerja penuh pada bulan tersebut*, maka karena $p$ terpenuhi untuk Dimas pada bulan Oktober, simpulan yang sah adalah $q$.
+- Opsi A menambahkan klaim eksklusif (*hanya*) yang tidak terdapat dalam premis.
+- Opsi B melakukan generalisasi ke pegawai lain yang status targetnya tidak diketahui.
+- Opsi C merupakan kesesatan konversi ($q \to p$) dan opsi D merupakan kesesatan inversi ($\neg p \to \neg q$).
+
+Jadi, simpulan yang sah adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan dua premis berikut:
+
+- Jika berkas lamaran memenuhi seluruh persyaratan administrasi, maka sistem otomatis menerbitkan kartu ujian.
+- Sistem tidak menerbitkan kartu ujian untuk berkas lamaran milik Sinta.
+
+Simpulan yang **sah** berdasarkan kedua premis tersebut adalah....
+A: berkas lamaran milik Sinta tidak memenuhi satu pun persyaratan administrasi
+B: berkas lamaran milik Sinta tidak memenuhi seluruh persyaratan administrasi
+C: sistem pendaftaran sedang mengalami gangguan teknis saat memproses berkas Sinta
+D: berkas lamaran milik Sinta sebenarnya memenuhi persyaratan tetapi terlambat diunggah
+E: kartu ujian milik Sinta akan diterbitkan secara manual oleh panitia seleksi
+KUNCI: B
+PEMBAHASAN: Pola penalaran ini mengikuti kaidah **Modus Tollens**:
+$$ p \to q $$
+$$ \neg q $$
+$$ \therefore \neg p $$
+
+Dengan $p$ adalah *berkas lamaran memenuhi seluruh persyaratan administrasi* dan $q$ adalah *sistem otomatis menerbitkan kartu ujian*, fakta bahwa kartu ujian tidak diterbitkan ($\neg q$) menyimpulkan secara mutlak $\neg p$, yaitu *berkas lamaran milik Sinta tidak memenuhi seluruh persyaratan administrasi*.
+- Opsi A keliru karena mengingkari terlalu ekstrem; tidak memenuhi satu persyaratan saja sudah membuat pernyataan *"memenuhi seluruh persyaratan"* bernilai salah.
+- Opsi C, D, dan E menambahkan dugaan di luar isi premis.
+
+Jadi, simpulan yang sah adalah **berkas lamaran milik Sinta tidak memenuhi seluruh persyaratan administrasi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Diketahui pernyataan implikasi berikut: "Jika cuaca cerah sepanjang pagi, maka upacara peringatan dilaksanakan di lapangan terbuka."
+
+Manakah pernyataan yang **ekuivalen** dengan pernyataan tersebut?
+A: Jika upacara peringatan dilaksanakan di lapangan terbuka, maka cuaca cerah sepanjang pagi.
+B: Jika cuaca tidak cerah sepanjang pagi, maka upacara peringatan tidak dilaksanakan di lapangan terbuka.
+C: Cuaca cerah sepanjang pagi dan upacara peringatan dilaksanakan di lapangan terbuka.
+D: Jika upacara peringatan tidak dilaksanakan di lapangan terbuka, maka cuaca tidak cerah sepanjang pagi.
+E: Cuaca cerah sepanjang pagi atau upacara peringatan tidak dilaksanakan di lapangan terbuka.
+KUNCI: D
+PEMBAHASAN: Suatu pernyataan implikasi $p \to q$ selalu memiliki nilai kebenaran yang sama (**ekuivalen**) dengan bentuk **kontraposisinya** ($\neg q \to \neg p$) serta bentuk disjungsinya ($\neg p \lor q$):
+$$ p \to q \equiv \neg q \to \neg p \equiv \neg p \lor q $$
+
+Dengan $p$ adalah *cuaca cerah sepanjang pagi* dan $q$ adalah *upacara peringatan dilaksanakan di lapangan terbuka*, bentuk kontraposisinya adalah *Jika upacara peringatan tidak dilaksanakan di lapangan terbuka, maka cuaca tidak cerah sepanjang pagi*.
+- Opsi A adalah konvers ($q \to p$) dan opsi B adalah invers ($\neg p \to \neg q$), keduanya tidak ekuivalen dengan $p \to q$.
+- Opsi C adalah konjungsi ($p \land q$) yang jauh lebih sempit daripada implikasi.
+- Opsi E berbentuk $p \lor \neg q$ yang ekuivalen dengan $q \to p$, bukan $p \to q$.
+
+Jadi, pernyataan yang ekuivalen adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan dua premis berikut:
+
+- Jika seorang peserta mengikuti bimbingan intensif, maka nilai ujian akhirnya melampaui ambang batas.
+- Nilai ujian akhir Bayu melampaui ambang batas.
+
+Simpulan yang **sah** berdasarkan kedua premis tersebut adalah....
+A: tidak dapat disimpulkan apakah Bayu mengikuti bimbingan intensif atau tidak
+B: Bayu pasti telah mengikuti bimbingan intensif sebelum menghadapi ujian akhir
+C: Bayu tidak mengikuti bimbingan intensif karena mampu belajar secara mandiri
+D: hanya peserta bimbingan intensif yang nilainya mampu melampaui ambang batas
+E: semua peserta yang melampaui ambang batas pasti mengikuti bimbingan intensif
+KUNCI: A
+PEMBAHASAN: Premis pertama berbentuk $p \to q$ (*mengikuti bimbingan intensif* $\to$ *melampaui ambang batas*), sedangkan premis kedua menyatakan bahwa akibat $q$ terjadi pada Bayu. Dalam logika deduktif, terjadinya $q$ tidak menjamin terjadinya $p$ (kesesatan *affirming the consequent*), karena Bayu bisa saja melampaui ambang batas melalui jalur lain seperti belajar mandiri, atau memang mengikuti bimbingan intensif.
+
+- Opsi B, D, dan E keliru karena membalik implikasi $p \to q$ menjadi $q \to p$.
+- Opsi C keliru karena memastikan hal yang tidak dinyatakan premis.
+
+Jadi, simpulan yang sah adalah **tidak dapat disimpulkan apakah Bayu mengikuti bimbingan intensif atau tidak**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan dua premis berikut:
+
+- Semua pegawai yang ditugaskan ke daerah perbatasan menerima tunjangan khusus.
+- Sebagian tenaga kesehatan di rumah sakit daerah ditugaskan ke daerah perbatasan.
+
+Simpulan yang **sah** berdasarkan kedua premis tersebut adalah....
+A: semua tenaga kesehatan di rumah sakit daerah menerima tunjangan khusus
+B: sebagian tenaga kesehatan di rumah sakit daerah tidak menerima tunjangan khusus
+C: sebagian tenaga kesehatan di rumah sakit daerah menerima tunjangan khusus
+D: semua penerima tunjangan khusus adalah tenaga kesehatan di rumah sakit daerah
+E: tidak ada tenaga kesehatan di rumah sakit daerah yang menerima tunjangan khusus
+KUNCI: C
+PEMBAHASAN: Premis kedua memastikan adanya minimal satu anggota kelompok **tenaga kesehatan di rumah sakit daerah** yang termasuk kelompok **pegawai yang ditugaskan ke daerah perbatasan**. Berdasarkan premis pertama, setiap orang yang ditugaskan ke daerah perbatasan pasti menerima tunjangan khusus. Oleh karena itu, anggota tenaga kesehatan yang ditugaskan tersebut pasti menerima tunjangan khusus.
+
+- Opsi A keliru karena premis kedua hanya mengunci *sebagian*, bukan *semua* tenaga kesehatan.
+- Opsi B keliru karena premis tidak menyatakan bahwa tenaga kesehatan yang tidak ditugaskan ke perbatasan pasti gagal menerima tunjangan khusus, dan kuantor *sebagian* tidak otomatis berarti *sebagian lain tidak*.
+- Opsi D keliru karena membalik himpunan penerima tunjangan khusus.
+- Opsi E bertentangan langsung dengan simpulan yang sah.
+
+Jadi, simpulan yang sah adalah **sebagian tenaga kesehatan di rumah sakit daerah menerima tunjangan khusus**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Dalam laporan evaluasi layanan puskesmas, tercatat bahwa rata-rata waktu tunggu pasien pada bulan Mei turun dari $40\text{ menit}$ menjadi $25\text{ menit}$ setelah mesin antrean otomatis dipasang.
+
+Manakah pernyataan berikut yang merupakan **fakta** murni, bukan opini atau asumsi?
+A: Mesin antrean otomatis merupakan satu-satunya penyebab turunnya waktu tunggu pasien.
+B: Seluruh pasien di puskesmas tersebut kini merasa jauh lebih puas terhadap pelayanan petugas.
+C: Rata-rata waktu tunggu pasien pada bulan Mei berkurang sebesar $15\text{ menit}$ dibandingkan sebelumnya.
+D: Pemasangan mesin antrean otomatis sebaiknya segera diterapkan di semua puskesmas daerah lain.
+E: Waktu tunggu pasien pada bulan Juni mendatang akan turun lagi hingga di bawah $15\text{ menit}$.
+KUNCI: C
+PEMBAHASAN: Fakta adalah informasi yang dapat diverifikasi langsung dari data tanpa menambahkan penilaian pribadi, rekomendasi, atau dugaan di luar laporan. Karena waktu tunggu turun dari $40\text{ menit}$ menjadi $25\text{ menit}$, maka secara objektif terjadi pengurangan sebesar $40 - 25 = 15\text{ menit}$.
+
+- Opsi A berupa asumsi kausalitas tunggal yang tidak dibuktikan oleh data.
+- Opsi B berupa dugaan mengenai tingkat kepuasan pasien yang tidak tercatat dalam laporan.
+- Opsi D berupa opini atau rekomendasi normatif (*sebaiknya*).
+- Opsi E berupa prediksi masa depan yang belum terjadi.
+
+Jadi, pernyataan yang merupakan fakta murni adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Data dinas kesehatan kota menunjukkan bahwa setiap kali penjualan kipas angin meningkat tajam pada suatu bulan, jumlah kunjungan pasien dengan keluhan dehidrasi di klinik juga meningkat pada bulan yang sama.
+
+Simpulan yang **paling tepat** berdasarkan data tersebut adalah....
+A: terdapat hubungan keterkaitan antara kenaikan penjualan kipas angin dan meningkatnya keluhan dehidrasi
+B: penggunaan kipas angin secara rutin merupakan penyebab utama terjadinya dehidrasi pada warga kota
+C: warga yang membeli kipas angin baru dipastikan akan mengalami gejala dehidrasi pada bulan yang sama
+D: pembatasan penjualan kipas angin di toko elektronik akan menurunkan angka kunjungan pasien dehidrasi
+E: keluhan dehidrasi mendorong warga untuk segera membeli kipas angin guna meredakan gejala fisiknya
+KUNCI: A
+PEMBAHASAN: Dua fenomena yang selalu naik secara bersamaan hanya membuktikan adanya **korelasi** (hubungan keterkaitan), bukan hubungan sebab-akibat. Keduanya dapat dipicu secara bersamaan oleh faktor ketiga, misalnya cuaca panas ekstrem pada bulan tersebut.
+
+- Opsi B, C, dan D keliru karena menyamakan korelasi dengan hubungan sebab-akibat langsung.
+- Opsi E keliru karena memaksakan hubungan sebab-akibat terbalik tanpa bukti pendukung.
+
+Jadi, simpulan yang paling tepat adalah **terdapat hubungan keterkaitan antara kenaikan penjualan kipas angin dan meningkatnya keluhan dehidrasi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Dari pengamatan terhadap lima koperasi desa di Kecamatan Sukamaju, empat koperasi yang rutin melakukan audit keuangan triwulanan berhasil mencatat peningkatan sisa hasil usaha sebesar $10\%$ hingga $18\%$ setiap tahun.
+
+Simpulan induktif yang **paling tepat** berdasarkan hasil pengamatan tersebut adalah....
+A: setiap koperasi desa yang melakukan audit triwulanan pasti memperoleh kenaikan keuntungan tepat $18\%$
+B: audit keuangan triwulanan merupakan satu-satunya faktor penentu keberhasilan usaha seluruh koperasi di Indonesia
+C: tidak ada koperasi desa yang mungkin mengalami penurunan usaha apabila sudah diaudit secara rutin
+D: seluruh koperasi desa tanpa audit triwulanan dipastikan akan bangkrut dalam waktu kurang dari satu tahun
+E: penerapan audit keuangan triwulanan cenderung berkaitan dengan peningkatan kinerja keuangan koperasi desa tersebut
+KUNCI: E
+PEMBAHASAN: Penalaran induktif bersifat **probabilistik** dan terikat pada cakupan bukti yang diamati. Pengamatan pada 4 dari 5 koperasi di Kecamatan Sukamaju hanya cukup untuk menunjukkan kecenderungan positif, bukan kepastian mutlak.
+
+- Opsi A, B, C, dan D keliru karena menggunakan klaim ekstrem (*pasti*, *satu-satunya*, *tidak ada yang mungkin*, *dipastikan bangkrut*) yang melampaui bukti data.
+
+Jadi, simpulan induktif yang paling tepat adalah **penerapan audit keuangan triwulanan cenderung berkaitan dengan peningkatan kinerja keuangan koperasi desa tersebut**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Seorang analis pelatihan membandingkan hasil ujian kompetensi pegawai dari tiga kelas berbeda:
+
+- Kelas X menerapkan simulasi praktik dua kali sepekan dan tingkat kelulusannya meningkat $25\%$.
+- Kelas Y menerapkan simulasi praktik dua kali sepekan dan tingkat kelulusannya meningkat $30\%$.
+- Kelas Z hanya menggunakan metode ceramah satu arah dan tingkat kelulusannya tetap sama seperti tahun lalu.
+
+Jika Kelas W yang semula hanya memakai ceramah satu arah mulai menerapkan simulasi praktik dua kali sepekan, simpulan yang **paling berpeluang benar** adalah....
+A: tingkat kelulusan Kelas W dipastikan naik persis sebesar $30\%$ pada ujian mendatang
+B: tingkat kelulusan Kelas W berpeluang besar mengalami peningkatan dibandingkan periode sebelumnya
+C: metode ceramah satu arah terbukti selalu menurunkan tingkat kelulusan peserta pelatihan
+D: seluruh peserta di Kelas W pasti lulus ujian kompetensi tanpa satu pun yang gagal
+E: penambahan simulasi praktik hanya akan memberikan hasil positif apabila diterapkan di Kelas X dan Y
+KUNCI: B
+PEMBAHASAN: Pola tiga pengamatan menunjukkan konsistensi: dua kelas yang menerapkan simulasi praktik mengalami kenaikan kelulusan ($25\%$ hingga $30\%$), sedangkan kelas tanpa simulasi praktik tidak mengalami kenaikan. Berdasarkan pola tersebut, penerapan metode serupa di Kelas W berpeluang besar menaikkan tingkat kelulusannya.
+
+- Opsi A dan D keliru karena memuat kepastian mutlak yang melampaui sifat induktif.
+- Opsi C keliru karena tingkat kelulusan Kelas Z tetap sama, bukan menurun.
+- Opsi E mengabaikan pola umum yang dapat digeneralisasi dari data pengamatan.
+
+Jadi, simpulan yang paling berpeluang benar adalah **tingkat kelulusan Kelas W berpeluang besar mengalami peningkatan dibandingkan periode sebelumnya**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah survei kepuasan terhadap layanan transportasi umum dilakukan dengan mewawancarai 20 penumpang yang turun di stasiun pusat pada pukul 08.00 pagi. Karena 18 responden menyatakan puas, tim survei langsung menyimpulkan bahwa seluruh warga kota sangat puas terhadap layanan transportasi umum.
+
+Kelemahan utama dari penarikan simpulan tim survei tersebut adalah....
+A: jumlah pertanyaan wawancara yang diajukan kepada penumpang di stasiun terlalu sedikit
+B: persentase responden yang menyatakan puas di stasiun belum mencapai seratus persen
+C: wawancara dilakukan pada pagi hari saat semua penumpang tidak mampu menjawab jujur
+D: ukuran sampel terlalu kecil dan hanya mewakili satu lokasi serta satu waktu
+E: penumpang yang turun di stasiun pusat seharusnya tidak dilibatkan dalam survei layanan
+KUNCI: D
+PEMBAHASAN: Penarikan simpulan untuk seluruh warga kota dari 20 orang di satu stasiun pada pukul 08.00 merupakan kesesatan generalisasi terburu-buru (*hasty generalization*). Sampel tersebut terlalu kecil dan bias terhadap kelompok pengguna tertentu sehingga tidak mencerminkan kondisi rute, jam sibuk sore, maupun warga di wilayah lain.
+
+- Opsi A dan C menambahkan dugaan yang tidak terdapat pada informasi soal.
+- Opsi B keliru karena validitas survei tidak menuntut persetujuan seratus persen.
+- Opsi E keliru karena penumpang stasiun pusat tetap relevan dijadikan bagian dari sampel, asalkan tidak menjadi satu-satunya sumber data.
+
+Jadi, kelemahan utama penarikan simpulan tersebut adalah **ukuran sampel terlalu kecil dan hanya mewakili satu lokasi serta satu waktu**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Perhatikan argumen berikut: "Pemerintah daerah harus memperpanjang jam operasional perpustakaan umum hingga pukul 21.00 agar minat baca pekerja kantoran di kota ini meningkat."
+
+Manakah asumsi dasar yang harus benar agar argumen tersebut masuk akal?
+A: Pekerja kantoran selama ini terhambat mengunjungi perpustakaan karena jam bukanya terbatas.
+B: Seluruh pekerja kantoran tidak memiliki koleksi buku bacaan pribadi di rumah mereka.
+C: Biaya operasional perpustakaan umum tidak akan bertambah meskipun jam layanan diperpanjang.
+D: Perpustakaan umum di kota tersebut memiliki koleksi buku terlengkap dibandingkan toko buku.
+E: Minat baca pelajar sekolah di kota tersebut sudah berada pada tingkat yang sangat tinggi.
+KUNCI: A
+PEMBAHASAN: Asumsi dasar adalah premis tersembunyi yang menjembatani alasan (*memperpanjang jam buka hingga pukul 21.00*) dengan kesimpulan (*meningkatkan minat baca pekerja kantoran*). Jika pekerja kantoran sebenarnya tidak pernah terhambat oleh jam buka perpustakaan, maka memperpanjang jam operasional tidak akan berdampak pada peningkatan minat baca mereka.
+
+- Opsi B tidak diperlukan karena pekerja tetap dapat memanfaatkan perpustakaan meski punya buku di rumah.
+- Opsi C membahas anggaran, bukan keterkaitan jam buka dengan minat baca.
+- Opsi D dan E membandingkan hal yang tidak relevan dengan inti argumen.
+
+Jadi, asumsi dasar yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Kepala bagian umum mengusulkan penggantian seluruh lampu neon di gedung kantor dengan lampu LED. Ia berargumen bahwa kebijakan tersebut akan menekan pengeluaran anggaran listrik tahunan instansi secara signifikan.
+
+Manakah informasi tambahan yang **paling memperkuat** argumen kepala bagian umum tersebut?
+A: Lampu LED memiliki pilihan warna cahaya yang lebih beragam dibandingkan lampu neon biasa.
+B: Proses pemasangan lampu LED di seluruh ruangan kantor dapat diselesaikan pada akhir pekan.
+C: Beberapa instansi di provinsi lain juga berencana mengganti perabotan ruang rapat mereka tahun ini.
+D: Lampu LED mengonsumsi daya listrik $50\%$ lebih rendah dengan tingkat pencahayaan setara lampu neon.
+E: Harga pembelian lampu LED di pasaran mengalami kenaikan tipis pada kuartal pertama tahun ini.
+KUNCI: D
+PEMBAHASAN: Untuk memperkuat argumen bahwa penggantian lampu neon menjadi lampu LED akan menekan anggaran listrik tahunan secara signifikan, dibutuhkan bukti teknis yang langsung mendukung penghematan konsumsi listrik. Fakta bahwa lampu LED memakai daya $50\%$ lebih rendah dengan pencahayaan setara secara langsung mengonfirmasi penurunan tagihan listrik.
+
+- Opsi A dan B tidak berhubungan dengan besaran pengeluaran listrik.
+- Opsi C tidak relevan karena membahas perabotan di instansi lain.
+- Opsi E justru cenderung melemahkan aspek efisiensi biaya pembelian awal.
+
+Jadi, informasi yang paling memperkuat argumen tersebut adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Pengelola kantin kantor menyimpulkan bahwa penambahan menu sarapan sehat sejak bulan April menyebabkan produktivitas rapat pagi pegawai meningkat karena lebih sedikit peserta yang mengantuk.
+
+Manakah temuan berikut yang **paling memperkuat** simpulan pengelola kantin tersebut?
+A: Harga paket menu sarapan sehat di kantin kantor sedikit lebih mahal dibandingkan menu lama.
+B: Sebagian pegawai lebih sering membeli makan siang di luar gedung kantor daripada di kantin.
+C: Jadwal kerja, durasi rapat, serta suhu ruangan tidak mengalami perubahan sejak sebelum bulan April.
+D: Beberapa pegawai tetap membawa bekal sarapan sendiri dari rumah setiap awal pekan kerja.
+E: Pengelola kantin juga berencana menambah variasi minuman dingin untuk pelanggan pada bulan depan.
+KUNCI: C
+PEMBAHASAN: Salah satu cara paling kuat untuk mengukuhkan argumen sebab-akibat adalah **menyingkirkan penyebab alternatif**. Karena jadwal kerja, durasi rapat, dan suhu ruangan tetap sama sejak sebelum bulan April, faktor-faktor lingkungan kerja lain yang biasanya memicu rasa kantuk dapat dieliminasi sehingga peran menu sarapan sehat menjadi jauh lebih meyakinkan.
+
+- Opsi A, B, dan E tidak berkaitan dengan berkurangnya rasa kantuk saat rapat pagi.
+- Opsi D justru sedikit memperlemah jangkauan dampak menu kantin karena ada pegawai yang tidak membelinya.
+
+Jadi, temuan yang paling memperkuat simpulan tersebut adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Setelah aplikasi absensi berbasis pengenalan wajah diterapkan pada awal bulan Maret, angka keterlambatan pegawai di Dinas X turun drastis sebesar $40\%$. Berdasarkan data tersebut, panitia proyek menyimpulkan bahwa aplikasi pengenalan wajah sangat efektif mendisiplinkan pegawai.
+
+Manakah fakta berikut yang **paling memperlemah** simpulan panitia proyek tersebut?
+A: Sebagian kecil pegawai membutuhkan waktu dua hari untuk membiasakan diri dengan antarmuka aplikasi.
+B: Aplikasi pengenalan wajah tersebut dikembangkan oleh tim teknologi informasi internal pemerintah daerah.
+C: Proses pemindaian wajah pada perangkat absensi baru hanya memerlukan waktu kurang dari tiga detik.
+D: Pimpinan Dinas X menyampaikan apresiasi atas keberhasilan peluncuran aplikasi absensi pada rapat evaluasi.
+E: Pada awal bulan Maret, Dinas X juga memberlakukan pemotongan tunjangan berat bagi pegawai terlambat.
+KUNCI: E
+PEMBAHASAN: Simpulan sebab-akibat menjadi lemah apabila muncul **variabel pengganggu** (*confounding factor*) yang terjadi bersamaan dan dapat menjelaskan hasil yang sama. Pemberlakuan sanksi pemotongan tunjangan berat tepat pada awal bulan Maret membuka kemungkinan besar bahwa pegawai datang lebih tepat waktu demi menghindari sanksi finansial, bukan semata-mata karena aplikasi pengenalan wajah.
+
+- Opsi A hanya menunjukkan kendala adaptasi singkat di awal penggunaan.
+- Opsi B, C, dan D tidak menyanggah efektivitas aplikasi terhadap penurunan keterlambatan.
+
+Jadi, fakta yang paling memperlemah simpulan tersebut adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Seorang pengamat pendidikan menyatakan bahwa semakin banyak jumlah buku catatan yang dibeli seorang siswa di awal semester, semakin tinggi nilai ujian akhirnya. Oleh karena itu, ia menyarankan orang tua membelikan lebih banyak buku catatan agar nilai anak meningkat.
+
+Manakah informasi berikut yang **paling memperlemah** argumen pengamat pendidikan tersebut?
+A: Harga buku catatan di toko alat tulis umumnya lebih terjangkau saat masa libur sekolah.
+B: Siswa yang memang rajin belajar sejak awal cenderung membeli banyak buku untuk mencatat materi.
+C: Beberapa sekolah membebaskan para siswanya memilih warna sampul buku catatan sesuai minat masing-masing.
+D: Toko buku di sekitar sekolah selalu menyediakan stok buku catatan dalam jumlah yang memadai.
+E: Sebagian siswa lebih menyukai buku catatan bergaris dibandingkan buku catatan yang polos tanpa garis.
+KUNCI: B
+PEMBAHASAN: Argumen pengamat keliru karena menganggap pembelian buku catatan sebagai *penyebab* naiknya nilai ujian. Fakta bahwa siswa yang memang sudah rajin belajar cenderung membeli lebih banyak buku menunjukkan adanya faktor utama di balik keduanya (kerajinan belajar), bukan sebaliknya. Akibatnya, sekadar membelikan lebih banyak buku catatan tidak otomatis menaikkan nilai siswa.
+
+- Opsi A, C, D, dan E membahas harga, warna sampul, ketersediaan stok, dan jenis garis buku yang tidak memengaruhi hubungan kausal antara jumlah buku dan nilai ujian.
+
+Jadi, informasi yang paling memperlemah argumen tersebut adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima peserta pelatihan (Arif, Bima, Citra, Dika, dan Eka) memperoleh nilai ujian yang semuanya berbeda dengan ketentuan berikut:
+
+- Nilai Arif lebih rendah daripada nilai Citra, tetapi lebih tinggi daripada nilai Bima.
+- Nilai Eka lebih rendah daripada nilai Dika, sedangkan nilai Bima lebih tinggi daripada nilai Dika.
+
+Berdasarkan informasi tersebut, urutan peserta dari nilai **tertinggi ke terendah** yang tepat adalah....
+A: Citra, Bima, Arif, Dika, Eka
+B: Citra, Arif, Bima, Dika, Eka
+C: Eka, Dika, Bima, Arif, Citra
+D: Arif, Citra, Bima, Dika, Eka
+E: Citra, Arif, Dika, Bima, Eka
+KUNCI: B
+PEMBAHASAN: Ubah setiap informasi perbandingan menjadi urutan dari nilai tertinggi ke terendah:
+- Dari pernyataan pertama diperoleh: $\text{Citra} > \text{Arif} > \text{Bima}$.
+- Dari pernyataan kedua diperoleh: $\text{Bima} > \text{Dika} > \text{Eka}$.
+
+Gabungkan kedua rantai perbandingan melalui Bima sebagai penghubung sehingga diperoleh urutan lengkap dari tertinggi ke terendah:
+$$ \text{Citra} > \text{Arif} > \text{Bima} > \text{Dika} > \text{Eka} $$
+
+- Opsi C merupakan urutan terbalik (dari terendah ke tertinggi).
+- Opsi A, D, dan E menukar posisi pasangan peserta yang bertentangan dengan pernyataan soal.
+
+Jadi, urutan yang tepat dari nilai tertinggi ke terendah adalah **Citra, Arif, Bima, Dika, Eka**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Sebuah formasi seleksi menetapkan dua syarat wajib kelulusan administrasi bagi setiap pelamar:
+
+- Usia pelamar **tidak lebih dari** $30\text{ tahun}$.
+- Skor kemampuan bahasa pelamar **paling sedikit** $500$.
+
+Perhatikan data empat pelamar pada tabel berikut:
+
+| Pelamar | Usia (tahun) | Skor Bahasa |
+| :---: | :---: | :---: |
+| Raka | $28$ | $520$ |
+| Sinta | $30$ | $500$ |
+| Tono | $30$ | $490$ |
+| Vina | $31$ | $550$ |
+
+Siapa saja pelamar yang **memenuhi** kedua syarat wajib tersebut?
+A: Hanya Raka
+B: Hanya Sinta
+C: Raka dan Tono
+D: Raka dan Vina
+E: Raka dan Sinta
+KUNCI: E
+PEMBAHASAN: Terjemahkan kata kunci batas inklusif secara tepat ke dalam pertidaksamaan:
+- "Tidak lebih dari $30\text{ tahun}$" berarti $\text{usia} \le 30$ (usia tepat $30\text{ tahun}$ tetap memenuhi).
+- "Paling sedikit $500$" berarti $\text{skor} \ge 500$ (skor tepat $500$ tetap memenuhi).
+
+Periksa setiap pelamar terhadap kedua syarat tersebut:
+- Raka: usia $28 \le 30$ (memenuhi) dan skor $520 \ge 500$ (memenuhi).
+- Sinta: usia $30 \le 30$ (memenuhi) dan skor $500 \ge 500$ (memenuhi).
+- Tono: usia $30 \le 30$ (memenuhi), tetapi skor $490 < 500$ (gugur).
+- Vina: skor $550 \ge 500$ (memenuhi), tetapi usia $31 > 30$ (gugur).
+
+Jadi, pelamar yang memenuhi kedua syarat wajib tersebut adalah **Raka dan Sinta**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima pegawai (Adi, Budi, Cici, Dani, dan Eko) berdiri berderet menghadap depan dari kiri ke kanan pada posisi ke-1 hingga ke-5 dengan aturan berikut:
+
+- Cici berdiri di posisi ke-3.
+- Adi berdiri **tepat di sebelah kiri** Cici.
+- Budi berdiri **di sebelah kiri** Cici.
+- Dani berdiri **tepat di sebelah kanan** Eko.
+
+Siapakah yang berdiri di posisi paling kiri (posisi ke-1)?
+A: Budi
+B: Adi
+C: Cici
+D: Eko
+E: Dani
+KUNCI: A
+PEMBAHASAN: Susun posisi dari kiri ke kanan (1 hingga 5) secara bertahap:
+- Cici menempati posisi ke-3: `(_, _, Cici, _, _)`.
+- Adi tepat di sebelah kiri Cici, maka Adi menempati posisi ke-2: `(_, Adi, Cici, _, _)`.
+- Budi di sebelah kiri Cici (berarti posisi ke-1 atau ke-2). Karena posisi ke-2 sudah ditempati Adi, Budi wajib menempati posisi ke-1: `(Budi, Adi, Cici, _, _)`.
+- Dua posisi tersisa adalah posisi ke-4 dan ke-5. Karena Dani tepat di sebelah kanan Eko, maka Eko di posisi ke-4 dan Dani di posisi ke-5: `(Budi, Adi, Cici, Eko, Dani)`.
+
+Jadi, pegawai yang berdiri di posisi paling kiri adalah **Budi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima peserta wawancara (Fani, Gilang, Hana, Irfan, dan Joko) duduk berderet dari kiri ke kanan pada kursi nomor 1 sampai nomor 5 dengan ketentuan berikut:
+
+- Fani duduk di kursi nomor 1.
+- Fani dan Hana dipisahkan oleh tepat satu orang.
+- Gilang duduk tepat di antara Hana dan Joko.
+
+Siapakah yang duduk di kursi nomor 2?
+A: Hana
+B: Gilang
+C: Joko
+D: Irfan
+E: Fani
+KUNCI: D
+PEMBAHASAN: Analisis posisi kursi nomor 1 hingga 5 berdasarkan syarat soal:
+- Fani menempati kursi nomor 1: `(Fani, _, _, _, _)`.
+- Fani dan Hana dipisahkan oleh tepat satu orang (ada satu kursi kosong di antara keduanya), sehingga Hana harus menempati kursi nomor 3: `(Fani, _, Hana, _, _)`.
+- Gilang duduk tepat di antara Hana dan Joko, sehingga ketiganya harus berurutan `Hana - Gilang - Joko` atau `Joko - Gilang - Hana`. Karena kursi nomor 1 sudah diisi Fani, urutan `Joko - Gilang - Hana` tidak mungkin terbentuk. Satu-satunya susunan sah adalah Hana di kursi 3, Gilang di kursi 4, dan Joko di kursi 5: `(Fani, _, Hana, Gilang, Joko)`.
+- Satu-satunya kursi tersisa adalah kursi nomor 2 yang wajib ditempati oleh Irfan: `(Fani, Irfan, Hana, Gilang, Joko)`.
+
+Jadi, peserta yang duduk di kursi nomor 2 adalah **Irfan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Lima orang (Lina, Mira, Nando, Oki, dan Putra) duduk berderet dari kiri ke kanan pada kursi nomor 1 hingga nomor 5 dengan aturan berikut:
+
+- Nando duduk di kursi ke-2 dari kanan.
+- Lina duduk tepat di sebelah kiri Nando.
+- Putra duduk di salah satu kursi ujung, tetapi tidak bersebelahan dengan Nando.
+- Mira tidak duduk di kursi ujung.
+
+Siapakah yang duduk di kursi paling kanan (kursi nomor 5)?
+A: Putra
+B: Mira
+C: Oki
+D: Nando
+E: Lina
+KUNCI: C
+PEMBAHASAN: Tentukan posisi kursi nomor 1 hingga 5 dari kiri ke kanan (kursi ujung adalah nomor 1 dan nomor 5):
+- Kursi ke-1 dari kanan adalah nomor 5, sehingga kursi ke-2 dari kanan adalah nomor 4. Maka Nando di kursi 4: `(_, _, _, Nando, _)`.
+- Lina tepat di sebelah kiri Nando, maka Lina di kursi 3: `(_, _, Lina, Nando, _)`.
+- Putra di kursi ujung (nomor 1 atau 5) dan tidak bersebelahan dengan Nando (nomor 4). Karena kursi 5 bersebelahan dengan kursi 4, Putra wajib di kursi 1: `(Putra, _, Lina, Nando, _)`.
+- Tersisa kursi nomor 2 dan nomor 5. Karena Mira tidak duduk di kursi ujung, Mira tidak boleh di kursi 5 sehingga Mira wajib di kursi 2: `(Putra, Mira, Lina, Nando, _)`.
+- Kursi nomor 5 diisi oleh orang terakhir yang tersisa, yaitu Oki: `(Putra, Mira, Lina, Nando, Oki)`.
+
+Jadi, orang yang duduk di kursi paling kanan adalah **Oki**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam orang (Ayu, Bagas, Cika, Doni, Elisa, dan Farhan) duduk mengelilingi meja bundar dengan enam kursi yang berjarak sama. Diketahui ketentuan berikut:
+
+- Ayu duduk berhadapan langsung dengan Doni.
+- Bagas duduk tepat di antara Ayu dan Cika.
+- Elisa duduk bersebelahan dengan Ayu.
+
+Siapakah yang duduk berhadapan langsung dengan Bagas?
+A: Ayu
+B: Cika
+C: Doni
+D: Elisa
+E: Farhan
+KUNCI: E
+PEMBAHASAN: Beri nomor kursi 1 hingga 6 searah jarum jam mengelilingi meja bundar sehingga pasangan kursi yang berhadapan langsung adalah `1-4`, `2-5`, dan `3-6`.
+
+- Tempatkan Ayu di kursi 1, maka Doni wajib di kursi 4.
+- Karena Bagas tepat di antara Ayu (1) dan Cika, hanya ada dua susunan simetris:
+  1. Bagas di kursi 2 dan Cika di kursi 3. Kursi tersisa adalah 5 dan 6. Karena Elisa bersebelahan dengan Ayu (1), Elisa wajib di kursi 6 dan Farhan di kursi 5. Pada susunan ini, kursi 2 (Bagas) berhadapan dengan kursi 5 (**Farhan**).
+  2. Bagas di kursi 6 dan Cika di kursi 5. Kursi tersisa adalah 2 dan 3. Karena Elisa bersebelahan dengan Ayu (1), Elisa wajib di kursi 2 dan Farhan di kursi 3. Pada susunan ini, kursi 6 (Bagas) berhadapan dengan kursi 3 (**Farhan**).
+
+Pada seluruh kemungkinan susunan yang sah, orang yang berhadapan langsung dengan Bagas tetap sama. Jadi, jawaban yang tepat adalah **Farhan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Empat peserta rapat (Rina, Sari, Tedi, dan Udin) duduk mengelilingi sebuah meja bundar dengan posisi seluruhnya **menghadap ke pusat meja**. Diketahui dua informasi berikut:
+
+- Sari duduk tepat di sebelah kanan Rina.
+- Tedi duduk berhadapan langsung dengan Rina.
+
+Manakah pernyataan yang **pasti benar** berdasarkan posisi duduk tersebut?
+A: Sari duduk tepat di sebelah kanan Tedi.
+B: Udin duduk tepat di sebelah kanan Tedi.
+C: Rina duduk tepat di sebelah kiri Udin.
+D: Tedi duduk tepat di sebelah kiri Sari.
+E: Udin duduk berhadapan langsung dengan Rina.
+KUNCI: B
+PEMBAHASAN: Pada meja bundar dengan semua orang menghadap ke pusat meja, arah **kanan** setiap orang selalu bergerak **berlawanan arah jarum jam**, sedangkan arah **kiri** bergerak **searah jarum jam**.
+
+Gunakan posisi jam dinding untuk memetakan keempat orang (semua menghadap ke tengah):
+- Tempatkan Rina di posisi pukul 6 (menghadap ke atas). Tangan kanan Rina mengarah ke pukul 3, maka Sari duduk di pukul 3.
+- Tedi berhadapan langsung dengan Rina (pukul 6), maka Tedi duduk di pukul 12 (menghadap ke bawah).
+- Kursi terakhir di pukul 9 ditempati oleh Udin (menghadap ke kanan).
+
+Periksa setiap opsi berdasarkan sudut pandang masing-masing orang yang menghadap pusat meja:
+- Tedi duduk di pukul 12 menghadap ke bawah; tangan kanan Tedi mengarah ke pukul 9 (**Udin**) dan tangan kirinya ke pukul 3 (Sari). Oleh karena itu, opsi B benar dan opsi A salah.
+- Opsi C salah karena tangan kiri Udin (pukul 9 menghadap kanan) mengarah ke pukul 12 (Tedi), bukan Rina.
+- Opsi D salah karena tangan kiri Sari (pukul 3 menghadap kiri) mengarah ke pukul 6 (Rina), bukan Tedi.
+- Opsi E salah karena Udin berhadapan dengan Sari, bukan Rina.
+
+Jadi, pernyataan yang pasti benar adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Seorang koordinator akan memilih tepat tiga orang dari lima kandidat (Andi, Bayu, Citra, Dodi, dan Eka) untuk membentuk tim verifikasi dengan aturan sebagai berikut:
+
+- Jika Andi dipilih, maka Bayu wajib dipilih.
+- Jika Citra dipilih, maka Dodi wajib dipilih.
+
+Manakah komposisi tim yang **memenuhi** seluruh aturan tersebut?
+A: Andi, Citra, dan Eka
+B: Andi, Dodi, dan Eka
+C: Bayu, Dodi, dan Eka
+D: Bayu, Citra, dan Eka
+E: Andi, Bayu, dan Citra
+KUNCI: C
+PEMBAHASAN: Aturan implikasi *"Jika $X$ dipilih, maka $Y$ wajib dipilih"* hanya dilanggar apabila $X$ terpilih tetapi $Y$ tidak terpilih. Sebaliknya, memilih $Y$ tanpa memilih $X$ tetap sah dan tidak melanggar aturan.
+
+Evaluasi kelima opsi terhadap kedua aturan:
+- Opsi A melanggar kedua aturan karena Andi dipilih tanpa Bayu dan Citra dipilih tanpa Dodi.
+- Opsi B melanggar aturan pertama karena Andi dipilih tanpa Bayu.
+- Opsi C memenuhi kedua aturan karena baik Andi maupun Citra tidak dipilih; keberadaan Bayu dan Dodi tanpa Andi dan Citra sepenuhnya diperbolehkan.
+- Opsi D dan E melanggar aturan kedua karena Citra dipilih tanpa Dodi.
+
+Jadi, komposisi tim yang memenuhi seluruh aturan tersebut adalah **Bayu, Dodi, dan Eka**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Dari lima pegawai (Fajar, Gita, Hadi, Indah, dan Joko), akan dipilih tepat tiga orang untuk mengikuti dinas luar kota dengan ketentuan berikut:
+
+- Fajar dan Gita tidak boleh dipilih secara bersamaan.
+- Hadi dan Indah tidak boleh dipilih secara bersamaan.
+- Jika Gita dipilih, maka Joko tidak boleh dipilih.
+
+Manakah komposisi tim yang **memenuhi** seluruh ketentuan tersebut?
+A: Fajar, Hadi, dan Joko
+B: Gita, Hadi, dan Joko
+C: Fajar, Gita, dan Indah
+D: Fajar, Hadi, dan Indah
+E: Gita, Hadi, dan Indah
+KUNCI: A
+PEMBAHASAN: Ketentuan ketiga bermakna Gita dan Joko juga tidak boleh dipilih secara bersamaan. Periksa setiap opsi terhadap ketiga larangan tersebut:
+
+- Opsi A (Fajar, Hadi, Joko): tidak memuat pasangan Fajar–Gita, tidak memuat pasangan Hadi–Indah, dan tidak memuat pasangan Gita–Joko. Seluruh ketentuan terpenuhi.
+- Opsi B melanggar ketentuan ketiga karena memilih Gita dan Joko bersamaan.
+- Opsi C melanggar ketentuan pertama karena memilih Fajar dan Gita bersamaan.
+- Opsi D dan E melanggar ketentuan kedua karena memilih Hadi dan Indah bersamaan.
+
+Jadi, komposisi tim yang memenuhi seluruh ketentuan tersebut adalah **Fajar, Hadi, dan Joko**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Empat kegiatan instansi (Audit, Evaluasi, Pelatihan, dan Sosialisasi) dijadwalkan tepat satu kegiatan setiap hari dari hari Senin hingga hari Kamis dengan ketentuan berikut:
+
+- Evaluasi dilaksanakan pada hari Kamis.
+- Pelatihan dilaksanakan tepat sehari setelah Sosialisasi.
+
+Manakah pernyataan yang **pasti benar** berdasarkan kedua ketentuan tersebut?
+A: Audit dilaksanakan pada hari Senin.
+B: Sosialisasi dilaksanakan pada hari Senin.
+C: Pelatihan dilaksanakan pada hari Rabu.
+D: Audit tidak dilaksanakan pada hari Selasa.
+E: Sosialisasi dilaksanakan pada hari Rabu.
+KUNCI: D
+PEMBAHASAN: Karena Evaluasi dikunci pada hari Kamis, tiga hari tersisa (Senin, Selasa, Rabu) harus diisi oleh Audit, Sosialisasi, dan Pelatihan dengan pasangan berurutan `Sosialisasi - Pelatihan`.
+
+Terdapat tepat dua kemungkinan jadwal yang sah:
+1. Senin: Sosialisasi, Selasa: Pelatihan, Rabu: Audit, Kamis: Evaluasi.
+2. Senin: Audit, Selasa: Sosialisasi, Rabu: Pelatihan, Kamis: Evaluasi.
+
+Suatu pernyataan disebut **pasti benar** hanya apabila berlaku pada kedua kemungkinan jadwal sekaligus:
+- Opsi A dan C hanya benar pada kemungkinan 2, tetapi salah pada kemungkinan 1 (*hanya mungkin benar*).
+- Opsi B hanya benar pada kemungkinan 1, tetapi salah pada kemungkinan 2 (*hanya mungkin benar*).
+- Opsi D benar pada kedua kemungkinan (Audit hanya bisa pada hari Rabu atau hari Senin; hari Selasa selalu terisi Pelatihan atau Sosialisasi).
+- Opsi E pasti salah karena jika Sosialisasi pada hari Rabu, Pelatihan tidak dapat dilaksanakan pada hari Kamis yang sudah diisi Evaluasi.
+
+Jadi, pernyataan yang pasti benar adalah **opsi D**.
