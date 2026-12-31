@@ -1,0 +1,541 @@
+JUDUL: Drilling TIU CPNS FIGURAL ANALOGI
+DURASI: 20
+IZINKAN_REVIEW: true
+===
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_01.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: C
+PEMBAHASAN: Tingkat mudah. Aturan yang berlaku:
+
+1. Panah berputar 90° searah jarum jam.
+2. Isian kedua ikon dibalik.
+3. Jumlah titik bertambah 1.
+4. Kedua ikon pindah satu pojok searah jarum jam.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_02.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: A
+PEMBAHASAN: Tingkat mudah. Aturan yang berlaku:
+
+1. Sisi segi banyak bertambah 1.
+2. Isian lingkaran dibalik.
+3. Ikon sudut berpindah ke posisi seberang (dan berputar 180°).
+4. Jumlah titik berkurang 1.
+
+Evaluasi pengecoh:
+- Opsi B keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_03.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: E
+PEMBAHASAN: Tingkat mudah. Aturan yang berlaku:
+
+1. Ikon bergeser satu kuadran searah jarum jam.
+2. Isian ikon dibalik.
+3. Tiap ikon dicerminkan kiri-kanan.
+4. Titik di pusat bertambah 1 (warna belah ketupat ikut dibalik).
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi D keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_04.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: B
+PEMBAHASAN: Tingkat mudah. Aturan yang berlaku:
+
+1. Isi sisi kiri dan kanan bertukar tempat.
+2. Ikon besar berputar 90° (kiri searah, kanan berlawanan).
+3. Jumlah tetesan bertambah 1.
+4. Jumlah segitiga berkurang 1.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_05.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: D
+PEMBAHASAN: Tingkat sedang. Aturan yang berlaku:
+
+1. Garis diagonal dicerminkan.
+2. Ikon api dicerminkan.
+3. Isian dibalik.
+4. Jumlah titik atas dan bawah bertukar.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_06.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: A
+PEMBAHASAN: Tingkat sedang. Aturan yang berlaku:
+
+1. Bintik hitam maju 3 posisi searah jarum jam (titik kecil tetap di seberangnya).
+2. Bintik putih mundur 1 posisi.
+3. Sisi bangun pusat bertambah 1 dan warnanya dibalik.
+4. Panah berputar 135° searah jarum jam.
+
+Evaluasi pengecoh:
+- Opsi B keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_07.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: E
+PEMBAHASAN: Tingkat sedang. Aturan yang berlaku:
+
+1. Jenis ikon turun satu lajur (bawah ke atas).
+2. Isian naik satu lajur.
+3. Semua ikon berputar 90°.
+4. Jumlah ikon turun satu lajur.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi D keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_08.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: C
+PEMBAHASAN: Tingkat sedang. Aturan yang berlaku:
+
+1. Ikon bergeser 90° berlawanan arah jarum jam.
+2. Isian ikon luar dan pusat dibalik.
+3. Ikon dicerminkan; jumlah titik bertambah 1.
+4. Panah pusat berbalik 180°.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_09.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: B
+PEMBAHASAN: Tingkat sulit. Aturan yang berlaku:
+
+1. Gumpalan maju 1 petak tepi searah jarum jam.
+2. Kupu-kupu maju 2 petak.
+3. Kilat mundur 1 petak; bintang mundur 2 petak.
+4. Panah berputar 135°.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_10.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: D
+PEMBAHASAN: Tingkat sulit. Aturan yang berlaku:
+
+1. Kedua bangun bertukar tempat: jumlah sisi dan titiknya ikut pindah.
+2. Isian ikut pindah bersama bangunnya.
+3. Tulang berputar 90° searah jarum jam.
+4. Sabit berputar 90° berlawanan.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_11.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: E
+PEMBAHASAN: Tingkat sulit. Aturan yang berlaku:
+
+1. Bentuk tiga lapisan bergeser: dalam ke luar, luar ke tengah, tengah ke dalam.
+2. Isian inti dan api dibalik.
+3. Tiga titik berputar 180°.
+4. Jumlah bintang bertambah 1.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi D keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_12.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: C
+PEMBAHASAN: Tingkat sulit. Aturan yang berlaku:
+
+1. Garis yang ada hilang, garis yang tidak ada muncul (dari 8 garis).
+2. Warna simpul pojok dibalik.
+3. Isian ikon atas-bawah dibalik.
+4. Ikon atas-bawah berputar 180°.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_13.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: A
+PEMBAHASAN: Tingkat sangat sulit. Aturan yang berlaku:
+
+1. Seluruh isi petak berputar 90° searah; warna bintang dibalik.
+2. Panah ikut berpindah dan berputar 90°.
+3. Titik hitam ikut berputar bersama petak.
+4. Jumlah titik di bawah bertambah 1.
+
+Evaluasi pengecoh:
+- Opsi B keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_14.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: D
+PEMBAHASAN: Tingkat sangat sulit. Aturan yang berlaku:
+
+1. Bentuk berpindah satu posisi berlawanan arah jarum jam.
+2. Isian berpindah satu posisi searah jarum jam.
+3. Tiap ikon berputar 90°.
+4. Bangun kiri dan kanan atas bertukar; titik tengah bertambah 1.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_15.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: B
+PEMBAHASAN: Tingkat sangat sulit. Aturan yang berlaku:
+
+1. Gumpalan maju 2 sektor.
+2. Kilat mundur 1 sektor.
+3. Tetesan dicerminkan terhadap sumbu vertikal.
+4. Panah pusat dicerminkan; warna pusat dibalik.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_16.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: E
+PEMBAHASAN: Tingkat sangat sulit. Aturan yang berlaku:
+
+1. Baris atas = cerminan baris bawah lama.
+2. Baris bawah = kebalikan (komplemen) baris atas lama.
+3. Isian berganti: hitam, putih, arsir.
+4. Sudut putar ikon atas dan bawah bertukar.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi D keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_17.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: B
+PEMBAHASAN: Tingkat ekstrem. Aturan yang berlaku:
+
+1. Jarum panjang = posisi jarum pendek lama + 90°.
+2. Jarum pendek = posisi jarum panjang lama − 45°.
+3. Sisi bangun bertambah 1 dan isian dibalik.
+4. Titik tepi dicerminkan kiri-kanan.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_18.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: A
+PEMBAHASAN: Tingkat ekstrem. Aturan yang berlaku:
+
+1. Petak arsir dicerminkan kiri-kanan.
+2. Posisi ikon dicerminkan atas-bawah.
+3. Ikon berputar 90°.
+4. Ikon dicerminkan.
+
+Evaluasi pengecoh:
+- Opsi B keliru pada aturan 1.
+- Opsi C keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_19.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: C
+PEMBAHASAN: Tingkat ekstrem. Aturan yang berlaku:
+
+1. Garis penghubung berputar 3 posisi (135°).
+2. Bintang dan gumpalan bertukar tempat lalu maju 1 posisi.
+3. Isian keduanya dibalik.
+4. Sisi bangun pusat bertambah 1.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi D keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+[GAMBAR: img/ANALOGI241/tiu_figural_analogi_20.webp]
+
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
+KUNCI: D
+PEMBAHASAN: Tingkat ekstrem. Aturan yang berlaku:
+
+1. Bentuk bangun bergeser 1 posisi searah jarum jam.
+2. Isian bergeser 1 posisi berlawanan arah.
+3. Ikon bertukar dengan posisi seberangnya dan berputar 180°.
+4. Panah pusat berputar 135°.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada aturan 1.
+- Opsi B keliru pada aturan 2.
+- Opsi C keliru pada aturan 3.
+- Opsi E keliru pada aturan 4.
+
+Jadi, jawaban yang tepat adalah **opsi D**.
