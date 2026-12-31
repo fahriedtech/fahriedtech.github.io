@@ -1,6 +1,6 @@
-JUDUL: Drilling TIU CPNS FIGURAL ANALOGI
+JUDUL: DRILLING FIGURAL ANALOGI
 DURASI: 20
-IZINKAN_REVIEW: true
+IZINKAN_REVIEW: TRUE
 ===
 SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
 
