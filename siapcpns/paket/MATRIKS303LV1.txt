@@ -10,7 +10,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_01.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_01.webp]
 
 
 
@@ -64,7 +64,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_02.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_02.webp]
 
 
 
@@ -118,7 +118,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_03.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_03.webp]
 
 
 
@@ -172,7 +172,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_04.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_04.webp]
 
 
 
@@ -226,7 +226,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_05.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_05.webp]
 
 
 
@@ -280,7 +280,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_06.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_06.webp]
 
 
 
@@ -332,7 +332,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_07.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_07.webp]
 
 
 
@@ -384,7 +384,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_08.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_08.webp]
 
 
 
@@ -438,7 +438,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_09.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_09.webp]
 
 
 
@@ -492,7 +492,7 @@ SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
 
 
-[GAMBAR: tiu_figural_matriks_10.webp]
+[GAMBAR: img/MATRIKS303LV1/tiu_figural_matriks_10.webp]
 
 
 
