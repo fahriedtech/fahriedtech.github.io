@@ -1,0 +1,539 @@
+JUDUL: DRILLING FIGURAL MATRIKS LEVEL MUDAH
+DURASI: 10
+IZINKAN_REVIEW: TRUE
+===
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_01.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: B
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Setiap baris dan kolom memuat tiga bentuk berbeda: segitiga, persegi, dan lingkaran.
+
+2. Setiap baris dan kolom memuat tiga isian berbeda: hitam, putih, dan arsir.
+
+3. Pada baris ke-3 kolom ke-3, bentuk yang belum ada adalah persegi dan isian yang belum ada adalah putih.
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: bentuk segitiga sudah ada di baris ke-3.
+
+- Opsi C keliru: isian hitam sudah ada di baris ke-3.
+
+- Opsi D keliru: bentuk lingkaran sudah ada di baris ke-3.
+
+- Opsi E keliru: isian arsir sudah ada di baris ke-3.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_02.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: D
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Bingkai luar pada setiap baris selalu sama (baris 1 lingkaran, baris 2 persegi, baris 3 belah ketupat).
+
+2. Pada setiap baris, jumlah titik kolom ke-3 = jumlah titik kolom ke-1 + kolom ke-2.
+
+3. Baris ke-3: $3 + 1 = 4$ titik di dalam bingkai belah ketupat.
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: jumlah titik kurang 1 (seharusnya $3 + 1 = 4$).
+
+- Opsi B keliru: jumlah titik berlebih 1.
+
+- Opsi C keliru: bingkai baris ke-3 seharusnya belah ketupat.
+
+- Opsi E keliru: jumlah titik bukan hasil penjumlahan.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_03.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: A
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Isian panah sama pada tiap baris (baris 1 hitam, baris 2 putih, baris 3 arsir).
+
+2. Setiap melangkah ke kanan, panah berputar $90^\circ$ searah jarum jam.
+
+3. Pada baris ke-3: $180^\circ \to 270^\circ \to 0^\circ$ (menghadap lurus ke atas).
+
+
+
+Evaluasi pengecoh:
+
+- Opsi B keliru: arah panah salah (seharusnya $0^\circ$ ke atas).
+
+- Opsi C keliru: arah panah menghadap ke bawah.
+
+- Opsi D keliru: arah panah belum berputar $90^\circ$ lagi.
+
+- Opsi E keliru: isian panah baris ke-3 seharusnya arsir.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_04.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: E
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Isian kuadran tetap di tiap baris (baris 1 hitam, baris 2 arsir, baris 3 hitam).
+
+2. Setiap berpindah satu kolom ke kanan, kuadran terisi bergeser satu langkah searah jarum jam.
+
+3. Pada baris ke-3, kuadran bergerak: kanan bawah $\to$ kiri bawah $\to$ kiri atas.
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: kuadran bergeser ke posisi kanan atas.
+
+- Opsi B keliru: kuadran bergeser ke kanan bawah.
+
+- Opsi C keliru: kuadran tidak berpindah dari kolom ke-2.
+
+- Opsi D keliru: isian kuadran baris ke-3 seharusnya hitam.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_05.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: C
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Isian tetesan sama pada tiap baris (baris 1 hitam, baris 2 arsir, baris 3 putih).
+
+2. Pada setiap baris, jumlah tetesan kolom ke-3 = kolom ke-1 dikurangi kolom ke-2.
+
+3. Baris ke-3: $5 - 2 = 3$ tetesan berwarna putih.
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: jumlah tetesan kurang 1 (seharusnya $5 - 2 = 3$).
+
+- Opsi B keliru: jumlah tetesan berlebih 1.
+
+- Opsi D keliru: jumlah tetesan terlalu sedikit.
+
+- Opsi E keliru: isian tetesan baris ke-3 seharusnya putih.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_06.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: D
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Pada setiap baris, gambar kolom ke-3 adalah gabungan (tumpukan) semua garis dari kolom ke-1 dan kolom ke-2.
+
+2. Baris ke-3 menggabungkan garis kiri + diagonal turun (kolom 1) dengan atas + kanan (kolom 2).
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: garis diagonal belum digabungkan.
+
+- Opsi B keliru: sisi kanan belum digabungkan.
+
+- Opsi C keliru: sisi kiri hilang.
+
+- Opsi E keliru: garis bawah tidak ada pada kolom 1 maupun 2.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi D**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_07.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: A
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Setiap baris memiliki bentuk dan isian yang sama (baris 3: bintang putih).
+
+2. Ukuran bangun membesar secara bertahap dari kolom ke-1 (kecil), kolom ke-2 (sedang), ke kolom ke-3 (besar).
+
+
+
+Evaluasi pengecoh:
+
+- Opsi B keliru: ukuran bintang tidak bertambah besar.
+
+- Opsi C keliru: ukuran bintang kembali kecil.
+
+- Opsi D keliru: isian baris ke-3 seharusnya putih.
+
+- Opsi E keliru: bentuk baris ke-3 seharusnya bintang.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_08.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: C
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Bentuk ikon tetap pada setiap baris (baris 3: bentuk gumpal).
+
+2. Isian ikon berubah tiap kolom: putih $\to$ arsir $\to$ hitam.
+
+3. Jumlah garis mendatar di bawah ikon bertambah $1$ tiap kolom: $1 \to 2 \to 3$.
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: isian pada kolom ke-3 seharusnya hitam.
+
+- Opsi B keliru: jumlah garis di bawah ikon hanya $2$.
+
+- Opsi D keliru: jumlah garis di bawah ikon hanya $1$.
+
+- Opsi E keliru: isian pada kolom ke-3 seharusnya hitam.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_09.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: E
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Baris kotak menentukan baris posisi titik (baris 1 di atas, baris 2 di tengah, baris 3 di bawah).
+
+2. Kolom kotak menentukan kolom posisi titik (kiri $\to$ tengah $\to$ kanan).
+
+3. Untuk baris ke-3 kolom ke-3, titik berada di petak pojok kanan bawah.
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: titik masih berada di kolom tengah.
+
+- Opsi B keliru: titik berada di baris tengah, bukan baris bawah.
+
+- Opsi C keliru: titik berada di baris atas.
+
+- Opsi D keliru: titik berada di kolom kiri.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi E**.
+
+===
+
+KATEGORI: TIU
+
+SUB_KATEGORI: Figural - Penalaran Matriks (Mudah)
+
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
+
+
+
+[GAMBAR: tiu_figural_matriks_10.webp]
+
+
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+
+A: Gambar A
+
+B: Gambar B
+
+C: Gambar C
+
+D: Gambar D
+
+E: Gambar E
+
+KUNCI: B
+
+PEMBAHASAN: Aturan yang berlaku:
+
+
+
+1. Pada setiap baris, garis yang muncul di kedua kotak (kolom 1 dan 2) akan hilang.
+
+2. Garis yang hanya muncul di salah satu kotak tetap dipertahankan pada kolom ke-3.
+
+3. Baris ke-3: garis atas ada di keduanya sehingga hilang; tersisa kanan, bawah, dan kiri.
+
+
+
+Evaluasi pengecoh:
+
+- Opsi A keliru: garis atas yang sama seharusnya hilang.
+
+- Opsi C keliru: garis kiri dari kolom ke-2 hilang.
+
+- Opsi D keliru: garis bawah hilang, garis atas seharusnya hilang.
+
+- Opsi E keliru: garis kanan hilang.
+
+
+
+Jadi, jawaban yang tepat adalah **opsi B**.
+
+===
