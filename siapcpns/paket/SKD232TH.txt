@@ -1521,375 +1521,254 @@ Jadi, biaya akhir paling rendah yang harus dibayarkan panitia adalah **$\text{Rp
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan gambar analogi (Gambar 1 berpasangan dengan Gambar 2, serta Gambar 3 berpasangan dengan tanda $?$) berikut:
+SOAL: Perhatikan hubungan analogi pada gambar berikut.
 
-[GAMBAR: tiu_figural_analogi_27.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_analogi_27.webp]
 
-Sebagai acuan struktur visual pada gambar di atas:
-
-- **Gambar 1:** Segitiga putih besar memuat persegi hitam kecil di tengah berisi $2$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun.
-- **Gambar 2:** Persegi hitam besar memuat segitiga putih kecil di tengah berisi $3$ titik, disertai $1$ panah menghadap ke kanan di luar sisi kanan bangun.
-- **Gambar 3:** Segi lima hitam besar memuat lingkaran putih kecil di tengah berisi $3$ titik, disertai $1$ panah menghadap ke kiri di luar sisi kiri bangun.
-
-Gambar yang **paling tepat** untuk menggantikan tanda $?$ agar memenuhi hubungan analogi yang sama adalah....
-A: lingkaran putih besar memuat segi lima hitam kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
-B: lingkaran putih besar memuat segi lima hitam kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke bawah di luar sisi bawah bangun
-C: lingkaran hitam besar memuat segi lima putih kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
-D: lingkaran putih besar memuat segi lima hitam kecil di tengah berisi $3$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
-E: segi lima putih besar memuat lingkaran hitam kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: A
-PEMBAHASAN: Identifikasi tiga aturan transformasi simultan yang terjadi dari Gambar 1 menuju Gambar 2:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Pertukaran posisi bentuk beserta warnanya (luar $\leftrightarrow$ dalam):** Pada Gambar 1, bangun luar adalah segitiga putih dan bangun dalam adalah persegi hitam. Pada Gambar 2, persegi hitam membesar menjadi bangun luar, sedangkan segitiga putih mengecil menjadi bangun dalam.
-2. **Penambahan jumlah titik di bangun dalam sebanyak $+1$:** Jumlah titik bertambah dari $2$ menjadi $3$.
-3. **Rotasi arah dan posisi panah luar sebesar $90^\circ$ searah jarum jam:** Panah yang semula berada di luar sisi atas (menghadap ke atas) berpindah ke luar sisi kanan (menghadap ke kanan).
-
-Terapkan ketiga aturan tersebut secara serentak pada Gambar 3:
-- Lingkaran putih (bangun dalam) menjadi bangun luar berukuran besar, sedangkan segi lima hitam (bangun luar) menjadi bangun dalam berukuran kecil.
-- Jumlah titik di dalam bangun kecil bertambah $1$, dari $3$ menjadi $4$ titik.
-- Panah di luar sisi kiri (menghadap ke kiri) diputar $90^\circ$ searah jarum jam sehingga berpindah ke luar sisi atas dan menghadap ke atas.
+1. Bentuk luar dan dalam bertukar, warna mengikuti bentuknya.
+2. Bentuk yang menjadi bangun luar dicerminkan.
+3. Jumlah titik bertambah $2$.
+4. Panah berpindah $135^\circ$ searah jarum jam.
 
 Evaluasi pengecoh:
-- Opsi B keliru pada arah rotasi panah (berlawanan jarum jam ke bawah).
-- Opsi C keliru karena warna bangun luar dan dalam tidak mengikuti bangun asalnya.
-- Opsi D keliru karena jumlah titik tidak bertambah.
-- Opsi E keliru karena bentuk luar dan bentuk dalam tidak bertukar posisi.
+- Opsi B keliru: bangun luar baru tidak dicerminkan.
+- Opsi C keliru: tetesan titik hanya bertambah $1$.
+- Opsi D keliru: panah diputar berlawanan arah.
+- Opsi E keliru: warna tidak ikut berpindah bersama bentuknya.
 
-Jadi, gambar yang paling tepat menggantikan tanda $?$ adalah **opsi A**.
+Jadi, jawaban yang tepat adalah **opsi A**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan gambar analogi (Gambar 1 berpasangan dengan Gambar 2, serta Gambar 3 berpasangan dengan tanda $?$) berikut:
+SOAL: Perhatikan hubungan analogi pada gambar berikut.
 
-[GAMBAR: tiu_figural_analogi_28.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_analogi_28.webp]
 
-Sebagai acuan struktur visual pada gambar di atas:
-
-- **Gambar 1:** Di sudut kiri atas terdapat segitiga putih, di sudut kanan bawah terdapat $2$ lingkaran hitam, dan sebuah panah diagonal membentang dari sudut kiri bawah ke sudut kanan atas.
-- **Gambar 2:** Di sudut kanan atas terdapat segi empat hitam, di sudut kiri bawah terdapat $3$ lingkaran putih, dan sebuah panah diagonal membentang dari sudut kanan bawah ke sudut kiri atas.
-- **Gambar 3:** Di sudut kanan atas terdapat segi lima hitam, di sudut kiri bawah terdapat $3$ lingkaran putih, dan sebuah panah diagonal membentang dari sudut kiri atas ke sudut kanan bawah.
-
-Gambar yang **paling tepat** untuk menggantikan tanda $?$ agar memenuhi hubungan analogi yang sama adalah....
-A: di sudut kiri atas terdapat segi enam hitam, di sudut kanan bawah terdapat $4$ lingkaran putih, dan panah diagonal dari kanan atas ke kiri bawah
-B: di sudut kiri atas terdapat segi enam putih, di sudut kanan bawah terdapat $4$ lingkaran hitam, dan panah diagonal dari kiri atas ke kanan bawah
-C: di sudut kanan bawah terdapat segi enam putih, di sudut kiri atas terdapat $4$ lingkaran hitam, dan panah diagonal dari kanan atas ke kiri bawah
-D: di sudut kiri atas terdapat segi lima putih, di sudut kanan bawah terdapat $4$ lingkaran hitam, dan panah diagonal dari kanan atas ke kiri bawah
-E: di sudut kiri atas terdapat segi enam putih, di sudut kanan bawah terdapat $4$ lingkaran hitam, dan panah diagonal dari kanan atas ke kiri bawah
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: E
-PEMBAHASAN: Identifikasi tiga aturan transformasi simultan yang terjadi dari Gambar 1 menuju Gambar 2:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Pencerminan horizontal (kiri $\leftrightarrow$ kanan):** Posisi seluruh elemen dicerminkan terhadap sumbu vertikal tengah kotak, sehingga kiri atas $\to$ kanan atas, kanan bawah $\to$ kiri bawah, serta panah dari kiri bawah ke kanan atas berubah menjadi kanan bawah ke kiri atas.
-2. **Inversi warna seluruh bangun (hitam $\leftrightarrow$ putih):** Poligon berubah dari putih menjadi hitam, sedangkan lingkaran kecil berubah dari hitam menjadi putih.
-3. **Penambahan elemen kuantitatif sebesar $+1$:** Jumlah sisi poligon bertambah $1$ (segitiga $\to$ segi empat) dan jumlah lingkaran kecil bertambah $1$ ($2 \to 3$).
-
-Terapkan ketiga aturan tersebut secara serentak pada Gambar 3:
-- Pencerminan horizontal memindahkan poligon dari kanan atas ke **sudut kiri atas**, memindahkan lingkaran kecil dari kiri bawah ke **sudut kanan bawah**, dan membalik arah panah diagonal dari kiri atas–kanan bawah menjadi **kanan atas ke kiri bawah**.
-- Inversi warna mengubah poligon hitam menjadi **putih** dan lingkaran putih menjadi **hitam**.
-- Penambahan $+1$ mengubah segi lima menjadi **segi enam** ($5 + 1 = 6$) dan jumlah lingkaran dari $3$ menjadi **$4$ buah**.
+1. Seluruh posisi dicerminkan kiri-kanan.
+2. Semua warna bangun dibalik.
+3. Juluran bangun besar dan jumlah tetesan masing-masing bertambah $1$.
+4. Tiap tetesan berputar $90^\circ$ searah jarum jam.
 
 Evaluasi pengecoh:
-- Opsi A keliru karena tidak melakukan inversi warna.
-- Opsi B keliru karena panah diagonal tidak ikut dicerminkan.
-- Opsi C keliru karena menukar posisi atas–bawah (rotasi $180^\circ$, bukan pencerminan horizontal).
-- Opsi D keliru karena jumlah sisi poligon tetap segi lima (tidak bertambah $1$).
+- Opsi A keliru: warna tidak dibalik.
+- Opsi B keliru: tetesan tidak diputar $90^\circ$.
+- Opsi C keliru: arah panah terbalik.
+- Opsi D keliru: jumlah juluran tidak bertambah.
 
-Jadi, gambar yang paling tepat menggantikan tanda $?$ adalah **opsi E**.
+Jadi, jawaban yang tepat adalah **opsi E**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Analogi
-SOAL: Perhatikan pasangan gambar analogi (Gambar 1 berpasangan dengan Gambar 2, serta Gambar 3 berpasangan dengan tanda $?$) berikut:
+SOAL: Perhatikan hubungan analogi pada gambar berikut.
 
-[GAMBAR: tiu_figural_analogi_29.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_analogi_29.webp]
 
-Sebagai acuan struktur visual pada gambar di atas:
-
-- **Gambar 1:** Sebuah persegi panjang vertikal terbagi menjadi $4$ kuadran sama besar; kuadran kiri atas berwarna hitam pekat, kuadran kanan bawah memuat panah mengarah ke atas, dan terdapat $1$ bintang kecil di luar sisi atas.
-- **Gambar 2:** Persegi panjang vertikal yang sama dengan kuadran kanan bawah berarsir garis miring, kuadran kiri atas memuat panah mengarah ke bawah, dan terdapat $2$ bintang kecil di luar sisi bawah.
-- **Gambar 3:** Sebuah lingkaran terbagi menjadi $4$ juring kuadran sama besar; juring kanan atas berwarna hitam pekat, juring kiri bawah memuat panah mengarah ke kanan, dan terdapat $2$ segitiga kecil di luar sisi kiri.
-
-Gambar yang **paling tepat** untuk menggantikan tanda $?$ agar memenuhi hubungan analogi yang sama adalah....
-A: lingkaran dengan juring kiri bawah berarsir garis miring, juring kanan atas memuat panah mengarah ke kanan, dan terdapat $3$ segitiga kecil di luar sisi kanan
-B: lingkaran dengan juring kiri bawah berwarna hitam pekat, juring kanan atas memuat panah mengarah ke kiri, dan terdapat $3$ segitiga kecil di luar sisi kanan
-C: lingkaran dengan juring kiri bawah berarsir garis miring, juring kanan atas memuat panah mengarah ke kiri, dan terdapat $3$ segitiga kecil di luar sisi kanan
-D: lingkaran dengan juring kiri bawah berarsir garis miring, juring kanan atas memuat panah mengarah ke kiri, dan terdapat $2$ segitiga kecil di luar sisi kanan
-E: lingkaran dengan juring kanan bawah berarsir garis miring, juring kiri atas memuat panah mengarah ke bawah, dan terdapat $3$ segitiga kecil di luar sisi atas
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: C
-PEMBAHASAN: Identifikasi tiga aturan transformasi simultan dari Gambar 1 menuju Gambar 2:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Rotasi penuh $180^\circ$ pada seluruh bangun beserta elemen di dalamnya:** Kuadran kiri atas berpindah ke kuadran kanan bawah, kuadran kanan bawah berpindah ke kuadran kiri atas, panah mengarah ke atas berputar $180^\circ$ menjadi mengarah ke bawah, serta elemen luar di sisi atas berpindah ke luar sisi bawah.
-2. **Perubahan jenis isian kuadran:** Warna hitam pekat berubah menjadi arsir garis miring.
-3. **Penambahan jumlah elemen di luar bangun sebesar $+1$:** Jumlah bintang bertambah dari $1$ menjadi $2$.
-
-Terapkan ketiga aturan tersebut pada Gambar 3:
-- Rotasi $180^\circ$ memindahkan juring kanan atas ke **juring kiri bawah**, memindahkan juring kiri bawah ke **juring kanan atas**, memutar panah mengarah ke kanan menjadi **mengarah ke kiri**, serta memindahkan segitiga kecil dari luar sisi kiri ke **luar sisi kanan**.
-- Isian juring berubah dari hitam pekat menjadi **arsir garis miring**.
-- Jumlah segitiga kecil di luar lingkaran bertambah $1$, dari $2$ menjadi **$3$ buah**.
+1. Seluruh posisi berputar $180^\circ$.
+2. Isian hitam berubah menjadi arsir.
+3. Ikon api berputar $180^\circ$ lalu dicerminkan.
+4. Ikon di luar bangun bertambah $1$.
 
 Evaluasi pengecoh:
-- Opsi A keliru karena panah di dalam juring tidak ikut terputar $180^\circ$ (masih menghadap ke kanan).
-- Opsi B keliru karena isian juring masih hitam pekat (tidak berubah menjadi arsir garis miring).
-- Opsi D keliru karena jumlah segitiga di luar lingkaran tetap $2$.
-- Opsi E keliru karena menggunakan rotasi $90^\circ$ searah jarum jam, bukan $180^\circ$.
+- Opsi A keliru: ikon api tidak dicerminkan.
+- Opsi B keliru: isian tidak berubah menjadi arsir.
+- Opsi D keliru: ikon api tidak diputar $180^\circ$.
+- Opsi E keliru: jumlah ikon luar tidak bertambah.
 
-Jadi, gambar yang paling tepat menggantikan tanda $?$ adalah **opsi C**.
+Jadi, jawaban yang tepat adalah **opsi C**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan barisan empat gambar berurutan (Kotak 1 hingga Kotak 4) berikut untuk menentukan gambar pada Kotak 5:
+SOAL: Perhatikan barisan gambar berurutan berikut.
 
-[GAMBAR: tiu_figural_serial_30.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_serial_30.webp]
 
-Sebagai acuan struktur visual pada gambar di atas:
-
-- **Kotak 1:** Panah pusat mengarah ke Utara ($0^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk segitiga hitam.
-- **Kotak 2:** Panah pusat mengarah ke Timur Laut ($45^\circ$), noktah hitam di sudut kiri bawah, dan pangkal panah berbentuk persegi putih.
-- **Kotak 3:** Panah pusat mengarah ke Tenggara ($135^\circ$), noktah hitam di sudut kanan bawah, dan pangkal panah berbentuk segi lima hitam.
-- **Kotak 4:** Panah pusat mengarah ke Barat ($270^\circ$), noktah hitam di sudut kanan atas, dan pangkal panah berbentuk segitiga putih.
-
-Gambar yang **paling tepat** untuk mengisi Kotak 5 pada serial di atas adalah....
-A: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk persegi putih
-B: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk persegi hitam
-C: panah pusat mengarah ke Utara ($0^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk persegi hitam
-D: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kanan bawah, dan pangkal panah berbentuk persegi hitam
-E: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk segi lima hitam
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: B
-PEMBAHASAN: Urai pergerakan tiga elemen visual secara terpisah dari Kotak 1 hingga Kotak 4:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Rotasi bertingkat panah pusat searah jarum jam:**
-   - Kotak 1 ke Kotak 2: $0^\circ \to 45^\circ$ ($+45^\circ$)
-   - Kotak 2 ke Kotak 3: $45^\circ \to 135^\circ$ ($+90^\circ$)
-   - Kotak 3 ke Kotak 4: $135^\circ \to 270^\circ$ ($+135^\circ$)
-   Sudut rotasi selalu bertambah $+45^\circ$ pada setiap langkah, sehingga langkah ke Kotak 5 adalah $+180^\circ$:
-$$ 270^\circ + 180^\circ = 450^\circ \equiv 90^\circ\text{ (Timur)} $$
+1. Panah berputar $+45^\circ,+90^\circ,+135^\circ,+180^\circ$.
+2. Noktah pindah satu sudut berlawanan arah jarum jam.
+3. Bentuk ekor bersiklus tiga: bunga, tulang, sabit.
+4. Isian ekor bersiklus tiga: hitam, putih, arsir.
 
-2. **Perpindahan noktah hitam berlawanan arah jarum jam ($1$ sudut per langkah):**
-   - Kiri atas (Kotak 1) $\to$ kiri bawah (Kotak 2) $\to$ kanan bawah (Kotak 3) $\to$ kanan atas (Kotak 4) $\to$ **kiri atas (Kotak 5)**.
+Evaluasi pengecoh:
+- Opsi A keliru: siklus isian ekor salah.
+- Opsi C keliru: putaran hanya $90^\circ$.
+- Opsi D keliru: siklus bentuk ekor salah.
+- Opsi E keliru: posisi noktah salah.
 
-3. **Siklus bentuk dan warna pangkal panah:**
-   - Bentuk berulang dalam siklus $3$ bangun: segitiga $\to$ persegi $\to$ segi lima $\to$ segitiga $\to$ **persegi**.
-   - Warna bergantian di setiap kotak: hitam $\to$ putih $\to$ hitam $\to$ putih $\to$ **hitam**.
-   Dengan demikian, pangkal panah pada Kotak 5 berupa **persegi hitam**.
-
-Jadi, gambar yang paling tepat untuk mengisi Kotak 5 adalah **opsi B**.
+Jadi, jawaban yang tepat adalah **opsi B**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan barisan empat gambar berurutan berbentuk kisi $3 \times 3$ (Kotak 1 hingga Kotak 4) berikut untuk menentukan gambar pada Kotak 5:
+SOAL: Perhatikan barisan gambar berurutan berikut.
 
-[GAMBAR: tiu_figural_serial_31.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_serial_31.webp]
 
-Sebagai acuan struktur visual pada gambar di atas (setiap kotak terbagi menjadi $9$ petak sama besar):
-
-- **Kotak 1:** Lingkaran hitam di petak kiri atas, tanda silang ($\times$) di petak tengah bawah, dan panah di petak pusat mengarah ke Utara berwarna hitam.
-- **Kotak 2:** Lingkaran hitam di petak tengah atas, tanda silang ($\times$) di petak kanan tengah, dan panah di petak pusat mengarah ke Barat berwarna putih.
-- **Kotak 3:** Lingkaran hitam di petak kanan tengah, tanda silang ($\times$) di petak tengah atas, dan panah di petak pusat mengarah ke Selatan berarsir.
-- **Kotak 4:** Lingkaran hitam di petak kiri bawah, tanda silang ($\times$) di petak kiri tengah, dan panah di petak pusat mengarah ke Timur berwarna hitam.
-
-Gambar yang **paling tepat** untuk mengisi Kotak 5 pada serial di atas adalah....
-A: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Utara berwarna hitam
-B: lingkaran hitam di petak kiri atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Utara berwarna putih
-C: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak kanan tengah, dan panah pusat mengarah ke Utara berwarna putih
-D: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Utara berwarna putih
-E: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Selatan berwarna putih
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: D
-PEMBAHASAN: Urai pergerakan ketiga elemen pada kisi $3 \times 3$ secara terpisah dari Kotak 1 hingga Kotak 4:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Perpindahan bertingkat lingkaran hitam mengelilingi $8$ petak tepi searah jarum jam:**
-   Urutan petak tepi searah jarum jam: (1) kiri atas, (2) tengah atas, (3) kanan atas, (4) kanan tengah, (5) kanan bawah, (6) tengah bawah, (7) kiri bawah, (8) kiri tengah.
-   - Kotak 1 ke Kotak 2: posisi $1 \to 2$ ($+1$ langkah)
-   - Kotak 2 ke Kotak 3: posisi $2 \to 4$ ($+2$ langkah)
-   - Kotak 3 ke Kotak 4: posisi $4 \to 7$ ($+3$ langkah)
-   Karena banyak langkah selalu bertambah $+1$, maka langkah menuju Kotak 5 adalah $+4$ langkah dari posisi $7$: melewati posisi $8 \to 1 \to 2 \to$ **posisi $3$ (kanan atas)**.
-
-2. **Perpindahan tanda silang ($\times$) pada $4$ petak sisi tengah berlawanan arah jarum jam:**
-   - Tengah bawah (Kotak 1) $\to$ kanan tengah (Kotak 2) $\to$ tengah atas (Kotak 3) $\to$ kiri tengah (Kotak 4) $\to$ **tengah bawah (Kotak 5)**.
-
-3. **Rotasi dan siklus warna panah pada petak pusat:**
-   - Arah panah berputar tetap $90^\circ$ berlawanan arah jarum jam: Utara $\to$ Barat $\to$ Selatan $\to$ Timur $\to$ **Utara**.
-   - Isian warna mengikuti siklus $3$ pola: hitam $\to$ putih $\to$ arsir $\to$ hitam $\to$ **putih**.
+1. Gumpalan bergerak di petak tepi searah jarum jam $+1,+2,+3,+4$.
+2. Kupu-kupu pindah antar petak sisi tengah berlawanan arah jarum jam.
+3. Figur orang berputar $90^\circ$ berlawanan arah jarum jam.
+4. Kepala bersiklus hitam, putih, arsir.
 
 Evaluasi pengecoh:
-- Opsi A keliru pada warna panah (hitam, seharusnya putih).
-- Opsi B keliru pada posisi lingkaran hitam (mengulang kiri atas tanpa menambah langkah $+4$).
-- Opsi C keliru pada posisi tanda silang (bergerak ke kanan tengah).
-- Opsi E keliru pada arah rotasi panah (menghadap Selatan).
+- Opsi A keliru: warna kepala salah.
+- Opsi B keliru: gumpalan hanya maju $3$ petak.
+- Opsi C keliru: posisi kupu-kupu salah.
+- Opsi E keliru: rotasi orang salah.
 
-Jadi, gambar yang paling tepat untuk mengisi Kotak 5 adalah **opsi D**.
+Jadi, jawaban yang tepat adalah **opsi D**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Serial
-SOAL: Perhatikan barisan empat gambar berurutan (Kotak 1 hingga Kotak 4) berikut untuk menentukan gambar pada Kotak 5:
+SOAL: Perhatikan barisan gambar berurutan berikut.
 
-[GAMBAR: tiu_figural_serial_32.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_serial_32.webp]
 
-Sebagai acuan struktur visual pada gambar di atas (setiap kotak memuat satu garis pembagi yang melalui titik pusat, memisahkan kumpulan noktah hitam di satu sisi dan kumpulan noktah putih di sisi lainnya):
-
-- **Kotak 1:** Garis pembagi vertikal, $5$ noktah hitam berada di sisi kiri garis, dan $1$ noktah putih di sisi kanan garis.
-- **Kotak 2:** Garis pembagi diagonal miring kanan (Timur Laut–Barat Daya), $4$ noktah hitam berada di sisi kiri atas garis, dan $3$ noktah putih di sisi kanan bawah garis.
-- **Kotak 3:** Garis pembagi horizontal, $3$ noktah hitam berada di sisi atas garis, dan $5$ noktah putih di sisi bawah garis.
-- **Kotak 4:** Garis pembagi diagonal miring kiri (Tenggara–Barat Laut), $2$ noktah hitam berada di sisi kanan atas garis, dan $7$ noktah putih di sisi kiri bawah garis.
-
-Gambar yang **paling tepat** untuk mengisi Kotak 5 pada serial di atas adalah....
-A: garis pembagi vertikal, $1$ noktah hitam berada di sisi kanan garis, dan $9$ noktah putih di sisi kiri garis
-B: garis pembagi vertikal, $1$ noktah hitam berada di sisi kiri garis, dan $9$ noktah putih di sisi kanan garis
-C: garis pembagi vertikal, $1$ noktah hitam berada di sisi kanan garis, dan $8$ noktah putih di sisi kiri garis
-D: garis pembagi horizontal, $1$ noktah hitam berada di sisi bawah garis, dan $9$ noktah putih di sisi atas garis
-E: garis pembagi vertikal, $2$ noktah hitam berada di sisi kanan garis, dan $9$ noktah putih di sisi kiri garis
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: A
-PEMBAHASAN: Analisis tiga perubahan terpadu yang terjadi secara bersamaan dari Kotak 1 hingga Kotak 4:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Rotasi garis pembagi beserta posisi relatif sisi noktah hitam sebesar $45^\circ$ searah jarum jam:**
-   - Kotak 1: garis vertikal, noktah hitam di sisi kiri (arah Barat / $270^\circ$).
-   - Kotak 2: garis miring kanan, noktah hitam di sisi kiri atas (arah Barat Laut / $315^\circ$).
-   - Kotak 3: garis horizontal, noktah hitam di sisi atas (arah Utara / $0^\circ$).
-   - Kotak 4: garis miring kiri, noktah hitam di sisi kanan atas (arah Timur Laut / $45^\circ$).
-   - Kotak 5 ($+45^\circ$ searah jarum jam): garis kembali **vertikal**, sedangkan posisi noktah hitam berpindah ke **sisi kanan garis** (arah Timur / $90^\circ$) dan noktah putih berada di **sisi kiri garis**.
-
-2. **Perubahan jumlah noktah hitam (berkurang tetap $-1$ tiap kotak):**
-$$ 5,\; 4,\; 3,\; 2,\; \mathbf{1} $$
-
-3. **Perubahan jumlah noktah putih (bertambah tetap $+2$ tiap kotak):**
-$$ 1,\; 3,\; 5,\; 7,\; \mathbf{9} $$
+1. Sisi ikon hitam beserta garis berputar $135^\circ$ searah jarum jam.
+2. Ikon hitam berkurang $1$.
+3. Ikon putih bertambah $+1,+2,+3,+4$.
 
 Evaluasi pengecoh:
-- Opsi B adalah jebakan utama karena menganggap posisi noktah hitam kembali ke kiri seperti Kotak 1, padahal telah berputar $180^\circ$ ke sisi kanan.
-- Opsi C keliru pada jumlah noktah putih ($8$, seharusnya $9$).
-- Opsi D keliru pada orientasi garis pembagi (horizontal).
-- Opsi E keliru pada jumlah noktah hitam ($2$, seharusnya $1$).
+- Opsi B keliru: sisi hitam dan putih terbalik.
+- Opsi C keliru: ikon putih hanya bertambah $3$.
+- Opsi D keliru: ikon hitam tidak berkurang.
+- Opsi E keliru: kemiringan garis salah.
 
-Jadi, gambar yang paling tepat untuk mengisi Kotak 5 adalah **opsi A**.
+Jadi, jawaban yang tepat adalah **opsi A**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang memiliki satu kotak kosong bertanda $?$ pada baris ke-$3$ kolom ke-$3$:
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
-[GAMBAR: tiu_figural_matriks_33.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_matriks_33.webp]
 
-Sebagai acuan struktur visual setiap kotak pada matriks di atas:
-
-| | Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: | :---: |
-| **Baris 1** | Lingkaran putih, $1$ bintang di atas | Persegi arsir, $1$ bintang di atas | Segitiga hitam, $2$ bintang di atas |
-| **Baris 2** | Persegi hitam, $1$ bintang di atas | Segitiga putih, $2$ bintang di atas | Lingkaran arsir, $3$ bintang di atas |
-| **Baris 3** | Segitiga arsir, $2$ bintang di atas | Lingkaran hitam, $3$ bintang di atas | $?$ |
-
-Gambar yang **paling tepat** untuk mengisi tanda $?$ pada matriks di atas adalah....
-A: persegi hitam dengan $5$ bintang di atasnya
-B: persegi putih dengan $4$ bintang di atasnya
-C: persegi putih dengan $5$ bintang di atasnya
-D: segitiga putih dengan $5$ bintang di atasnya
-E: persegi arsir dengan $5$ bintang di atasnya
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: C
-PEMBAHASAN: Identifikasi tiga aturan simultan yang berlaku konsisten secara horizontal (per baris) maupun vertikal (per kolom):
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Distribusi bentuk bangun (aturan variasi lengkap):**
-   Setiap baris dan setiap kolom wajib memuat tepat satu Lingkaran, satu Persegi, dan satu Segitiga. Pada Baris 3 sudah terdapat Segitiga (Kolom 1) dan Lingkaran (Kolom 2); pada Kolom 3 sudah terdapat Segitiga (Baris 1) dan Lingkaran (Baris 2). Maka bentuk pada tanda $?$ wajib berupa **Persegi**.
+1. Tiap baris dan kolom memuat tiga bentuk berbeda.
+2. Tiap baris dan kolom memuat tiga isian berbeda.
+3. Tiap baris dan kolom memuat tiga arah ($0^\circ,90^\circ,180^\circ$).
+4. Tetesan kotak ke-3 = kotak ke-1 + kotak ke-2 $-1$.
 
-2. **Distribusi jenis isian/warna bangun (aturan variasi lengkap):**
-   Setiap baris dan setiap kolom wajib memuat tepat satu warna Putih, satu Arsir, dan satu Hitam. Pada Baris 3 sudah terdapat Arsir dan Hitam; pada Kolom 3 sudah terdapat Hitam dan Arsir. Maka warna bangun pada tanda $?$ wajib **Putih**.
+Evaluasi pengecoh:
+- Opsi A keliru: jumlah tetesan tidak dikurangi $1$.
+- Opsi B keliru: arah ikon berulang.
+- Opsi D keliru: isian berulang.
+- Opsi E keliru: bentuk berulang.
 
-3. **Aturan penjumlahan jumlah bintang:**
-   - Secara horizontal ($\text{Kolom 1} + \text{Kolom 2} = \text{Kolom 3}$): Baris 1 ($1 + 1 = 2$), Baris 2 ($1 + 2 = 3$), sehingga Baris 3 menghasilkan $2 + 3 = 5$ bintang.
-   - Verifikasi vertikal ($\text{Baris 1} + \text{Baris 2} = \text{Baris 3}$): Kolom 1 ($1 + 1 = 2$), Kolom 2 ($1 + 2 = 3$), sehingga Kolom 3 juga menghasilkan $2 + 3 = 5$ bintang.
-
-Penggabungan ketiga atribut menghasilkan **persegi putih dengan $5$ bintang di atasnya**.
-
-Jadi, gambar yang paling tepat untuk mengisi tanda $?$ adalah **opsi C**.
+Jadi, jawaban yang tepat adalah **opsi C**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang menggabungkan pola segmen garis persegi (empat sisi tepi dan dua garis diagonal) serta panah kecil di titik pusat:
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
-[GAMBAR: tiu_figural_matriks_34.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_matriks_34.webp]
 
-Sebagai acuan struktur visual setiap kotak pada matriks di atas (diagonal `/` menghubungkan kiri bawah–kanan atas, sedangkan diagonal `\` menghubungkan kiri atas–kanan bawah):
-
-| | Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: | :---: |
-| **Baris 1** | Sisi Atas, Kanan, diagonal `/`; panah pusat ke Utara | Sisi Kanan, Bawah, diagonal `/`; panah pusat ke Timur | Sisi Atas, Bawah; panah pusat ke Selatan |
-| **Baris 2** | Sisi Kiri, Bawah, diagonal `\`; panah pusat ke Timur | Sisi Atas, Kiri, diagonal `/`; panah pusat ke Selatan | Sisi Atas, Bawah, diagonal `\`, diagonal `/`; panah pusat ke Barat |
-| **Baris 3** | Sisi Atas, Kanan, Kiri, diagonal `\`; panah pusat ke Selatan | Sisi Atas, Bawah, diagonal `\`, diagonal `/`; panah pusat ke Barat | $?$ |
-
-Gambar yang **paling tepat** untuk mengisi tanda $?$ pada matriks di atas adalah....
-A: sisi Atas, Kanan, Bawah, Kiri, diagonal `/`, dan panah pusat mengarah ke Utara
-B: sisi Kanan, Bawah, Kiri, diagonal `\`, dan panah pusat mengarah ke Utara
-C: sisi Kanan, Bawah, Kiri, diagonal `/`, dan panah pusat mengarah ke Timur
-D: sisi Atas, diagonal `\`, dan panah pusat mengarah ke Utara
-E: sisi Kanan, Bawah, Kiri, diagonal `/`, dan panah pusat mengarah ke Utara
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: E
-PEMBAHASAN: Identifikasi dua aturan simultan yang bekerja pada matriks $3 \times 3$ tersebut:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Aturan superposisi hapus-sama (XOR) pada segmen garis di setiap baris:**
-   Saat gambar Kolom 1 dan Kolom 2 ditumpuk menjadi Kolom 3, segmen garis yang muncul di **kedua kolom** akan saling menghilangkan, sedangkan segmen yang hanya muncul di **salah satu kolom** akan dipertahankan.
-   - Verifikasi Baris 1: Sisi Kanan dan diagonal `/` muncul di Kolom 1 dan 2 sehingga hilang, menyisakan sisi Atas dan Bawah.
-   - Verifikasi Baris 2: Sisi Kiri muncul di Kolom 1 dan 2 sehingga hilang, menyisakan sisi Atas, Bawah, diagonal `\`, dan diagonal `/`.
-   - Penerapan pada Baris 3:
-     - Sisi Atas (ada di K1 dan K2) $\to$ hilang.
-     - Sisi Kanan (hanya di K1) $\to$ **tetap ada**.
-     - Sisi Bawah (hanya di K2) $\to$ **tetap ada**.
-     - Sisi Kiri (hanya di K1) $\to$ **tetap ada**.
-     - Diagonal `\` (ada di K1 dan K2) $\to$ hilang.
-     - Diagonal `/` (hanya di K2) $\to$ **tetap ada**.
-
-2. **Rotasi panah kecil di titik pusat ($+90^\circ$ searah jarum jam ke kanan dan ke bawah):**
-   - Baris 1: Utara $\to$ Timur $\to$ Selatan.
-   - Baris 2: Timur $\to$ Selatan $\to$ Barat.
-   - Baris 3: Selatan $\to$ Barat $\to$ **Utara** (konsisten pula dengan Kolom 3: Selatan $\to$ Barat $\to$ **Utara**).
+1. Per baris, garis yang sama di kolom 1 dan 2 hilang; yang berbeda tetap.
+2. Panah tengah berputar $135^\circ$ searah jarum jam.
+3. Ikon bawah kolom 3 = selisih jumlah kolom 1 dan 2.
 
 Evaluasi pengecoh:
-- Opsi A keliru karena mempertahankan sisi Atas yang seharusnya saling menghilangkan.
-- Opsi B keliru pada jenis garis diagonal (`\`, seharusnya `/`).
-- Opsi C keliru pada arah panah pusat (Timur, seharusnya Utara).
-- Opsi D keliru karena memakai aturan irisan (hanya mempertahankan garis yang sama), kebalikan dari pola Baris 1 dan Baris 2.
+- Opsi A keliru: sisi atas tidak terhapus.
+- Opsi B keliru: rotasi panah salah.
+- Opsi C keliru: jumlah ikon bawah bukan selisih.
+- Opsi D keliru: arah diagonal salah.
 
-Jadi, gambar yang paling tepat untuk mengisi tanda $?$ adalah **opsi E**.
+Jadi, jawaban yang tepat adalah **opsi E**.
 ===
 KATEGORI: TIU
 SUB_KATEGORI: Figural - Penalaran Matriks
-SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang setiap kotaknya terdiri atas persegi berkuadran $2 \times 2$ (satu kuadran berarsir hitam, satu simbol geometris di kuadran berseberangan diagonal) disertai sejumlah noktah di luar sisi atas persegi:
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut.
 
-[GAMBAR: tiu_figural_matriks_35.webp]
+[GAMBAR: img/SKD232TH/tiu_figural_matriks_35.webp]
 
-Sebagai acuan struktur visual setiap kotak pada matriks di atas:
-
-| | Kolom 1 | Kolom 2 | Kolom 3 |
-| :---: | :---: | :---: | :---: |
-| **Baris 1** | Arsir kiri atas, Lingkaran di kanan bawah; $2$ noktah putih | Arsir kanan atas, Segitiga di kiri bawah; $4$ noktah hitam | Arsir kanan bawah, Bintang di kiri atas; $3$ noktah putih |
-| **Baris 2** | Arsir kanan atas, Bintang di kiri bawah; $4$ noktah hitam | Arsir kanan bawah, Lingkaran di kiri atas; $3$ noktah putih | Arsir kiri bawah, Segitiga di kanan atas; $2$ noktah hitam |
-| **Baris 3** | Arsir kanan bawah, Segitiga di kiri atas; $3$ noktah putih | Arsir kiri bawah, Bintang di kanan atas; $2$ noktah hitam | $?$ |
-
-Gambar yang **paling tepat** untuk mengisi tanda $?$ pada matriks di atas adalah....
-A: arsir kiri atas, Lingkaran di kanan bawah, dan $4$ noktah hitam di luar sisi atas persegi
-B: arsir kiri atas, Lingkaran di kanan bawah, dan $4$ noktah putih di luar sisi atas persegi
-C: arsir kanan atas, Lingkaran di kiri bawah, dan $4$ noktah putih di luar sisi atas persegi
-D: arsir kiri atas, Lingkaran di kanan bawah, dan $3$ noktah putih di luar sisi atas persegi
-E: arsir kiri atas, Bintang di kanan bawah, dan $4$ noktah putih di luar sisi atas persegi
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
+A: Gambar A
+B: Gambar B
+C: Gambar C
+D: Gambar D
+E: Gambar E
 KUNCI: B
-PEMBAHASAN: Analisis keempat atribut visual secara terpadu pada setiap baris dan kolom matriks $3 \times 3$:
+PEMBAHASAN: Aturan yang berlaku:
 
-1. **Posisi kuadran berarsir hitam (bergeser $1$ kuadran searah jarum jam ke kanan dan ke bawah):**
-   - Baris 3 bergerak ke kanan: kanan bawah (K1) $\to$ kiri bawah (K2) $\to$ **kiri atas (K3)**.
-   - Verifikasi Kolom 3 bergerak ke bawah: kanan bawah (B1) $\to$ kiri bawah (B2) $\to$ **kiri atas (B3)**.
-
-2. **Jenis dan posisi simbol geometris (distribusi lengkap di kuadran berseberangan diagonal):**
-   - Setiap baris dan kolom memuat tepat satu Lingkaran, satu Segitiga, dan satu Bintang. Pada Baris 3 sudah ada Segitiga dan Bintang (dan pada Kolom 3 sudah ada Bintang dan Segitiga), sehingga simbol pada tanda $?$ wajib berupa **Lingkaran**.
-   - Posisi simbol selalu berseberangan diagonal dengan kuadran berarsir hitam (kiri atas), sehingga Lingkaran menempati kuadran **kanan bawah**.
-
-3. **Jumlah noktah di luar sisi atas persegi (jumlah tetap $9$ pada setiap baris dan setiap kolom):**
-   - Baris 1: $2 + 4 + 3 = 9$; Baris 2: $4 + 3 + 2 = 9$; Baris 3: $3 + 2 + ? = 9 \implies ? = \mathbf{4}$.
-   - Verifikasi Kolom 3: $3 + 2 + 4 = 9$.
-
-4. **Warna noktah (bergantian berselang-seling di setiap baris dan kolom):**
-   - Baris 3: putih (K1) $\to$ hitam (K2) $\to$ **putih (K3)** (konsisten dengan Kolom 3: putih $\to$ hitam $\to$ **putih**).
+1. Kuadran hitam bergeser searah jarum jam ke kanan dan ke bawah.
+2. Ikon berada satu kuadran berlawanan arah jarum jam dari kuadran hitam.
+3. Tiap baris dan kolom memuat tiga ikon berbeda, berputar $90^\circ$ tiap langkah.
+4. Jumlah noktah tiap baris dan kolom $9$.
+5. Warna noktah berselang-seling.
 
 Evaluasi pengecoh:
-- Opsi A keliru pada warna noktah (hitam, seharusnya putih).
-- Opsi C keliru pada posisi kuadran arsir dan simbol.
-- Opsi D keliru pada jumlah noktah ($3$, seharusnya $4$).
-- Opsi E keliru pada jenis simbol (Bintang, seharusnya Lingkaran).
+- Opsi A keliru: ikon diletakkan berseberangan dengan arsir.
+- Opsi C keliru: rotasi ikon salah.
+- Opsi D keliru: jumlah noktah salah.
+- Opsi E keliru: warna noktah salah.
 
-Jadi, gambar yang paling tepat untuk mengisi tanda $?$ adalah **opsi B**.
-
+Jadi, jawaban yang tepat adalah **opsi B**.
 ===
 KATEGORI: TKP
 SUB_KATEGORI: Pelayanan Publik
