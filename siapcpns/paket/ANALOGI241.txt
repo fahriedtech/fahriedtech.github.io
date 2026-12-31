@@ -2,6 +2,8 @@ JUDUL: DRILLING FIGURAL ANALOGI
 DURASI: 20
 IZINKAN_REVIEW: TRUE
 ===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
 SOAL: Perhatikan hubungan analogi pada gambar berikut. Gambar yang **paling tepat** untuk menggantikan tanda $?$ adalah....
 
 [GAMBAR: img/ANALOGI241/tiu_figural_analogi_01.webp]
