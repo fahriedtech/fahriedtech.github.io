@@ -539,3 +539,4 @@ Evaluasi pengecoh:
 - Opsi E keliru pada aturan 4.
 
 Jadi, jawaban yang tepat adalah **opsi D**.
+===
