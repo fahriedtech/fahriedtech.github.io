@@ -1,4 +1,4 @@
-JUDUL: Try Out Akbar SKD CPNS Paket 4
+JUDUL: Try Out Akbar SKD CPNS Paket 8
 DURASI: 100
 IZINKAN_REVIEW: TRUE
 ===
@@ -663,3 +663,1229 @@ Analisis struktur paragraf pada bacaan:
 - Opsi E keliru karena paragraf ini bersifat ekspositoris-argumentatif dengan kalimat utama yang jelas di awal dan akhir, bukan deskriptif merata.
 
 Jadi, analisis yang paling tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah tim evaluasi mencatat tingkat kepatuhan pelaporan pajak daerah di empat kabupaten selama dua tahun terakhir setelah penerapan kebijakan berbeda:
+
+- Kabupaten K meluncurkan aplikasi pelaporan daring disertai pendampingan petugas keliling di kecamatan dan tingkat kepatuhan naik dari $61\%$ menjadi $86\%$.
+- Kabupaten L meluncurkan aplikasi serupa dengan sosialisasi daring tanpa pendampingan lapangan dan tingkat kepatuhan naik tipis dari $63\%$ menjadi $67\%$.
+- Kabupaten M tetap menggunakan sistem manual, tetapi menambah petugas pendamping keliling dan tingkat kepatuhan naik dari $60\%$ menjadi $74\%$.
+- Kabupaten N meluncurkan aplikasi pelaporan daring disertai pendampingan petugas keliling dan tingkat kepatuhan melonjak dari $58\%$ menjadi $85\%$.
+
+Apabila Kabupaten O saat ini masih menggunakan sistem manual dengan tingkat kepatuhan $59\%$ lalu menerapkan aplikasi pelaporan daring disertai pendampingan petugas keliling, simpulan yang **paling berpeluang benar** adalah....
+A: tingkat kepatuhan Kabupaten O dipastikan naik tepat $26\%$ dalam dua tahun mendatang
+B: penerapan aplikasi daring tanpa pendampingan lapangan terbukti selalu gagal menaikkan kepatuhan
+C: tingkat kepatuhan Kabupaten O berpeluang meningkat lebih tinggi daripada jika hanya menambah pendampingan
+D: pendampingan petugas keliling tidak berpengaruh terhadap kepatuhan selama sistem pelaporan masih manual
+E: seluruh wajib pajak di Kabupaten O pasti beralih ke pelaporan daring sejak tahun pertama
+KUNCI: C
+PEMBAHASAN: Bandingkan besaran kenaikan kepatuhan berdasarkan kombinasi kebijakan pada keempat kabupaten:
+
+- Aplikasi daring + pendampingan keliling (Kabupaten K dan N): kenaikan sebesar $25\%$ dan $27\%$.
+- Sistem manual + pendampingan keliling saja (Kabupaten M): kenaikan sebesar $14\%$.
+- Aplikasi daring tanpa pendampingan lapangan (Kabupaten L): kenaikan sebesar $4\%$.
+
+Evaluasi setiap opsi berdasarkan prinsip penalaran induktif (probabilistik, bukan kepastian mutlak):
+- Opsi A keliru karena membuat klaim kepastian angka mutlak ("dipastikan naik tepat $26\%$").
+- Opsi B keliru karena bertentangan dengan data Kabupaten L yang tetap mengalami kenaikan tipis ($4\%$) serta memuat kata mutlak "selalu gagal".
+- Opsi C tepat karena pola data secara konsisten menunjukkan kombinasi aplikasi daring dan pendampingan ($+25\%$ hingga $+27\%$) menghasilkan lonjakan jauh lebih besar dibandingkan pendampingan saja ($+14\%$).
+- Opsi D keliru karena bertentangan langsung dengan hasil Kabupaten M yang naik $14\%$ meski masih manual.
+- Opsi E keliru karena melampaui bukti data dengan klaim ekstrem ("seluruh wajib pajak pasti beralih").
+
+Jadi, simpulan yang paling berpeluang benar adalah **tingkat kepatuhan Kabupaten O berpeluang meningkat lebih tinggi daripada jika hanya menambah pendampingan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Tim audit mutu pelayanan publik mencatat data keterlambatan penyelesaian berkas izin usaha pada lima dinas teknis selama satu triwulan terakhir sebagai berikut:
+
+| Dinas Teknis | Jumlah Tahap Verifikasi | Sistem Antrean Terintegrasi | Persentase Berkas Terlambat |
+| :---: | :---: | :---: | :---: |
+| Dinas P | $6$ tahap | Tidak | $34\%$ |
+| Dinas Q | $6$ tahap | Ya | $19\%$ |
+| Dinas R | $3$ tahap | Tidak | $16\%$ |
+| Dinas S | $3$ tahap | Ya | $4\%$ |
+| Dinas T | $5$ tahap | Tidak | $31\%$ |
+
+Berdasarkan pola data pada tabel tersebut, simpulan yang **paling berpeluang benar** mengenai keterlambatan berkas izin usaha adalah....
+A: penerapan sistem antrean terintegrasi pasti menghapus seluruh keterlambatan berkas di setiap dinas
+B: jumlah tahap verifikasi merupakan satu-satunya faktor penyebab keterlambatan penyelesaian berkas izin usaha
+C: setiap dinas yang memiliki kurang dari lima tahap verifikasi tidak memerlukan sistem antrean terintegrasi
+D: persentase keterlambatan di dinas dengan sistem terintegrasi selalu lebih tinggi daripada dinas tanpa integrasi
+E: penyederhanaan tahap verifikasi yang disertai integrasi antrean cenderung menghasilkan tingkat keterlambatan paling rendah
+KUNCI: E
+PEMBAHASAN: Amati pengaruh dua variabel pada tabel secara terpisah maupun gabungan:
+
+- Pada jumlah tahap verifikasi yang sama ($6$ tahap), keberadaan sistem antrean terintegrasi menurunkan keterlambatan dari $34\%$ (Dinas P) menjadi $19\%$ (Dinas Q). Pola serupa tampak pada $3$ tahap verifikasi: dari $16\%$ (Dinas R) turun menjadi $4\%$ (Dinas S).
+- Pada kondisi tanpa sistem terintegrasi, pengurangan tahap verifikasi dari $6$ tahap ($34\%$) ke $5$ tahap ($31\%$) dan $3$ tahap ($16\%$) juga menurunkan keterlambatan.
+- Keterlambatan terendah ($4\%$) terjadi pada Dinas S yang menggabungkan penyederhanaan tahap ($3$ tahap) dan sistem antrean terintegrasi.
+
+Evaluasi opsi lain:
+- Opsi A keliru karena memuat kepastian mutlak ("pasti menghapus seluruh"), padahal Dinas Q ($19\%$) dan Dinas S ($4\%$) masih mencatat keterlambatan.
+- Opsi B keliru karena integrasi antrean terbukti ikut menurunkan keterlambatan meski jumlah tahap sama.
+- Opsi C keliru karena Dinas R ($3$ tahap tanpa integrasi) masih terlambat $16\%$, jauh lebih tinggi daripada Dinas S ($4\%$).
+- Opsi D keliru karena berkebalikan dengan fakta data tabel.
+
+Jadi, simpulan yang paling berpeluang benar adalah **penyederhanaan tahap verifikasi yang disertai integrasi antrean cenderung menghasilkan tingkat keterlambatan paling rendah**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah pemerintah kota berencana memberlakukan skema kerja fleksibel berbasis capaian kinerja selama dua hari dalam sepekan bagi pegawai administrasi yang tidak melayani loket tatap muka. Usulan tersebut diajukan setelah uji coba terbatas selama tiga bulan di dua dinas menunjukkan penurunan biaya listrik kantor sebesar $22\%$ sekaligus peningkatan ketepatan waktu penyusunan laporan bulanan sebesar $18\%$. Namun, sejumlah pengamat menilai peningkatan ketepatan waktu tersebut mungkin hanya berlangsung sementara karena pegawai merasa sedang diawasi ketat selama masa uji coba.
+
+Manakah pernyataan berikut yang **paling memperkuat** kelayakan penerapan skema kerja fleksibel secara permanen di pemerintah kota tersebut?
+A: Dinas lain yang menjalankan kerja fleksibel serupa selama dua tahun tanpa pengawasan khusus tetap mencatat ketepatan laporan di atas $90\%$.
+B: Sebagian besar pegawai administrasi menyatakan lebih menyukai jam kerja fleksibel karena menghemat waktu tempuh harian menuju kantor.
+C: Pemerintah kota tersebut sebelumnya pernah berhasil menghemat anggaran alat tulis kantor melalui program digitalisasi arsip secara bertahap.
+D: Biaya pemeliharaan gedung perkantoran di kota tersebut cenderung meningkat setiap akhir tahun akibat curah hujan yang cukup tinggi.
+E: Penurunan tagihan listrik sebesar $22\%$ pada masa uji coba belum memperhitungkan lonjakan konsumsi listrik di rumah masing-masing pegawai.
+KUNCI: A
+PEMBAHASAN: Keberatan utama pengamat terhadap penerapan permanen skema kerja fleksibel adalah dugaan bahwa kenaikan ketepatan waktu laporan hanya bersifat sementara akibat pengawasan ketat selama masa uji coba tiga bulan.
+
+- Opsi A **paling memperkuat** karena menyajikan bukti pembanding jangka panjang ($2$ tahun) tanpa pengawasan khusus yang tetap mempertahankan tingkat ketepatan laporan tinggi (di atas $90\%$), sehingga langsung menggugurkan keraguan pengamat.
+- Opsi B kurang kuat karena sekadar menunjukkan preferensi kenyamanan pegawai, bukan keberlanjutan kinerja atau ketepatan laporan.
+- Opsi C tidak relevan karena membahas keberhasilan program lain (digitalisasi arsip), bukan skema kerja fleksibel.
+- Opsi D tidak berkaitan dengan efektivitas maupun keberlanjutan kebijakan kerja fleksibel.
+- Opsi E justru memperlemah argumen efisiensi biaya dari masa uji coba.
+
+Jadi, pernyataan yang paling memperkuat kelayakan kebijakan tersebut adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Penalaran Induktif
+SOAL: Sebuah laporan evaluasi pendidikan daerah menyimpulkan bahwa pemberian tablet belajar kepada seluruh siswa kelas VIII di Kecamatan X merupakan penyebab utama kenaikan nilai rata-rata literasi numerasi sebesar $14$ poin pada asesmen tahun ini. Berdasarkan temuan tersebut, penyusun laporan merekomendasikan agar anggaran pembinaan guru dialihkan seluruhnya pada tahun depan untuk pengadaan tablet serupa bagi semua jenjang sekolah di kecamatan lain agar lonjakan nilai yang sama dapat segera tercapai.
+
+Manakah pernyataan berikut yang **paling memperlemah** simpulan dan rekomendasi laporan evaluasi tersebut?
+A: Sebagian siswa kelas VIII di Kecamatan X mengaku antusias menggunakan tablet tersebut untuk mengakses bank soal latihan di rumah.
+B: Harga pengadaan tablet belajar diperkirakan turun sebesar $8\%$ pada tahun depan apabila pembelian dilakukan melalui sistem katalog elektronik.
+C: Jumlah siswa kelas VIII di Kecamatan X tahun ini lebih banyak dua belas orang dibandingkan jumlah siswa pada tahun sebelumnya.
+D: Pada tahun yang sama, seluruh guru kelas VIII di Kecamatan X mengikuti pelatihan intensif metode pengajaran numerasi selama enam bulan.
+E: Beberapa sekolah di kecamatan tetangga juga berencana mengajukan usulan pengadaan laboratorium komputer baru untuk mendukung pembelajaran digital.
+KUNCI: D
+PEMBAHASAN: Klaim utama laporan adalah tablet belajar sebagai penyebab tunggal/utama kenaikan nilai numerasi sebesar $14$ poin, dengan rekomendasi mengalihkan anggaran pembinaan guru untuk pengadaan tablet.
+
+- Opsi D **paling memperlemah** kedua bagian argumen sekaligus: adanya pelatihan intensif metode pengajaran numerasi bagi seluruh guru kelas VIII pada tahun yang sama menjadi faktor pengganggu kuat yang sangat mungkin memicu lonjakan nilai tersebut, sehingga mengalihkan anggaran pembinaan guru justru berisiko menghilangkan penyebab utama peningkatan prestasi.
+- Opsi A cenderung mendukung manfaat tablet dalam memotivasi siswa.
+- Opsi B hanya membahas efisiensi harga pengadaan, tidak menguji hubungan sebab-akibat kenaikan nilai.
+- Opsi C tidak menjelaskan alasan lonjakan skor rata-rata karena selisih dua belas peserta didik tidak otomatis menaikkan nilai rata-rata.
+- Opsi E tidak berkaitan dengan validitas klaim kausalitas di Kecamatan X.
+
+Jadi, pernyataan yang paling memperlemah simpulan dan rekomendasi tersebut adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan ketiga premis berikut:
+
+- Semua berkas pengajuan hibah yang lolos verifikasi lapangan diteruskan ke tim penilai anggaran.
+- Setiap berkas yang diteruskan ke tim penilai anggaran wajib melampirkan laporan audit independen.
+- Sebagian berkas pengajuan hibah dari wilayah timur tidak melampirkan laporan audit independen.
+
+Manakah simpulan yang **sah** berdasarkan ketiga premis tersebut?
+A: Semua berkas pengajuan hibah dari wilayah timur tidak lolos verifikasi lapangan.
+B: Sebagian berkas pengajuan hibah dari wilayah timur tidak lolos verifikasi lapangan.
+C: Sebagian berkas pengajuan hibah dari wilayah timur diteruskan ke tim penilai anggaran.
+D: Semua berkas pengajuan hibah yang melampirkan laporan audit independen pasti lolos verifikasi lapangan.
+E: Tidak ada berkas pengajuan hibah dari wilayah timur yang diteruskan ke tim penilai anggaran.
+KUNCI: B
+PEMBAHASAN: Misalkan $V$ adalah berkas yang lolos verifikasi lapangan, $T$ adalah berkas yang diteruskan ke tim penilai anggaran, $A$ adalah berkas yang melampirkan laporan audit independen, dan $W$ adalah berkas pengajuan hibah dari wilayah timur.
+
+1. Premis 1: $V \to T$ (semua berkas yang lolos verifikasi lapangan diteruskan ke tim penilai anggaran).
+2. Premis 2: $T \to A$ (setiap berkas yang diteruskan ke tim penilai anggaran wajib melampirkan laporan audit independen).
+3. Dengan silogisme hipotetis, gabungan Premis 1 dan 2 menghasilkan $V \to A$.
+4. Bentuk kontraposisi yang ekuivalen dari $V \to A$ adalah $\sim A \to \sim V$ (setiap berkas yang tidak melampirkan laporan audit independen pasti tidak lolos verifikasi lapangan).
+5. Premis 3 menyatakan terdapat sebagian berkas $W$ yang memenuhi $\sim A$. Karena setiap $\sim A$ pasti memenuhi $\sim V$, maka sebagian berkas pengajuan hibah dari wilayah timur pasti tidak lolos verifikasi lapangan.
+
+Evaluasi opsi lain:
+- Opsi A dan E keliru karena memperluas kuantor "sebagian" pada Premis 3 menjadi "semua" atau "tidak ada".
+- Opsi C keliru karena pernyataan "sebagian tidak melampirkan" dalam logika deduktif tidak otomatis menjamin adanya sebagian lain yang diteruskan ke tim penilai anggaran.
+- Opsi D keliru karena membalik arah implikasi ($V \to A$ tidak ekuivalen dengan $A \to V$).
+
+Jadi, simpulan yang sah adalah **Sebagian berkas pengajuan hibah dari wilayah timur tidak lolos verifikasi lapangan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan ketiga premis berikut:
+
+- Jika anggaran pemeliharaan disetujui tepat waktu, maka seluruh jembatan penghubung diperbaiki pada triwulan kedua.
+- Jika seluruh jembatan penghubung diperbaiki pada triwulan kedua, maka distribusi logistik ke kecamatan terpencil berjalan lancar atau biaya angkut barang menurun.
+- Faktanya, distribusi logistik ke kecamatan terpencil tidak berjalan lancar dan biaya angkut barang tidak menurun.
+
+Manakah simpulan yang **sah** berdasarkan ketiga premis tersebut?
+A: Anggaran pemeliharaan disetujui tepat waktu, namun seluruh jembatan diperbaiki di luar triwulan kedua.
+B: Anggaran pemeliharaan tidak disetujui tepat waktu dan tidak ada jembatan diperbaiki pada triwulan kedua.
+C: Apabila distribusi logistik berjalan lancar, maka anggaran pemeliharaan pasti disetujui tepat waktu.
+D: Anggaran pemeliharaan tidak disetujui tepat waktu dan tidak seluruh jembatan diperbaiki pada triwulan kedua.
+E: Seluruh jembatan penghubung diperbaiki pada triwulan kedua walaupun biaya angkut barang tidak menurun.
+KUNCI: D
+PEMBAHASAN: Misalkan $p$ = anggaran pemeliharaan disetujui tepat waktu, $q$ = seluruh jembatan penghubung diperbaiki pada triwulan kedua, $r$ = distribusi logistik ke kecamatan terpencil berjalan lancar, dan $s$ = biaya angkut barang menurun.
+
+1. Premis 1: $p \to q$.
+2. Premis 2: $q \to (r \lor s)$.
+3. Premis 3: $\sim r \land \sim s$. Berdasarkan hukum De Morgan, $\sim r \land \sim s \equiv \sim(r \lor s)$.
+4. Dengan modus tollens terhadap Premis 2 ($q \to (r \lor s)$) dan $\sim(r \lor s)$, diperoleh $\sim q$ (tidak seluruh jembatan penghubung diperbaiki pada triwulan kedua).
+5. Dengan modus tollens terhadap Premis 1 ($p \to q$) dan $\sim q$, diperoleh $\sim p$ (anggaran pemeliharaan tidak disetujui tepat waktu).
+
+Evaluasi opsi lain:
+- Opsi A dan E keliru karena bertentangan dengan hasil deduksi $\sim p$ dan $\sim q$.
+- Opsi B keliru karena negasi dari kuantor "seluruh jembatan diperbaiki" adalah "tidak seluruh jembatan diperbaiki", bukan "tidak ada jembatan diperbaiki".
+- Opsi C keliru karena membalik arah implikasi ($p \to (r \lor s)$ tidak ekuivalen dengan $r \to p$).
+
+Jadi, simpulan yang sah adalah **Anggaran pemeliharaan tidak disetujui tepat waktu dan tidak seluruh jembatan diperbaiki pada triwulan kedua**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Silogisme
+SOAL: Perhatikan ketiga premis berikut:
+
+- Semua pegawai unit pengawasan internal merupakan peserta sertifikasi audit forensik.
+- Tidak ada peserta sertifikasi audit forensik yang diperbolehkan merangkap sebagai panitia pengadaan.
+- Sebagian pegawai bidang perencanaan daerah merupakan pegawai unit pengawasan internal.
+
+Manakah simpulan yang **sah** berdasarkan ketiga premis tersebut?
+A: Sebagian pegawai bidang perencanaan daerah tidak diperbolehkan merangkap sebagai panitia pengadaan.
+B: Semua pegawai bidang perencanaan daerah tidak diperbolehkan merangkap sebagai panitia pengadaan.
+C: Sebagian pegawai bidang perencanaan daerah diperbolehkan merangkap sebagai panitia pengadaan.
+D: Tidak ada pegawai bidang perencanaan daerah yang merupakan peserta sertifikasi audit forensik.
+E: Semua pegawai yang tidak merangkap sebagai panitia pengadaan merupakan pegawai unit pengawasan internal.
+KUNCI: A
+PEMBAHASAN: Misalkan $U$ = pegawai unit pengawasan internal, $F$ = peserta sertifikasi audit forensik, $P$ = pihak yang diperbolehkan merangkap sebagai panitia pengadaan, dan $R$ = pegawai bidang perencanaan daerah.
+
+1. Premis 1: semua $U$ adalah $F$ ($U \to F$).
+2. Premis 2: tidak ada $F$ yang termasuk $P$ ($F \to \sim P$).
+3. Gabungan Premis 1 dan 2 menghasilkan $U \to \sim P$ (tidak ada pegawai unit pengawasan internal yang diperbolehkan merangkap sebagai panitia pengadaan).
+4. Premis 3 menyatakan terdapat sebagian $R$ yang merupakan $U$. Karena setiap $U$ pasti memenuhi $\sim P$, maka sebagian pegawai bidang perencanaan daerah tersebut pasti tidak diperbolehkan merangkap sebagai panitia pengadaan.
+
+Evaluasi opsi lain:
+- Opsi B keliru karena memperluas kuantor "sebagian" pada Premis 3 menjadi "semua".
+- Opsi C keliru karena pernyataan "sebagian tidak diperbolehkan" tidak otomatis menjamin adanya sebagian lain yang diperbolehkan.
+- Opsi D keliru karena sebagian $R$ yang merupakan $U$ pasti juga merupakan peserta sertifikasi audit forensik ($F$).
+- Opsi E keliru karena membalik arah implikasi ($U \to \sim P$ tidak ekuivalen dengan $\sim P \to U$).
+
+Jadi, simpulan yang sah adalah **Sebagian pegawai bidang perencanaan daerah tidak diperbolehkan merangkap sebagai panitia pengadaan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam koordinator unit, yaitu Andi, Bima, Citra, Dina, Eko, dan Fajar, duduk mengelilingi sebuah meja bundar dengan enam kursi berjarak sama menghadap ke tengah meja untuk mengikuti rapat evaluasi kinerja. Posisi duduk mereka memenuhi seluruh ketentuan berikut:
+
+- Andi duduk berhadapan langsung dengan Dina.
+- Bima duduk berhadapan langsung dengan Fajar.
+- Citra duduk tepat di sebelah kanan Dina.
+- Bima tidak duduk bersebelahan dengan Citra.
+
+Berdasarkan ketentuan tersebut, manakah pernyataan yang **pasti benar**?
+A: Eko duduk berhadapan langsung dengan Fajar dan berada di sebelah kanan Andi.
+B: Bima duduk di antara Dina dan Citra serta berhadapan langsung dengan Fajar.
+C: Fajar duduk tepat di sebelah kiri Citra dan bersebelahan langsung dengan Andi.
+D: Citra duduk tepat di sebelah kiri Dina dan berhadapan langsung dengan Eko.
+E: Eko duduk tepat di sebelah kiri Bima dan berhadapan langsung dengan Citra.
+KUNCI: E
+PEMBAHASAN: Beri nomor kursi $1$ sampai $6$ searah jarum jam dengan seluruh peserta menghadap ke tengah meja (sehingga arah kiri = searah jarum jam dan arah kanan = berlawanan arah jarum jam):
+
+1. Tetapkan posisi awal **Andi = kursi 1**. Karena Andi berhadapan dengan Dina, maka **Dina = kursi 4**.
+2. Citra duduk tepat di sebelah kanan Dina (kursi 4 menghadap ke tengah, sisi kanannya adalah kursi 3), sehingga **Citra = kursi 3**.
+3. Sisa kursi yang kosong adalah kursi $2$, $5$, dan $6$. Satu-satunya pasangan kursi yang saling berhadapan dari sisa tersebut adalah pasangan $(2, 5)$, sehingga **Bima dan Fajar** wajib menempati kursi $2$ dan $5$.
+4. Kursi terakhir yang tersisa adalah kursi $6$, sehingga **Eko = kursi 6** (tepat berhadapan dengan Citra di kursi $3$).
+5. Karena Bima tidak duduk bersebelahan dengan Citra (kursi $3$ bersebelahan dengan kursi $2$ dan $4$), maka Bima tidak boleh di kursi $2$. Diperoleh **Bima = kursi 5** dan **Fajar = kursi 2**.
+
+Urutan duduk searah jarum jam: **Andi (1) – Fajar (2) – Citra (3) – Dina (4) – Bima (5) – Eko (6)**.
+
+Evaluasi setiap opsi:
+- Opsi A keliru karena Eko berhadapan dengan Citra, bukan Fajar.
+- Opsi B keliru karena Bima duduk di antara Dina dan Eko, bukan Dina dan Citra.
+- Opsi C keliru karena Fajar duduk di sebelah kanan Citra, bukan sebelah kirinya.
+- Opsi D keliru karena Citra duduk di sebelah kanan Dina, bukan sebelah kirinya.
+- Opsi E benar karena di kursi $5$ (menghadap tengah), sisi kiri Bima adalah kursi $6$ (**Eko**), dan Eko berhadapan langsung dengan **Citra** di kursi $3$.
+
+Jadi, pernyataan yang pasti benar adalah **Eko duduk tepat di sebelah kiri Bima dan berhadapan langsung dengan Citra**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Enam unit layanan pada suatu instansi, yaitu Arsip, Keuangan, Humas, Kepegawaian, Hukum, dan Perencanaan, dijadwalkan mengikuti audit internal secara bergiliran satu unit setiap hari mulai hari Senin hingga Sabtu. Penyusunan jadwal wajib memenuhi seluruh aturan berikut:
+
+- Audit unit Arsip dilaksanakan tepat satu hari setelah Keuangan dan tepat satu hari sebelum Perencanaan.
+- Unit Hukum dijadwalkan lebih awal daripada unit Keuangan.
+- Unit Humas dijadwalkan tepat dua hari setelah unit Arsip.
+- Unit Hukum dan unit Kepegawaian tidak boleh dijadwalkan pada dua hari yang berurutan.
+
+Unit manakah yang dijadwalkan mengikuti audit pada hari **Senin** dan **Jumat** secara berturut-turut?
+A: Hukum dan Kepegawaian
+B: Hukum dan Humas
+C: Keuangan dan Humas
+D: Kepegawaian dan Humas
+E: Kepegawaian dan Perencanaan
+KUNCI: B
+PEMBAHASAN: Beri nomor hari $1$ (Senin) sampai $6$ (Sabtu) lalu lakukan eliminasi bertahap berdasarkan keempat syarat:
+
+1. Syarat pertama membentuk blok tiga hari berurutan **(Keuangan – Arsip – Perencanaan)**. Kemungkinan posisi blok adalah $(1,2,3)$, $(2,3,4)$, $(3,4,5)$, atau $(4,5,6)$.
+2. Syarat kedua (Hukum sebelum Keuangan) menggugurkan blok $(1,2,3)$ karena tidak ada hari sebelum Senin.
+3. Syarat ketiga (Humas tepat $2$ hari setelah Arsip) menggugurkan blok $(4,5,6)$ karena jika Arsip hari ke-$5$, maka Humas jatuh pada hari ke-$7$ (tidak tersedia). Tersisa dua kemungkinan:
+   - Kemungkinan 1: Keuangan ($3$), Arsip ($4$), Perencanaan ($5$), Humas ($6$). Hari tersisa untuk Hukum dan Kepegawaian adalah hari $1$ (Senin) dan hari $2$ (Selasa).
+   - Kemungkinan 2: Keuangan ($2$), Arsip ($3$), Perencanaan ($4$), Humas ($5$). Hari tersisa untuk Hukum dan Kepegawaian adalah hari $1$ (Senin) dan hari $6$ (Sabtu).
+4. Syarat keempat (Hukum dan Kepegawaian tidak boleh pada dua hari berurutan) menggugurkan Kemungkinan 1 karena Senin dan Selasa berurutan.
+5. Pada Kemungkinan 2, karena Hukum harus lebih awal daripada Keuangan (Selasa), maka **Hukum = Senin (1)** dan **Kepegawaian = Sabtu (6)**.
+
+Jadwal lengkap dari Senin hingga Sabtu:
+- Senin: **Hukum**
+- Selasa: Keuangan
+- Rabu: Arsip
+- Kamis: Perencanaan
+- Jumat: **Humas**
+- Sabtu: Kepegawaian
+
+Jadi, unit yang dijadwalkan pada hari Senin dan Jumat secara berturut-turut adalah **Hukum dan Humas**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Sebuah instansi membentuk tim tugas khusus beranggotakan empat orang yang dipilih dari tiga pegawai divisi teknis (Rina, Sinta, Tari) serta empat pegawai divisi administrasi (Budi, Dedi, Feri, Gani). Pembentukan tim tersebut wajib memenuhi ketentuan berikut:
+
+- Tim terdiri atas tepat dua pegawai divisi teknis dan dua pegawai divisi administrasi.
+- Jika Rina terpilih, maka Budi tidak boleh terpilih.
+- Sinta dan Dedi harus selalu dipilih bersamaan (keduanya masuk tim atau keduanya tidak masuk tim).
+- Jika Feri terpilih, maka Gani tidak boleh terpilih.
+
+Apabila **Rina** dan **Feri** dipastikan masuk ke dalam tim, siapakah dua pegawai lain yang **pasti** terpilih melengkapi tim tersebut?
+A: Sinta dan Budi
+B: Sinta dan Gani
+C: Sinta dan Dedi
+D: Tari dan Dedi
+E: Tari dan Gani
+KUNCI: C
+PEMBAHASAN: Lakukan penelusuran bertahap dari kondisi awal bahwa **Rina** (divisi teknis) dan **Feri** (divisi administrasi) sudah masuk tim:
+
+1. Karena Rina terpilih, syarat kedua memastikan **Budi tidak terpilih**.
+2. Karena Feri terpilih, syarat keempat memastikan **Gani tidak terpilih**.
+3. Dari empat kandidat divisi administrasi (Budi, Dedi, Feri, Gani), Feri sudah masuk sedangkan Budi dan Gani gugur. Agar syarat pertama (tepat dua pegawai divisi administrasi) terpenuhi, maka satu-satunya kandidat tersisa yaitu **Dedi wajib terpilih**.
+4. Karena Dedi terpilih, syarat ketiga mewajibkan pasangannya yaitu **Sinta ikut terpilih** sebagai pegawai divisi teknis kedua (sehingga kuota dua pegawai teknis sudah terpenuhi oleh Rina dan Sinta, sementara Tari tidak terpilih).
+
+Komposisi lengkap tim yang sah adalah Rina, Sinta, Feri, dan Dedi.
+
+Jadi, dua pegawai lain yang pasti terpilih melengkapi tim adalah **Sinta dan Dedi**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Verbal - Analitis
+SOAL: Sebuah mal pelayanan publik menata enam gerai layanan utama secara berderet dari kiri ke kanan, mulai dari Loket 1 hingga Loket 6. Keenam gerai tersebut adalah BPJS, Dukcapil, Imigrasi, Perpajakan, Pertanahan, dan Samsat. Penempatan gerai wajib memenuhi seluruh ketentuan berikut:
+
+- Loket Imigrasi bersebelahan langsung dengan Loket Dukcapil di satu sisi dan Loket Pertanahan di sisi lainnya.
+- Loket BPJS menempati salah satu ujung deretan (Loket 1 atau Loket 6).
+- Terdapat tepat satu loket yang memisahkan Loket Pertanahan dengan Loket BPJS.
+- Loket Perpajakan berada di sebelah kanan Loket Pertanahan, tetapi tidak menempati ujung deretan.
+
+Gerai manakah yang menempati **Loket 1**, **Loket 3**, dan **Loket 5** secara berturut-turut?
+A: BPJS, Pertanahan, dan Dukcapil
+B: Dukcapil, Imigrasi, dan Perpajakan
+C: Samsat, Pertanahan, dan Perpajakan
+D: Perpajakan, Imigrasi, dan Samsat
+E: Samsat, Imigrasi, dan Perpajakan
+KUNCI: E
+PEMBAHASAN: Lakukan eliminasi dua kemungkinan berdasarkan posisi ujung Loket BPJS (Loket 1 atau Loket 6):
+
+1. **Kemungkinan 1 (BPJS = Loket 1):**
+   - Karena ada tepat satu loket yang memisahkan Pertanahan dengan BPJS, maka Pertanahan harus berada di Loket 3.
+   - Syarat pertama mengharuskan Imigrasi berada tepat di antara Dukcapil dan Pertanahan. Posisi `Dukcapil (1) – Imigrasi (2) – Pertanahan (3)` tidak mungkin karena Loket 1 sudah diisi BPJS, sehingga urutannya harus `Pertanahan (3) – Imigrasi (4) – Dukcapil (5)`.
+   - Sisa loket kosong adalah Loket 2 dan Loket 6. Namun, syarat keempat menyatakan Perpajakan harus berada di sebelah kanan Pertanahan (Loket 3) dan tidak boleh di ujung deretan. Satu-satunya loket kosong di kanan Loket 3 hanyalah Loket 6 (ujung), sehingga **Kemungkinan 1 gugur**.
+
+2. **Kemungkinan 2 (BPJS = Loket 6):**
+   - Karena ada tepat satu loket antara Pertanahan dan BPJS, maka **Pertanahan = Loket 4**.
+   - Posisi `Pertanahan (4) – Imigrasi (5) – Dukcapil (6)` tidak mungkin karena Loket 6 diisi BPJS, sehingga urutannya wajib `Dukcapil (2) – Imigrasi (3) – Pertanahan (4)`.
+   - Sisa loket kosong adalah Loket 1 dan Loket 5. Syarat keempat menempatkan Perpajakan di sebelah kanan Pertanahan (Loket 4) dan bukan di ujung, sehingga **Perpajakan = Loket 5**.
+   - Loket terakhir yang tersisa otomatis ditempati **Samsat = Loket 1**.
+
+Susunan lengkap dari Loket 1 hingga Loket 6 adalah: **Samsat (1) – Dukcapil (2) – Imigrasi (3) – Pertanahan (4) – Perpajakan (5) – BPJS (6)**.
+
+Jadi, gerai yang menempati Loket 1, Loket 3, dan Loket 5 secara berturut-turut adalah **Samsat, Imigrasi, dan Perpajakan**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari operasi hitung berikut:
+
+$$ 62{,}5\% \times 456 - 0{,}625 \times 216 + \dfrac{3}{8} \times 240 - 16\dfrac{2}{3}\% \times 138 $$
+
+Nilai yang **paling tepat** untuk ekspresi di atas adalah....
+A: $207$
+B: $217$
+C: $227$
+D: $237$
+E: $247$
+KUNCI: B
+PEMBAHASAN: Ubah bentuk persen dan desimal istimewa ke dalam pecahan biasa lalu terapkan sifat distributif agar perhitungan lebih cepat:
+
+- $62{,}5\% = 0{,}625 = \dfrac{5}{8}$
+- $16\dfrac{2}{3}\% = \dfrac{50}{3 \times 100} = \dfrac{1}{6}$
+
+Substitusikan ke ekspresi awal:
+$$ \left(\dfrac{5}{8} \times 456 - \dfrac{5}{8} \times 216\right) + \dfrac{3}{8} \times 240 - \dfrac{1}{6} \times 138 $$
+
+Sederhanakan dua suku pertama dengan sifat distributif:
+$$ = \dfrac{5}{8} \times (456 - 216) + \dfrac{3}{8} \times 240 - 23 $$
+$$ = \dfrac{5}{8} \times 240 + \dfrac{3}{8} \times 240 - 23 $$
+
+Gabungkan kembali koefisien pengali $240$:
+$$ = \left(\dfrac{5}{8} + \dfrac{3}{8}\right) \times 240 - 23 = 1 \times 240 - 23 = 217 $$
+
+Jadi, nilai yang paling tepat adalah **$217$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Hasil dari operasi hitung berikut:
+
+$$ \left( 5{,}6 \div \dfrac{7}{18} \right) - \left( 2\dfrac{5}{8} \times 3{,}2 \right) + \left( 1{,}14 \div \dfrac{19}{75} \right) $$
+
+Nilai yang **paling tepat** untuk ekspresi di atas adalah....
+A: $7{,}5$
+B: $8{,}5$
+C: $9{,}5$
+D: $10{,}5$
+E: $11{,}5$
+KUNCI: D
+PEMBAHASAN: Hitung masing-masing bagian di dalam tanda kurung dengan mengubah pembagian pecahan menjadi perkalian kebalikannya:
+
+1. Suku pertama:
+$$ 5{,}6 \div \dfrac{7}{18} = 5{,}6 \times \dfrac{18}{7} = 0{,}8 \times 18 = 14{,}4 $$
+
+2. Suku kedua:
+$$ 2\dfrac{5}{8} \times 3{,}2 = \dfrac{21}{8} \times \dfrac{32}{10} = \dfrac{21 \times 4}{10} = 8{,}4 $$
+
+3. Suku ketiga:
+$$ 1{,}14 \div \dfrac{19}{75} = \dfrac{114}{100} \times \dfrac{75}{19} = 6 \times \dfrac{3}{4} = 4{,}5 $$
+
+Gabungkan ketiga hasil tersebut secara berurutan:
+$$ 14{,}4 - 8{,}4 + 4{,}5 = 6 + 4{,}5 = 10{,}5 $$
+
+Jadi, nilai yang paling tepat adalah **$10{,}5$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Tanpa menggunakan alat hitung, nilai taksiran yang **paling mendekati** hasil operasi berikut:
+
+$$ \sqrt{143{,}8} \times 24{,}95\% \times 159{,}6 $$
+
+adalah....
+A: $477{,}5$
+B: $482{,}5$
+C: $487{,}5$
+D: $492{,}5$
+E: $497{,}5$
+KUNCI: A
+PEMBAHASAN: Gunakan nilai acuan istimewa terdekat sekaligus analisis batas atas untuk menentukan posisi nilai sebenarnya secara cepat:
+
+1. Bandingkan setiap faktor terhadap nilai acuan terdekatnya:
+   - $\sqrt{143{,}8} < \sqrt{144} = 12$
+   - $24{,}95\% < 25\% = \dfrac{1}{4}$
+   - $159{,}6 < 160$
+
+2. Hitung batas atas dari perkalian ketiga nilai acuan tersebut:
+$$ 12 \times \dfrac{1}{4} \times 160 = 3 \times 160 = 480 $$
+
+3. Karena ketiga faktor bernilai positif dan **semuanya sedikit lebih kecil** daripada nilai acuannya masing-masing, hasil perkalian sesungguhnya **pasti kurang dari $480$**.
+   - Secara lebih presisi, selisih tiap faktor terhadap acuan adalah sekitar $-0{,}07\%$ (untuk akar), $-0{,}20\%$ (untuk persen), dan $-0{,}25\%$ (untuk $159{,}6$), atau total penurunan sekitar $-0{,}52\%$ dari $480$:
+$$ 480 - (0{,}52\% \times 480) \approx 480 - 2{,}496 \approx 477{,}5 $$
+
+Di antara kelima pilihan yang tersedia, hanya opsi A yang berada di bawah $480$ dan sangat dekat dengan hasil taksiran presisi ($477{,}51$).
+
+Jadi, nilai taksiran yang paling mendekati adalah **$477{,}5$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Berhitung
+SOAL: Manakah pasangan operasi hitung berikut yang memiliki nilai **setara**?
+A: $4.200 \times 45 \div 126$ dan $6.400 \times 36 \div 150$
+B: $5.400 \times 64 \div 144$ dan $6.500 \times 54 \div 150$
+C: $8.400 \times 81 \div 216$ dan $7.560 \times 75 \div 180$
+D: $9.600 \times 49 \div 224$ dan $7.200 \times 65 \div 225$
+E: $6.800 \times 63 \div 153$ dan $9.840 \times 77 \div 264$
+KUNCI: C
+PEMBAHASAN: Sederhanakan pecahan faktor pembagian dan perkalian pada masing-masing pasangan terlebih dahulu tanpa mengalikan bilangan besar secara langsung:
+
+- Opsi A:
+$$ \dfrac{4.200}{126} \times 45 = \dfrac{100}{3} \times 45 = 100 \times 15 = 1.500 $$
+$$ 6.400 \times \dfrac{36}{150} = 6.400 \times \dfrac{6}{25} = 256 \times 6 = 1.536 $$
+Nilai tidak setara ($1.500 \neq 1.536$).
+
+- Opsi B:
+$$ 5.400 \times \dfrac{64}{144} = 5.400 \times \dfrac{4}{9} = 600 \times 4 = 2.400 $$
+$$ 6.500 \times \dfrac{54}{150} = 6.500 \times \dfrac{9}{25} = 260 \times 9 = 2.340 $$
+Nilai tidak setara ($2.400 \neq 2.340$).
+
+- Opsi C:
+$$ 8.400 \times \dfrac{81}{216} = 8.400 \times \dfrac{3}{8} = 1.050 \times 3 = 3.150 $$
+$$ 7.560 \times \dfrac{75}{180} = 7.560 \times \dfrac{5}{12} = 630 \times 5 = 3.150 $$
+Kedua operasi menghasilkan nilai yang sama persis, yaitu $3.150$.
+
+- Opsi D:
+$$ 9.600 \times \dfrac{49}{224} = 9.600 \times \dfrac{7}{32} = 300 \times 7 = 2.100 $$
+$$ 7.200 \times \dfrac{65}{225} = 7.200 \times \dfrac{13}{45} = 160 \times 13 = 2.080 $$
+Nilai tidak setara ($2.100 \neq 2.080$).
+
+- Opsi E:
+$$ 6.800 \times \dfrac{63}{153} = 6.800 \times \dfrac{7}{17} = 400 \times 7 = 2.800 $$
+$$ 9.840 \times \dfrac{77}{264} = 9.840 \times \dfrac{7}{24} = 410 \times 7 = 2.870 $$
+Nilai tidak setara ($2.800 \neq 2.870$).
+
+Jadi, pasangan operasi hitung yang bernilai setara adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan barisan bilangan berikut:
+
+$$ 240,\; 1.280,\; 275,\; 1.220,\; 345,\; 1.100,\; 450,\; 920,\; \dots,\; \dots $$
+
+Dua bilangan yang **paling tepat** untuk melengkapi barisan di atas secara berturut-turut adalah....
+A: $555$ dan $740$
+B: $590$ dan $680$
+C: $590$ dan $740$
+D: $625$ dan $680$
+E: $660$ dan $620$
+KUNCI: B
+PEMBAHASAN: Barisan tersebut terdiri atas dua subbarisan yang berselang-seling (larik dua), yaitu suku bernomor ganjil dan suku bernomor genap:
+
+1. Pola suku ganjil ($U_1,\; U_3,\; U_5,\; U_7,\; U_9$):
+$$ 240,\; 275,\; 345,\; 450,\; \dots $$
+Hitung selisih antar-suku berurutan:
+- $275 - 240 = +35$
+- $345 - 275 = +70$
+- $450 - 345 = +105$
+
+Selisih selalu bertambah $+35$ pada setiap langkah (pola tingkat dua). Dengan demikian, selisih berikutnya adalah $+105 + 35 = +140$:
+$$ U_9 = 450 + 140 = 590 $$
+
+2. Pola suku genap ($U_2,\; U_4,\; U_6,\; U_8,\; U_{10}$):
+$$ 1.280,\; 1.220,\; 1.100,\; 920,\; \dots $$
+Hitung selisih antar-suku berurutan:
+- $1.220 - 1.280 = -60$
+- $1.100 - 1.220 = -120$
+- $920 - 1.100 = -180$
+
+Pengurang selalu bertambah besar sebesar $-60$ pada setiap langkah. Dengan demikian, selisih berikutnya adalah $-180 - 60 = -240$:
+$$ U_{10} = 920 - 240 = 680 $$
+
+Jadi, dua bilangan yang paling tepat untuk melengkapi barisan tersebut secara berturut-turut adalah **$590$ dan $680$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan tabel hubungan indeks suku ($U_n$) dan nilai suku dari suatu barisan bilangan berikut:
+
+| Indeks Suku | Nilai Suku |
+| :---: | :---: |
+| $U_2$ | $15$ |
+| $U_5$ | $45$ |
+| $U_8$ | $93$ |
+| $U_{11}$ | $159$ |
+| $U_{17}$ | $?$ |
+
+Nilai yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $225$
+B: $243$
+C: $291$
+D: $327$
+E: $345$
+KUNCI: E
+PEMBAHASAN: Perhatikan bahwa empat baris pertama memiliki kenaikan indeks tetap sebesar $+3$ ($U_2 \to U_5 \to U_8 \to U_{11}$), sedangkan baris terakhir melompat sebesar $+6$ (dua langkah $+3$, melewati $U_{14}$) langsung menuju $U_{17}$.
+
+1. Cari pola selisih tiap kenaikan $3$ indeks suku:
+- $U_5 - U_2 = 45 - 15 = +30$
+- $U_8 - U_5 = 93 - 45 = +48$
+- $U_{11} - U_8 = 159 - 93 = +66$
+
+Terlihat beda tingkat dua yang konstan sebesar $+18$ ($48 - 30 = 18$ dan $66 - 48 = 18$).
+
+2. Lanjutkan dua langkah secara berturut-turut dari $U_{11}$ menuju $U_{14}$, lalu ke $U_{17}$:
+- Selisih menuju $U_{14}$ adalah $66 + 18 = +84$:
+$$ U_{14} = 159 + 84 = 243 $$
+- Selisih menuju $U_{17}$ adalah $84 + 18 = +102$:
+$$ U_{17} = 243 + 102 = 345 $$
+
+Sebagai verifikasi silang, pola umum barisan tersebut memenuhi $U_n = n^2 + 3n + 5$, sehingga:
+$$ U_{17} = 17^2 + 3(17) + 5 = 289 + 51 + 5 = 345 $$
+
+Jadi, nilai yang paling tepat untuk menggantikan tanda $?$ adalah **$345$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $14$ | $9$ | $29$ |
+| $11$ | $6$ | $26$ |
+| $19$ | $13$ | $37$ |
+| $16$ | $?$ | $31$ |
+
+Nilai yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $8$
+B: $9$
+C: $10$
+D: $11$
+E: $12$
+KUNCI: D
+PEMBAHASAN: Amati hubungan kombinasi linear antara Kolom 1 dan Kolom 2 untuk menghasilkan nilai pada Kolom 3 di setiap baris:
+$$ \text{Kolom 3} = (4 \times \text{Kolom 1}) - (3 \times \text{Kolom 2}) $$
+
+Verifikasi pola tersebut pada tiga baris pertama:
+- Baris 1: $(4 \times 14) - (3 \times 9) = 56 - 27 = 29$
+- Baris 2: $(4 \times 11) - (3 \times 6) = 44 - 18 = 26$
+- Baris 3: $(4 \times 19) - (3 \times 13) = 76 - 39 = 37$
+
+Terapkan pola yang sama pada Baris 4 dengan memisalkan tanda $? = x$:
+$$ 31 = (4 \times 16) - 3x $$
+$$ 31 = 64 - 3x $$
+$$ 3x = 33 \implies x = 11 $$
+
+Jadi, nilai yang paling tepat untuk menggantikan tanda $?$ adalah **$11$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Deret Angka
+SOAL: Perhatikan pola bilangan pada tabel tiga kolom berikut:
+
+| Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: |
+| $15$ | $8$ | $57$ |
+| $11$ | $6$ | $31$ |
+| $21$ | $12$ | $93$ |
+| $17$ | $9$ | $?$ |
+
+Nilai yang **paling tepat** untuk menggantikan tanda $?$ pada tabel di atas adalah....
+A: $73$
+B: $76$
+C: $81$
+D: $85$
+E: $89$
+KUNCI: A
+PEMBAHASAN: Bandingkan selisih antara Kolom 1 dan Kolom 2 dengan nilai Kolom 3 pada setiap baris:
+
+- Baris 1: selisih $15 - 8 = 7$; kuadratnya $7^2 = 49$, lalu $49 + 8 = 57$.
+- Baris 2: selisih $11 - 6 = 5$; kuadratnya $5^2 = 25$, lalu $25 + 6 = 31$.
+- Baris 3: selisih $21 - 12 = 9$; kuadratnya $9^2 = 81$, lalu $81 + 12 = 93$.
+
+Diperoleh pola konsisten untuk setiap baris:
+$$ \text{Kolom 3} = (\text{Kolom 1} - \text{Kolom 2})^2 + \text{Kolom 2} $$
+
+Terapkan pola tersebut pada Baris 4:
+$$ ? = (17 - 9)^2 + 9 = 8^2 + 9 = 64 + 9 = 73 $$
+
+Jadi, nilai yang paling tepat untuk menggantikan tanda $?$ adalah **$73$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Suatu proyek rehabilitasi gedung direncanakan selesai dalam $40$ hari oleh $24$ pekerja dengan kemampuan kerja yang sama. Setelah proyek berjalan selama $10$ hari, pekerjaan terhenti selama $6$ hari akibat keterlambatan pasokan material. Pimpinan proyek memutuskan menambah sejumlah pekerja baru dengan kemampuan kerja yang sama agar proyek dapat selesai **$4$ hari lebih cepat** daripada jadwal semula.
+
+Di sisi lain, sebuah unit percetakan negara memiliki mesin cetak berkapasitas identik. Diketahui $10$ mesin membutuhkan waktu $8$ hari untuk mencetak $8.000$ eksemplar dokumen resmi.
+
+Perhatikan dua kuantitas $P$ dan $Q$ berikut:
+
+| $P$ | $Q$ |
+| :---: | :---: |
+| Jumlah **tambahan pekerja** yang diperlukan agar target baru proyek tercapai | Waktu (dalam hari) yang dibutuhkan $15$ mesin untuk mencetak $18.000$ eksemplar dokumen |
+
+Hubungan yang **paling tepat** antara kuantitas $P$ dan $Q$ berdasarkan informasi tersebut adalah....
+A: $P > Q$
+B: $P < Q$
+C: $P = Q$
+D: $P = 2Q$
+E: informasi yang diberikan tidak cukup untuk menentukan hubungan $P$ dan $Q$
+KUNCI: C
+PEMBAHASAN: Hitung kuantitas $P$ dan $Q$ secara terpisah dengan cermat:
+
+1. Menentukan nilai $P$ (perbandingan berbalik nilai bertingkat):
+   - Total beban kerja awal $= 40 \times 24 = 960\text{ orang-hari}$.
+   - Beban kerja yang selesai pada $10$ hari pertama $= 10 \times 24 = 240\text{ orang-hari}$.
+   - Sisa beban kerja $= 960 - 240 = 720\text{ orang-hari}$.
+   - Karena proyek ditargetkan selesai $4$ hari lebih cepat dari jadwal semula ($40 - 4 = 36$ hari), maka sisa waktu kerja efektif setelah $10$ hari bekerja dan $6$ hari terhenti adalah:
+$$ 36 - 10 - 6 = 20\text{ hari} $$
+   - Total pekerja yang diperlukan pada sisa waktu tersebut adalah:
+$$ \dfrac{720}{20} = 36\text{ orang} $$
+   - Jumlah **tambahan pekerja** adalah:
+$$ P = 36 - 24 = 12 $$
+
+2. Menentukan nilai $Q$ (perbandingan campuran subjek–waktu–objek):
+   - Kapasitas $1$ mesin per hari berdasarkan data awal:
+$$ \dfrac{8.000}{10 \times 8} = 100\text{ eksemplar/hari} $$
+   - Kapasitas $15$ mesin per hari $= 15 \times 100 = 1.500\text{ eksemplar/hari}$.
+   - Waktu yang dibutuhkan untuk mencetak $18.000$ eksemplar adalah:
+$$ Q = \dfrac{18.000}{1.500} = 12 $$
+
+Karena diperoleh $P = 12$ dan $Q = 12$, maka hubungan yang paling tepat adalah **$P = Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Perhatikan tiga kuantitas waktu (dalam satuan menit) pada tabel berikut:
+
+| $P$ | $Q$ | $R$ |
+| :---: | :---: | :---: |
+| Waktu tempuh total untuk jarak $42\text{ km}$ jika separuh jarak pertama ditempuh pada $42\text{ km/jam}$ dan separuh sisanya pada $63\text{ km/jam}$ | Waktu pengisian tangki kosong $1.800\text{ liter}$ oleh keran A ($45\text{ liter/menit}$) dan keran B ($30\text{ liter/menit}$) bersamaan dengan kebocoran $39\text{ liter/menit}$ | Waktu yang dibutuhkan $18$ mesin pemindai untuk memindai $1.152$ berkas, jika $12$ mesin identik butuh $45\text{ menit}$ untuk $720$ berkas |
+
+Berdasarkan informasi pada tabel di atas, hubungan yang **paling tepat** antara $P$, $Q$, dan $R$ adalah....
+A: $P = R < Q$
+B: $P < Q < R$
+C: $Q < P = R$
+D: $P = Q < R$
+E: $R < P = Q$
+KUNCI: E
+PEMBAHASAN: Hitung masing-masing kuantitas dalam satuan menit secara terpisah:
+
+1. Menentukan nilai $P$ (hindari jebakan mengambil rata-rata aritmetika kedua kecepatan):
+   - Separuh jarak pertama $= 21\text{ km}$ pada kecepatan $42\text{ km/jam}$:
+$$ t_1 = \dfrac{21}{42} = \dfrac{1}{2}\text{ jam} = 30\text{ menit} $$
+   - Separuh jarak kedua $= 21\text{ km}$ pada kecepatan $63\text{ km/jam}$:
+$$ t_2 = \dfrac{21}{63} = \dfrac{1}{3}\text{ jam} = 20\text{ menit} $$
+   - Waktu tempuh total:
+$$ P = 30 + 20 = 50\text{ menit} $$
+
+2. Menentukan nilai $Q$:
+   - Debit pengisian bersih $= 45 + 30 - 39 = 36\text{ liter/menit}$.
+   - Waktu pengisian tangki penuh:
+$$ Q = \dfrac{1.800}{36} = 50\text{ menit} $$
+
+3. Menentukan nilai $R$ (perbandingan campuran subjek–waktu–objek):
+   - Gunakan rasio kapasitas per mesin per menit:
+$$ \dfrac{720}{12 \times 45} = \dfrac{1.152}{18 \times R} $$
+$$ \dfrac{4}{3} = \dfrac{64}{R} \implies R = \dfrac{64 \times 3}{4} = 48\text{ menit} $$
+
+Karena diperoleh $P = 50$, $Q = 50$, dan $R = 48$, maka hubungan yang paling tepat adalah **$R < P = Q$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Diketahui $x$ dan $y$ adalah bilangan real dengan syarat $y \neq 0$ dan $x + y \neq 0$. Berapakah nilai dari ekspresi aljabar berikut?
+
+$$ \dfrac{x^2 - y^2}{x^2 + 2xy + y^2} $$
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) $3x = 5y$
+- (2) $3x^2 - 8xy + 5y^2 = 0$
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: A
+PEMBAHASAN: Sederhanakan terlebih dahulu ekspresi yang ditanyakan dengan pemfaktoran (sah karena $x + y \neq 0$):
+$$ \dfrac{x^2 - y^2}{x^2 + 2xy + y^2} = \dfrac{(x - y)(x + y)}{(x + y)^2} = \dfrac{x - y}{x + y} $$
+
+Untuk memperoleh nilai tunggal, kita tidak memerlukan nilai $x$ dan $y$ secara terpisah, melainkan cukup mengetahui perbandingan tetap antara $x$ dan $y$:
+
+- Analisis Pernyataan (1): Dari $3x = 5y$ diperoleh $x = \dfrac{5}{3}y$. Substitusikan ke bentuk sederhana:
+$$ \dfrac{\dfrac{5}{3}y - y}{\dfrac{5}{3}y + y} = \dfrac{\dfrac{2}{3}y}{\dfrac{8}{3}y} = \dfrac{2}{8} = \dfrac{1}{4} $$
+Karena $y \neq 0$, variabel $y$ habis dibagi sehingga diperoleh nilai tunggal $\dfrac{1}{4}$. Pernyataan (1) saja **cukup**.
+
+- Analisis Pernyataan (2): Faktorkan persamaan kuadrat homogen tersebut:
+$$ 3x^2 - 8xy + 5y^2 = 0 \implies (3x - 5y)(x - y) = 0 $$
+Diperoleh dua kemungkinan hubungan, yaitu $x = \dfrac{5}{3}y$ (menghasilkan nilai $\dfrac{1}{4}$) atau $x = y$ (menghasilkan nilai $\dfrac{y - y}{y + y} = 0$). Karena menghasilkan dua nilai berbeda, pernyataan (2) saja **tidak cukup**.
+
+Jadi, jawaban yang tepat adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Perbandingan Kuantitatif
+SOAL: Dalam suatu uji kompetensi pegawai pada sebuah instansi, seluruh peserta terbagi ke dalam dua kelompok yang masing-masing beranggotakan sejumlah pegawai, yaitu kelompok pegawai senior dan kelompok pegawai junior. Berapakah rata-rata nilai keseluruhan peserta uji kompetensi tersebut?
+
+Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.
+
+- (1) Rata-rata nilai kelompok pegawai senior adalah $84$ dan rata-rata nilai kelompok pegawai junior adalah $76$.
+- (2) Perbandingan banyaknya peserta kelompok pegawai senior terhadap kelompok pegawai junior adalah $3 : 5$.
+A: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.
+B: Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.
+C: DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.
+D: Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.
+E: Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.
+KUNCI: C
+PEMBAHASAN: Misalkan banyaknya pegawai senior adalah $n_1$ dengan rata-rata $\bar{x}_1$ dan banyaknya pegawai junior adalah $n_2$ dengan rata-rata $\bar{x}_2$. Rata-rata gabungan dirumuskan oleh:
+$$ \bar{x}_{\text{gab}} = \dfrac{n_1 \bar{x}_1 + n_2 \bar{x}_2}{n_1 + n_2} $$
+
+Analisis kecukupan masing-masing pernyataan:
+
+- Pernyataan (1) saja: Hanya memberikan $\bar{x}_1 = 84$ dan $\bar{x}_2 = 76$ tanpa proporsi jumlah peserta tiap kelompok. Rata-rata gabungan tidak bisa langsung dihitung sebagai $\dfrac{84 + 76}{2} = 80$ karena belum tentu $n_1 = n_2$. Pernyataan (1) saja **belum cukup**.
+- Pernyataan (2) saja: Hanya memberikan perbandingan $n_1 : n_2 = 3 : 5$ tanpa informasi nilai masing-masing kelompok. Pernyataan (2) saja **belum cukup**.
+- Pernyataan (1) dan (2) bersama-sama: Misalkan $n_1 = 3k$ dan $n_2 = 5k$ dengan $k > 0$. Substitusikan ke rumus rata-rata gabungan:
+$$ \bar{x}_{\text{gab}} = \dfrac{3k(84) + 5k(76)}{3k + 5k} = \dfrac{k(252 + 380)}{8k} = \dfrac{632}{8} = 79 $$
+Faktor $k$ saling meniadakan sehingga rata-rata gabungan bernilai tunggal ($79$) tanpa perlu mengetahui jumlah pasti peserta.
+
+Jadi, jawaban yang tepat adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Dua kendaraan dinas melintas pada jalur antar-kota yang sama antara Kota A dan Kota B yang berjarak $380\text{ km}$. Kendaraan pertama berangkat dari Kota A menuju Kota B tepat pukul $07.00$ dengan kecepatan rata-rata tetap $60\text{ km/jam}$. Setelah melaju selama $1\text{ jam } 30\text{ menit}$, kendaraan pertama berhenti selama $30\text{ menit}$ di pos istirahat untuk pemeriksaan dokumen pengiriman, lalu melanjutkan perjalanan dengan kecepatan semula. Sementara itu, kendaraan kedua berangkat dari Kota B menuju Kota A pukul $08.00$ dengan kecepatan rata-rata tetap $80\text{ km/jam}$ tanpa berhenti.
+
+Berdasarkan informasi tersebut, kedua kendaraan akan saling berpapasan pada....
+A: pukul $10.00$ dan berjarak $160\text{ km}$ dari Kota B
+B: pukul $10.15$ dan berjarak $180\text{ km}$ dari Kota B
+C: pukul $10.30$ dan berjarak $180\text{ km}$ dari Kota B
+D: pukul $10.30$ dan berjarak $200\text{ km}$ dari Kota B
+E: pukul $11.00$ dan berjarak $240\text{ km}$ dari Kota B
+KUNCI: D
+PEMBAHASAN: Samakan terlebih dahulu patokan waktu hingga kendaraan pertama selesai berhenti dan mulai bergerak kembali:
+
+1. Pergerakan kendaraan pertama hingga pukul $09.00$:
+   - Berangkat pukul $07.00$ lalu melaju selama $1{,}5\text{ jam}$ hingga pukul $08.30$:
+$$ s_1 = 60 \times 1{,}5 = 90\text{ km dari Kota A} $$
+   - Berhenti selama $30\text{ menit}$ (pukul $08.30$ sampai pukul $09.00$), sehingga pada pukul $09.00$ posisinya masih di $90\text{ km}$ dari Kota A.
+
+2. Pergerakan kendaraan kedua hingga pukul $09.00$:
+   - Berangkat pukul $08.00$ tanpa berhenti, sehingga hingga pukul $09.00$ telah menempuh waktu $1\text{ jam}$:
+$$ s_2 = 80 \times 1 = 80\text{ km dari Kota B} $$
+
+3. Sisa jarak antara kedua kendaraan pada pukul $09.00$:
+$$ s_{\text{sisa}} = 380 - (90 + 80) = 210\text{ km} $$
+
+4. Waktu tambahan setelah pukul $09.00$ hingga saling berpapasan:
+$$ t_{\text{papas}} = \dfrac{s_{\text{sisa}}}{v_1 + v_2} = \dfrac{210}{60 + 80} = \dfrac{210}{140} = 1{,}5\text{ jam} = 1\text{ jam } 30\text{ menit} $$
+   - Waktu berpapasan $= 09.00 + 1\text{ jam } 30\text{ menit} = \text{pukul } 10.30$.
+
+5. Jarak titik papasan dari Kota B (dihitung dari total gerak kendaraan kedua pukul $08.00$–$10.30$, yaitu $2{,}5\text{ jam}$):
+$$ s_{\text{dari B}} = 80 \times 2{,}5 = 200\text{ km} $$
+
+*(Catatan pengecoh: opsi C menampilkan jarak $180\text{ km}$, yakni jarak titik papasan dari Kota A, bukan dari Kota B.)*
+
+Jadi, kedua kendaraan akan saling berpapasan pada **pukul $10.30$ dan berjarak $200\text{ km}$ dari Kota B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Tabel berikut menyajikan data target bulanan, realisasi penerbitan dokumen kependudukan, dan jumlah petugas aktif pada empat kecamatan di suatu kabupaten selama satu bulan terakhir:
+
+| Kecamatan | Target Bulanan (Dokumen) | Realisasi Bulanan (Dokumen) | Jumlah Petugas Aktif |
+| :---: | :---: | :---: | :---: |
+| Sukamaju | $1.200$ | $1.080$ | $10$ |
+| Karangjati | $1.500$ | $1.380$ | $15$ |
+| Mekarsari | $1.000$ | $850$ | $10$ |
+| Tirta Agung | $1.300$ | $1.170$ | $15$ |
+
+Berdasarkan data pada tabel tersebut, perhatikan empat pernyataan berikut:
+
+- (1) Persentase capaian realisasi terhadap target tertinggi dicapai oleh Kecamatan Karangjati, sedangkan rata-rata dokumen yang diselesaikan per petugas tertinggi dicapai oleh Kecamatan Sukamaju.
+- (2) Kecamatan dengan persentase capaian realisasi terendah juga merupakan kecamatan dengan rata-rata penyelesaian dokumen per petugas terendah.
+- (3) Kecamatan Sukamaju dan Kecamatan Tirta Agung memiliki persentase capaian realisasi yang sama, namun selisih produktivitas per petugas keduanya mencapai $30$ dokumen.
+- (4) Persentase realisasi gabungan keempat kecamatan terhadap total target bulanan telah melampaui $90\%$.
+
+Pernyataan yang **benar** ditunjukkan oleh nomor....
+A: (1) dan (2)
+B: (1) dan (3)
+C: (2) dan (4)
+D: (1), (3), dan (4)
+E: (2), (3), dan (4)
+KUNCI: B
+PEMBAHASAN: Hitung persentase capaian ($\text{Realisasi} \div \text{Target}$) serta produktivitas per petugas ($\text{Realisasi} \div \text{Petugas}$) untuk setiap kecamatan:
+
+- Sukamaju: capaian $= \dfrac{1.080}{1.200} = 90\%$; produktivitas $= \dfrac{1.080}{10} = 108\text{ dokumen/petugas}$.
+- Karangjati: capaian $= \dfrac{1.380}{1.500} = 92\%$; produktivitas $= \dfrac{1.380}{15} = 92\text{ dokumen/petugas}$.
+- Mekarsari: capaian $= \dfrac{850}{1.000} = 85\%$; produktivitas $= \dfrac{850}{10} = 85\text{ dokumen/petugas}$.
+- Tirta Agung: capaian $= \dfrac{1.170}{1.300} = 90\%$; produktivitas $= \dfrac{1.170}{15} = 78\text{ dokumen/petugas}$.
+
+Evaluasi keempat pernyataan satu per satu:
+- Pernyataan (1) **benar**: capaian tertinggi adalah Karangjati ($92\%$), sedangkan produktivitas per petugas tertinggi adalah Sukamaju ($108$ dokumen/petugas).
+- Pernyataan (2) **salah**: capaian terendah adalah Mekarsari ($85\%$), tetapi produktivitas per petugas terendah adalah Tirta Agung ($78$ dokumen/petugas).
+- Pernyataan (3) **benar**: Sukamaju dan Tirta Agung sama-sama mencapai $90\%$, dengan selisih produktivitas $108 - 78 = 30$ dokumen per petugas.
+- Pernyataan (4) **salah**: total realisasi $= 1.080 + 1.380 + 850 + 1.170 = 4.480$ dokumen dan total target $= 1.200 + 1.500 + 1.000 + 1.300 = 5.000$ dokumen, sehingga persentase capaian gabungan adalah:
+$$ \dfrac{4.480}{5.000} \times 100\% = 89{,}6\% $$
+Nilai $89{,}6\%$ belum melampaui $90\%$.
+
+Jadi, pernyataan yang benar ditunjukkan oleh nomor **(1) dan (3)**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Numerik - Soal Cerita
+SOAL: Panitia pelatihan ASN daerah harus mengadakan **minimal $36$ paket** alat tulis peserta dari sebuah toko mitra yang menjual tiga jenis bundel dengan daftar harga normal dan ketersediaan stok sebagai berikut:
+
+| Jenis Bundel | Isi per Bundel | Harga Normal per Bundel | Batas Stok |
+| :---: | :---: | :---: | :---: |
+| Bundel A | $4$ paket | $\text{Rp}95.000$ | Tidak terbatas |
+| Bundel B | $6$ paket | $\text{Rp}130.000$ | Tidak terbatas |
+| Bundel C | $10$ paket | $\text{Rp}210.000$ | Maksimal $3$ bundel |
+
+Toko mitra menawarkan dua pilihan voucer promo dalam satu transaksi (**maksimal hanya boleh menggunakan satu voucer**):
+
+- **Voucer 1:** Diskon $10\%$ dari total harga normal, berlaku jika total belanja normal **minimal $\text{Rp}800.000$** dan transaksi memuat **minimal $2$ jenis bundel berbeda**.
+- **Voucer 2:** Potongan langsung sebesar $\text{Rp}90.000$, berlaku jika total belanja normal **minimal $\text{Rp}860.000$** tanpa syarat variasi jenis bundel.
+
+Berdasarkan seluruh ketentuan tersebut, biaya akhir **paling rendah** yang harus dibayarkan panitia agar kebutuhan minimal $36$ paket terpenuhi adalah....
+A: $\text{Rp}684.000$
+B: $\text{Rp}697.500$
+C: $\text{Rp}702.000$
+D: $\text{Rp}720.000$
+E: $\text{Rp}729.000$
+KUNCI: D
+PEMBAHASAN: Analisis batas biaya minimum pada tiga skenario pembayaran (tanpa voucer, Voucer 1, dan Voucer 2) dengan tetap mematuhi syarat minimal $36$ paket dan batas stok Bundel C maksimal $3$ unit:
+
+1. **Skenario Tanpa Voucer (total normal kurang dari $\text{Rp}800.000$):**
+   Kombinasi termurah secara normal adalah $3$ Bundel C ($30$ paket) $+$ $1$ Bundel B ($6$ paket) $= 36$ paket:
+$$ \text{Biaya} = (3 \times \text{Rp}210.000) + \text{Rp}130.000 = \text{Rp}760.000 $$
+   *(Opsi A sebesar $\text{Rp}684.000$, opsi B sebesar $\text{Rp}697.500$, dan opsi C sebesar $\text{Rp}702.000$ merupakan jebakan akibat mengenakan diskon $10\%$ pada total belanja di bawah $\text{Rp}800.000$ atau hanya $1$ jenis bundel.)*
+
+2. **Skenario Voucer 1 (diskon $10\%$, syarat normal $\ge \text{Rp}800.000$ dan $\ge 2$ jenis bundel):**
+   Nilai bayar terkecil secara teoretis dari Voucer 1 adalah $90\% \times \text{Rp}800.000 = \text{Rp}720.000$. Uji apakah ada kombinasi sah yang tepat mencapai $\text{Rp}800.000$ dengan minimal $36$ paket:
+   - Pilih **$2$ Bundel C $+$ $4$ Bundel A**:
+     - Jumlah paket $= (2 \times 10) + (4 \times 4) = 20 + 16 = 36$ paket (memenuhi syarat minimal $36$ paket dan stok C $\le 3$).
+     - Total harga normal $= (2 \times \text{Rp}210.000) + (4 \times \text{Rp}95.000) = \text{Rp}420.000 + \text{Rp}380.000 = \text{Rp}800.000$ (tepat memenuhi syarat minimal $\text{Rp}800.000$ dan menggunakan $2$ jenis bundel).
+     - Diskon $10\% = \text{Rp}80.000$, sehingga biaya akhir:
+$$ \text{Rp}800.000 - \text{Rp}80.000 = \text{Rp}720.000 $$
+   - Sebagai pembanding, kombinasi $2$ Bundel C $+$ $3$ Bundel B ($38$ paket) memiliki harga normal $\text{Rp}810.000$ dan biaya akhir setelah diskon $10\%$ sebesar $\text{Rp}729.000$ (opsi E), yang masih lebih mahal.
+
+3. **Skenario Voucer 2 (potongan $\text{Rp}90.000$, syarat normal $\ge \text{Rp}860.000$):**
+   Nilai bayar minimum absolut dari Voucer 2 adalah:
+$$ \text{Rp}860.000 - \text{Rp}90.000 = \text{Rp}770.000 $$
+   Nilai ini selalu lebih mahal daripada $\text{Rp}720.000$.
+
+Jadi, biaya akhir paling rendah yang harus dibayarkan panitia adalah **$\text{Rp}720.000$**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan pasangan gambar analogi (Gambar 1 berpasangan dengan Gambar 2, serta Gambar 3 berpasangan dengan tanda $?$) berikut:
+
+[GAMBAR: tiu_figural_analogi_27.webp]
+
+Sebagai acuan struktur visual pada gambar di atas:
+
+- **Gambar 1:** Segitiga putih besar memuat persegi hitam kecil di tengah berisi $2$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun.
+- **Gambar 2:** Persegi hitam besar memuat segitiga putih kecil di tengah berisi $3$ titik, disertai $1$ panah menghadap ke kanan di luar sisi kanan bangun.
+- **Gambar 3:** Segi lima hitam besar memuat lingkaran putih kecil di tengah berisi $3$ titik, disertai $1$ panah menghadap ke kiri di luar sisi kiri bangun.
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ agar memenuhi hubungan analogi yang sama adalah....
+A: lingkaran putih besar memuat segi lima hitam kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
+B: lingkaran putih besar memuat segi lima hitam kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke bawah di luar sisi bawah bangun
+C: lingkaran hitam besar memuat segi lima putih kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
+D: lingkaran putih besar memuat segi lima hitam kecil di tengah berisi $3$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
+E: segi lima putih besar memuat lingkaran hitam kecil di tengah berisi $4$ titik, disertai $1$ panah menghadap ke atas di luar sisi atas bangun
+KUNCI: A
+PEMBAHASAN: Identifikasi tiga aturan transformasi simultan yang terjadi dari Gambar 1 menuju Gambar 2:
+
+1. **Pertukaran posisi bentuk beserta warnanya (luar $\leftrightarrow$ dalam):** Pada Gambar 1, bangun luar adalah segitiga putih dan bangun dalam adalah persegi hitam. Pada Gambar 2, persegi hitam membesar menjadi bangun luar, sedangkan segitiga putih mengecil menjadi bangun dalam.
+2. **Penambahan jumlah titik di bangun dalam sebanyak $+1$:** Jumlah titik bertambah dari $2$ menjadi $3$.
+3. **Rotasi arah dan posisi panah luar sebesar $90^\circ$ searah jarum jam:** Panah yang semula berada di luar sisi atas (menghadap ke atas) berpindah ke luar sisi kanan (menghadap ke kanan).
+
+Terapkan ketiga aturan tersebut secara serentak pada Gambar 3:
+- Lingkaran putih (bangun dalam) menjadi bangun luar berukuran besar, sedangkan segi lima hitam (bangun luar) menjadi bangun dalam berukuran kecil.
+- Jumlah titik di dalam bangun kecil bertambah $1$, dari $3$ menjadi $4$ titik.
+- Panah di luar sisi kiri (menghadap ke kiri) diputar $90^\circ$ searah jarum jam sehingga berpindah ke luar sisi atas dan menghadap ke atas.
+
+Evaluasi pengecoh:
+- Opsi B keliru pada arah rotasi panah (berlawanan jarum jam ke bawah).
+- Opsi C keliru karena warna bangun luar dan dalam tidak mengikuti bangun asalnya.
+- Opsi D keliru karena jumlah titik tidak bertambah.
+- Opsi E keliru karena bentuk luar dan bentuk dalam tidak bertukar posisi.
+
+Jadi, gambar yang paling tepat menggantikan tanda $?$ adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan pasangan gambar analogi (Gambar 1 berpasangan dengan Gambar 2, serta Gambar 3 berpasangan dengan tanda $?$) berikut:
+
+[GAMBAR: tiu_figural_analogi_28.webp]
+
+Sebagai acuan struktur visual pada gambar di atas:
+
+- **Gambar 1:** Di sudut kiri atas terdapat segitiga putih, di sudut kanan bawah terdapat $2$ lingkaran hitam, dan sebuah panah diagonal membentang dari sudut kiri bawah ke sudut kanan atas.
+- **Gambar 2:** Di sudut kanan atas terdapat segi empat hitam, di sudut kiri bawah terdapat $3$ lingkaran putih, dan sebuah panah diagonal membentang dari sudut kanan bawah ke sudut kiri atas.
+- **Gambar 3:** Di sudut kanan atas terdapat segi lima hitam, di sudut kiri bawah terdapat $3$ lingkaran putih, dan sebuah panah diagonal membentang dari sudut kiri atas ke sudut kanan bawah.
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ agar memenuhi hubungan analogi yang sama adalah....
+A: di sudut kiri atas terdapat segi enam hitam, di sudut kanan bawah terdapat $4$ lingkaran putih, dan panah diagonal dari kanan atas ke kiri bawah
+B: di sudut kiri atas terdapat segi enam putih, di sudut kanan bawah terdapat $4$ lingkaran hitam, dan panah diagonal dari kiri atas ke kanan bawah
+C: di sudut kanan bawah terdapat segi enam putih, di sudut kiri atas terdapat $4$ lingkaran hitam, dan panah diagonal dari kanan atas ke kiri bawah
+D: di sudut kiri atas terdapat segi lima putih, di sudut kanan bawah terdapat $4$ lingkaran hitam, dan panah diagonal dari kanan atas ke kiri bawah
+E: di sudut kiri atas terdapat segi enam putih, di sudut kanan bawah terdapat $4$ lingkaran hitam, dan panah diagonal dari kanan atas ke kiri bawah
+KUNCI: E
+PEMBAHASAN: Identifikasi tiga aturan transformasi simultan yang terjadi dari Gambar 1 menuju Gambar 2:
+
+1. **Pencerminan horizontal (kiri $\leftrightarrow$ kanan):** Posisi seluruh elemen dicerminkan terhadap sumbu vertikal tengah kotak, sehingga kiri atas $\to$ kanan atas, kanan bawah $\to$ kiri bawah, serta panah dari kiri bawah ke kanan atas berubah menjadi kanan bawah ke kiri atas.
+2. **Inversi warna seluruh bangun (hitam $\leftrightarrow$ putih):** Poligon berubah dari putih menjadi hitam, sedangkan lingkaran kecil berubah dari hitam menjadi putih.
+3. **Penambahan elemen kuantitatif sebesar $+1$:** Jumlah sisi poligon bertambah $1$ (segitiga $\to$ segi empat) dan jumlah lingkaran kecil bertambah $1$ ($2 \to 3$).
+
+Terapkan ketiga aturan tersebut secara serentak pada Gambar 3:
+- Pencerminan horizontal memindahkan poligon dari kanan atas ke **sudut kiri atas**, memindahkan lingkaran kecil dari kiri bawah ke **sudut kanan bawah**, dan membalik arah panah diagonal dari kiri atas–kanan bawah menjadi **kanan atas ke kiri bawah**.
+- Inversi warna mengubah poligon hitam menjadi **putih** dan lingkaran putih menjadi **hitam**.
+- Penambahan $+1$ mengubah segi lima menjadi **segi enam** ($5 + 1 = 6$) dan jumlah lingkaran dari $3$ menjadi **$4$ buah**.
+
+Evaluasi pengecoh:
+- Opsi A keliru karena tidak melakukan inversi warna.
+- Opsi B keliru karena panah diagonal tidak ikut dicerminkan.
+- Opsi C keliru karena menukar posisi atas–bawah (rotasi $180^\circ$, bukan pencerminan horizontal).
+- Opsi D keliru karena jumlah sisi poligon tetap segi lima (tidak bertambah $1$).
+
+Jadi, gambar yang paling tepat menggantikan tanda $?$ adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Analogi
+SOAL: Perhatikan pasangan gambar analogi (Gambar 1 berpasangan dengan Gambar 2, serta Gambar 3 berpasangan dengan tanda $?$) berikut:
+
+[GAMBAR: tiu_figural_analogi_29.webp]
+
+Sebagai acuan struktur visual pada gambar di atas:
+
+- **Gambar 1:** Sebuah persegi panjang vertikal terbagi menjadi $4$ kuadran sama besar; kuadran kiri atas berwarna hitam pekat, kuadran kanan bawah memuat panah mengarah ke atas, dan terdapat $1$ bintang kecil di luar sisi atas.
+- **Gambar 2:** Persegi panjang vertikal yang sama dengan kuadran kanan bawah berarsir garis miring, kuadran kiri atas memuat panah mengarah ke bawah, dan terdapat $2$ bintang kecil di luar sisi bawah.
+- **Gambar 3:** Sebuah lingkaran terbagi menjadi $4$ juring kuadran sama besar; juring kanan atas berwarna hitam pekat, juring kiri bawah memuat panah mengarah ke kanan, dan terdapat $2$ segitiga kecil di luar sisi kiri.
+
+Gambar yang **paling tepat** untuk menggantikan tanda $?$ agar memenuhi hubungan analogi yang sama adalah....
+A: lingkaran dengan juring kiri bawah berarsir garis miring, juring kanan atas memuat panah mengarah ke kanan, dan terdapat $3$ segitiga kecil di luar sisi kanan
+B: lingkaran dengan juring kiri bawah berwarna hitam pekat, juring kanan atas memuat panah mengarah ke kiri, dan terdapat $3$ segitiga kecil di luar sisi kanan
+C: lingkaran dengan juring kiri bawah berarsir garis miring, juring kanan atas memuat panah mengarah ke kiri, dan terdapat $3$ segitiga kecil di luar sisi kanan
+D: lingkaran dengan juring kiri bawah berarsir garis miring, juring kanan atas memuat panah mengarah ke kiri, dan terdapat $2$ segitiga kecil di luar sisi kanan
+E: lingkaran dengan juring kanan bawah berarsir garis miring, juring kiri atas memuat panah mengarah ke bawah, dan terdapat $3$ segitiga kecil di luar sisi atas
+KUNCI: C
+PEMBAHASAN: Identifikasi tiga aturan transformasi simultan dari Gambar 1 menuju Gambar 2:
+
+1. **Rotasi penuh $180^\circ$ pada seluruh bangun beserta elemen di dalamnya:** Kuadran kiri atas berpindah ke kuadran kanan bawah, kuadran kanan bawah berpindah ke kuadran kiri atas, panah mengarah ke atas berputar $180^\circ$ menjadi mengarah ke bawah, serta elemen luar di sisi atas berpindah ke luar sisi bawah.
+2. **Perubahan jenis isian kuadran:** Warna hitam pekat berubah menjadi arsir garis miring.
+3. **Penambahan jumlah elemen di luar bangun sebesar $+1$:** Jumlah bintang bertambah dari $1$ menjadi $2$.
+
+Terapkan ketiga aturan tersebut pada Gambar 3:
+- Rotasi $180^\circ$ memindahkan juring kanan atas ke **juring kiri bawah**, memindahkan juring kiri bawah ke **juring kanan atas**, memutar panah mengarah ke kanan menjadi **mengarah ke kiri**, serta memindahkan segitiga kecil dari luar sisi kiri ke **luar sisi kanan**.
+- Isian juring berubah dari hitam pekat menjadi **arsir garis miring**.
+- Jumlah segitiga kecil di luar lingkaran bertambah $1$, dari $2$ menjadi **$3$ buah**.
+
+Evaluasi pengecoh:
+- Opsi A keliru karena panah di dalam juring tidak ikut terputar $180^\circ$ (masih menghadap ke kanan).
+- Opsi B keliru karena isian juring masih hitam pekat (tidak berubah menjadi arsir garis miring).
+- Opsi D keliru karena jumlah segitiga di luar lingkaran tetap $2$.
+- Opsi E keliru karena menggunakan rotasi $90^\circ$ searah jarum jam, bukan $180^\circ$.
+
+Jadi, gambar yang paling tepat menggantikan tanda $?$ adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan barisan empat gambar berurutan (Kotak 1 hingga Kotak 4) berikut untuk menentukan gambar pada Kotak 5:
+
+[GAMBAR: tiu_figural_serial_30.webp]
+
+Sebagai acuan struktur visual pada gambar di atas:
+
+- **Kotak 1:** Panah pusat mengarah ke Utara ($0^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk segitiga hitam.
+- **Kotak 2:** Panah pusat mengarah ke Timur Laut ($45^\circ$), noktah hitam di sudut kiri bawah, dan pangkal panah berbentuk persegi putih.
+- **Kotak 3:** Panah pusat mengarah ke Tenggara ($135^\circ$), noktah hitam di sudut kanan bawah, dan pangkal panah berbentuk segi lima hitam.
+- **Kotak 4:** Panah pusat mengarah ke Barat ($270^\circ$), noktah hitam di sudut kanan atas, dan pangkal panah berbentuk segitiga putih.
+
+Gambar yang **paling tepat** untuk mengisi Kotak 5 pada serial di atas adalah....
+A: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk persegi putih
+B: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk persegi hitam
+C: panah pusat mengarah ke Utara ($0^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk persegi hitam
+D: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kanan bawah, dan pangkal panah berbentuk persegi hitam
+E: panah pusat mengarah ke Timur ($90^\circ$), noktah hitam di sudut kiri atas, dan pangkal panah berbentuk segi lima hitam
+KUNCI: B
+PEMBAHASAN: Urai pergerakan tiga elemen visual secara terpisah dari Kotak 1 hingga Kotak 4:
+
+1. **Rotasi bertingkat panah pusat searah jarum jam:**
+   - Kotak 1 ke Kotak 2: $0^\circ \to 45^\circ$ ($+45^\circ$)
+   - Kotak 2 ke Kotak 3: $45^\circ \to 135^\circ$ ($+90^\circ$)
+   - Kotak 3 ke Kotak 4: $135^\circ \to 270^\circ$ ($+135^\circ$)
+   Sudut rotasi selalu bertambah $+45^\circ$ pada setiap langkah, sehingga langkah ke Kotak 5 adalah $+180^\circ$:
+$$ 270^\circ + 180^\circ = 450^\circ \equiv 90^\circ\text{ (Timur)} $$
+
+2. **Perpindahan noktah hitam berlawanan arah jarum jam ($1$ sudut per langkah):**
+   - Kiri atas (Kotak 1) $\to$ kiri bawah (Kotak 2) $\to$ kanan bawah (Kotak 3) $\to$ kanan atas (Kotak 4) $\to$ **kiri atas (Kotak 5)**.
+
+3. **Siklus bentuk dan warna pangkal panah:**
+   - Bentuk berulang dalam siklus $3$ bangun: segitiga $\to$ persegi $\to$ segi lima $\to$ segitiga $\to$ **persegi**.
+   - Warna bergantian di setiap kotak: hitam $\to$ putih $\to$ hitam $\to$ putih $\to$ **hitam**.
+   Dengan demikian, pangkal panah pada Kotak 5 berupa **persegi hitam**.
+
+Jadi, gambar yang paling tepat untuk mengisi Kotak 5 adalah **opsi B**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan barisan empat gambar berurutan berbentuk kisi $3 \times 3$ (Kotak 1 hingga Kotak 4) berikut untuk menentukan gambar pada Kotak 5:
+
+[GAMBAR: tiu_figural_serial_31.webp]
+
+Sebagai acuan struktur visual pada gambar di atas (setiap kotak terbagi menjadi $9$ petak sama besar):
+
+- **Kotak 1:** Lingkaran hitam di petak kiri atas, tanda silang ($\times$) di petak tengah bawah, dan panah di petak pusat mengarah ke Utara berwarna hitam.
+- **Kotak 2:** Lingkaran hitam di petak tengah atas, tanda silang ($\times$) di petak kanan tengah, dan panah di petak pusat mengarah ke Barat berwarna putih.
+- **Kotak 3:** Lingkaran hitam di petak kanan tengah, tanda silang ($\times$) di petak tengah atas, dan panah di petak pusat mengarah ke Selatan berarsir.
+- **Kotak 4:** Lingkaran hitam di petak kiri bawah, tanda silang ($\times$) di petak kiri tengah, dan panah di petak pusat mengarah ke Timur berwarna hitam.
+
+Gambar yang **paling tepat** untuk mengisi Kotak 5 pada serial di atas adalah....
+A: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Utara berwarna hitam
+B: lingkaran hitam di petak kiri atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Utara berwarna putih
+C: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak kanan tengah, dan panah pusat mengarah ke Utara berwarna putih
+D: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Utara berwarna putih
+E: lingkaran hitam di petak kanan atas, tanda silang ($\times$) di petak tengah bawah, dan panah pusat mengarah ke Selatan berwarna putih
+KUNCI: D
+PEMBAHASAN: Urai pergerakan ketiga elemen pada kisi $3 \times 3$ secara terpisah dari Kotak 1 hingga Kotak 4:
+
+1. **Perpindahan bertingkat lingkaran hitam mengelilingi $8$ petak tepi searah jarum jam:**
+   Urutan petak tepi searah jarum jam: (1) kiri atas, (2) tengah atas, (3) kanan atas, (4) kanan tengah, (5) kanan bawah, (6) tengah bawah, (7) kiri bawah, (8) kiri tengah.
+   - Kotak 1 ke Kotak 2: posisi $1 \to 2$ ($+1$ langkah)
+   - Kotak 2 ke Kotak 3: posisi $2 \to 4$ ($+2$ langkah)
+   - Kotak 3 ke Kotak 4: posisi $4 \to 7$ ($+3$ langkah)
+   Karena banyak langkah selalu bertambah $+1$, maka langkah menuju Kotak 5 adalah $+4$ langkah dari posisi $7$: melewati posisi $8 \to 1 \to 2 \to$ **posisi $3$ (kanan atas)**.
+
+2. **Perpindahan tanda silang ($\times$) pada $4$ petak sisi tengah berlawanan arah jarum jam:**
+   - Tengah bawah (Kotak 1) $\to$ kanan tengah (Kotak 2) $\to$ tengah atas (Kotak 3) $\to$ kiri tengah (Kotak 4) $\to$ **tengah bawah (Kotak 5)**.
+
+3. **Rotasi dan siklus warna panah pada petak pusat:**
+   - Arah panah berputar tetap $90^\circ$ berlawanan arah jarum jam: Utara $\to$ Barat $\to$ Selatan $\to$ Timur $\to$ **Utara**.
+   - Isian warna mengikuti siklus $3$ pola: hitam $\to$ putih $\to$ arsir $\to$ hitam $\to$ **putih**.
+
+Evaluasi pengecoh:
+- Opsi A keliru pada warna panah (hitam, seharusnya putih).
+- Opsi B keliru pada posisi lingkaran hitam (mengulang kiri atas tanpa menambah langkah $+4$).
+- Opsi C keliru pada posisi tanda silang (bergerak ke kanan tengah).
+- Opsi E keliru pada arah rotasi panah (menghadap Selatan).
+
+Jadi, gambar yang paling tepat untuk mengisi Kotak 5 adalah **opsi D**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Serial
+SOAL: Perhatikan barisan empat gambar berurutan (Kotak 1 hingga Kotak 4) berikut untuk menentukan gambar pada Kotak 5:
+
+[GAMBAR: tiu_figural_serial_32.webp]
+
+Sebagai acuan struktur visual pada gambar di atas (setiap kotak memuat satu garis pembagi yang melalui titik pusat, memisahkan kumpulan noktah hitam di satu sisi dan kumpulan noktah putih di sisi lainnya):
+
+- **Kotak 1:** Garis pembagi vertikal, $5$ noktah hitam berada di sisi kiri garis, dan $1$ noktah putih di sisi kanan garis.
+- **Kotak 2:** Garis pembagi diagonal miring kanan (Timur Laut–Barat Daya), $4$ noktah hitam berada di sisi kiri atas garis, dan $3$ noktah putih di sisi kanan bawah garis.
+- **Kotak 3:** Garis pembagi horizontal, $3$ noktah hitam berada di sisi atas garis, dan $5$ noktah putih di sisi bawah garis.
+- **Kotak 4:** Garis pembagi diagonal miring kiri (Tenggara–Barat Laut), $2$ noktah hitam berada di sisi kanan atas garis, dan $7$ noktah putih di sisi kiri bawah garis.
+
+Gambar yang **paling tepat** untuk mengisi Kotak 5 pada serial di atas adalah....
+A: garis pembagi vertikal, $1$ noktah hitam berada di sisi kanan garis, dan $9$ noktah putih di sisi kiri garis
+B: garis pembagi vertikal, $1$ noktah hitam berada di sisi kiri garis, dan $9$ noktah putih di sisi kanan garis
+C: garis pembagi vertikal, $1$ noktah hitam berada di sisi kanan garis, dan $8$ noktah putih di sisi kiri garis
+D: garis pembagi horizontal, $1$ noktah hitam berada di sisi bawah garis, dan $9$ noktah putih di sisi atas garis
+E: garis pembagi vertikal, $2$ noktah hitam berada di sisi kanan garis, dan $9$ noktah putih di sisi kiri garis
+KUNCI: A
+PEMBAHASAN: Analisis tiga perubahan terpadu yang terjadi secara bersamaan dari Kotak 1 hingga Kotak 4:
+
+1. **Rotasi garis pembagi beserta posisi relatif sisi noktah hitam sebesar $45^\circ$ searah jarum jam:**
+   - Kotak 1: garis vertikal, noktah hitam di sisi kiri (arah Barat / $270^\circ$).
+   - Kotak 2: garis miring kanan, noktah hitam di sisi kiri atas (arah Barat Laut / $315^\circ$).
+   - Kotak 3: garis horizontal, noktah hitam di sisi atas (arah Utara / $0^\circ$).
+   - Kotak 4: garis miring kiri, noktah hitam di sisi kanan atas (arah Timur Laut / $45^\circ$).
+   - Kotak 5 ($+45^\circ$ searah jarum jam): garis kembali **vertikal**, sedangkan posisi noktah hitam berpindah ke **sisi kanan garis** (arah Timur / $90^\circ$) dan noktah putih berada di **sisi kiri garis**.
+
+2. **Perubahan jumlah noktah hitam (berkurang tetap $-1$ tiap kotak):**
+$$ 5,\; 4,\; 3,\; 2,\; \mathbf{1} $$
+
+3. **Perubahan jumlah noktah putih (bertambah tetap $+2$ tiap kotak):**
+$$ 1,\; 3,\; 5,\; 7,\; \mathbf{9} $$
+
+Evaluasi pengecoh:
+- Opsi B adalah jebakan utama karena menganggap posisi noktah hitam kembali ke kiri seperti Kotak 1, padahal telah berputar $180^\circ$ ke sisi kanan.
+- Opsi C keliru pada jumlah noktah putih ($8$, seharusnya $9$).
+- Opsi D keliru pada orientasi garis pembagi (horizontal).
+- Opsi E keliru pada jumlah noktah hitam ($2$, seharusnya $1$).
+
+Jadi, gambar yang paling tepat untuk mengisi Kotak 5 adalah **opsi A**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang memiliki satu kotak kosong bertanda $?$ pada baris ke-$3$ kolom ke-$3$:
+
+[GAMBAR: tiu_figural_matriks_33.webp]
+
+Sebagai acuan struktur visual setiap kotak pada matriks di atas:
+
+| | Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: | :---: |
+| **Baris 1** | Lingkaran putih, $1$ bintang di atas | Persegi arsir, $1$ bintang di atas | Segitiga hitam, $2$ bintang di atas |
+| **Baris 2** | Persegi hitam, $1$ bintang di atas | Segitiga putih, $2$ bintang di atas | Lingkaran arsir, $3$ bintang di atas |
+| **Baris 3** | Segitiga arsir, $2$ bintang di atas | Lingkaran hitam, $3$ bintang di atas | $?$ |
+
+Gambar yang **paling tepat** untuk mengisi tanda $?$ pada matriks di atas adalah....
+A: persegi hitam dengan $5$ bintang di atasnya
+B: persegi putih dengan $4$ bintang di atasnya
+C: persegi putih dengan $5$ bintang di atasnya
+D: segitiga putih dengan $5$ bintang di atasnya
+E: persegi arsir dengan $5$ bintang di atasnya
+KUNCI: C
+PEMBAHASAN: Identifikasi tiga aturan simultan yang berlaku konsisten secara horizontal (per baris) maupun vertikal (per kolom):
+
+1. **Distribusi bentuk bangun (aturan variasi lengkap):**
+   Setiap baris dan setiap kolom wajib memuat tepat satu Lingkaran, satu Persegi, dan satu Segitiga. Pada Baris 3 sudah terdapat Segitiga (Kolom 1) dan Lingkaran (Kolom 2); pada Kolom 3 sudah terdapat Segitiga (Baris 1) dan Lingkaran (Baris 2). Maka bentuk pada tanda $?$ wajib berupa **Persegi**.
+
+2. **Distribusi jenis isian/warna bangun (aturan variasi lengkap):**
+   Setiap baris dan setiap kolom wajib memuat tepat satu warna Putih, satu Arsir, dan satu Hitam. Pada Baris 3 sudah terdapat Arsir dan Hitam; pada Kolom 3 sudah terdapat Hitam dan Arsir. Maka warna bangun pada tanda $?$ wajib **Putih**.
+
+3. **Aturan penjumlahan jumlah bintang:**
+   - Secara horizontal ($\text{Kolom 1} + \text{Kolom 2} = \text{Kolom 3}$): Baris 1 ($1 + 1 = 2$), Baris 2 ($1 + 2 = 3$), sehingga Baris 3 menghasilkan $2 + 3 = 5$ bintang.
+   - Verifikasi vertikal ($\text{Baris 1} + \text{Baris 2} = \text{Baris 3}$): Kolom 1 ($1 + 1 = 2$), Kolom 2 ($1 + 2 = 3$), sehingga Kolom 3 juga menghasilkan $2 + 3 = 5$ bintang.
+
+Penggabungan ketiga atribut menghasilkan **persegi putih dengan $5$ bintang di atasnya**.
+
+Jadi, gambar yang paling tepat untuk mengisi tanda $?$ adalah **opsi C**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang menggabungkan pola segmen garis persegi (empat sisi tepi dan dua garis diagonal) serta panah kecil di titik pusat:
+
+[GAMBAR: tiu_figural_matriks_34.webp]
+
+Sebagai acuan struktur visual setiap kotak pada matriks di atas (diagonal `/` menghubungkan kiri bawah–kanan atas, sedangkan diagonal `\` menghubungkan kiri atas–kanan bawah):
+
+| | Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: | :---: |
+| **Baris 1** | Sisi Atas, Kanan, diagonal `/`; panah pusat ke Utara | Sisi Kanan, Bawah, diagonal `/`; panah pusat ke Timur | Sisi Atas, Bawah; panah pusat ke Selatan |
+| **Baris 2** | Sisi Kiri, Bawah, diagonal `\`; panah pusat ke Timur | Sisi Atas, Kiri, diagonal `/`; panah pusat ke Selatan | Sisi Atas, Bawah, diagonal `\`, diagonal `/`; panah pusat ke Barat |
+| **Baris 3** | Sisi Atas, Kanan, Kiri, diagonal `\`; panah pusat ke Selatan | Sisi Atas, Bawah, diagonal `\`, diagonal `/`; panah pusat ke Barat | $?$ |
+
+Gambar yang **paling tepat** untuk mengisi tanda $?$ pada matriks di atas adalah....
+A: sisi Atas, Kanan, Bawah, Kiri, diagonal `/`, dan panah pusat mengarah ke Utara
+B: sisi Kanan, Bawah, Kiri, diagonal `\`, dan panah pusat mengarah ke Utara
+C: sisi Kanan, Bawah, Kiri, diagonal `/`, dan panah pusat mengarah ke Timur
+D: sisi Atas, diagonal `\`, dan panah pusat mengarah ke Utara
+E: sisi Kanan, Bawah, Kiri, diagonal `/`, dan panah pusat mengarah ke Utara
+KUNCI: E
+PEMBAHASAN: Identifikasi dua aturan simultan yang bekerja pada matriks $3 \times 3$ tersebut:
+
+1. **Aturan superposisi hapus-sama (XOR) pada segmen garis di setiap baris:**
+   Saat gambar Kolom 1 dan Kolom 2 ditumpuk menjadi Kolom 3, segmen garis yang muncul di **kedua kolom** akan saling menghilangkan, sedangkan segmen yang hanya muncul di **salah satu kolom** akan dipertahankan.
+   - Verifikasi Baris 1: Sisi Kanan dan diagonal `/` muncul di Kolom 1 dan 2 sehingga hilang, menyisakan sisi Atas dan Bawah.
+   - Verifikasi Baris 2: Sisi Kiri muncul di Kolom 1 dan 2 sehingga hilang, menyisakan sisi Atas, Bawah, diagonal `\`, dan diagonal `/`.
+   - Penerapan pada Baris 3:
+     - Sisi Atas (ada di K1 dan K2) $\to$ hilang.
+     - Sisi Kanan (hanya di K1) $\to$ **tetap ada**.
+     - Sisi Bawah (hanya di K2) $\to$ **tetap ada**.
+     - Sisi Kiri (hanya di K1) $\to$ **tetap ada**.
+     - Diagonal `\` (ada di K1 dan K2) $\to$ hilang.
+     - Diagonal `/` (hanya di K2) $\to$ **tetap ada**.
+
+2. **Rotasi panah kecil di titik pusat ($+90^\circ$ searah jarum jam ke kanan dan ke bawah):**
+   - Baris 1: Utara $\to$ Timur $\to$ Selatan.
+   - Baris 2: Timur $\to$ Selatan $\to$ Barat.
+   - Baris 3: Selatan $\to$ Barat $\to$ **Utara** (konsisten pula dengan Kolom 3: Selatan $\to$ Barat $\to$ **Utara**).
+
+Evaluasi pengecoh:
+- Opsi A keliru karena mempertahankan sisi Atas yang seharusnya saling menghilangkan.
+- Opsi B keliru pada jenis garis diagonal (`\`, seharusnya `/`).
+- Opsi C keliru pada arah panah pusat (Timur, seharusnya Utara).
+- Opsi D keliru karena memakai aturan irisan (hanya mempertahankan garis yang sama), kebalikan dari pola Baris 1 dan Baris 2.
+
+Jadi, gambar yang paling tepat untuk mengisi tanda $?$ adalah **opsi E**.
+===
+KATEGORI: TIU
+SUB_KATEGORI: Figural - Penalaran Matriks
+SOAL: Perhatikan matriks gambar $3 \times 3$ berikut yang setiap kotaknya terdiri atas persegi berkuadran $2 \times 2$ (satu kuadran berarsir hitam, satu simbol geometris di kuadran berseberangan diagonal) disertai sejumlah noktah di luar sisi atas persegi:
+
+[GAMBAR: tiu_figural_matriks_35.webp]
+
+Sebagai acuan struktur visual setiap kotak pada matriks di atas:
+
+| | Kolom 1 | Kolom 2 | Kolom 3 |
+| :---: | :---: | :---: | :---: |
+| **Baris 1** | Arsir kiri atas, Lingkaran di kanan bawah; $2$ noktah putih | Arsir kanan atas, Segitiga di kiri bawah; $4$ noktah hitam | Arsir kanan bawah, Bintang di kiri atas; $3$ noktah putih |
+| **Baris 2** | Arsir kanan atas, Bintang di kiri bawah; $4$ noktah hitam | Arsir kanan bawah, Lingkaran di kiri atas; $3$ noktah putih | Arsir kiri bawah, Segitiga di kanan atas; $2$ noktah hitam |
+| **Baris 3** | Arsir kanan bawah, Segitiga di kiri atas; $3$ noktah putih | Arsir kiri bawah, Bintang di kanan atas; $2$ noktah hitam | $?$ |
+
+Gambar yang **paling tepat** untuk mengisi tanda $?$ pada matriks di atas adalah....
+A: arsir kiri atas, Lingkaran di kanan bawah, dan $4$ noktah hitam di luar sisi atas persegi
+B: arsir kiri atas, Lingkaran di kanan bawah, dan $4$ noktah putih di luar sisi atas persegi
+C: arsir kanan atas, Lingkaran di kiri bawah, dan $4$ noktah putih di luar sisi atas persegi
+D: arsir kiri atas, Lingkaran di kanan bawah, dan $3$ noktah putih di luar sisi atas persegi
+E: arsir kiri atas, Bintang di kanan bawah, dan $4$ noktah putih di luar sisi atas persegi
+KUNCI: B
+PEMBAHASAN: Analisis keempat atribut visual secara terpadu pada setiap baris dan kolom matriks $3 \times 3$:
+
+1. **Posisi kuadran berarsir hitam (bergeser $1$ kuadran searah jarum jam ke kanan dan ke bawah):**
+   - Baris 3 bergerak ke kanan: kanan bawah (K1) $\to$ kiri bawah (K2) $\to$ **kiri atas (K3)**.
+   - Verifikasi Kolom 3 bergerak ke bawah: kanan bawah (B1) $\to$ kiri bawah (B2) $\to$ **kiri atas (B3)**.
+
+2. **Jenis dan posisi simbol geometris (distribusi lengkap di kuadran berseberangan diagonal):**
+   - Setiap baris dan kolom memuat tepat satu Lingkaran, satu Segitiga, dan satu Bintang. Pada Baris 3 sudah ada Segitiga dan Bintang (dan pada Kolom 3 sudah ada Bintang dan Segitiga), sehingga simbol pada tanda $?$ wajib berupa **Lingkaran**.
+   - Posisi simbol selalu berseberangan diagonal dengan kuadran berarsir hitam (kiri atas), sehingga Lingkaran menempati kuadran **kanan bawah**.
+
+3. **Jumlah noktah di luar sisi atas persegi (jumlah tetap $9$ pada setiap baris dan setiap kolom):**
+   - Baris 1: $2 + 4 + 3 = 9$; Baris 2: $4 + 3 + 2 = 9$; Baris 3: $3 + 2 + ? = 9 \implies ? = \mathbf{4}$.
+   - Verifikasi Kolom 3: $3 + 2 + 4 = 9$.
+
+4. **Warna noktah (bergantian berselang-seling di setiap baris dan kolom):**
+   - Baris 3: putih (K1) $\to$ hitam (K2) $\to$ **putih (K3)** (konsisten dengan Kolom 3: putih $\to$ hitam $\to$ **putih**).
+
+Evaluasi pengecoh:
+- Opsi A keliru pada warna noktah (hitam, seharusnya putih).
+- Opsi C keliru pada posisi kuadran arsir dan simbol.
+- Opsi D keliru pada jumlah noktah ($3$, seharusnya $4$).
+- Opsi E keliru pada jenis simbol (Bintang, seharusnya Lingkaran).
+
+Jadi, gambar yang paling tepat untuk mengisi tanda $?$ adalah **opsi B**.
