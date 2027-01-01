@@ -140,14 +140,8 @@
     .rich-figure { margin: 0.75rem 0; }
 
     /* Cetak PDF pembahasan */
-    #print-area { display: none; }
-    @media print {
-      @page { size: A4; margin: 14mm; }
-      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-      body { background: #fff !important; display: block !important; min-height: 0 !important; }
-      body > *:not(#print-area) { display: none !important; }
-      #print-area { display: block; font-size: 11pt; color: #0f172a; }
-      .pr-item { border-top: 1px solid #cbd5e1; padding: 10px 0; }
+      .pr-item { break-after: page; break-inside: avoid; }
+      .pr-item:last-child { break-after: auto; }
       .pr-box { border: 1px solid #bfdbfe; background: #eff6ff; border-radius: 8px; padding: 8px 10px; margin: 8px 0; }
       .pr-opt { border: 1px solid #e2e8f0; border-radius: 6px; padding: 4px 8px; margin: 4px 0; break-inside: avoid; }
       .pr-key { border-color: #10b981; background: #ecfdf5; }
@@ -155,6 +149,19 @@
       .visual-box, .rich-figure, .rich-card, .rich-table tr { break-inside: avoid; }
       .visual-box, .math-block, .rich-table-wrap { overflow: visible; }
       .rich-figure img { max-height: 85mm; }
+      #print-area .pr-item { display: flex; flex-direction: column; }
+      .pr-brand { display: flex; justify-content: flex-end; align-items: center; gap: 5px; font-size: 9.5pt; font-weight: 700; margin-bottom: 6px; }
+      .pr-brand img { width: 14px; height: 14px; }
+      .pr-foot { margin-top: auto; border-top: 1px solid #cbd5e1; padding-top: 6px; text-align: center; font-size: 10pt; font-weight: 700; color: #0b3d91; }
+      #print-area { font-size: 11pt; line-height: 1.5; }
+      #print-area .rich-content { line-height: 1.5; }
+    #print-area { display: none; }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { background: #fff !important; display: block !important; min-height: 0 !important; }
+      body > *:not(#print-area) { display: none !important; }
+      #print-area { display: block; color: #0f172a; }
     }
   </style>
 </head>
@@ -1623,8 +1630,11 @@
     /* =========================================================================
        CETAK PDF PEMBAHASAN
        ========================================================================= */
+    const IG_ICON = 'data:image/png;base64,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';
+    const PRINT_BRAND = `<div class="pr-brand"><span>Soal latihan, try out dan bimbel di</span><img src="${IG_ICON}" alt="Instagram" /><span>bimbel mathri</span></div>`;
+    const PRINT_FOOT = '<div class="pr-foot">pakfahri.my.id/kejartka</div>';
+
     function buildPrintArea() {
-      let lastStim = '';
       const items = paketData.soal.map((q, idx) => {
         const ans = sessionState.jawaban[idx];
         let opsi = '';
@@ -1648,22 +1658,35 @@
           }).join('');
         }
 
-        let stim = '';
-        if (q.stimulus) {
-          stim = q.stimulus === lastStim
-            ? '<p><i>Stimulus sama dengan soal sebelumnya.</i></p>'
-            : `<div class="pr-box rich-content">${renderRichText(q.stimulus)}</div>`;
-        }
-        lastStim = q.stimulus;
+        const stim = q.stimulus ? `<div class="pr-box rich-content">${renderRichText(q.stimulus)}</div>` : '';
 
         const pct = Math.round((lastCalculatedScores.questionScores[idx] || 0) * 100);
-        return `<article class="pr-item"><b>Soal ${q.nomor} • ${getTipeLabel(q.tipe)} • Nilai ${pct}%</b>${stim}<div class="rich-content">${renderRichText(q.soal)}</div>${opsi}<div class="pr-box rich-content"><b>Pembahasan</b><br>${renderRichText(q.pembahasan)}</div></article>`;
+        return `<article class="pr-item">${PRINT_BRAND}<b>Soal ${q.nomor} • ${getTipeLabel(q.tipe)} • Nilai ${pct}%</b>${stim}<div class="rich-content">${renderRichText(q.soal)}</div>${opsi}<div class="pr-box rich-content"><b>Pembahasan</b><br>${renderRichText(q.pembahasan)}</div>${PRINT_FOOT}</article>`;
       });
 
-      $('print-area').innerHTML = `
-        <h1 style="font-size:16pt;font-weight:800">${escapeHtml(paketData.judul)}</h1>
-        <p>${escapeHtml(sessionState.nama)} • ${escapeHtml(sessionState.sekolah)} • Skor ${escapeHtml(String(lastCalculatedScores.skorAkhir).replace('.', ','))} (${escapeHtml(lastCalculatedScores.capaian.label)})</p>
-        ${items.join('')}`;
+      const head = `<h1 style="font-size:13pt;font-weight:800">${escapeHtml(paketData.judul)}</h1>
+        <p style="margin-bottom:6px">${escapeHtml(sessionState.nama)} • ${escapeHtml(sessionState.sekolah)} • Skor ${escapeHtml(String(lastCalculatedScores.skorAkhir).replace('.', ','))} (${escapeHtml(lastCalculatedScores.capaian.label)})</p>`;
+      if (items.length) items[0] = items[0].replace(PRINT_BRAND, PRINT_BRAND + head);
+      $('print-area').innerHTML = items.join('');
+    }
+
+    // Soal yang kepanjangan diperkecil agar tetap muat di satu halaman A4
+    function fitPrintPages() {
+      const area = $('print-area');
+      area.style.cssText = 'display:block;position:absolute;left:-9999px;top:0;width:182mm';
+      const maxHeight = 990; // tinggi isi A4 (px) setelah margin 14 mm
+      area.querySelectorAll('.pr-item').forEach((item) => {
+        item.style.minHeight = '';
+        item.style.zoom = '';
+        let zoom = 1;
+        while (item.getBoundingClientRect().height > maxHeight && zoom > 0.35) {
+          zoom -= 0.05;
+          item.style.zoom = zoom;
+        }
+        // Dorong alamat ke dasar halaman
+        item.style.minHeight = `${Math.floor(maxHeight / zoom)}px`;
+      });
+      area.style.cssText = '';
     }
 
     $('btn-print-pdf').addEventListener('click', async () => {
@@ -1681,6 +1704,7 @@
       await Promise.race([Promise.all(pending), new Promise((done) => setTimeout(done, 5000))]);
       btn.disabled = false;
       btn.textContent = 'Cetak PDF';
+      fitPrintPages();
       window.print();
     });
 
