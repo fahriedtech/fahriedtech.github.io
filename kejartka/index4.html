@@ -3172,22 +3172,7 @@
         return;
       }
       if (!saved || !saved.token || !saved.nama) {
-        // Kembali ke beranda seperti semula; berhenti bila ternyata berputar balik ke halaman ini
-        let looping = false;
-        try {
-          const key = 'kejar_tka_redirect';
-          looping = Date.now() - Number(sessionStorage.getItem(key) || 0) < 5000;
-          sessionStorage.setItem(key, String(Date.now()));
-        } catch {}
-        if (!looping) {
-          window.location.replace(APP_CONFIG.HOME_PAGE_URL);
-        }
-        // Tampilkan tautan manual bila perpindahan tidak terjadi
-        setTimeout(() => {
-          $('loading-spinner-box').classList.add('hidden');
-          $('loading-error-msg').textContent = 'Belum ada sesi ujian. Silakan masuk lewat beranda. Halaman ini harus disimpan di ujian/index.html, bukan menggantikan beranda.';
-          $('loading-error-box').classList.remove('hidden');
-        }, looping ? 0 : 2500);
+        window.location.replace(APP_CONFIG.HOME_PAGE_URL);
         return;
       }
 
