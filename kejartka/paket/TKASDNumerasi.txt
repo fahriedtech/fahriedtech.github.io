@@ -70,10 +70,10 @@ STIMULUS: @SAMA
 SOAL:
 Rani membawa uang sebesar Rp35.000,00 untuk membeli $4$ buku tulis dan $4$ pensil 2B di Toko Alat Tulis Cerdas. Sisa uang Rani setelah membayar belanjaan tersebut adalah ....
 A: Rp7.000,00
-B: Rp9.000,00
+B: Rp19.000,00
 C: Rp11.000,00
-D: Rp19.000,00
-KUNCI: B
+D: Rp9.000,00
+KUNCI: D
 PEMBAHASAN:
 Harga $4$ buku tulis (dengan potongan promo) $= (4 \times \text{Rp4.500,00}) - \text{Rp2.000,00} = \text{Rp16.000,00}$.
 Harga $4$ pensil 2B $= 4 \times \text{Rp2.500,00} = \text{Rp10.000,00}$.
@@ -123,11 +123,11 @@ Perhatikan bagian yang diarsir pada gambar lingkaran berikut!
 [PECAHAN: 3/8 | lingkaran]
 
 Pecahan yang senilai dengan bagian yang diarsir pada gambar tersebut adalah ....
-A: $\frac{6}{14}$
-B: $\frac{9}{24}$
+A: $\frac{9}{24}$
+B: $\frac{6}{14}$
 C: $\frac{12}{28}$
 D: $\frac{15}{32}$
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Bagian yang diarsir menyatakan pecahan $\frac{3}{8}$.
 Jika pembilang dan penyebut dikalikan $3$, diperoleh $\frac{3 \times 3}{8 \times 3} = \frac{9}{24}$.
@@ -199,10 +199,10 @@ STIMULUS: @SAMA
 SOAL:
 Jika Sinta ingin membuat $2\frac{1}{2}$ loyang bolu kukus menggunakan resep tersebut, total susu cair yang diperlukan adalah ....
 A: $0,50\text{ liter}$
-B: $0,625\text{ liter}$
+B: $1,25\text{ liter}$
 C: $0,75\text{ liter}$
-D: $1,25\text{ liter}$
-KUNCI: B
+D: $0,625\text{ liter}$
+KUNCI: D
 PEMBAHASAN:
 Takaran susu cair untuk $1$ loyang adalah $0,25\text{ liter}$.
 Untuk $2\frac{1}{2} = 2,5$ loyang, susu cair yang diperlukan $= 2,5 \times 0,25 = 0,625\text{ liter}$.
@@ -336,11 +336,11 @@ LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
 Ke dalam akuarium tersebut yang mula-mula berisi air setinggi $30\text{ cm}$ dimasukkan beberapa batu hias sehingga ketinggian air naik menjadi $34\text{ cm}$. Volume seluruh batu hias yang dimasukkan adalah ....
-A: $2.400\text{ cm}^3$
+A: $9.600\text{ cm}^3$
 B: $4.800\text{ cm}^3$
-C: $9.600\text{ cm}^3$
+C: $2.400\text{ cm}^3$
 D: $12.000\text{ cm}^3$
-KUNCI: C
+KUNCI: A
 PEMBAHASAN:
 Volume batu hias sama dengan volume kenaikan air di dalam akuarium.
 Kenaikan tinggi air $= 34\text{ cm} - 30\text{ cm} = 4\text{ cm}$.
@@ -353,10 +353,10 @@ LEVEL: Pemahaman
 SOAL:
 Sebuah kotak kado berbentuk kubus memiliki luas permukaan $384\text{ cm}^2$. Panjang rusuk kotak kado tersebut adalah ....
 A: $6\text{ cm}$
-B: $8\text{ cm}$
+B: $16\text{ cm}$
 C: $12\text{ cm}$
-D: $16\text{ cm}$
-KUNCI: B
+D: $8\text{ cm}$
+KUNCI: D
 PEMBAHASAN:
 Luas permukaan kubus $= 6 \times s^2 = 384\text{ cm}^2$.
 $s^2 = 384 \div 6 = 64$, sehingga panjang rusuk $s = \sqrt{64} = 8\text{ cm}$.
@@ -457,11 +457,11 @@ LEVEL: Penerapan
 STIMULUS: @SAMA
 SOAL:
 Kecepatan rata-rata kereta api tersebut dari Stasiun Gambir hingga tiba di Stasiun Solo Balapan (termasuk waktu berhenti di stasiun transit) adalah ....
-A: $75\text{ km/jam}$
-B: $80\text{ km/jam}$
+A: $80\text{ km/jam}$
+B: $75\text{ km/jam}$
 C: $85\text{ km/jam}$
 D: $90\text{ km/jam}$
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Total waktu tempuh dari pukul $09.15$ hingga pukul $16.45$ adalah $7\text{ jam } 30\text{ menit} = 7,5\text{ jam}$.
 Kecepatan rata-rata $= \frac{\text{jarak}}{\text{waktu}} = \frac{600\text{ km}}{7,5\text{ jam}} = 80\text{ km/jam}$.
@@ -494,10 +494,10 @@ Petugas perpustakaan SD Harapan mencatat banyak siswa yang berkunjung selama lim
 SOAL:
 Jumlah seluruh siswa yang berkunjung ke perpustakaan dari hari Senin sampai Jumat adalah ....
 A: $240$ orang
-B: $250$ orang
+B: $260$ orang
 C: $255$ orang
-D: $260$ orang
-KUNCI: B
+D: $250$ orang
+KUNCI: D
 PEMBAHASAN:
 Jumlah pengunjung $= 42 + 38 + 55 + 47 + 68 = 250$ orang.
 ===
