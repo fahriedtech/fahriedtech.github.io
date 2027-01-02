@@ -9,7 +9,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Sungai Kali Brantas Hilir dulunya menjadi sumber air bersih bagi ribuan warga. Namun, selama lima tahun terakhir, tim peneliti lingkungan menemukan peningkatan drastis partikel mikroplastik pada sedimen sungai tersebut. Mikroplastik berukuran kurang dari $5\text{ mm}$ ini tidak berasal dari pembuangan limbah pabrik besar semata, melainkan sebagian besar terbentuk dari fragmentasi sampah plastik rumah tangga yang terpapar sinar ultraviolet dan arus air terus-menerus.
 
@@ -30,9 +30,9 @@ Grafik menunjukkan kemasan saset ($420\text{ kg}$) dan kantong kresek ($310\text
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pemerintah kota berencana meluncurkan kebijakan untuk menekan pencemaran mikroplastik di Sungai Kali Brantas Hilir. Pilih semua rekomendasi kebijakan yang paling selaras dengan data pada stimulus tersebut!
@@ -48,7 +48,7 @@ TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
 SOAL:
@@ -64,7 +64,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Angin barat menggoyang pelita di buritan perahu kayu milik Kakek Hasan. Di dalam lambung perahu yang telah disulap menjadi rak buku itu, Raka duduk memandangi amplop surat beasiswa pembinaan olimpiade sains di kota kabupaten. Pelatihan itu berlangsung selama tiga bulan penuh, tepat saat musim ombak tenang ketika anak-anak pulau tetangga paling ramai menunggu kedatangan Perahu Baca.
 
@@ -83,9 +83,9 @@ Raka dihadapkan pada dua hal penting yang datang bersamaan: beasiswa pembinaan o
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pilih semua pernyataan yang secara akurat menggambarkan teknik pengarang dalam membangun suasana dan watak tokoh pada kutipan cerpen tersebut!
@@ -95,29 +95,29 @@ C: Pengarang memakai citra lampu mercusuar yang berkedip lambat sebagai simbol k
 D: Pengarang menyampaikan watak Raka yang peka melalui caranya membaca tanda-tanda kelelahan di balik ucapan tenang kakeknya
 KUNCI: A, C, D
 PEMBAHASAN:
-Opsi A, C, dan D tepat menganalisis teknik penceritaan (show, don't tell dan simbolisme). Opsi B keliru karena sudut buku yang melengkung justru menandakan buku tersebut sangat sering dibaca anak-anak pulau.
+Opsi A, C, dan D tepat menganalisis teknik penceritaan (*show, don't tell* dan simbolisme). Opsi B keliru karena sudut buku yang melengkung justru menandakan buku tersebut sangat sering dibaca anak-anak pulau.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Pemahaman Inferensial
+ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Tekstual
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 STIMULUS: @SAMA
 SOAL:
-Tentukan kesesuaian setiap simpulan tersirat berikut dengan isi kutipan cerpen!
-P1: Kakek Hasan sebenarnya menyadari bahwa kesehatannya menurun, tetapi ia tidak ingin menjadi penghalang cita-cita Raka.
-P2: Musim ombak tenang merupakan waktu yang paling tidak menguntungkan untuk mengoperasikan Perahu Baca ke pulau tetangga.
-P3: Raka sudah memutuskan secara final untuk menolak beasiswa olimpiade sains sebelum kakeknya selesai berbicara.
-KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Tidak Sesuai
+Tentukan kesesuaian setiap pernyataan berikut dengan informasi tersurat dalam kutipan cerpen!
+P1: Pelatihan pembinaan olimpiade sains di kota kabupaten berlangsung selama tiga bulan penuh.
+P2: Musim ombak tenang merupakan waktu ketika anak-anak pulau tetangga paling ramai menunggu kedatangan Perahu Baca.
+P3: Saat berbicara dengan Raka, Kakek Hasan sedang memperbaiki mesin perahu yang rusak.
+KUNCI: P1=Sesuai, P2=Sesuai, P3=Tidak Sesuai
 PEMBAHASAN:
-P1 Sesuai karena Kakek menyembunyikan nyeri bahunya dan tetap menyuruh Raka pergi. P2 Tidak Sesuai karena musim ombak tenang justru saat anak-anak paling ramai menunggu Perahu Baca. P3 Tidak Sesuai karena di akhir kutipan Raka masih berada dalam kebimbangan ("menunggu keputusan yang tak mudah diucapkan").
+P1 Sesuai karena disebutkan secara eksplisit pada paragraf pertama ("berlangsung selama tiga bulan penuh"). P2 Sesuai sesuai kalimat terakhir paragraf pertama. P3 Tidak Sesuai karena Kakek Hasan sedang menambal layar yang robek, bukan memperbaiki mesin perahu.
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 [KARTU: Kebijakan Kantin Bebas Kemasan Sekali Pakai - SMP Harapan Bangsa]
 Mulai 1 Agustus 2026, seluruh warga sekolah wajib menerapkan aturan berikut:
@@ -139,9 +139,9 @@ Aturan nomor 1 menyatakan uang jaminan Rp5.000,00 dikembalikan utuh apabila wada
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Valid | Tidak Valid
 STIMULUS: @SAMA
 SOAL:
@@ -157,7 +157,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Mengapa pihak sekolah menggabungkan skema uang jaminan (aturan 1) dengan skema cap hijau (aturan 2) dalam kebijakan tersebut?
@@ -173,7 +173,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 **Elegi Kota yang Tak Pernah Tidur**
 
@@ -203,9 +203,9 @@ PEMBAHASAN:
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pilih semua pernyataan yang tepat mengenai gaya bahasa dan kritik sosial dalam puisi tersebut!
@@ -219,9 +219,9 @@ Opsi A tepat (malam dipersonifikasikan "menyembunyikan gelapnya"). Opsi B tepat 
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Jika puisi tersebut hendak diadaptasi menjadi poster kampanye sosial bagi remaja SMP, pesan utama yang paling setia pada keseluruhan isi puisi adalah ....
@@ -237,7 +237,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Fenomena *Urban Heat Island* (UHI) atau Pulau Bahang Perkotaan terjadi ketika wilayah pusat kota memiliki suhu udara jauh lebih tinggi dibandingkan wilayah pinggiran atau pedesaan di sekitarnya. Penyebab utamanya adalah dominasi permukaan kedap air berbahan aspal dan beton yang menyerap radiasi matahari pada siang hari, lalu melepaskannya perlahan sebagai panas pada malam hari. Minimnya tajuk pohon juga mengurangi proses evapotranspirasi yang sejatinya berfungsi mendinginkan udara secara alami.
 
@@ -260,7 +260,7 @@ TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 LABEL_KOLOM: Fakta | Opini
 STIMULUS: @SAMA
 SOAL:
@@ -274,9 +274,9 @@ P1 adalah Fakta yang terbaca langsung pada grafik ($37^\circ\text{C}$ pada pukul
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Mengapa selisih suhu antara pusat kota dan taman kota justru melebar pada pukul 18.00 ($4^\circ\text{C}$) dibandingkan pukul 15.00 ($3,5^\circ\text{C}$), dan langkah mitigasi apa yang tepat berdasarkan teks? Pilih semua jawaban yang benar!
@@ -292,7 +292,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 *(Ruang redaksi majalah dinding SMP Cendekia. Pukul 14.30. Dimas meletakkan draf artikel dengan judul tercetak tebal di atas meja Nadira.)*
 
@@ -319,9 +319,9 @@ Dalam konteks dialog, isu sudah ramai di grup obrolan tanpa bukti kuat. Jika mad
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Berdasarkan kutipan drama tersebut, pilih semua prinsip etika jurnalistik yang diperjuangkan oleh tokoh Nadira!
@@ -335,25 +335,25 @@ Nadira menekankan konfirmasi ke pengelola koperasi dan UKS (A, D) serta menolak 
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Pemahaman Inferensial
+ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Tekstual
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 STIMULUS: @SAMA
 SOAL:
-Tentukan kesesuaian setiap analisis karakter dan petunjuk lakuan (*kramagung*) berikut terhadap kutipan drama tersebut!
-P1: Petunjuk lakuan *"bahunya perlahan turun"* menggambarkan perubahan sikap Dimas dari antusiasme yang tergesa menjadi kesadaran reflektif.
-P2: Nadira menolak total topik keamanan air minum di sekolah karena ia takut ditegur oleh pengelola koperasi.
-P3: Cara Nadira menegur Dimas bersifat konstruktif karena ia tetap memberi solusi tindak lanjut peliputan, bukan sekadar membuang tulisan Dimas.
-KUNCI: P1=Sesuai, P2=Tidak Sesuai, P3=Sesuai
+Tentukan kesesuaian setiap pernyataan berikut dengan informasi tersurat dalam kutipan drama tersebut!
+P1: Dimas mendengar isu bau aneh pada air galon koperasi dari dua siswa kelas delapan.
+P2: Nadira berencana menunda penerbitan artikel selama dua hari untuk mewawancarai pembina koperasi dan menanyakan hasil pemantauan UKS.
+P3: Pengelola koperasi sudah memberikan klarifikasi resmi kepada Dimas sebelum draf artikel diserahkan kepada Nadira.
+KUNCI: P1=Sesuai, P2=Sesuai, P3=Tidak Sesuai
 PEMBAHASAN:
-P1 Sesuai karena gestur bahu turun menandakan ketegangan/ambisi sesaat Dimas mereda setelah mendengar argumen Nadira. P2 Tidak Sesuai karena Nadira tetap ingin meliput topik itu secara benar setelah verifikasi. P3 Sesuai karena Nadira berkata "Bukan ditarik untuk dibuang" dan merancang wawancara bersama.
+P1 Sesuai karena Dimas menyatakan langsung "Tadi aku dengar dari dua anak kelas delapan". P2 Sesuai sesuai ucapan terakhir Nadira ("Kita tunda terbit dua hari... wawancara pembina koperasi... tanya hasil pemantauan UKS"). P3 Tidak Sesuai karena Dimas mengaku belum sempat mengonfirmasi ke pengelola koperasi.
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Pernahkah kamu merasa bahwa seluruh pengguna media sosial memiliki pendapat yang sama persis denganmu tentang suatu isu? Fenomena ini dikenal sebagai *echo chamber* atau ruang gema. Algoritma platform digital dirancang untuk mempertahankan durasi layar pengguna selama mungkin. Caranya adalah dengan terus menyodorkan konten yang selaras dengan riwayat klik, tanda suka, dan komentar pengguna sebelumnya.
 
@@ -376,9 +376,9 @@ Paragraf 1 menjelaskan algoritma menyodorkan konten sesuai riwayat klik/suka/kom
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Rafi menemukan video pendek di berandanya yang mengklaim bahwa "tugas rumah di seluruh dunia telah resmi dilarang mulai tahun ini". Video itu sudah disukai ribuan akun dan komentarnya seragam mendukung klaim tersebut. Jika Rafi menerapkan panduan pada kartu stimulus, tindakan apa saja yang paling tepat ia lakukan?
@@ -392,25 +392,25 @@ Opsi B dan D mencerminkan langkah "Bandingkan Sumber" dan pemeriksaan konteks ut
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Mengapa penulis menyertakan kartu *"3 Langkah Keluar dari Ruang Gema Digital"* setelah dua paragraf penjelasan teoretis?
-A: Untuk memberi pembaca panduan praktis dan aplikatif agar tidak sekadar memahami konsep ruang gema, tetapi mampu mengatasinya dalam keseharian
-B: Untuk membantah pendapat pada paragraf pertama bahwa algoritma memengaruhi tampilan beranda pengguna
-C: Untuk menggantikan seluruh penjelasan tentang cara kerja algoritma karena terlalu sulit dipahami remaja
+A: Untuk membantah pendapat pada paragraf pertama bahwa algoritma memengaruhi tampilan beranda pengguna
+B: Untuk menggantikan seluruh penjelasan tentang cara kerja algoritma karena terlalu sulit dipahami remaja
+C: Untuk memberi pembaca panduan praktis dan aplikatif agar tidak sekadar memahami konsep ruang gema, tetapi mampu mengatasinya dalam keseharian
 D: Untuk mempromosikan platform media sosial tertentu yang bebas dari algoritma rekomendasi
-KUNCI: A
+KUNCI: C
 PEMBAHASAN:
-Struktur teks bergerak dari pengenalan masalah dan mekanisme (paragraf 1-2) menuju solusi konkret yang mudah dipindai dan dipraktikkan pembaca melalui format kartu (opsi A).
+Struktur teks bergerak dari pengenalan masalah dan mekanisme (paragraf 1-2) menuju solusi konkret yang mudah dipindai dan dipraktikkan pembaca melalui format kartu (opsi C).
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Di tepi persawahan yang kian sempit terimpit kompleks pergudangan, sekelompok burung manyar kehilangan pohon palem tempat mereka biasa menggantungkan sarang. Para manyar muda segera menemukan tempat baru: palang besi menara sutet yang menjulang tinggi di pinggir jalan tol.
 
@@ -431,9 +431,9 @@ Menara besi melambangkan solusi instan yang tampak aman dari bahaya lama (ular),
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Mendukung | Tidak Mendukung
 STIMULUS: @SAMA
 SOAL:
@@ -447,9 +447,9 @@ P1 Mendukung (Kiko hanya memikirkan ular pohon, lupa petir dan petugas). P2 Tida
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Jika cerita tersebut dilanjutkan menjadi paragraf penutup yang efektif untuk memperkuat amanat cerita tanpa terkesan menggurui secara berlebihan, peristiwa manakah yang paling tepat dipilih pengarang?
@@ -465,7 +465,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 **Teks A (Kajian Biologis):**
 Menurut penelitian kronobiologi remaja, hormon melatonin—yang memicu rasa kantuk—pada usia 12 hingga 18 tahun secara alami baru dilepaskan otak sekitar pukul 22.30 hingga 23.00 malam. Akibatnya, remaja membutuhkan durasi tidur $8\text{--}10\text{ jam}$ dan baru mencapai kesiapan kognitif optimal setelah pukul 07.30 pagi. Memulai jam pelajaran pertama pukul 06.30 terbukti menurunkan daya ingat jangka pendek dan meningkatkan risiko kecelakaan lalu lintas pada pelajar yang berangkat tergesa-gesa.
@@ -488,7 +488,7 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS: @SAMA
 SOAL:
 Berdasarkan data pada Teks B dan grafik lingkaran (total 200 siswa), pilih semua pernyataan kuantitatif yang benar!
@@ -502,9 +502,9 @@ Dari 200 siswa: Bermain gim/medsos $= 45\% \times 200 = 90$ siswa (A benar). Tug
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 STIMULUS: @SAMA
 SOAL:
@@ -520,7 +520,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Sepuluh menit sebelum aba-aba panggilan lomba lari 800 meter tingkat kabupaten, Lintang menemukan Bagas duduk membungkuk di bangku kayu belakang tribun. Sol kanan sepatu lari milik Bagas menganga lebar hampir separuh telapak. Bagas mencoba mengikatnya dengan tali rafia yang baru ia temukan di dekat tenda panitia, tetapi jemarinya gemetar menahan malu dan panik.
 
@@ -543,9 +543,9 @@ Lintang menolak godaan menang mudah karena ia menghargai kerja keras Bagas dan m
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pilih semua pernyataan yang mencerminkan kualitas watak dan nilai moral yang tergambar dalam kutipan cerpen tersebut!
@@ -561,7 +561,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Dampak psikologis yang paling mungkin dialami Bagas setelah mendengar ucapan terakhir Lintang adalah ....
