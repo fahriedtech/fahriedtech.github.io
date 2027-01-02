@@ -9,16 +9,16 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Langit di atas dermaga kayu Desa Karangwangi memerah seperti bara yang hendak padam. Di ujung titian yang lapuk, Ardi memandangi perahu layar ayahnya yang terikat erat pada tonggak besi. Sejak tiga hari lalu, bendera hitam bergambar gelombang putih berkibar di menara syahbandar, pertanda angin barat sedang mengamuk di tengah selat. Ayah Ardi duduk di beranda gubuk sambil menganyam jaring yang robek. Sesekali, ia menatap kalender dinding yang lingkar merahnya jatuh pada lusa—hari pembayaran uang pangkal sekolah Ardi di kota kabupaten. Ardi melangkah mendekat, lalu menyelipkan sebuah amplop cokelat berisi tabungannya dari hasil membantu juragan es ke saku kemeja ayahnya yang tergantung di dinding, tanpa sepatah kata pun.
 SOAL:
 Makna simbolis dari pengibaran "bendera hitam bergambar gelombang putih" dalam kutipan cerita tersebut adalah ....
 A: tanda bahwa seluruh nelayan harus segera pulang dari melaut karena hari sudah malam
-B: peringatan bahaya cuaca buruk di laut yang melarang nelayan berlayar sementara waktu
-C: simbol perayaan adat desa menjelang dimulainya musim panen ikan di selat
+B: simbol perayaan adat desa menjelang dimulainya musim panen ikan di selat
+C: peringatan bahaya cuaca buruk di laut yang melarang nelayan berlayar sementara waktu
 D: penanda bahwa pelabuhan ditutup permanen karena kerusakan dermaga kayu
-KUNCI: B
+KUNCI: C
 PEMBAHASAN:
 Dalam teks disebutkan bendera itu adalah "pertanda angin barat sedang mengamuk di tengah selat" sehingga perahu ayah Ardi "terikat erat pada tonggak besi". Ini menyimbolkan peringatan larangan berlayar akibat cuaca buruk.
 ===
@@ -26,9 +26,8 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
-STIMULUS:
-@SAMA
+LEVEL: Inferensial
+STIMULUS: @SAMA
 SOAL:
 Berdasarkan tindakan dan situasi tokoh dalam cerita, pilihlah semua simpulan yang tepat mengenai watak Ardi!
 A: Peka terhadap kesulitan ekonomi yang sedang dihadapi orang tuanya.
@@ -41,12 +40,11 @@ Ardi menyadari kekhawatiran ayahnya menatap tanggal pembayaran sekolah saat tida
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Sesuai | Tidak Sesuai
-STIMULUS:
-@SAMA
+STIMULUS: @SAMA
 SOAL:
 Evaluasilah kesesuaian unsur intrinsik dan pesan cerita tersebut berdasarkan pernyataan berikut!
 P1: Latar waktu cerita terjadi pada sore hari menjelang malam, ditunjukkan oleh ungkapan langit yang memerah seperti bara hendak padam.
@@ -62,7 +60,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 [KARTU: Mengenal Ekosistem Padang Lamun]
 Padang lamun (*seagrass bed*) sering kali dikira sama dengan rumput laut (*seaweed*), padahal keduanya sangat berbeda. Lamun adalah tumbuhan berbunga sejati yang hidup terendam di perairan laut dangkal, memiliki akar, rimpang, batang, daun, serta mampu menghasilkan bunga dan biji. Sebaliknya, rumput laut termasuk kelompok alga yang tidak memiliki akar maupun pembuluh sejati.
@@ -83,27 +81,25 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
-STIMULUS:
-@SAMA
+LEVEL: Inferensial
+STIMULUS: @SAMA
 SOAL:
 Apabila luas padang lamun di suatu pesisir menyusut drastis akibat pengerukan pasir laut, dampak berantai yang paling mungkin terjadi pada ekosistem sekitarnya adalah ....
 A: populasi terumbu karang di sekitarnya meningkat pesat karena sinar matahari lebih mudah menembus air
-B: sedimen dasar laut menjadi terlepas sehingga air menjadi keruh dan terumbu karang terancam rusak
-C: fungsi penyerapan karbon diambil alih sepenuhnya oleh rumput laut dengan kapasitas dua kali lipat
-D: garis pantai menjadi lebih stabil karena tidak ada lagi rimpang yang menahan arus gelombang laut
-KUNCI: B
+B: fungsi penyerapan karbon diambil alih sepenuhnya oleh rumput laut dengan kapasitas dua kali lipat
+C: garis pantai menjadi lebih stabil karena tidak ada lagi rimpang yang menahan arus gelombang laut
+D: sedimen dasar laut menjadi terlepas sehingga air menjadi keruh dan terumbu karang terancam rusak
+KUNCI: D
 PEMBAHASAN:
 Teks menjelaskan bahwa rimpang lamun mengikat sedimen dan menjaga kejernihan air bagi terumbu karang. Jika lamun rusak, sedimen terlepas, air menjadi keruh, dan terumbu karang ikut terganggu.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Valid | Tidak Valid
-STIMULUS:
-@SAMA
+STIMULUS: @SAMA
 SOAL:
 Tentukan validitas setiap simpulan berikut berdasarkan isi teks "Mengenal Ekosistem Padang Lamun"!
 P1: Istilah "paru-paru biru" digunakan penulis untuk menggambarkan kemampuan padang lamun menyerap karbon dalam jumlah sangat besar di wilayah perairan.
@@ -119,26 +115,25 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 "Lihat, Din! Jam tangan pintar milik Rendra tertinggal di bangku taman sekolah," bisik Bagas sambil memungut benda berkilau itu. Dinda menoleh ke sekeliling lapangan yang mulai sepi karena bel pulang sudah berbunyi lima belas menit lalu. "Wah, bagus sekali! Kalau kita simpan sehari saja untuk dicoba, Rendra pasti tidak akan tahu," ucap Bagas dengan mata berbinar. Dinda terdiam sejenak, menatap wajah sahabatnya yang tampak begitu menginginkan jam itu. "Gas, ingatkah kamu saat uang tabungan karyawisatamu hilang bulan lalu? Rasanya gelisah sekali, bukan? Sekarang bayangkan perasaan Rendra di rumah," ujar Dinda pelan namun tegas. Bagas menunduk, jari-jarinya mengendurkan genggaman pada tali jam tersebut, lalu mengangguk pelan. "Ayo kita serahkan ke ruang piket guru sekarang."
 SOAL:
 Strategi komunikasi yang digunakan Dinda untuk mengubah keputusan Bagas dalam kutipan cerita tersebut adalah ....
-A: mengancam akan melaporkan perbuatan Bagas kepada kepala sekolah jika tidak dikembalikan
-B: mengajak Bagas berempati dengan mengaitkan situasi Rendra pada pengalaman pahit Bagas sendiri
+A: mengajak Bagas berempati dengan mengaitkan situasi Rendra pada pengalaman pahit Bagas sendiri
+B: mengancam akan melaporkan perbuatan Bagas kepada kepala sekolah jika tidak dikembalikan
 C: menjanjikan akan membelikan jam tangan pintar yang serupa untuk Bagas pada akhir bulan
 D: menyalahkan Rendra karena ceroboh meninggalkan barang berharga di tempat umum
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Dinda tidak memarahi atau mengancam, melainkan mengingatkan Bagas pada perasaannya sendiri saat kehilangan uang tabungan bulan lalu agar Bagas bisa merasakan kegelisahan Rendra (empati).
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
-STIMULUS:
-@SAMA
+LEVEL: Evaluasi
+STIMULUS: @SAMA
 SOAL:
 Pilihlah semua pernyataan yang tepat untuk menilai perilaku tokoh dalam cerita tersebut!
 A: Bagas sempat tergoda oleh rasa ingin tahu, tetapi masih memiliki hati nurani untuk memperbaiki niatnya.
@@ -153,7 +148,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Perhatikan grafik hasil survei penggunaan plastik sekali pakai di lingkungan SD Cendekia sebelum dan sesudah penerapan program "Sekolah Tanpa Plastik" selama satu semester berikut!
 
@@ -163,10 +158,10 @@ Program "Sekolah Tanpa Plastik" dilakukan melalui tiga tahapan: sosialisasi memb
 SOAL:
 Berdasarkan integrasi data grafik dan teks penjelasan, penurunan berat sampah plastik harian paling tajam terjadi pada periode ....
 A: Bulan 1 ke Bulan 2 saat tahap sosialisasi botol minum pribadi baru dimulai
-B: Bulan 2 ke Bulan 3 saat diberlakukannya kewajiban wadah makan guna ulang di kantin
-C: Bulan 3 ke Bulan 4 saat mulai diterapkannya sanksi denda kebersihan kelas
+B: Bulan 3 ke Bulan 4 saat mulai diterapkannya sanksi denda kebersihan kelas
+C: Bulan 2 ke Bulan 3 saat diberlakukannya kewajiban wadah makan guna ulang di kantin
 D: Bulan 4 ke Bulan 5 saat program sudah berjalan selama satu semester penuh
-KUNCI: B
+KUNCI: C
 PEMBAHASAN:
 Hitung selisih penurunan tiap periode:
 - Bulan 1 ke 2: $48 - 42 = 6\text{ kg}$.
@@ -178,9 +173,8 @@ TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
-STIMULUS:
-@SAMA
+LEVEL: Inferensial
+STIMULUS: @SAMA
 SOAL:
 Berdasarkan gabungan informasi pada grafik dan teks tersebut, tentukan kesesuaian setiap simpulan berikut!
 P1: Kebijakan kewajiban penggunaan wadah makan guna ulang di kantin memberikan dampak pengurangan sampah plastik yang lebih besar daripada tahap sosialisasi awal.
@@ -194,9 +188,9 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Pemahaman Inferensial
+ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Tekstual
 STIMULUS:
 Di sebuah lereng bukit yang gersang, hiduplah sebatang pohon beringin tua yang akarnya menjalar jauh ke dalam perut bumi dan sebatang bambu muda yang tumbuh tepat di tepi tebing. Ketika musim kemarau panjang tiba, dedaunan beringin mulai menguning dan berguguran demi menghemat cadangan air di batangnya. Melihat hal itu, bambu muda mencemooh, "Lihatlah dirimu, Beringin! Tubuhmu begitu besar, tetapi daunmu rontok tak bersisa. Lihat aku, tetap hijau dan lentur diterpa angin!" Beringin tua hanya tersenyum bijak tanpa membalas ejekan itu. Beberapa pekan kemudian, badai angin puting beliung disertai hujan deras melanda bukit tersebut. Bambu muda yang akarnya dangkal di tepi tebing tercabut dan terguling ke jurang, sementara beringin tua berdiri kokoh menahan gempuran angin berkat akar tunjangnya yang mencengkeram batu karang.
 SOAL:
@@ -211,11 +205,10 @@ Pada kalimat kedua dijelaskan secara tersurat bahwa dedaunan beringin berguguran
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
-STIMULUS:
-@SAMA
+LEVEL: Evaluasi
+STIMULUS: @SAMA
 SOAL:
 Peribahasa yang paling tepat untuk menggambarkan nasib tokoh bambu muda dalam fabel tersebut adalah ....
 A: air beriak tanda tak dalam
@@ -230,7 +223,7 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 [KARTU: Mengapa Burung Bermigrasi Menggunakan Formasi Huruf V?]
 Setiap pergantian musim, ribuan burung seperti angsa liar dan pelikan terbang menempuh jarak ribuan kilometer dalam formasi menyerupai huruf V. Penelitian aerodinamika menunjukkan bahwa susunan ini bukan sekadar kebetulan, melainkan strategi efisiensi energi yang luar biasa.
@@ -254,16 +247,15 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
-STIMULUS:
-@SAMA
+LEVEL: Inferensial
+STIMULUS: @SAMA
 SOAL:
 Nilai sosial yang dapat diteladani manusia dari perilaku kawanan burung dalam bacaan tersebut adalah ....
-A: persaingan ketat untuk memperebutkan posisi pemimpin kelompok
-B: kerja sama dan berbagi tanggung jawab demi mencapai tujuan bersama
+A: kerja sama dan berbagi tanggung jawab demi mencapai tujuan bersama
+B: persaingan ketat untuk memperebutkan posisi pemimpin kelompok
 C: ketergantungan penuh anggota kelompok kepada satu pemimpin tunggal
 D: kemampuan beradaptasi dengan mengubah bentuk tubuh saat cuaca ekstrem
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Kawanan burung saling membantu meringankan beban energi dan bergantian menjadi pemimpin yang paling lelah. Ini mencerminkan nilai kerja sama dan berbagi tanggung jawab.
 ===
@@ -271,27 +263,26 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
-Nenek Sarti menyimpan sebuah kotak kaleng biskuit tua di dalam lemari jati kamarnya. Setiap Minggu pagi, ia selalu mengeluarkan kotak itu, mengusap tutupnya yang berkarat dengan ujung kebaya, lalu menata puluhan lembar kartu pos lusuh di atas meja. Kartu-kartu itu bergambar menara jam di London, kanal air di Venesia, hingga gunung bersalju di Swiss—semuanya dikirim oleh paman Lintang yang bekerja sebagai pelaut kapal kargo. "Suatu saat nanti, kalau kamu sudah besar dan rajin belajar, kamu tidak hanya melihat gambar ini di atas kertas, tapi menginjakkan kaki langsung di sana," ujar Nenek sambil menyodorkan sebutir permen jahe kepada Lintang. Lintang menatap tulisan tangan ayahnya di balik kartu pos paling baru yang bertanggal dua minggu lalu, lalu memeluk neneknya erat-erat.
+Nenek Sarti menyimpan sebuah kotak kaleng biskuit tua di dalam lemari jati kamarnya. Setiap Minggu pagi, ia selalu mengeluarkan kotak itu, mengusap tutupnya yang berkarat dengan ujung kebaya, lalu menata puluhan lembar kartu pos lusuh di atas meja. Kartu-kartu itu bergambar menara jam di London, kanal air di Venesia, hingga gunung bersalju di Swiss—semuanya dikirim oleh ayah Lintang yang bekerja sebagai pelaut kapal kargo. "Suatu saat nanti, kalau kamu sudah besar dan rajin belajar, kamu tidak hanya melihat gambar ini di atas kertas, tapi menginjakkan kaki langsung di sana," ujar Nenek sambil menyodorkan sebutir permen jahe kepada Lintang. Lintang menatap tulisan tangan ayahnya di balik kartu pos paling baru yang bertanggal dua minggu lalu, lalu memeluk neneknya erat-erat.
 SOAL:
 Hubungan kekerabatan dan situasi keluarga yang tersirat dalam kutipan cerita tersebut adalah ....
-A: Lintang adalah cucu Nenek Sarti yang tinggal bersama neneknya karena ayahnya bekerja jauh sebagai pelaut
-B: Lintang adalah adik bungsu Nenek Sarti yang baru saja pulang berlayar dari benua Eropa
-C: Nenek Sarti adalah kolektor kartu pos antik yang menjual kembali kartu pos kiriman cucunya
+A: Lintang adalah adik bungsu Nenek Sarti yang baru saja pulang berlayar dari benua Eropa
+B: Nenek Sarti adalah kolektor kartu pos antik yang menjual kembali kartu pos kiriman cucunya
+C: Lintang adalah cucu Nenek Sarti yang tinggal bersama neneknya karena ayahnya bekerja jauh sebagai pelaut
 D: Ayah Lintang sudah berhenti bekerja sebagai pelaut dan kini tinggal bersama Nenek Sarti
-KUNCI: A
+KUNCI: C
 PEMBAHASAN:
-Nenek Sarti berbicara kepada Lintang sebagai anak kecil ("kalau kamu sudah besar"), dan kartu pos itu disebut dikirim oleh "paman Lintang yang bekerja sebagai pelaut" sekaligus di bagian akhir disebut "tulisan tangan ayahnya di balik kartu pos paling baru". Artinya Lintang tinggal diasuh Nenek Sarti sementara ayahnya berlayar di luar negeri.
+Nenek Sarti berbicara kepada Lintang sebagai anak kecil ("kalau kamu sudah besar") dan Lintang memeluk neneknya, sementara kartu pos dari luar negeri dikirim oleh ayah Lintang yang bekerja sebagai pelaut kapal kargo. Artinya Lintang adalah cucu yang tinggal bersama Nenek Sarti saat ayahnya berlayar.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Benar | Salah
-STIMULUS:
-@SAMA
+STIMULUS: @SAMA
 SOAL:
 Evaluasilah penggunaan bahasa dan makna tersirat dalam kutipan cerita tersebut!
 P1: Kotak kaleng biskuit tua yang berkarat berfungsi sebagai simbol kenangan dan ikatan kasih sayang keluarga yang terjaga meski terpisah jarak.
@@ -307,7 +298,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Teknologi *bioluminesensi* alami kini mulai diadaptasi oleh para ilmuwan sebagai penerangan jalan ramah lingkungan. Dalam alam liar, beberapa organisme seperti kunang-kunang, ubur-ubur laut dalam, dan jamur *Mycena* mampu menghasilkan cahaya dingin tanpa panas melalui reaksi kimia antara zat *lusiferin* dan enzim *lusiferase* dengan bantuan oksigen.
 
@@ -324,11 +315,10 @@ Paragraf pertama menyebutkan secara eksplisit bahwa cahaya dingin dihasilkan "me
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
-STIMULUS:
-@SAMA
+LEVEL: Evaluasi
+STIMULUS: @SAMA
 SOAL:
 Berdasarkan informasi dalam teks tersebut, pilihlah semua pernyataan yang menilai secara tepat kelebihan dan keterbatasan inovasi tanaman bercahaya!
 A: Tanaman bercahaya tidak membutuhkan jaringan kabel listrik maupun baterai untuk menyala di malam hari.
@@ -346,7 +336,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Puisi berikut untuk menjawab soal:
 
@@ -370,21 +360,20 @@ Menjadi saksi awal mimpiku mulai tercapai.
 SOAL:
 Perasaan utama yang diungkapkan penyair dalam bait kedua dan ketiga puisi tersebut adalah ....
 A: kebanggaan karena akhirnya mampu membeli sepatu baru yang jauh lebih mahal
-B: rasa bersalah sekaligus terima kasih yang mendalam atas pengorbanan benda lama yang berjasa
-C: kekecewaan karena sepatu lamanya cepat rusak saat terkena air hujan di gang sempit
-D: kemarahan kepada orang tua yang membuang sepatu lamanya ke sudut teras rumah
-KUNCI: B
+B: kekecewaan karena sepatu lamanya cepat rusak saat terkena air hujan di gang sempit
+C: kemarahan kepada orang tua yang membuang sepatu lamanya ke sudut teras rumah
+D: rasa bersalah sekaligus terima kasih yang mendalam atas pengorbanan benda lama yang berjasa
+KUNCI: D
 PEMBAHASAN:
 Pada bait kedua digambarkan pengorbanan sepatu lama saat hujan, dan pada bait ketiga terdapat kata "Maafkan aku yang sempat melupakan jasamu" serta "Jejak langkahmu terukir abadi di hatiku", yang menunjukkan rasa bersalah sekaligus terima kasih mendalam.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Sesuai | Tidak Sesuai
-STIMULUS:
-@SAMA
+STIMULUS: @SAMA
 SOAL:
 Tentukan kesesuaian analisis unsur puisi "Sepatu Lusuh di Sudut Teras" berdasarkan pernyataan berikut!
 P1: Puisi tersebut menggunakan majas personifikasi karena memperlakukan sepatu seolah-olah memiliki perasaan, tidak mengeluh lelah, dan memiliki raga.
@@ -400,7 +389,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 [KARTU: Perbandingan Metode Pengawetan Pangan Tradisional]
 1. **Penggaraman (Pengasinan):** Menggunakan garam dapur konsentrasi tinggi untuk menarik keluar kandungan air dari sel bahan makanan (seperti ikan dan telur) melalui proses osmosis. Berkurangnya kadar air menghambat pertumbuhan bakteri pembusuk.
@@ -409,11 +398,11 @@ STIMULUS:
 [/KARTU]
 SOAL:
 Persamaan prinsip kerja antara metode penggaraman dan pengasapan dalam mengawetkan makanan adalah ....
-A: sama-sama menambahkan bakteri baik untuk meningkatkan tingkat keasaman makanan
-B: sama-sama mengurangi kadar air pada bahan makanan sehingga mikroorganisme pembusuk terhambat
+A: sama-sama mengurangi kadar air pada bahan makanan sehingga mikroorganisme pembusuk terhambat
+B: sama-sama menambahkan bakteri baik untuk meningkatkan tingkat keasaman makanan
 C: sama-sama mengubah kandungan karbohidrat bahan pangan menjadi senyawa alkohol alami
 D: sama-sama menggunakan suhu beku agar aktivitas enzim pembusuk berhenti total
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Pada penggaraman disebutkan "menarik keluar kandungan air... Berkurangnya kadar air menghambat pertumbuhan bakteri", sedangkan pada pengasapan disebutkan "untuk mengeringkan permukaan bahan pangan" (mengurangi kadar air).
 ===
@@ -421,9 +410,8 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
-STIMULUS:
-@SAMA
+LEVEL: Inferensial
+STIMULUS: @SAMA
 SOAL:
 Pilihlah semua simpulan yang tepat mengenai penerapan ketiga metode pengawetan pangan tersebut!
 A: Pembuatan tempe, tapai singkong, dan yoghurt menerapkan prinsip pengawetan metode fermentasi.
@@ -441,26 +429,25 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Rapat pengurus koperasi kelas VI berlangsung cukup tegang. Kas koperasi mengalami defisit sebesar Rp75.000,00 karena beberapa alat tulis yang dibeli untuk dijual kembali ternyata rusak terkena rembesan air hujan di lemari kelas. Bendahara kelas, Citra, menyarankan agar seluruh siswa ditarik iuran wajib untuk menutup kerugian tersebut. Namun, Ketua Kelas, Farhan, menggelengkan kepala. "Teman-teman, koperasi ini dikelola oleh kita berlima sebagai pengurus. Kelalaian kita memeriksa kondisi lemari sebelum menyimpan barang tidak adil jika dibebankan kepada teman-teman sekelas. Bagaimana kalau kita berlima menyisihkan uang jajan selama dua minggu dan mengadakan bazar buku bekas pribadi untuk menutup defisit kas?" Ruang kelas yang semula riuh mendadak hening, lalu disambut tepuk tangan meriah dari seluruh anggota rapat.
 SOAL:
 Alasan utama usulan Farhan diterima dengan antusias oleh seluruh anggota rapat adalah ....
 A: Farhan mengancam akan membubarkan koperasi kelas jika pengurus tidak mau membayar ganti rugi
-B: solusi yang ditawarkan Farhan menjunjung tinggi prinsip keadilan dan tanggung jawab atas kelalaian pengurus sendiri
-C: teman-teman sekelas tidak memiliki uang jajan yang cukup untuk membayar iuran wajib kepada bendahara
+B: teman-teman sekelas tidak memiliki uang jajan yang cukup untuk membayar iuran wajib kepada bendahara
+C: solusi yang ditawarkan Farhan menjunjung tinggi prinsip keadilan dan tanggung jawab atas kelalaian pengurus sendiri
 D: bazar buku bekas merupakan kegiatan wajib yang diperintahkan oleh wali kelas setiap akhir bulan
-KUNCI: B
+KUNCI: C
 PEMBAHASAN:
 Farhan menegaskan bahwa kesalahan pengurus tidak adil jika dibebankan kepada seluruh teman sekelas, lalu menawarkan solusi bertanggung jawab dari pengurus sendiri. Sikap adil inilah yang membuat usulannya diapresiasi.
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
-STIMULUS:
-@SAMA
+LEVEL: Evaluasi
+STIMULUS: @SAMA
 SOAL:
 Jika kamu menjadi Citra (bendahara kelas) dalam situasi tersebut, sikap evaluasi diri yang paling tepat untuk dilakukan adalah ....
 A: tetap mempertahankan usulan iuran wajib karena bendahara memiliki wewenang penuh atas keuangan kelas
@@ -475,27 +462,26 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS:
 Fenomena *urban heat island* atau pulau bahang perkotaan terjadi ketika suhu udara di pusat kota tercatat $2^\circ\text{C}$ hingga $5^\circ\text{C}$ lebih panas dibandingkan wilayah pedesaan di sekitarnya. Penyebab utamanya adalah dominasi permukaan beton, aspal, dan atap bangunan gelap yang menyerap radiasi panas matahari pada siang hari lalu melepaskannya secara perlahan pada malam hari. Selain itu, minimnya ruang terbuka hijau mengurangi proses *evapotranspirasi*—yaitu pelepasan uap air dari tumbuhan yang secara alami berfungsi mendinginkan udara sekitar. Akibatnya, penggunaan pendingin ruangan (AC) di gedung-gedung perkotaan meningkat tajam, yang justru membuang lebih banyak udara panas ke lingkungan luar dan memperparah siklus pemanasan kota.
 SOAL:
 Hubungan sebab-akibat yang membentuk lingkaran masalah (*vicious cycle*) berdasarkan teks tersebut adalah ....
 A: meningkatnya ruang terbuka hijau menyebabkan kelembapan udara naik sehingga warga menyalakan pendingin ruangan
-B: suhu kota yang panas mendorong pemakaian AC secara masif, lalu buangan panas AC kembali menaikkan suhu udara kota
-C: permukaan aspal dan beton memantulkan seluruh cahaya matahari kembali ke angkasa sehingga kota menjadi dingin di malam hari
-D: wilayah pedesaan mengalami penurunan suhu drastis karena seluruh panas dari desa berpindah ke pusat kota
-KUNCI: B
+B: permukaan aspal dan beton memantulkan seluruh cahaya matahari kembali ke angkasa sehingga kota menjadi dingin di malam hari
+C: wilayah pedesaan mengalami penurunan suhu drastis karena seluruh panas dari desa berpindah ke pusat kota
+D: suhu kota yang panas mendorong pemakaian AC secara masif, lalu buangan panas AC kembali menaikkan suhu udara kota
+KUNCI: D
 PEMBAHASAN:
 Kalimat terakhir menjelaskan siklus berulang: suhu panas meningkatkan pemakaian AC, dan AC membuang lebih banyak udara panas ke luar sehingga memperparah pemanasan kota.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Efektif | Tidak Efektif
-STIMULUS:
-@SAMA
+STIMULUS: @SAMA
 SOAL:
 Berdasarkan penyebab fenomena *urban heat island* dalam teks, nilailah efektivitas solusi tata kota berikut untuk mengurangi dampaknya!
 P1: Membangun taman atap (*roof garden*) dan memperbanyak jalur hijau pepohonan di sepanjang trotoar jalan raya.
@@ -511,7 +497,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 [KARTU: Catatan Harian Ekspedisi Lembah Merapi]
 **14 Agustus — Pukul 06.15 WIB**
@@ -519,21 +505,20 @@ Kabut tipis masih menyelimuti lereng bagian bawah ketika tim kami memulai pendak
 [/KARTU]
 SOAL:
 Bukti yang digunakan tim ekspedisi untuk menyimpulkan bahwa kijang baru saja melintas di jalur pendakian adalah ....
-A: suara langkah kaki kijang yang terdengar jelas di balik kabut tipis lereng bawah
-B: jejak kaki kijang yang kondisinya masih basah di atas permukaan tanah berpasir
+A: jejak kaki kijang yang kondisinya masih basah di atas permukaan tanah berpasir
+B: suara langkah kaki kijang yang terdengar jelas di balik kabut tipis lereng bawah
 C: sisa dedaunan muda yang baru saja dimakan di sekitar pos pengamatan kedua
 D: peringatan dari pemandu wisata yang melihat langsung kawanan kijang berlari
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Tercantum secara tersurat pada kalimat ketiga: "kami menemukan jejak kaki kijang yang masih basah di atas tanah berpasir—pertanda hewan itu melintas kurang dari satu jam yang lalu".
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
-STIMULUS:
-@SAMA
+LEVEL: Evaluasi
+STIMULUS: @SAMA
 SOAL:
 Pilihlah semua pernyataan yang mencerminkan ciri kebahasaan dan etika lingkungan dalam catatan harian tersebut!
 A: Menggunakan sudut pandang orang pertama jamak ("kami") untuk menceritakan pengalaman langsung tim di lapangan.
@@ -549,9 +534,9 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS:
 Bacalah dua kutipan teks berikut dengan saksama!
 
@@ -563,21 +548,20 @@ Penggunaan gawai dengan layar menyala tepat sebelum tidur sering kali memicu gan
 SOAL:
 Keterkaitan gagasan utama antara Teks 1 dan Teks 2 adalah ....
 A: Teks 2 membantah hasil penelitian ilmiah mengenai manfaat membaca buku yang dipaparkan pada Teks 1
-B: kedua teks sama-sama membahas dampak media bacaan sebelum tidur terhadap kerja hormon melatonin dan kualitas tidur
-C: Teks 1 dan Teks 2 sama-sama menyarankan penggunaan lampu kamar yang sangat terang saat membaca di malam hari
+B: Teks 1 dan Teks 2 sama-sama menyarankan penggunaan lampu kamar yang sangat terang saat membaca di malam hari
+C: kedua teks sama-sama membahas dampak media bacaan sebelum tidur terhadap kerja hormon melatonin dan kualitas tidur
 D: Teks 1 menjelaskan penyebab insomnia akibat gawai, sedangkan Teks 2 menjelaskan cara mengatasi stres dengan buku cetak
-KUNCI: B
+KUNCI: C
 PEMBAHASAN:
 Kedua teks membahas aktivitas sebelum tidur (membaca buku cetak vs menatap layar gawai) dan pengaruhnya terhadap hormon melatonin serta kualitas tidur.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 LABEL_KOLOM: Sesuai | Tidak Sesuai
-STIMULUS:
-@SAMA
+STIMULUS: @SAMA
 SOAL:
 Berdasarkan sintesis informasi dari Teks 1 dan Teks 2, tentukan kesesuaian setiap pernyataan berikut!
 P1: Hormon melatonin berperan penting dalam mengatur rasa kantuk dan membantu otak memasuki fase istirahat.
