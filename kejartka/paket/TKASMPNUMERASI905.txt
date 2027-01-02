@@ -1,2146 +1,1073 @@
 JUDUL: Paket Lengkap Simulasi TKA Matematika SMP/MTs 2026 - 30 Soal
-
 JENJANG: SMP
-
 MAPEL: Matematika
-
 DURASI: 75
-
 IZINKAN_REVIEW: true
-
 SKEMA_PGK: PARSIAL
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Bilangan Real
-
 LEVEL: Pemahaman
-
 STIMULUS:
-
 Perhatikan operasi bilangan berpangkat berikut.
-
 $$\frac{7^3 \times 7^{-5}}{7^2}$$
-
 SOAL:
-
 Hasil dari operasi bilangan berpangkat tersebut adalah ....
-
 A: $7^{-10}$
-
 B: $7^{-4}$
-
 C: $7^{-2}$
-
 D: $7^0$
-
 KUNCI: B
-
 PEMBAHASAN:
-
 Gunakan sifat pangkat $a^m \times a^n = a^{m+n}$ dan $\frac{a^m}{a^n} = a^{m-n}$.
-
 Pembilang: $7^{3+(-5)} = 7^{-2}$.
-
 Bagi dengan $7^2$: $7^{-2-2} = 7^{-4}$.
-
 ===
-
 TIPE: PGK_MCMA
-
 MAPEL: Matematika
-
 ELEMEN: Bilangan Real
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 &lt;img src=&quot;img/TKANUMERASI905/tka_smp_s02_voucher.png&quot; alt=&quot;Poster Voucher Cashback&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
-
 [KARTU: Poster Promo - Voucher Cashback]
-
 Penawaran cashback pada aplikasi belanja daring Rina:
-
 - Voucher A: Cashback $25\%$ s/d Rp100.000,00
-
 - Voucher B: Cashback $5\%$ s/d Rp200.000,00
-
 - Voucher C: Cashback $10\%$ s/d Rp20.000,00
-
 - Voucher D: Cashback $40\%$ s/d Rp20.000,00
-
 [/KARTU]
-
 Cashback $25\%$ s/d Rp100.000,00 berarti pengembalian dana sebesar $25\%$ dari total belanja dan tidak melebihi Rp100.000,00.
-
 Rina membeli hadiah seharga Rp50.000,00 dalam satu kali transaksi dan dapat memakai satu voucher.
-
 SOAL:
-
 Jika Rina menginginkan cashback lebih dari Rp10.000,00, voucher mana sajakah yang harus ia pilih? Pilih semua jawaban yang benar!
-
 A: Voucher A
-
 B: Voucher B
-
 C: Voucher C
-
 D: Voucher D
-
 KUNCI: A, D
-
 PEMBAHASAN:
-
 Hitung cashback untuk transaksi Rp50.000,00:
-
 - Voucher A: $25\% \times 50.000 = \text{Rp}12.500,00$ ($> \text{Rp}10.000,00$, Benar).
-
 - Voucher B: $5\% \times 50.000 = \text{Rp}2.500,00$ (Salah).
-
 - Voucher C: $10\% \times 50.000 = \text{Rp}5.000,00$ (Salah).
-
 - Voucher D: $40\% \times 50.000 = \text{Rp}20.000,00$, tepat pada batas maks Rp20.000,00 ($> \text{Rp}10.000,00$, Benar).
-
 ===
-
 TIPE: PGK_KATEGORI
-
 MAPEL: Matematika
-
 ELEMEN: Bilangan Real
-
 LEVEL: Penalaran
-
 LABEL_KOLOM: Benar | Salah
-
 STIMULUS: @SAMA
-
 SOAL:
-
 Rina memiliki Voucher A, B, dan D. Tentukan Benar atau Salah pernyataan mengenai voucher yang seharusnya dipilih untuk mendapatkan cashback **terbesar** pada setiap nominal belanja berikut!
-
 P1: Total belanja Rp50.000,00 sebaiknya menggunakan Voucher D.
-
 P2: Total belanja Rp200.000,00 sebaiknya menggunakan Voucher B.
-
 P3: Total belanja Rp2.500.000,00 sebaiknya menggunakan Voucher B.
-
 KUNCI: P1=Benar, P2=Salah, P3=Benar
-
 PEMBAHASAN:
-
 - P1 Benar: Untuk Rp50.000,00, A = Rp12.500, B = Rp2.500, D = Rp20.000 (D terbesar).
-
 - P2 Salah: Untuk Rp200.000,00, A = Rp50.000, B = Rp10.000, D = Rp20.000 (seharusnya Voucher A, bukan B).
-
 - P3 Benar: Untuk Rp2.500.000,00, A mentok di Rp100.000, B = $5\% \times 2.500.000 = \text{Rp}125.000$, D mentok di Rp20.000 (B terbesar).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Bilangan Real
-
 LEVEL: Pemahaman
-
 STIMULUS:
-
 Tim peneliti akan menguji kandungan vitamin C dari empat jenis buah berdasarkan data berikut.
 
-
-
 | Nama Buah | Berat (gr) | Kandungan Air (mL) |
-
 | :--- | :---: | :---: |
-
 | Buah A | $118,4$ | $96,3$ |
-
 | Buah B | $130,7$ | $150$ |
-
 | Buah C | $130,55$ | $140$ |
-
 | Buah D | $96,255$ | $118,15$ |
 
-
-
 Buah yang akan diteliti pertama kali adalah buah dengan **berat terbesar** dan **kandungan air paling banyak**.
-
 SOAL:
-
 Buah yang akan diteliti pertama kali adalah ....
-
 A: Buah A
-
 B: Buah B
-
 C: Buah C
-
 D: Buah D
-
 KUNCI: B
-
 PEMBAHASAN:
-
 Urutan berat dari terbesar: $130,7 > 130,55 > 118,4 > 96,255$ (terbesar: Buah B).
-
 Urutan kandungan air dari terbanyak: $150 > 140 > 118,15 > 96,3$ (terbanyak: Buah B).
-
 Jadi, buah yang diteliti pertama kali adalah Buah B.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Bilangan Real
-
 LEVEL: Pemahaman
-
 STIMULUS:
-
 &lt;img src=&quot;img/TKANUMERASI905/tka_smp_s05_suhu.png&quot; alt=&quot;Infografis Suhu Penyimpanan Makanan&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
-
 [KARTU: Infografis Rekomendasi Suhu Makanan]
-
 Saran suhu lemari pendingin menurut standar keamanan pangan:
-
 - Daging Merah (sapi, kambing): $\le -18^\circ\text{C}$
-
 - Makanan Laut (udang, lobster): $= -18^\circ\text{C}$
-
 - Daging Unggas (ayam, merpati): $= -19^\circ\text{C}$
-
 - Buah dan Sayur: $\le 4^\circ\text{C}$
-
 [/KARTU]
-
 SOAL:
-
 Berdasarkan informasi tersebut, suhu lemari pendingin yang direkomendasikan untuk menyimpan daging ayam adalah ....
-
 A: $18$ derajat di bawah $0^\circ\text{C}$
-
 B: $18$ derajat di atas $0^\circ\text{C}$
-
 C: $19$ derajat di bawah $0^\circ\text{C}$
-
 D: $19$ derajat di atas $0^\circ\text{C}$
-
 KUNCI: C
-
 PEMBAHASAN:
-
 Daging ayam termasuk **daging unggas** dengan rekomendasi suhu $= -19^\circ\text{C}$, artinya $19$ derajat di bawah $0^\circ\text{C}$.
-
 ===
-
 TIPE: PGK_KATEGORI
-
 MAPEL: Matematika
-
 ELEMEN: Bentuk Aljabar
-
 LEVEL: Pemahaman
-
 LABEL_KOLOM: Benar | Salah
-
 STIMULUS:
-
 Diketahui bentuk aljabar berikut ini.
-
 $$2ab - b^2 + 3a^2b + ab^2 - 5$$
-
 SOAL:
-
 Tentukan Benar atau Salah pada setiap pernyataan terkait unsur-unsur pembentuk bentuk aljabar tersebut!
-
 P1: Terdapat $2$ variabel, yaitu $a$ dan $b$.
-
 P2: Konstanta pada bentuk aljabar tersebut adalah $5$.
-
 P3: Bilangan $2$, $-1$, $3$, dan $1$ merupakan koefisien.
-
 KUNCI: P1=Benar, P2=Salah, P3=Benar
-
 PEMBAHASAN:
-
 - P1 Benar: Huruf peubah yang muncul hanya $a$ dan $b$.
-
 - P2 Salah: Konstantanya adalah $-5$ (tanda negatif ikut disertakan), bukan $5$.
-
 - P3 Benar: Koefisien dari $ab$, $b^2$, $a^2b$, dan $ab^2$ berturut-turut adalah $2$, $-1$, $3$, dan $1$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Bentuk Aljabar
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Rino, Tiko, dan Bayu membeli buku tulis dan pulpen di toko sekolah.
-
 [KARTU: Rincian Pembelian]
-
 - Rino membeli $4$ buku tulis dan $3$ pulpen.
-
 - Tiko membeli dua kali lipat dari masing-masing jumlah buku dan pulpen yang dibeli Rino.
-
 - Bayu membeli tiga kali lipat dari masing-masing jumlah buku dan pulpen yang dibeli Rino.
-
 [/KARTU]
-
 SOAL:
-
 Jika harga $1$ buku tulis dinyatakan dengan $x$ dan harga $1$ pulpen dengan $y$, kalimat matematika yang menyatakan total harga belanja ketiga anak tersebut adalah ....
-
 A: $24x + 18y$
-
 B: $20x + 15y$
-
 C: $12x + 9y$
-
 D: $4x + 3y$
-
 KUNCI: A
-
 PEMBAHASAN:
-
 - Rino: $4x + 3y$
-
 - Tiko: $2(4x + 3y) = 8x + 6y$
-
 - Bayu: $3(4x + 3y) = 12x + 9y$
-
 Total $= (4 + 8 + 12)x + (3 + 6 + 9)y = 24x + 18y$.
-
 ===
-
 TIPE: PGK_KATEGORI
-
 MAPEL: Matematika
-
 ELEMEN: Relasi, Fungsi & Pola
-
 LEVEL: Pemahaman
-
 LABEL_KOLOM: Fungsi | Bukan Fungsi
-
 STIMULUS:
-
 Perhatikan tiga diagram panah berikut ini.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 540 190&quot; width=&quot;540&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;defs&gt;
-
     &lt;marker id=&quot;arr&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;8&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;
-
       &lt;path d=&quot;M 0 1 L 10 5 L 0 9 z&quot; fill=&quot;#0f172a&quot;/&gt;
-
     &lt;/marker&gt;
-
   &lt;/defs&gt;
-
   &lt;rect x=&quot;8&quot; y=&quot;8&quot; width=&quot;164&quot; height=&quot;174&quot; rx=&quot;6&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;52&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;A&lt;/text&gt;
-
   &lt;text x=&quot;128&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;B&lt;/text&gt;
-
   &lt;ellipse cx=&quot;52&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-
   &lt;ellipse cx=&quot;128&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot;&gt;
-
     &lt;text x=&quot;36&quot; y=&quot;62&quot;&gt;5&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;36&quot; y=&quot;84&quot;&gt;9&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;32&quot; y=&quot;106&quot;&gt;13&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;32&quot; y=&quot;128&quot;&gt;17&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;
-
     &lt;circle cx=&quot;120&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;62&quot;&gt;p&lt;/text&gt;
-
     &lt;circle cx=&quot;120&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;84&quot;&gt;q&lt;/text&gt;
-
     &lt;circle cx=&quot;120&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;106&quot;&gt;r&lt;/text&gt;
-
     &lt;circle cx=&quot;120&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;128&quot;&gt;s&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;line x1=&quot;61&quot; y1=&quot;58&quot; x2=&quot;115&quot; y2=&quot;58&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;61&quot; y1=&quot;80&quot; x2=&quot;115&quot; y2=&quot;60&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;61&quot; y1=&quot;102&quot; x2=&quot;115&quot; y2=&quot;102&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;61&quot; y1=&quot;124&quot; x2=&quot;115&quot; y2=&quot;124&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;rect x=&quot;40&quot; y=&quot;154&quot; width=&quot;100&quot; height=&quot;20&quot; rx=&quot;10&quot; fill=&quot;#facc15&quot;/&gt;
-
   &lt;text x=&quot;90&quot; y=&quot;168&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;DIAGRAM 1&lt;/text&gt;
 
-
-
   &lt;rect x=&quot;188&quot; y=&quot;8&quot; width=&quot;164&quot; height=&quot;174&quot; rx=&quot;6&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;232&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;A&lt;/text&gt;
-
   &lt;text x=&quot;308&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;B&lt;/text&gt;
-
   &lt;ellipse cx=&quot;232&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-
   &lt;ellipse cx=&quot;308&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot;&gt;
-
     &lt;text x=&quot;216&quot; y=&quot;62&quot;&gt;5&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;216&quot; y=&quot;84&quot;&gt;9&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;212&quot; y=&quot;106&quot;&gt;13&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;212&quot; y=&quot;128&quot;&gt;17&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;
-
     &lt;circle cx=&quot;300&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;62&quot;&gt;p&lt;/text&gt;
-
     &lt;circle cx=&quot;300&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;84&quot;&gt;q&lt;/text&gt;
-
     &lt;circle cx=&quot;300&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;106&quot;&gt;r&lt;/text&gt;
-
     &lt;circle cx=&quot;300&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;128&quot;&gt;s&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;line x1=&quot;241&quot; y1=&quot;58&quot; x2=&quot;295&quot; y2=&quot;79&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;241&quot; y1=&quot;80&quot; x2=&quot;295&quot; y2=&quot;59&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;241&quot; y1=&quot;80&quot; x2=&quot;295&quot; y2=&quot;101&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;241&quot; y1=&quot;102&quot; x2=&quot;295&quot; y2=&quot;102&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;241&quot; y1=&quot;124&quot; x2=&quot;295&quot; y2=&quot;124&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;rect x=&quot;220&quot; y=&quot;154&quot; width=&quot;100&quot; height=&quot;20&quot; rx=&quot;10&quot; fill=&quot;#facc15&quot;/&gt;
-
   &lt;text x=&quot;270&quot; y=&quot;168&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;DIAGRAM 2&lt;/text&gt;
 
-
-
   &lt;rect x=&quot;368&quot; y=&quot;8&quot; width=&quot;164&quot; height=&quot;174&quot; rx=&quot;6&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;412&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;A&lt;/text&gt;
-
   &lt;text x=&quot;488&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;B&lt;/text&gt;
-
   &lt;ellipse cx=&quot;412&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-
   &lt;ellipse cx=&quot;488&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot;&gt;
-
     &lt;text x=&quot;396&quot; y=&quot;62&quot;&gt;5&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;396&quot; y=&quot;84&quot;&gt;9&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;392&quot; y=&quot;106&quot;&gt;13&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;
-
     &lt;text x=&quot;392&quot; y=&quot;128&quot;&gt;17&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;
-
     &lt;circle cx=&quot;480&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;62&quot;&gt;p&lt;/text&gt;
-
     &lt;circle cx=&quot;480&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;84&quot;&gt;q&lt;/text&gt;
-
     &lt;circle cx=&quot;480&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;106&quot;&gt;r&lt;/text&gt;
-
     &lt;circle cx=&quot;480&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;128&quot;&gt;s&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;line x1=&quot;421&quot; y1=&quot;58&quot; x2=&quot;475&quot; y2=&quot;58&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;421&quot; y1=&quot;80&quot; x2=&quot;475&quot; y2=&quot;101&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;421&quot; y1=&quot;102&quot; x2=&quot;475&quot; y2=&quot;123&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;line x1=&quot;421&quot; y1=&quot;124&quot; x2=&quot;475&quot; y2=&quot;81&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-
   &lt;rect x=&quot;400&quot; y=&quot;154&quot; width=&quot;100&quot; height=&quot;20&quot; rx=&quot;10&quot; fill=&quot;#facc15&quot;/&gt;
-
   &lt;text x=&quot;450&quot; y=&quot;168&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;DIAGRAM 3&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Tentukan apakah setiap diagram panah tersebut merupakan fungsi atau bukan fungsi!
-
 P1: Diagram 1
-
 P2: Diagram 2
-
 P3: Diagram 3
-
 KUNCI: P1=Fungsi, P2=Bukan Fungsi, P3=Fungsi
-
 PEMBAHASAN:
-
 Relasi dari $A$ ke $B$ disebut fungsi jika setiap anggota $A$ memiliki **tepat satu** pasangan di $B$.
-
 - Diagram 1: Fungsi (semua anggota $A$ memiliki satu panah keluar).
-
 - Diagram 2: Bukan Fungsi (anggota $9$ memiliki dua pasangan, yaitu $p$ dan $r$).
-
 - Diagram 3: Fungsi (semua anggota $A$ memiliki satu panah keluar).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Relasi, Fungsi &amp; Pola
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Pembayaran air PDAM bergantung pada banyaknya pemakaian air. Biaya pemasangan awal adalah Rp800.000,00. Grafik berikut menunjukkan total biaya dengan pemasangan awal.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 420 265&quot; width=&quot;420&quot; height=&quot;265&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#fffbeb&quot;/&gt;
-
   &lt;g stroke=&quot;#cbd5e1&quot; stroke-width=&quot;1&quot;&gt;
-
     &lt;line x1=&quot;110&quot; y1=&quot;30&quot; x2=&quot;360&quot; y2=&quot;30&quot;/&gt;&lt;line x1=&quot;110&quot; y1=&quot;60&quot; x2=&quot;360&quot; y2=&quot;60&quot;/&gt;
-
     &lt;line x1=&quot;110&quot; y1=&quot;90&quot; x2=&quot;360&quot; y2=&quot;90&quot;/&gt;&lt;line x1=&quot;110&quot; y1=&quot;120&quot; x2=&quot;360&quot; y2=&quot;120&quot;/&gt;
-
     &lt;line x1=&quot;160&quot; y1=&quot;20&quot; x2=&quot;160&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;210&quot; y1=&quot;20&quot; x2=&quot;210&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;260&quot; y1=&quot;20&quot; x2=&quot;260&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;310&quot; y1=&quot;20&quot; x2=&quot;310&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;360&quot; y1=&quot;20&quot; x2=&quot;360&quot; y2=&quot;210&quot;/&gt;
-
   &lt;/g&gt;
-
   &lt;line x1=&quot;110&quot; y1=&quot;215&quot; x2=&quot;110&quot; y2=&quot;18&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;105,26 110,18 115,26&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;line x1=&quot;105&quot; y1=&quot;210&quot; x2=&quot;380&quot; y2=&quot;210&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;372,205 380,210 372,215&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;line x1=&quot;110&quot; y1=&quot;120&quot; x2=&quot;260&quot; y2=&quot;30&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-
   &lt;circle cx=&quot;110&quot; cy=&quot;120&quot; r=&quot;3.5&quot; fill=&quot;#1d4ed8&quot;/&gt;
-
   &lt;circle cx=&quot;260&quot; cy=&quot;30&quot; r=&quot;3.5&quot; fill=&quot;#1d4ed8&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;end&quot;&gt;
-
     &lt;text x=&quot;103&quot; y=&quot;34&quot;&gt;860.000&lt;/text&gt;&lt;text x=&quot;103&quot; y=&quot;64&quot;&gt;840.000&lt;/text&gt;
-
     &lt;text x=&quot;103&quot; y=&quot;94&quot;&gt;820.000&lt;/text&gt;&lt;text x=&quot;103&quot; y=&quot;124&quot;&gt;800.000&lt;/text&gt;
-
     &lt;text x=&quot;103&quot; y=&quot;214&quot;&gt;0&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;g font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-
     &lt;text x=&quot;160&quot; y=&quot;226&quot;&gt;10&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;226&quot;&gt;20&lt;/text&gt;
-
     &lt;text x=&quot;260&quot; y=&quot;226&quot;&gt;30&lt;/text&gt;&lt;text x=&quot;310&quot; y=&quot;226&quot;&gt;40&lt;/text&gt;
-
     &lt;text x=&quot;360&quot; y=&quot;226&quot;&gt;50&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;text x=&quot;245&quot; y=&quot;250&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Banyak air (m&amp;#179;)&lt;/text&gt;
-
   &lt;text x=&quot;22&quot; y=&quot;120&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot; transform=&quot;rotate(-90 22 120)&quot;&gt;Tarif Pemakaian Air (Rupiah)&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Berdasarkan grafik tersebut, besar tarif pemakaian air per $\text{m}^3$ adalah ....
-
 A: Rp1.000,00
-
 B: Rp1.500,00
-
 C: Rp2.000,00
-
 D: Rp2.500,00
-
 KUNCI: C
-
 PEMBAHASAN:
-
 Dari titik $(0, 800.000)$ ke $(30, 860.000)$, kenaikan biaya adalah Rp60.000,00 untuk pemakaian $30\text{ m}^3$.
-
 Tarif per $\text{m}^3 = 60.000 \div 30 = \text{Rp}2.000,00$.
-
 ===
-
 TIPE: PGK_KATEGORI
-
 MAPEL: Matematika
-
 ELEMEN: Relasi, Fungsi &amp; Pola
-
 LEVEL: Penalaran
-
 LABEL_KOLOM: Benar | Salah
-
 STIMULUS: @SAMA
-
 SOAL:
-
 Seseorang menghabiskan biaya total Rp920.000,00 pada 1 bulan pemakaian dengan pemasangan baru. Tentukan Benar atau Salah setiap pernyataan berikut!
-
 P1: Jumlah pemakaian air mencapai $60\text{ m}^3$.
-
 P2: Jika tanpa pemasangan baru, biaya air saja sebesar Rp120.000,00.
-
 P3: Tarif total mencapai Rp1.000.000,00 jika pemakaian air kurang dari $90\text{ m}^3$ (dengan pemasangan baru).
-
 KUNCI: P1=Benar, P2=Benar, P3=Salah
-
 PEMBAHASAN:
-
 Rumus fungsi biaya: $f(x) = 800.000 + 2.000x$.
-
 - P1 Benar: $800.000 + 2.000x = 920.000 \implies 2.000x = 120.000 \implies x = 60\text{ m}^3$.
-
 - P2 Benar: $920.000 - 800.000 = \text{Rp}120.000,00$.
-
 - P3 Salah: Untuk Rp1.000.000,00, pemakaian $= (1.000.000 - 800.000) \div 2.000 = 100\text{ m}^3$ (lebih dari $90\text{ m}^3$).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Relasi, Fungsi &amp; Pola
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Naura mencatat pilihan paket kuota internet (dalam GB) dan harganya (dalam rupiah) dari operator *Nusantara Mobile* dalam himpunan pasangan berurutan berikut:
-
 $$\{(5, 14.000), (10, 23.000), (20, 41.000), (25, 50.000)\}$$
-
 SOAL:
-
 Jika $x$ menyatakan besar kuota internet dalam GB, rumus fungsi linear $f(x)$ yang menyatakan harga paket kuota tersebut adalah ....
-
 A: $f(x) = 2.000x + 4.000$
-
 B: $f(x) = 2.000x + 1.000$
-
 C: $f(x) = 1.800x + 9.000$
-
 D: $f(x) = 1.800x + 5.000$
-
 KUNCI: D
-
 PEMBAHASAN:
-
 Gradien/tarif per GB:
-
 $$a = \frac{23.000 - 14.000}{10 - 5} = \frac{9.000}{5} = 1.800$$
-
 Substitusikan titik $(5, 14.000)$ ke $f(x) = 1.800x + b$:
-
 $14.000 = 1.800(5) + b \implies 14.000 = 9.000 + b \implies b = 5.000$.
-
 Jadi, $f(x) = 1.800x + 5.000$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Persamaan &amp; Pertidaksamaan
-
 LEVEL: Penalaran
-
 STIMULUS:
-
 Diketahui pertidaksamaan linear satu variabel berikut.
-
 $$4x + 14 \le 2 - 2x$$
-
 Perhatikan empat garis bilangan berikut ini.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 460 215&quot; width=&quot;460&quot; height=&quot;215&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;text x=&quot;16&quot; y=&quot;34&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(1)&lt;/text&gt;
-
   &lt;line x1=&quot;65&quot; y1=&quot;30&quot; x2=&quot;210&quot; y2=&quot;30&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-
   &lt;line x1=&quot;60&quot; y1=&quot;30&quot; x2=&quot;415&quot; y2=&quot;30&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;70,24 60,30 70,36&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;405,24 415,30 405,36&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-
     &lt;line x1=&quot;90&quot; y1=&quot;26&quot; x2=&quot;90&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;48&quot;&gt;-5&lt;/text&gt;
-
     &lt;line x1=&quot;130&quot; y1=&quot;26&quot; x2=&quot;130&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;48&quot;&gt;-4&lt;/text&gt;
-
     &lt;line x1=&quot;170&quot; y1=&quot;26&quot; x2=&quot;170&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;48&quot;&gt;-3&lt;/text&gt;
-
     &lt;line x1=&quot;210&quot; y1=&quot;26&quot; x2=&quot;210&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;48&quot;&gt;-2&lt;/text&gt;
-
     &lt;line x1=&quot;250&quot; y1=&quot;26&quot; x2=&quot;250&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;48&quot;&gt;-1&lt;/text&gt;
-
     &lt;line x1=&quot;290&quot; y1=&quot;26&quot; x2=&quot;290&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;48&quot;&gt;0&lt;/text&gt;
-
     &lt;line x1=&quot;330&quot; y1=&quot;26&quot; x2=&quot;330&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;48&quot;&gt;1&lt;/text&gt;
-
     &lt;line x1=&quot;370&quot; y1=&quot;26&quot; x2=&quot;370&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;48&quot;&gt;2&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;circle cx=&quot;210&quot; cy=&quot;30&quot; r=&quot;5&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
 
-
-
   &lt;text x=&quot;16&quot; y=&quot;84&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(2)&lt;/text&gt;
-
   &lt;line x1=&quot;210&quot; y1=&quot;80&quot; x2=&quot;410&quot; y2=&quot;80&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-
   &lt;line x1=&quot;60&quot; y1=&quot;80&quot; x2=&quot;415&quot; y2=&quot;80&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;70,74 60,80 70,86&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;405,74 415,80 405,86&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-
     &lt;line x1=&quot;90&quot; y1=&quot;76&quot; x2=&quot;90&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;98&quot;&gt;-5&lt;/text&gt;
-
     &lt;line x1=&quot;130&quot; y1=&quot;76&quot; x2=&quot;130&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;98&quot;&gt;-4&lt;/text&gt;
-
     &lt;line x1=&quot;170&quot; y1=&quot;76&quot; x2=&quot;170&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;98&quot;&gt;-3&lt;/text&gt;
-
     &lt;line x1=&quot;210&quot; y1=&quot;76&quot; x2=&quot;210&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;98&quot;&gt;-2&lt;/text&gt;
-
     &lt;line x1=&quot;250&quot; y1=&quot;76&quot; x2=&quot;250&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;98&quot;&gt;-1&lt;/text&gt;
-
     &lt;line x1=&quot;290&quot; y1=&quot;76&quot; x2=&quot;290&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;98&quot;&gt;0&lt;/text&gt;
-
     &lt;line x1=&quot;330&quot; y1=&quot;76&quot; x2=&quot;330&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;98&quot;&gt;1&lt;/text&gt;
-
     &lt;line x1=&quot;370&quot; y1=&quot;76&quot; x2=&quot;370&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;98&quot;&gt;2&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;circle cx=&quot;210&quot; cy=&quot;80&quot; r=&quot;5&quot; fill=&quot;#0f172a&quot;/&gt;
 
-
-
   &lt;text x=&quot;16&quot; y=&quot;134&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(3)&lt;/text&gt;
-
   &lt;line x1=&quot;65&quot; y1=&quot;130&quot; x2=&quot;210&quot; y2=&quot;130&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-
   &lt;line x1=&quot;60&quot; y1=&quot;130&quot; x2=&quot;415&quot; y2=&quot;130&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;70,124 60,130 70,136&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;405,124 415,130 405,136&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-
     &lt;line x1=&quot;90&quot; y1=&quot;126&quot; x2=&quot;90&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;148&quot;&gt;-5&lt;/text&gt;
-
     &lt;line x1=&quot;130&quot; y1=&quot;126&quot; x2=&quot;130&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;148&quot;&gt;-4&lt;/text&gt;
-
     &lt;line x1=&quot;170&quot; y1=&quot;126&quot; x2=&quot;170&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;148&quot;&gt;-3&lt;/text&gt;
-
     &lt;line x1=&quot;210&quot; y1=&quot;126&quot; x2=&quot;210&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;148&quot;&gt;-2&lt;/text&gt;
-
     &lt;line x1=&quot;250&quot; y1=&quot;126&quot; x2=&quot;250&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;148&quot;&gt;-1&lt;/text&gt;
-
     &lt;line x1=&quot;290&quot; y1=&quot;126&quot; x2=&quot;290&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;148&quot;&gt;0&lt;/text&gt;
-
     &lt;line x1=&quot;330&quot; y1=&quot;126&quot; x2=&quot;330&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;148&quot;&gt;1&lt;/text&gt;
-
     &lt;line x1=&quot;370&quot; y1=&quot;126&quot; x2=&quot;370&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;148&quot;&gt;2&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;circle cx=&quot;210&quot; cy=&quot;130&quot; r=&quot;5&quot; fill=&quot;#0f172a&quot;/&gt;
 
-
-
   &lt;text x=&quot;16&quot; y=&quot;184&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(4)&lt;/text&gt;
-
   &lt;line x1=&quot;65&quot; y1=&quot;180&quot; x2=&quot;370&quot; y2=&quot;180&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-
   &lt;line x1=&quot;60&quot; y1=&quot;180&quot; x2=&quot;415&quot; y2=&quot;180&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;70,174 60,180 70,186&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;405,174 415,180 405,186&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-
     &lt;line x1=&quot;90&quot; y1=&quot;176&quot; x2=&quot;90&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;198&quot;&gt;-5&lt;/text&gt;
-
     &lt;line x1=&quot;130&quot; y1=&quot;176&quot; x2=&quot;130&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;198&quot;&gt;-4&lt;/text&gt;
-
     &lt;line x1=&quot;170&quot; y1=&quot;176&quot; x2=&quot;170&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;198&quot;&gt;-3&lt;/text&gt;
-
     &lt;line x1=&quot;210&quot; y1=&quot;176&quot; x2=&quot;210&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;198&quot;&gt;-2&lt;/text&gt;
-
     &lt;line x1=&quot;250&quot; y1=&quot;176&quot; x2=&quot;250&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;198&quot;&gt;-1&lt;/text&gt;
-
     &lt;line x1=&quot;290&quot; y1=&quot;176&quot; x2=&quot;290&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;198&quot;&gt;0&lt;/text&gt;
-
     &lt;line x1=&quot;330&quot; y1=&quot;176&quot; x2=&quot;330&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;198&quot;&gt;1&lt;/text&gt;
-
     &lt;line x1=&quot;370&quot; y1=&quot;176&quot; x2=&quot;370&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;198&quot;&gt;2&lt;/text&gt;
-
   &lt;/g&gt;
-
   &lt;circle cx=&quot;370&quot; cy=&quot;180&quot; r=&quot;5&quot; fill=&quot;#0f172a&quot;/&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Garis bilangan yang tepat untuk menunjukkan himpunan penyelesaian pertidaksamaan tersebut adalah ....
-
 A: Garis bilangan (1)
-
 B: Garis bilangan (2)
-
 C: Garis bilangan (3)
-
 D: Garis bilangan (4)
-
 KUNCI: C
-
 PEMBAHASAN:
-
 $4x + 2x \le 2 - 14 \implies 6x \le -12 \implies x \le -2$.
-
 Tanda $\le$ digambarkan dengan titik **penuh** di $-2$ dan arah arsir ke **kiri**, yaitu garis bilangan (3).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Persamaan & Pertidaksamaan
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Perhatikan harga dua paket tumpukan kotak jajanan tradisional berikut ini.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 440 205&quot; width=&quot;440&quot; height=&quot;205&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;22&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Paket 1&lt;/text&gt;
-
   &lt;rect x=&quot;65&quot; y=&quot;34&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;49&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-
   &lt;rect x=&quot;65&quot; y=&quot;58&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;73&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-
   &lt;rect x=&quot;65&quot; y=&quot;82&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;97&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-
   &lt;rect x=&quot;65&quot; y=&quot;106&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;121&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-
   &lt;rect x=&quot;65&quot; y=&quot;130&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;145&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;178&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Rp58.000,00&lt;/text&gt;
 
-
-
   &lt;text x=&quot;325&quot; y=&quot;22&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Paket 2&lt;/text&gt;
-
   &lt;rect x=&quot;275&quot; y=&quot;34&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;325&quot; y=&quot;49&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-
   &lt;rect x=&quot;275&quot; y=&quot;58&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;325&quot; y=&quot;73&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-
   &lt;rect x=&quot;275&quot; y=&quot;82&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;325&quot; y=&quot;97&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-
   &lt;rect x=&quot;275&quot; y=&quot;106&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;325&quot; y=&quot;121&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-
   &lt;rect x=&quot;275&quot; y=&quot;130&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;325&quot; y=&quot;145&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-
   &lt;text x=&quot;325&quot; y=&quot;178&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Rp62.000,00&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 - Paket 1 berisi $3$ kotak Kue Putu Mayang dan $2$ kotak Kue Pancong seharga Rp58.000,00.
-
 - Paket 2 berisi $2$ kotak Kue Putu Mayang dan $3$ kotak Kue Pancong seharga Rp62.000,00.
-
 SOAL:
-
 Berapa harga $3$ kotak Kue Putu Mayang dan $1$ kotak Kue Pancong?
-
 A: Rp44.000,00
-
 B: Rp46.000,00
-
 C: Rp50.000,00
-
 D: Rp52.000,00
-
 KUNCI: A
-
 PEMBAHASAN:
-
 Misalkan $p =$ Putu Mayang, $q =$ Pancong:
-
 $3p + 2q = 58.000$ ... (1)
-
 $2p + 3q = 62.000$ ... (2)
-
 Jumlahkan (1) dan (2): $5p + 5q = 120.000 \implies p + q = 24.000$.
-
 Kurangkan (2) dengan (1): $q - p = 4.000 \implies q = p + 4.000$.
-
 Substitusi: $p + (p + 4.000) = 24.000 \implies 2p = 20.000 \implies p = 10.000$ dan $q = 14.000$.
-
 Maka $3p + 1q = 3(10.000) + 14.000 = \text{Rp}44.000,00$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Relasi, Fungsi & Pola
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Sebuah kompleks membangun pagar rumah dengan susunan batu bata berbentuk segitiga dan persegi panjang seperti gambar berikut.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 420 200&quot; width=&quot;420&quot; height=&quot;200&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#fef9c3&quot;/&gt;
-
   &lt;text x=&quot;160&quot; y=&quot;22&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Susunan Batu Bata&lt;/text&gt;
-
   &lt;polygon points=&quot;160,36 135,76 185,76&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;rect x=&quot;135&quot; y=&quot;76&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;line x1=&quot;210&quot; y1=&quot;36&quot; x2=&quot;210&quot; y2=&quot;88&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;line x1=&quot;205&quot; y1=&quot;36&quot; x2=&quot;215&quot; y2=&quot;36&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;line x1=&quot;205&quot; y1=&quot;88&quot; x2=&quot;215&quot; y2=&quot;88&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;text x=&quot;222&quot; y=&quot;66&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Tingkat 1&lt;/text&gt;
 
-
-
   &lt;polygon points=&quot;135,88 110,128 160,128&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;polygon points=&quot;185,88 160,128 210,128&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;rect x=&quot;110&quot; y=&quot;128&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;rect x=&quot;160&quot; y=&quot;128&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;line x1=&quot;235&quot; y1=&quot;88&quot; x2=&quot;235&quot; y2=&quot;140&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;line x1=&quot;230&quot; y1=&quot;88&quot; x2=&quot;240&quot; y2=&quot;88&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;line x1=&quot;230&quot; y1=&quot;140&quot; x2=&quot;240&quot; y2=&quot;140&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;text x=&quot;247&quot; y=&quot;118&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Tingkat 2&lt;/text&gt;
 
-
-
   &lt;polygon points=&quot;110,140 85,180 135,180&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;polygon points=&quot;160,140 135,180 185,180&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;polygon points=&quot;210,140 185,180 235,180&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;rect x=&quot;85&quot; y=&quot;180&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;rect x=&quot;135&quot; y=&quot;180&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;rect x=&quot;185&quot; y=&quot;180&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;line x1=&quot;260&quot; y1=&quot;140&quot; x2=&quot;260&quot; y2=&quot;192&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;line x1=&quot;255&quot; y1=&quot;140&quot; x2=&quot;265&quot; y2=&quot;140&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;line x1=&quot;255&quot; y1=&quot;192&quot; x2=&quot;265&quot; y2=&quot;192&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-
   &lt;text x=&quot;272&quot; y=&quot;170&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Tingkat 3&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Jika ingin dibuat pagar dengan $10$ tingkat, berapakah jumlah total batu bata (segitiga maupun persegi panjang) yang ada pada **tingkat ke-10**?
-
 A: $10$ batu bata
-
 B: $11$ batu bata
-
 C: $20$ batu bata
-
 D: $21$ batu bata
-
 KUNCI: C
-
 PEMBAHASAN:
-
 Banyak batu bata tiap tingkat:
-
 - Tingkat 1: $1$ segitiga $+ 1$ persegi panjang $= 2$
-
 - Tingkat 2: $2$ segitiga $+ 2$ persegi panjang $= 4$
-
 - Tingkat 3: $3$ segitiga $+ 3$ persegi panjang $= 6$
-
 Maka tingkat ke-10 membutuhkan $2 \times 10 = 20$ batu bata.
-
 ===
-
 TIPE: PGK_KATEGORI
-
 MAPEL: Matematika
-
 ELEMEN: Relasi, Fungsi &amp; Pola
-
 LEVEL: Penalaran
-
 LABEL_KOLOM: Benar | Salah
-
 STIMULUS: @SAMA
-
 SOAL:
-
 Akan dibangun **dua pagar yang sama persis** masing-masing memiliki $9$ tingkat. Saat ini hanya tersedia $70$ batu bata segitiga dan $80$ batu bata persegi panjang. Tentukan Benar atau Salah setiap pernyataan berikut!
-
 P1: Diperlukan tambahan $20$ batu bata segitiga.
-
 P2: Diperlukan tambahan $10$ batu bata persegi panjang.
-
 P3: Diperlukan tambahan total sebanyak $30$ batu bata.
-
 KUNCI: P1=Benar, P2=Benar, P3=Benar
-
 PEMBAHASAN:
-
 Untuk $1$ pagar $9$ tingkat:
-
 Banyak segitiga $= 1 + 2 + \dots + 9 = \frac{9 \times 10}{2} = 45$ buah.
-
 Banyak persegi panjang $= 45$ buah.
-
 Untuk **2 pagar**: dibutuhkan $90$ segitiga dan $90$ persegi panjang.
-
 - Kekurangan segitiga $= 90 - 70 = 20$ buah (P1 Benar).
-
 - Kekurangan persegi panjang $= 90 - 80 = 10$ buah (P2 Benar).
-
 - Total kekurangan $= 20 + 10 = 30$ buah (P3 Benar).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Objek Geometri
-
 LEVEL: Pemahaman
-
 STIMULUS:
-
 Garis $AB$ dan sinar $QP$ berpotongan di titik $Q$ seperti gambar berikut.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 360 190&quot; width=&quot;360&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;line x1=&quot;40&quot; y1=&quot;145&quot; x2=&quot;320&quot; y2=&quot;145&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-
   &lt;polyline points=&quot;50,139 40,145 50,151&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;polyline points=&quot;310,139 320,145 310,151&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;line x1=&quot;165&quot; y1=&quot;145&quot; x2=&quot;128&quot; y2=&quot;30&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-
   &lt;polyline points=&quot;124,41 128,30 136,37&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;text x=&quot;112&quot; y=&quot;36&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;P&lt;/text&gt;
-
   &lt;text x=&quot;45&quot; y=&quot;168&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;A&lt;/text&gt;
-
   &lt;text x=&quot;160&quot; y=&quot;168&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Q&lt;/text&gt;
-
   &lt;text x=&quot;304&quot; y=&quot;168&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;B&lt;/text&gt;
-
   &lt;text x=&quot;128&quot; y=&quot;135&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#1d4ed8&quot;&gt;72&amp;#176;&lt;/text&gt;
-
   &lt;text x=&quot;176&quot; y=&quot;135&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#be185d&quot;&gt;(4x + 12)&amp;#176;&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Nilai $x$ yang tepat adalah ....
-
 A: $15$
-
 B: $24$
-
 C: $36$
-
 D: $69$
-
 KUNCI: B
-
 PEMBAHASAN:
-
 Sudut pada garis lurus $AB$ berjumlah $180^\circ$:
-
 $72 + (4x + 12) = 180$
-
 $4x + 84 = 180$
-
 $4x = 96 \implies x = 24$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Objek Geometri
-
 LEVEL: Penalaran
-
 STIMULUS:
-
 Perhatikan gambar jaring-jaring prisma segitiga berikut.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 380 225&quot; width=&quot;380&quot; height=&quot;225&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;rect x=&quot;145&quot; y=&quot;75&quot; width=&quot;90&quot; height=&quot;80&quot; fill=&quot;#fbcfe8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;text x=&quot;190&quot; y=&quot;120&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;1&lt;/text&gt;
-
   &lt;circle cx=&quot;190&quot; cy=&quot;115&quot; r=&quot;14&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;polygon points=&quot;145,75 235,75 190,15&quot; fill=&quot;#fde68a&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;text x=&quot;190&quot; y=&quot;57&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;2&lt;/text&gt;
-
   &lt;circle cx=&quot;190&quot; cy=&quot;52&quot; r=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;rect x=&quot;70&quot; y=&quot;75&quot; width=&quot;75&quot; height=&quot;80&quot; transform=&quot;rotate(-36.87 145 75)&quot; fill=&quot;#93c5fd&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;text x=&quot;90&quot; y=&quot;88&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;3&lt;/text&gt;
-
   &lt;circle cx=&quot;90&quot; cy=&quot;83&quot; r=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;rect x=&quot;235&quot; y=&quot;75&quot; width=&quot;75&quot; height=&quot;80&quot; transform=&quot;rotate(36.87 235 75)&quot; fill=&quot;#86efac&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;text x=&quot;290&quot; y=&quot;88&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;4&lt;/text&gt;
-
   &lt;circle cx=&quot;290&quot; cy=&quot;83&quot; r=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;polygon points=&quot;145,155 235,155 190,210&quot; fill=&quot;#fdba74&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;text x=&quot;134&quot; y=&quot;162&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;A&lt;/text&gt;
-
   &lt;text x=&quot;242&quot; y=&quot;162&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;B&lt;/text&gt;
-
   &lt;text x=&quot;190&quot; y=&quot;222&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;C&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 Sisi tutup pada prisma tersebut adalah segitiga $ABC$ (oranye), sedangkan sisi alas adalah segitiga nomor 2 (kuning).
-
 SOAL:
-
 Saat jaring-jaring dilipat menjadi prisma segitiga, rusuk $BC$ pada sisi tutup akan berhimpit dengan salah satu rusuk pada sisi tegak nomor ....
-
 A: $1$
-
 B: $2$
-
 C: $3$
-
 D: $4$
-
 KUNCI: D
-
 PEMBAHASAN:
-
 Rusuk $AB$ sudah menempel pada sisi tegak $1$. Ketika dilipat:
-
 - Rusuk $AC$ (sisi kiri tutup) bertemu dengan tepi sisi tegak biru nomor $3$.
-
 - Rusuk $BC$ (sisi kanan tutup) bertemu dengan tepi sisi tegak hijau nomor $4$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Objek Geometri
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Dua garis sejajar $p$ dan $q$ dipotong oleh garis transversal $r$ seperti gambar berikut.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 360 190&quot; width=&quot;360&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;line x1=&quot;30&quot; y1=&quot;60&quot; x2=&quot;330&quot; y2=&quot;60&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;line x1=&quot;30&quot; y1=&quot;135&quot; x2=&quot;330&quot; y2=&quot;135&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;polyline points=&quot;295,54 306,60 295,66&quot; fill=&quot;none&quot; stroke=&quot;#1d4ed8&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;polyline points=&quot;295,129 306,135 295,141&quot; fill=&quot;none&quot; stroke=&quot;#1d4ed8&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;line x1=&quot;225&quot; y1=&quot;15&quot; x2=&quot;145&quot; y2=&quot;180&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;text x=&quot;38&quot; y=&quot;52&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;p&lt;/text&gt;
-
   &lt;text x=&quot;38&quot; y=&quot;127&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;q&lt;/text&gt;
-
   &lt;text x=&quot;233&quot; y=&quot;26&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;r&lt;/text&gt;
-
   &lt;text x=&quot;112&quot; y=&quot;50&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#be185d&quot;&gt;(3x + 15)&amp;#176;&lt;/text&gt;
-
   &lt;text x=&quot;180&quot; y=&quot;126&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#1d4ed8&quot;&gt;75&amp;#176;&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Nilai $x$ yang tepat berdasarkan gambar tersebut adalah ....
-
 A: $15$
-
 B: $20$
-
 C: $25$
-
 D: $30$
-
 KUNCI: D
-
 PEMBAHASAN:
-
 Sudut $(3x + 15)^\circ$ dan $75^\circ$ berjumlah $180^\circ$ (hubungan sudut sehadap dan berpelurus).
-
 $(3x + 15) + 75 = 180 \implies 3x = 90 \implies x = 30$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Objek Geometri
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Pak Anton akan memasang pagar pegangan tangga di **kedua sisi** (kiri dan kanan) sesuai garis putus-putus pada rancangan berikut.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 380 220&quot; width=&quot;380&quot; height=&quot;220&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;polygon points=&quot;80,45 105,45 105,65 130,65 130,85 155,85 155,105 180,105 180,125 205,125 205,145 230,145 230,165 255,165 255,185 80,185&quot; fill=&quot;#fed7aa&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;line x1=&quot;80&quot; y1=&quot;28&quot; x2=&quot;255&quot; y2=&quot;160&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;3&quot; stroke-dasharray=&quot;8,5&quot;/&gt;
-
   &lt;line x1=&quot;80&quot; y1=&quot;28&quot; x2=&quot;80&quot; y2=&quot;45&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;4&quot;/&gt;
-
   &lt;line x1=&quot;255&quot; y1=&quot;160&quot; x2=&quot;255&quot; y2=&quot;185&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;4&quot;/&gt;
-
   &lt;line x1=&quot;80&quot; y1=&quot;196&quot; x2=&quot;255&quot; y2=&quot;196&quot; stroke=&quot;#1d4ed8&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;167&quot; y=&quot;212&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#1d4ed8&quot; text-anchor=&quot;middle&quot;&gt;150 cm&lt;/text&gt;
-
   &lt;text x=&quot;64&quot; y=&quot;120&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;end&quot;&gt;8 anak tangga&lt;/text&gt;
-
   &lt;text x=&quot;64&quot; y=&quot;135&quot; font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;end&quot;&gt;(@ 25 cm)&lt;/text&gt;
-
   &lt;text x=&quot;200&quot; y=&quot;92&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Rancangan Pagar&lt;/text&gt;
-
   &lt;text x=&quot;200&quot; y=&quot;106&quot; font-size=&quot;10&quot; fill=&quot;#475569&quot;&gt;(2 sisi kiri &amp;amp; kanan)&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 Setiap anak tangga memiliki tinggi $25\text{ cm}$. Di toko tersedia $4$ pilihan bahan pagar:
-
 - Kayu jati: $6\text{ m}$
-
 - Besi: $5,5\text{ m}$
-
 - Aluminium: $4,5\text{ m}$
-
 - Kayu meranti: $4\text{ m}$
-
 SOAL:
-
 Jenis bahan apakah yang harus dipilih Pak Anton agar cukup untuk kedua sisi pagar dan memiliki sisa paling sedikit?
-
 A: Kayu jati ($6\text{ m}$)
-
 B: Besi ($5,5\text{ m}$)
-
 C: Aluminium ($4,5\text{ m}$)
-
 D: Kayu meranti ($4\text{ m}$)
-
 KUNCI: B
-
 PEMBAHASAN:
-
 Tinggi total tangga $= 8 \times 25 = 200\text{ cm}$.
-
 Panjang alas $= 150\text{ cm}$.
-
 Panjang $1$ sisi miring pagar (Teorema Pythagoras):
-
 $$c = \sqrt{150^2 + 200^2} = \sqrt{22.500 + 40.000} = \sqrt{62.500} = 250\text{ cm} = 2,5\text{ m}$$
-
 Untuk **2 sisi** pagar $= 2 \times 2,5 = 5\text{ m}$.
-
 Bahan yang cukup dengan sisa paling sedikit adalah **besi $5,5\text{ m}$** (sisa $0,5\text{ m}$).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Objek Geometri
-
 LEVEL: Penalaran
-
 STIMULUS:
-
 Perhatikan dua segitiga $PQR$ dan $KLM$ pada bidang kartesius berikut. Diketahui titik $Q = K(0, 6)$.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 360 240&quot; width=&quot;360&quot; height=&quot;240&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;g stroke=&quot;#e2e8f0&quot; stroke-width=&quot;0.9&quot;&gt;
-
     &lt;line x1=&quot;40&quot; y1=&quot;20&quot; x2=&quot;40&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;60&quot; y1=&quot;20&quot; x2=&quot;60&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;80&quot; y1=&quot;20&quot; x2=&quot;80&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;100&quot; y1=&quot;20&quot; x2=&quot;100&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;120&quot; y1=&quot;20&quot; x2=&quot;120&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;140&quot; y1=&quot;20&quot; x2=&quot;140&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;160&quot; y1=&quot;20&quot; x2=&quot;160&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;180&quot; y1=&quot;20&quot; x2=&quot;180&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;200&quot; y1=&quot;20&quot; x2=&quot;200&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;220&quot; y1=&quot;20&quot; x2=&quot;220&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;240&quot; y1=&quot;20&quot; x2=&quot;240&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;260&quot; y1=&quot;20&quot; x2=&quot;260&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;280&quot; y1=&quot;20&quot; x2=&quot;280&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;300&quot; y1=&quot;20&quot; x2=&quot;300&quot; y2=&quot;210&quot;/&gt;
-
     &lt;line x1=&quot;40&quot; y1=&quot;30&quot; x2=&quot;320&quot; y2=&quot;30&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;50&quot; x2=&quot;320&quot; y2=&quot;50&quot;/&gt;
-
     &lt;line x1=&quot;40&quot; y1=&quot;70&quot; x2=&quot;320&quot; y2=&quot;70&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;90&quot; x2=&quot;320&quot; y2=&quot;90&quot;/&gt;
-
     &lt;line x1=&quot;40&quot; y1=&quot;110&quot; x2=&quot;320&quot; y2=&quot;110&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;130&quot; x2=&quot;320&quot; y2=&quot;130&quot;/&gt;
-
     &lt;line x1=&quot;40&quot; y1=&quot;150&quot; x2=&quot;320&quot; y2=&quot;150&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;170&quot; x2=&quot;320&quot; y2=&quot;170&quot;/&gt;
-
     &lt;line x1=&quot;40&quot; y1=&quot;190&quot; x2=&quot;320&quot; y2=&quot;190&quot;/&gt;
-
   &lt;/g&gt;
-
   &lt;line x1=&quot;180&quot; y1=&quot;18&quot; x2=&quot;180&quot; y2=&quot;214&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.6&quot;/&gt;
-
   &lt;line x1=&quot;36&quot; y1=&quot;190&quot; x2=&quot;325&quot; y2=&quot;190&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.6&quot;/&gt;
-
   &lt;polygon points=&quot;60,30 180,70 120,130&quot; fill=&quot;#d97706&quot; fill-opacity=&quot;0.25&quot; stroke=&quot;#92400e&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;polygon points=&quot;180,70 300,110 240,170&quot; fill=&quot;#d97706&quot; fill-opacity=&quot;0.25&quot; stroke=&quot;#92400e&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;circle cx=&quot;60&quot; cy=&quot;30&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;52&quot; y=&quot;25&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;P(-6,8)&lt;/text&gt;
-
   &lt;circle cx=&quot;180&quot; cy=&quot;70&quot; r=&quot;3.5&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;160&quot; y=&quot;64&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;Q = K(0,6)&lt;/text&gt;
-
   &lt;circle cx=&quot;120&quot; cy=&quot;130&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;106&quot; y=&quot;144&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;R(-3,3)&lt;/text&gt;
-
   &lt;circle cx=&quot;300&quot; cy=&quot;110&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;284&quot; y=&quot;104&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;L(6,4)&lt;/text&gt;
-
   &lt;circle cx=&quot;240&quot; cy=&quot;170&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;242&quot; y=&quot;182&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;M(3,1)&lt;/text&gt;
-
   &lt;text x=&quot;172&quot; y=&quot;204&quot; font-size=&quot;10&quot;&gt;0&lt;/text&gt;
-
   &lt;text x=&quot;320&quot; y=&quot;204&quot; font-size=&quot;10&quot;&gt;x&lt;/text&gt;
-
   &lt;text x=&quot;186&quot; y=&quot;24&quot; font-size=&quot;10&quot;&gt;y&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Jika segitiga $PQR$ ditranslasikan oleh $T = (-4, -2)$, bagaimana posisi bayangan segitiga $P&#39;Q&#39;R&#39;$ terhadap segitiga $KLM$?
-
 A: Berhimpit
-
 B: Sejajar dan terpisah
-
 C: Saling tegak lurus
-
 D: Saling berpotongan di satu titik
-
 KUNCI: B
-
 PEMBAHASAN:
-
 Titik sudut $PQR$: $P(-6,8), Q(0,6), R(-3,3)$.
-
 Setelah translasi $T(-4,-2)$:
-
 $P&#39;(-10,6), Q&#39;(-4,4), R&#39;(-7,1)$.
-
 Translasi menggeser bangun tanpa mengubah arah/bentuk, sehingga sisi-sisi yang bersesuaian tetap **sejajar** dan letaknya bergeser menjauh ke kiri bawah dari segitiga $KLM$ (sejajar dan terpisah).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Objek Geometri
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Perhatikan dua persegi panjang sebangun berikut ini.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 360 190&quot; width=&quot;360&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;rect x=&quot;65&quot; y=&quot;25&quot; width=&quot;128&quot; height=&quot;140&quot; fill=&quot;#eab308&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;line x1=&quot;50&quot; y1=&quot;25&quot; x2=&quot;50&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;line x1=&quot;45&quot; y1=&quot;25&quot; x2=&quot;55&quot; y2=&quot;25&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;line x1=&quot;45&quot; y1=&quot;165&quot; x2=&quot;55&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;text x=&quot;42&quot; y=&quot;95&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot; transform=&quot;rotate(-90 42 95)&quot;&gt;20 cm&lt;/text&gt;
-
   &lt;text x=&quot;129&quot; y=&quot;100&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Luas = 320 cm&amp;#178;&lt;/text&gt;
 
-
-
   &lt;rect x=&quot;255&quot; y=&quot;115&quot; width=&quot;44&quot; height=&quot;50&quot; fill=&quot;#eab308&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;line x1=&quot;242&quot; y1=&quot;115&quot; x2=&quot;242&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;line x1=&quot;237&quot; y1=&quot;115&quot; x2=&quot;247&quot; y2=&quot;115&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;line x1=&quot;237&quot; y1=&quot;165&quot; x2=&quot;247&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-
   &lt;text x=&quot;234&quot; y=&quot;140&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot; transform=&quot;rotate(-90 234 140)&quot;&gt;5 cm&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Keliling persegi panjang yang lebih kecil adalah ....
-
 A: $9\text{ cm}$
-
 B: $18\text{ cm}$
-
 C: $20\text{ cm}$
-
 D: $72\text{ cm}$
-
 KUNCI: B
-
 PEMBAHASAN:
-
 Pada persegi panjang besar: tinggi/panjang $= 20\text{ cm}$, luas $= 320\text{ cm}^2$.
-
 Lebar besar $= 320 \div 20 = 16\text{ cm}$.
-
 Karena sebangun dengan skala $\frac{5}{20} = \frac{1}{4}$, maka lebar kecil $= \frac{1}{4} \times 16 = 4\text{ cm}$.
-
 Keliling persegi panjang kecil $= 2 \times (5 + 4) = 18\text{ cm}$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Pengukuran
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Perhatikan gambar juring pada lingkaran berjari-jari $14\text{ cm}$ berikut ini.
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 280 220&quot; width=&quot;280&quot; height=&quot;220&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;path d=&quot;M 140 110 L 140 25 A 85 85 0 0 1 225 110 Z&quot; fill=&quot;#3b82f6&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;path d=&quot;M 140 110 L 66 67.5 A 85 85 0 0 1 140 25 Z&quot; fill=&quot;#d97706&quot; fill-opacity=&quot;0.7&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;path d=&quot;M 140 110 L 55 110 A 85 85 0 0 1 66 67.5 Z&quot; fill=&quot;#86efac&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-
   &lt;circle cx=&quot;140&quot; cy=&quot;110&quot; r=&quot;85&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-
   &lt;polyline points=&quot;140,98 152,98 152,110&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-
   &lt;text x=&quot;176&quot; y=&quot;76&quot; font-size=&quot;18&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;B&lt;/text&gt;
-
   &lt;text x=&quot;108&quot; y=&quot;64&quot; font-size=&quot;18&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;A&lt;/text&gt;
-
   &lt;text x=&quot;74&quot; y=&quot;102&quot; font-size=&quot;16&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;C&lt;/text&gt;
-
   &lt;text x=&quot;115&quot; y=&quot;92&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;60&amp;#176;&lt;/text&gt;
-
   &lt;text x=&quot;95&quot; y=&quot;106&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;30&amp;#176;&lt;/text&gt;
-
   &lt;text x=&quot;180&quot; y=&quot;128&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;14 cm&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Manakah pernyataan yang **benar** terkait perbandingan luas juring $A$, $B$, dan $C$?
-
 A: Luas juring $B$ tiga kali dari luas juring $C$
-
 B: Luas juring $A$ dua kali dari luas juring $B$
-
 C: Luas juring $C$ sepertiga dari luas juring $A$
-
 D: Luas juring $B$ dua kali dari luas juring $A$
-
 KUNCI: A
-
 PEMBAHASAN:
-
 Perbandingan luas juring pada lingkaran yang sama sama dengan perbandingan sudut pusatnya:
-
 $A = 60^\circ$, $B = 90^\circ$ (siku-siku), $C = 30^\circ$.
-
 Karena $90^\circ = 3 \times 30^\circ$, maka luas juring $B$ adalah tiga kali luas juring $C$.
-
 ===
-
 TIPE: PGK_MCMA
-
 MAPEL: Matematika
-
 ELEMEN: Pengukuran
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 &lt;img src=&quot;img/TKANUMERASI905/tka_smp_s23_tangki.png&quot; alt=&quot;Tangki Minyak Curah IBC Jenis A dan B&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
-
 [KARTU: Tangki Minyak Curah IBC]
-
 Pak Dodi memiliki dua jenis tangki minyak goreng curah yang terisi penuh:
-
 - **Jenis A (kiri, tangki hitam)**: ukuran $6\text{ dm} \times 2\text{ m} \times 0,8\text{ m}$
-
 - **Jenis B (kanan, tangki putih)**: ukuran $8\text{ dm} \times 2,2\text{ m} \times 1\text{ m}$
-
 [/KARTU]
-
 Minyak jenis B akan dikemas ke dalam botol dan jeriken. Sebanyak $300$ botol berukuran $2$ liter sudah terisi penuh. Sisa minyak dikemas ke dalam jeriken berukuran $5$ liter.
-
 SOAL:
-
 Pilih semua pernyataan yang **benar** mengenai pengemasan minyak jenis B tersebut!
-
 A: Volume total tangki minyak jenis B adalah $1.760$ liter.
-
 B: Banyak jeriken $5$ liter yang terisi penuh adalah $232$ jeriken.
-
 C: Jumlah kemasan botol lebih banyak daripada kemasan jeriken.
-
 D: Masih terdapat sisa minyak di tangki sebanyak $2$ liter setelah pengisian.
-
 KUNCI: A, B, C
-
 PEMBAHASAN:
-
 Konversi semua ukuran Jenis B ke desimeter ($1\text{ dm}^3 = 1\text{ liter}$):
-
 $8\text{ dm} \times 22\text{ dm} \times 10\text{ dm} = 1.760\text{ liter}$ (A Benar).
-
 Minyak dalam botol $= 300 \times 2 = 600$ liter.
-
 Sisa minyak $= 1.760 - 600 = 1.160$ liter.
-
 Banyak jeriken $5$ liter $= 1.160 \div 5 = 232$ jeriken tanpa sisa (B Benar, D Salah).
-
 Jumlah botol ($300$) $&gt;$ jumlah jeriken ($232$) (C Benar).
-
 ===
-
 TIPE: PGK_KATEGORI
-
 MAPEL: Matematika
-
 ELEMEN: Pengukuran
-
 LEVEL: Penalaran
-
 LABEL_KOLOM: Mungkin | Tidak Mungkin
-
 STIMULUS: @SAMA
-
 SOAL:
-
 Pak Angga membawa jeriken $25$ liter dan Bu Susi membawa jeriken $30$ liter. Mereka membeli **seluruh** stok $1$ tangki Jenis A dan $1$ tangki Jenis B hingga habis tanpa sisa (semua jeriken terisi penuh dan keduanya mendapat kedua jenis minyak). Tentukan *Mungkin* atau *Tidak Mungkin* untuk setiap pernyataan berikut!
-
 P1: Bu Susi membawa pulang $22$ jeriken minyak Jenis A dan Pak Angga membawa sisanya.
-
 P2: Pak Angga membawa pulang $19$ jeriken minyak Jenis A dan Bu Susi membawa sisanya.
-
 P3: Pak Angga membawa pulang $44$ jeriken minyak Jenis B dan Bu Susi membawa sisanya.
-
 KUNCI: P1=Mungkin, P2=Tidak Mungkin, P3=Mungkin
-
 PEMBAHASAN:
-
 Volume Jenis A $= 6 \times 20 \times 8 = 960$ liter. Volume Jenis B $= 8 \times 22 \times 10 = 1.760$ liter.
-
 - P1 Mungkin: $22 \times 30 = 660$ L. Sisa untuk Pak Angga $= 960 - 660 = 300$ L $= 12$ jeriken $25$ L (habis tepat).
-
 - P2 Tidak Mungkin: $19 \times 25 = 475$ L. Sisa $= 960 - 475 = 485$ L, tidak habis dibagi $30$ ($485 \div 30 = 16$ sisa $5$ L).
-
 - P3 Mungkin: $44 \times 25 = 1.100$ L. Sisa untuk Bu Susi $= 1.760 - 1.100 = 660$ L $= 22$ jeriken $30$ L (habis tepat).
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Data &amp; Peluang
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Berikut data produksi karet dan kelapa di Indonesia (dalam juta ton) tahun 2018-2024:
 
-
-
 | Tahun | Karet | Kelapa |
-
 | :---: | :---: | :---: |
-
 | 2018 | $3,68$ | $2,83$ |
-
 | 2019 | $3,50$ | $2,83$ |
-
 | 2020 | $3,30$ | $2,81$ |
-
 | 2021 | $3,12$ | $2,85$ |
-
 | 2022 | $2,95$ | $2,86$ |
-
 | 2023 | $2,75$ | $2,90$ |
-
 | 2024 | $2,60$ | $2,89$ |
 
-
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 500 220&quot; width=&quot;500&quot; height=&quot;220&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;rect x=&quot;8&quot; y=&quot;8&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-
   &lt;text x=&quot;20&quot; y=&quot;24&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (1) - Rentang 2,60 s/d 3,68&lt;/text&gt;
-
   &lt;polyline points=&quot;35,40 65,48 95,58 125,67 155,75 185,84 215,92&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;35&quot; cy=&quot;40&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;65&quot; cy=&quot;48&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;95&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;125&quot; cy=&quot;67&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;155&quot; cy=&quot;75&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;185&quot; cy=&quot;84&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;215&quot; cy=&quot;92&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
 
-
-
   &lt;rect x=&quot;258&quot; y=&quot;8&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-
   &lt;text x=&quot;270&quot; y=&quot;24&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (2) - Rentang 2,60 s/d 3,68&lt;/text&gt;
-
   &lt;polyline points=&quot;285,90 315,82 345,74 375,65 405,56 435,47 465,38&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;285&quot; cy=&quot;90&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;315&quot; cy=&quot;82&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;345&quot; cy=&quot;74&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;375&quot; cy=&quot;65&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;405&quot; cy=&quot;56&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;435&quot; cy=&quot;47&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;465&quot; cy=&quot;38&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
 
-
-
   &lt;rect x=&quot;8&quot; y=&quot;114&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-
   &lt;text x=&quot;20&quot; y=&quot;130&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (3) - Rentang 2,81 s/d 2,90&lt;/text&gt;
-
   &lt;polyline points=&quot;35,175 65,148 95,142 125,160 155,168 185,192 215,175&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;35&quot; cy=&quot;175&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;65&quot; cy=&quot;148&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;95&quot; cy=&quot;142&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;125&quot; cy=&quot;160&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;155&quot; cy=&quot;168&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;185&quot; cy=&quot;192&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;215&quot; cy=&quot;175&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
 
-
-
   &lt;rect x=&quot;258&quot; y=&quot;114&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-
   &lt;text x=&quot;270&quot; y=&quot;130&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (4) - Rentang 2,81 s/d 2,90&lt;/text&gt;
-
   &lt;polyline points=&quot;285,140 315,194 345,180 375,172 405,162 435,152 465,142&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-
   &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;285&quot; cy=&quot;140&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;315&quot; cy=&quot;194&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;345&quot; cy=&quot;180&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;375&quot; cy=&quot;172&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;405&quot; cy=&quot;162&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;435&quot; cy=&quot;152&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;465&quot; cy=&quot;142&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 SOAL:
-
 Diagram garis manakah yang secara akurat menyajikan data salah satu hasil produksi (karet atau kelapa) dari tabel tersebut?
-
 A: Grafik (1)
-
 B: Grafik (2)
-
 C: Grafik (3)
-
 D: Grafik (4)
-
 KUNCI: A
-
 PEMBAHASAN:
-
 Data produksi **karet** terus menurun secara konsisten dari $3,68$ juta ton (2018) menjadi $2,60$ juta ton (2024). Hal ini tepat digambarkan oleh **Grafik (1)**.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Data &amp; Peluang
-
 LEVEL: Pemahaman
-
 STIMULUS:
-
 Orang tua Tory memantau durasi bermain gim daring Tory selama $12$ minggu berturut-turut (dalam jam):
-
 [GRAFIK: batang | Judul: Durasi Bermain Gim Tory (Jam) | M1:22, M2:20, M3:18, M4:20, M5:14, M6:16, M7:14, M8:14, M9:12, M10:10, M11:14, M12:12]
-
 SOAL:
-
 Dalam $12$ minggu tersebut, modus durasi bermain gim Tory setiap minggunya adalah ....
-
 A: $10$ jam
-
 B: $14$ jam
-
 C: $20$ jam
-
 D: $22$ jam
-
 KUNCI: B
-
 PEMBAHASAN:
-
 Frekuensi setiap durasi:
-
 - $22$: 1 kali, $20$: 2 kali, $18$: 1 kali, $16$: 1 kali, **$14$: 4 kali**, $12$: 2 kali, $10$: 1 kali.
-
 Modus (nilai yang paling sering muncul) adalah $14$ jam.
-
 ===
-
 TIPE: PGK_MCMA
-
 MAPEL: Matematika
-
 ELEMEN: Data &amp; Peluang
-
 LEVEL: Penalaran
-
 STIMULUS:
-
 [SVG]
-
 &lt;svg viewBox=&quot;0 0 520 110&quot; width=&quot;520&quot; height=&quot;110&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-
   &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-
   &lt;polygon points=&quot;15,12 290,12 290,6 312,24 290,42 290,36 15,36&quot; fill=&quot;#fef3c7&quot; stroke=&quot;#d97706&quot; stroke-width=&quot;1&quot;/&gt;
-
   &lt;text x=&quot;155&quot; y=&quot;28&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Fase Penyembuhan (4 minggu pertama ke 4 minggu ketiga)&lt;/text&gt;
-
   &lt;rect x=&quot;12&quot; y=&quot;54&quot; width=&quot;76&quot; height=&quot;40&quot; rx=&quot;4&quot; fill=&quot;#dcfce7&quot; stroke=&quot;#166534&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;50&quot; y=&quot;72&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;4 Minggu&lt;/text&gt;&lt;text x=&quot;50&quot; y=&quot;85&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;Pertama&lt;/text&gt;
-
   &lt;polygon points=&quot;94,65 130,65 130,58 144,74 130,90 130,83 94,83&quot; fill=&quot;#fef3c7&quot;/&gt;
-
   &lt;text x=&quot;114&quot; y=&quot;77&quot; font-size=&quot;9&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Fase 1&lt;/text&gt;
-
   &lt;rect x=&quot;150&quot; y=&quot;54&quot; width=&quot;76&quot; height=&quot;40&quot; rx=&quot;4&quot; fill=&quot;#dcfce7&quot; stroke=&quot;#166534&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;188&quot; y=&quot;72&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;4 Minggu&lt;/text&gt;&lt;text x=&quot;188&quot; y=&quot;85&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;Kedua&lt;/text&gt;
-
   &lt;polygon points=&quot;232,65 268,65 268,58 282,74 268,90 268,83 232,83&quot; fill=&quot;#fef3c7&quot;/&gt;
-
   &lt;text x=&quot;252&quot; y=&quot;77&quot; font-size=&quot;9&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Fase 2&lt;/text&gt;
-
   &lt;rect x=&quot;288&quot; y=&quot;54&quot; width=&quot;76&quot; height=&quot;40&quot; rx=&quot;4&quot; fill=&quot;#dcfce7&quot; stroke=&quot;#166534&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;326&quot; y=&quot;72&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;4 Minggu&lt;/text&gt;&lt;text x=&quot;326&quot; y=&quot;85&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;Ketiga&lt;/text&gt;
-
   &lt;polygon points=&quot;370,65 408,65 408,58 422,74 408,90 408,83 370,83&quot; fill=&quot;#fef3c7&quot;/&gt;
-
   &lt;text x=&quot;390&quot; y=&quot;77&quot; font-size=&quot;9&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Akhir&lt;/text&gt;
-
   &lt;rect x=&quot;428&quot; y=&quot;48&quot; width=&quot;80&quot; height=&quot;52&quot; rx=&quot;4&quot; fill=&quot;#bbf7d0&quot; stroke=&quot;#15803d&quot; stroke-width=&quot;1.5&quot;/&gt;
-
   &lt;text x=&quot;468&quot; y=&quot;69&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Target&lt;/text&gt;
-
   &lt;text x=&quot;468&quot; y=&quot;82&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;7 jam/mgg&lt;/text&gt;
-
 &lt;/svg&gt;
-
 [/SVG]
-
 Dokter membandingkan rata-rata jam bermain setiap $4$ minggu (dengan batas target maksimal $7$ jam/minggu):
-
 - 4 minggu pertama (M1-M4): $22, 20, 18, 20$
-
 - 4 minggu kedua (M5-M8): $14, 16, 14, 14$
-
 - 4 minggu ketiga (M9-M12): $12, 10, 14, 12$
-
 SOAL:
-
 Pilih semua pernyataan yang **benar** mengenai perkembangan rata-rata durasi bermain Tory!
-
 A: Fase 1 (4 minggu pertama ke kedua) berkurang $5,5$ jam.
-
 B: Fase 2 (4 minggu kedua ke ketiga) berkurang $2,5$ jam.
-
 C: Fase Akhir (4 minggu ketiga ke target $7$ jam) berkurang $5$ jam.
-
 D: Total penurunan dari 4 minggu pertama ke ketiga adalah $10$ jam.
-
 KUNCI: A, B, C
-
 PEMBAHASAN:
-
 Hitung rata-rata tiap periode:
-
 - M1-M4: $(22+20+18+20)\div 4 = 80\div 4 = 20$ jam.
-
 - M5-M8: $(14+16+14+14)\div 4 = 58\div 4 = 14,5$ jam.
-
 - M9-M12: $(12+10+14+12)\div 4 = 48\div 4 = 12$ jam.
-
 Cek tiap pernyataan:
-
 - A Benar: $20 - 14,5 = 5,5$ jam.
-
 - B Benar: $14,5 - 12 = 2,5$ jam.
-
 - C Benar: $12 - 7 = 5$ jam.
-
 - D Salah: $20 - 12 = 8$ jam, bukan $10$ jam.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Data &amp; Peluang
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 &lt;img src=&quot;img/TKANUMERASI905/tka_smp_s28_karakter.png&quot; alt=&quot;Karakter Kotak Misteri Saka dan Kirana&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
-
 [KARTU: Kotak Misteri Karakter]
-
 Satu paket berisi $20$ kotak misteri figur karakter **Saka** (kiri) dan **Kirana** (kanan):
-
 - Figur Saka: $8$ buah
-
 - Figur Kirana: $12$ buah
-
 [/KARTU]
-
 Riana mengambil $3$ kotak misteri secara acak dan mendapatkan $1$ Saka dan $2$ Kirana. Setelah itu, Santi akan mengambil $1$ kotak misteri dari sisa paket.
-
 SOAL:
-
 Berapakah peluang Santi mendapatkan figur **Saka**?
-
 A: $\frac{7}{20}$
-
 B: $\frac{8}{20}$
-
 C: $\frac{8}{17}$
-
 D: $\frac{7}{17}$
-
 KUNCI: D
-
 PEMBAHASAN:
-
 Sisa kotak $= 20 - 3 = 17$ kotak.
-
 Sisa figur Saka $= 8 - 1 = 7$ buah.
-
 Jadi, peluang Santi mendapatkan Saka adalah $\frac{7}{17}$.
-
 ===
-
 TIPE: PG
-
 MAPEL: Matematika
-
 ELEMEN: Data &amp; Peluang
-
 LEVEL: Penerapan
-
 STIMULUS:
-
 Masa penetasan telur puyuh di dalam mesin tetas adalah $18$ hari. Berikut rincian usia telur puyuh di dalam mesin saat ini.
 
-
-
 | Usia Telur di Mesin | Banyak Telur |
-
 | :---: | :---: |
-
 | $2$ hari | $20$ |
-
 | $4$ hari | $35$ |
-
 | $6$ hari | $30$ |
-
 | $8$ hari | $15$ |
 
-
-
 SOAL:
-
 Jika dipilih satu telur secara acak, berapakah peluang telur tersebut akan **menetas dalam $10$ hari ke depan**?
-
 A: $\frac{3}{20}$
-
 B: $\frac{1}{10}$
-
 C: $\frac{1}{8}$
-
 D: $\frac{1}{4}$
-
 KUNCI: A
-
 PEMBAHASAN:
-
 Telur yang menetas dalam $10$ hari ke depan (tepat pada hari ke-18) adalah telur yang saat ini berusia minimal $18 - 10 = 8$ hari.
-
 Banyak telur berusia $8$ hari $= 15$ butir.
-
 Total seluruh telur $= 20 + 35 + 30 + 15 = 100$ butir.
-
 Peluang $= \frac{15}{100} = \frac{3}{20}$.
-
 ===
-
 TIPE: PGK_MCMA
-
 MAPEL: Matematika
-
 ELEMEN: Data & Peluang
-
 LEVEL: Penalaran
-
 STIMULUS:
-
 &lt;img src=&quot;img/TKANUMERASI905/tka_smp_s30_guru.png&quot; alt=&quot;Ilustrasi Guru dan Papan Tulis&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
-
 [KARTU: Kotak Kertas Kode Soal]
-
 Seorang guru menyiapkan sejumlah kertas soal yang digulung dan dimasukkan ke dalam sebuah kotak. Setiap kertas berisi kode soal **A**, **B**, atau **C**.
-
 [/KARTU]
-
 Diketahui jumlah kertas kode A mula-mula lebih banyak daripada kode C, tetapi lebih sedikit daripada kode B. Guru mengambil $3$ kertas kode **A** dari kotak. Setelah pengambilan, tersisa $28$ kertas di dalam kotak dengan jumlah kode B lebih banyak daripada kode C. Jika diambil $1$ kertas secara acak dari sisa tersebut, peluang terambilnya kode C adalah $\frac{2}{7}$.
-
 SOAL:
-
 Berdasarkan informasi tersebut, manakah yang merupakan **kemungkinan** jumlah kertas soal kode B mula-mula? Pilih semua jawaban yang benar!
-
 A: $10$ lembar
-
 B: $12$ lembar
-
 C: $13$ lembar
-
 D: $15$ lembar
-
 KUNCI: B, C
-
 PEMBAHASAN:
-
 Dari sisa $28$ kertas, $P(C) = \frac{2}{7} \implies C = \frac{2}{7} \times 28 = 8$ lembar.
-
 Sisa $(A + B) = 28 - 8 = 20$ lembar.
-
 Karena $3$ kertas yang diambil adalah kode A, maka mula-mula $A_{\text{awal}} = A_{\text{sisa}} + 3$ dan $B_{\text{awal}} = B_{\text{sisa}}$.
-
 Syarat:
-
 1. $B_{\text{sisa}} > C \implies B > 8$.
-
 2. $A_{\text{awal}} < B_{\text{awal}} \implies (20 - B) + 3 < B \implies 23 < 2B \implies B > 11,5$ (minimal $12$).
-
 3. Cek batas atas: karena $A_{\text{sisa}} = 20 - B$ harus positif dan jika kita batasi opsi yang memenuhi $> 11,5$ adalah $12, 13,$ dan $15$. Agar opsi D juga jelas salah, perhatikan jika $A_{\text{awal}} \ge 9$: $20 - B + 3 \ge 9 \implies B \le 14$. Di soal ini yang memenuhi $12 \le B \le 14$ adalah **$12$ lembar (B)** dan **$13$ lembar (C)**.
-
