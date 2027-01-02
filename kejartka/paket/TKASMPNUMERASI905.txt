@@ -29,7 +29,7 @@ MAPEL: Matematika
 ELEMEN: Bilangan Real
 LEVEL: Penerapan
 STIMULUS:
-&lt;img src=&quot;img/TKANUMERASI905/tka_smp_s02_voucher.png&quot; alt=&quot;Poster Voucher Cashback&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
+[GAMBAR: img/TKANUMERASI905/tka_smp_s02_voucher.png | Poster Voucher Cashback]
 [KARTU: Poster Promo - Voucher Cashback]
 Penawaran cashback pada aplikasi belanja daring Rina:
 - Voucher A: Cashback $25\%$ s/d Rp100.000,00
@@ -102,7 +102,7 @@ MAPEL: Matematika
 ELEMEN: Bilangan Real
 LEVEL: Pemahaman
 STIMULUS:
-&lt;img src=&quot;img/TKANUMERASI905/tka_smp_s05_suhu.png&quot; alt=&quot;Infografis Suhu Penyimpanan Makanan&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
+[GAMBAR: img/TKANUMERASI905/tka_smp_s05_suhu.png | Infografis Suhu Penyimpanan Makanan]
 [KARTU: Infografis Rekomendasi Suhu Makanan]
 Saran suhu lemari pendingin menurut standar keamanan pangan:
 - Daging Merah (sapi, kambing): $\le -18^\circ\text{C}$
@@ -171,80 +171,80 @@ LABEL_KOLOM: Fungsi | Bukan Fungsi
 STIMULUS:
 Perhatikan tiga diagram panah berikut ini.
 [SVG]
-&lt;svg viewBox=&quot;0 0 540 190&quot; width=&quot;540&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;defs&gt;
-    &lt;marker id=&quot;arr&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;8&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;
-      &lt;path d=&quot;M 0 1 L 10 5 L 0 9 z&quot; fill=&quot;#0f172a&quot;/&gt;
-    &lt;/marker&gt;
-  &lt;/defs&gt;
-  &lt;rect x=&quot;8&quot; y=&quot;8&quot; width=&quot;164&quot; height=&quot;174&quot; rx=&quot;6&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;52&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;A&lt;/text&gt;
-  &lt;text x=&quot;128&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;B&lt;/text&gt;
-  &lt;ellipse cx=&quot;52&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-  &lt;ellipse cx=&quot;128&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot;&gt;
-    &lt;text x=&quot;36&quot; y=&quot;62&quot;&gt;5&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;36&quot; y=&quot;84&quot;&gt;9&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;32&quot; y=&quot;106&quot;&gt;13&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;32&quot; y=&quot;128&quot;&gt;17&lt;/text&gt;&lt;circle cx=&quot;58&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;
-    &lt;circle cx=&quot;120&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;62&quot;&gt;p&lt;/text&gt;
-    &lt;circle cx=&quot;120&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;84&quot;&gt;q&lt;/text&gt;
-    &lt;circle cx=&quot;120&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;106&quot;&gt;r&lt;/text&gt;
-    &lt;circle cx=&quot;120&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;129&quot; y=&quot;128&quot;&gt;s&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;line x1=&quot;61&quot; y1=&quot;58&quot; x2=&quot;115&quot; y2=&quot;58&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;61&quot; y1=&quot;80&quot; x2=&quot;115&quot; y2=&quot;60&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;61&quot; y1=&quot;102&quot; x2=&quot;115&quot; y2=&quot;102&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;61&quot; y1=&quot;124&quot; x2=&quot;115&quot; y2=&quot;124&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;rect x=&quot;40&quot; y=&quot;154&quot; width=&quot;100&quot; height=&quot;20&quot; rx=&quot;10&quot; fill=&quot;#facc15&quot;/&gt;
-  &lt;text x=&quot;90&quot; y=&quot;168&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;DIAGRAM 1&lt;/text&gt;
+<svg viewBox="0 0 540 190" width="540" height="190" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="8" y="8" width="164" height="174" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="52" y="28" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="128" y="28" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">B</text>
+  <ellipse cx="52" cy="92" rx="22" ry="54" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <ellipse cx="128" cy="92" rx="22" ry="54" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <g font-size="11" fill="#0f172a">
+    <text x="36" y="62">5</text><circle cx="58" cy="58" r="3"/>
+    <text x="36" y="84">9</text><circle cx="58" cy="80" r="3"/>
+    <text x="32" y="106">13</text><circle cx="58" cy="102" r="3"/>
+    <text x="32" y="128">17</text><circle cx="58" cy="124" r="3"/>
+    <circle cx="120" cy="58" r="3"/><text x="129" y="62">p</text>
+    <circle cx="120" cy="80" r="3"/><text x="129" y="84">q</text>
+    <circle cx="120" cy="102" r="3"/><text x="129" y="106">r</text>
+    <circle cx="120" cy="124" r="3"/><text x="129" y="128">s</text>
+  </g>
+  <line x1="61" y1="58" x2="115" y2="58" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="61" y1="80" x2="115" y2="60" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="61" y1="102" x2="115" y2="102" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="61" y1="124" x2="115" y2="124" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="40" y="154" width="100" height="20" rx="10" fill="#facc15"/>
+  <text x="90" y="168" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">DIAGRAM 1</text>
 
-  &lt;rect x=&quot;188&quot; y=&quot;8&quot; width=&quot;164&quot; height=&quot;174&quot; rx=&quot;6&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;232&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;A&lt;/text&gt;
-  &lt;text x=&quot;308&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;B&lt;/text&gt;
-  &lt;ellipse cx=&quot;232&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-  &lt;ellipse cx=&quot;308&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot;&gt;
-    &lt;text x=&quot;216&quot; y=&quot;62&quot;&gt;5&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;216&quot; y=&quot;84&quot;&gt;9&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;212&quot; y=&quot;106&quot;&gt;13&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;212&quot; y=&quot;128&quot;&gt;17&lt;/text&gt;&lt;circle cx=&quot;238&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;
-    &lt;circle cx=&quot;300&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;62&quot;&gt;p&lt;/text&gt;
-    &lt;circle cx=&quot;300&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;84&quot;&gt;q&lt;/text&gt;
-    &lt;circle cx=&quot;300&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;106&quot;&gt;r&lt;/text&gt;
-    &lt;circle cx=&quot;300&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;309&quot; y=&quot;128&quot;&gt;s&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;line x1=&quot;241&quot; y1=&quot;58&quot; x2=&quot;295&quot; y2=&quot;79&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;241&quot; y1=&quot;80&quot; x2=&quot;295&quot; y2=&quot;59&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;241&quot; y1=&quot;80&quot; x2=&quot;295&quot; y2=&quot;101&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;241&quot; y1=&quot;102&quot; x2=&quot;295&quot; y2=&quot;102&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;241&quot; y1=&quot;124&quot; x2=&quot;295&quot; y2=&quot;124&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;rect x=&quot;220&quot; y=&quot;154&quot; width=&quot;100&quot; height=&quot;20&quot; rx=&quot;10&quot; fill=&quot;#facc15&quot;/&gt;
-  &lt;text x=&quot;270&quot; y=&quot;168&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;DIAGRAM 2&lt;/text&gt;
+  <rect x="188" y="8" width="164" height="174" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="232" y="28" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="308" y="28" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">B</text>
+  <ellipse cx="232" cy="92" rx="22" ry="54" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <ellipse cx="308" cy="92" rx="22" ry="54" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <g font-size="11" fill="#0f172a">
+    <text x="216" y="62">5</text><circle cx="238" cy="58" r="3"/>
+    <text x="216" y="84">9</text><circle cx="238" cy="80" r="3"/>
+    <text x="212" y="106">13</text><circle cx="238" cy="102" r="3"/>
+    <text x="212" y="128">17</text><circle cx="238" cy="124" r="3"/>
+    <circle cx="300" cy="58" r="3"/><text x="309" y="62">p</text>
+    <circle cx="300" cy="80" r="3"/><text x="309" y="84">q</text>
+    <circle cx="300" cy="102" r="3"/><text x="309" y="106">r</text>
+    <circle cx="300" cy="124" r="3"/><text x="309" y="128">s</text>
+  </g>
+  <line x1="241" y1="58" x2="295" y2="79" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="241" y1="80" x2="295" y2="59" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="241" y1="80" x2="295" y2="101" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="241" y1="102" x2="295" y2="102" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="241" y1="124" x2="295" y2="124" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="220" y="154" width="100" height="20" rx="10" fill="#facc15"/>
+  <text x="270" y="168" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">DIAGRAM 2</text>
 
-  &lt;rect x=&quot;368&quot; y=&quot;8&quot; width=&quot;164&quot; height=&quot;174&quot; rx=&quot;6&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;412&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;A&lt;/text&gt;
-  &lt;text x=&quot;488&quot; y=&quot;28&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;B&lt;/text&gt;
-  &lt;ellipse cx=&quot;412&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-  &lt;ellipse cx=&quot;488&quot; cy=&quot;92&quot; rx=&quot;22&quot; ry=&quot;54&quot; fill=&quot;#fef08a&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;1&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot;&gt;
-    &lt;text x=&quot;396&quot; y=&quot;62&quot;&gt;5&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;396&quot; y=&quot;84&quot;&gt;9&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;392&quot; y=&quot;106&quot;&gt;13&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;
-    &lt;text x=&quot;392&quot; y=&quot;128&quot;&gt;17&lt;/text&gt;&lt;circle cx=&quot;418&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;
-    &lt;circle cx=&quot;480&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;62&quot;&gt;p&lt;/text&gt;
-    &lt;circle cx=&quot;480&quot; cy=&quot;80&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;84&quot;&gt;q&lt;/text&gt;
-    &lt;circle cx=&quot;480&quot; cy=&quot;102&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;106&quot;&gt;r&lt;/text&gt;
-    &lt;circle cx=&quot;480&quot; cy=&quot;124&quot; r=&quot;3&quot;/&gt;&lt;text x=&quot;489&quot; y=&quot;128&quot;&gt;s&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;line x1=&quot;421&quot; y1=&quot;58&quot; x2=&quot;475&quot; y2=&quot;58&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;421&quot; y1=&quot;80&quot; x2=&quot;475&quot; y2=&quot;101&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;421&quot; y1=&quot;102&quot; x2=&quot;475&quot; y2=&quot;123&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;line x1=&quot;421&quot; y1=&quot;124&quot; x2=&quot;475&quot; y2=&quot;81&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot; marker-end=&quot;url(#arr)&quot;/&gt;
-  &lt;rect x=&quot;400&quot; y=&quot;154&quot; width=&quot;100&quot; height=&quot;20&quot; rx=&quot;10&quot; fill=&quot;#facc15&quot;/&gt;
-  &lt;text x=&quot;450&quot; y=&quot;168&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;DIAGRAM 3&lt;/text&gt;
-&lt;/svg&gt;
+  <rect x="368" y="8" width="164" height="174" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="412" y="28" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="488" y="28" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">B</text>
+  <ellipse cx="412" cy="92" rx="22" ry="54" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <ellipse cx="488" cy="92" rx="22" ry="54" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <g font-size="11" fill="#0f172a">
+    <text x="396" y="62">5</text><circle cx="418" cy="58" r="3"/>
+    <text x="396" y="84">9</text><circle cx="418" cy="80" r="3"/>
+    <text x="392" y="106">13</text><circle cx="418" cy="102" r="3"/>
+    <text x="392" y="128">17</text><circle cx="418" cy="124" r="3"/>
+    <circle cx="480" cy="58" r="3"/><text x="489" y="62">p</text>
+    <circle cx="480" cy="80" r="3"/><text x="489" y="84">q</text>
+    <circle cx="480" cy="102" r="3"/><text x="489" y="106">r</text>
+    <circle cx="480" cy="124" r="3"/><text x="489" y="128">s</text>
+  </g>
+  <line x1="421" y1="58" x2="475" y2="58" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="421" y1="80" x2="475" y2="101" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="421" y1="102" x2="475" y2="123" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="421" y1="124" x2="475" y2="81" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="400" y="154" width="100" height="20" rx="10" fill="#facc15"/>
+  <text x="450" y="168" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">DIAGRAM 3</text>
+</svg>
 [/SVG]
 SOAL:
 Tentukan apakah setiap diagram panah tersebut merupakan fungsi atau bukan fungsi!
@@ -260,40 +260,40 @@ Relasi dari $A$ ke $B$ disebut fungsi jika setiap anggota $A$ memiliki **tepat s
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Relasi, Fungsi &amp; Pola
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penerapan
 STIMULUS:
 Pembayaran air PDAM bergantung pada banyaknya pemakaian air. Biaya pemasangan awal adalah Rp800.000,00. Grafik berikut menunjukkan total biaya dengan pemasangan awal.
 [SVG]
-&lt;svg viewBox=&quot;0 0 420 265&quot; width=&quot;420&quot; height=&quot;265&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#fffbeb&quot;/&gt;
-  &lt;g stroke=&quot;#cbd5e1&quot; stroke-width=&quot;1&quot;&gt;
-    &lt;line x1=&quot;110&quot; y1=&quot;30&quot; x2=&quot;360&quot; y2=&quot;30&quot;/&gt;&lt;line x1=&quot;110&quot; y1=&quot;60&quot; x2=&quot;360&quot; y2=&quot;60&quot;/&gt;
-    &lt;line x1=&quot;110&quot; y1=&quot;90&quot; x2=&quot;360&quot; y2=&quot;90&quot;/&gt;&lt;line x1=&quot;110&quot; y1=&quot;120&quot; x2=&quot;360&quot; y2=&quot;120&quot;/&gt;
-    &lt;line x1=&quot;160&quot; y1=&quot;20&quot; x2=&quot;160&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;210&quot; y1=&quot;20&quot; x2=&quot;210&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;260&quot; y1=&quot;20&quot; x2=&quot;260&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;310&quot; y1=&quot;20&quot; x2=&quot;310&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;360&quot; y1=&quot;20&quot; x2=&quot;360&quot; y2=&quot;210&quot;/&gt;
-  &lt;/g&gt;
-  &lt;line x1=&quot;110&quot; y1=&quot;215&quot; x2=&quot;110&quot; y2=&quot;18&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;105,26 110,18 115,26&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;line x1=&quot;105&quot; y1=&quot;210&quot; x2=&quot;380&quot; y2=&quot;210&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;372,205 380,210 372,215&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;line x1=&quot;110&quot; y1=&quot;120&quot; x2=&quot;260&quot; y2=&quot;30&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-  &lt;circle cx=&quot;110&quot; cy=&quot;120&quot; r=&quot;3.5&quot; fill=&quot;#1d4ed8&quot;/&gt;
-  &lt;circle cx=&quot;260&quot; cy=&quot;30&quot; r=&quot;3.5&quot; fill=&quot;#1d4ed8&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;end&quot;&gt;
-    &lt;text x=&quot;103&quot; y=&quot;34&quot;&gt;860.000&lt;/text&gt;&lt;text x=&quot;103&quot; y=&quot;64&quot;&gt;840.000&lt;/text&gt;
-    &lt;text x=&quot;103&quot; y=&quot;94&quot;&gt;820.000&lt;/text&gt;&lt;text x=&quot;103&quot; y=&quot;124&quot;&gt;800.000&lt;/text&gt;
-    &lt;text x=&quot;103&quot; y=&quot;214&quot;&gt;0&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;g font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-    &lt;text x=&quot;160&quot; y=&quot;226&quot;&gt;10&lt;/text&gt;&lt;text x=&quot;210&quot; y=&quot;226&quot;&gt;20&lt;/text&gt;
-    &lt;text x=&quot;260&quot; y=&quot;226&quot;&gt;30&lt;/text&gt;&lt;text x=&quot;310&quot; y=&quot;226&quot;&gt;40&lt;/text&gt;
-    &lt;text x=&quot;360&quot; y=&quot;226&quot;&gt;50&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;text x=&quot;245&quot; y=&quot;250&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Banyak air (m&amp;#179;)&lt;/text&gt;
-  &lt;text x=&quot;22&quot; y=&quot;120&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot; transform=&quot;rotate(-90 22 120)&quot;&gt;Tarif Pemakaian Air (Rupiah)&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 420 265" width="420" height="265" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#fffbeb"/>
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="110" y1="30" x2="360" y2="30"/><line x1="110" y1="60" x2="360" y2="60"/>
+    <line x1="110" y1="90" x2="360" y2="90"/><line x1="110" y1="120" x2="360" y2="120"/>
+    <line x1="160" y1="20" x2="160" y2="210"/><line x1="210" y1="20" x2="210" y2="210"/>
+    <line x1="260" y1="20" x2="260" y2="210"/><line x1="310" y1="20" x2="310" y2="210"/>
+    <line x1="360" y1="20" x2="360" y2="210"/>
+  </g>
+  <line x1="110" y1="215" x2="110" y2="18" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="105,26 110,18 115,26" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="105" y1="210" x2="380" y2="210" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="372,205 380,210 372,215" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="110" y1="120" x2="260" y2="30" stroke="#0f172a" stroke-width="2.5"/>
+  <circle cx="110" cy="120" r="3.5" fill="#1d4ed8"/>
+  <circle cx="260" cy="30" r="3.5" fill="#1d4ed8"/>
+  <g font-size="11" font-weight="bold" fill="#0f172a" text-anchor="end">
+    <text x="103" y="34">860.000</text><text x="103" y="64">840.000</text>
+    <text x="103" y="94">820.000</text><text x="103" y="124">800.000</text>
+    <text x="103" y="214">0</text>
+  </g>
+  <g font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="160" y="226">10</text><text x="210" y="226">20</text>
+    <text x="260" y="226">30</text><text x="310" y="226">40</text>
+    <text x="360" y="226">50</text>
+  </g>
+  <text x="245" y="250" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">Banyak air (m&#179;)</text>
+  <text x="22" y="120" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle" transform="rotate(-90 22 120)">Tarif Pemakaian Air (Rupiah)</text>
+</svg>
 [/SVG]
 SOAL:
 Berdasarkan grafik tersebut, besar tarif pemakaian air per $\text{m}^3$ adalah ....
@@ -308,7 +308,7 @@ Tarif per $\text{m}^3 = 60.000 \div 30 = \text{Rp}2.000,00$.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Relasi, Fungsi &amp; Pola
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -326,7 +326,7 @@ Rumus fungsi biaya: $f(x) = 800.000 + 2.000x$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Relasi, Fungsi &amp; Pola
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penerapan
 STIMULUS:
 Naura mencatat pilihan paket kuota internet (dalam GB) dan harganya (dalam rupiah) dari operator *Nusantara Mobile* dalam himpunan pasangan berurutan berikut:
@@ -347,83 +347,83 @@ Jadi, $f(x) = 1.800x + 5.000$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Persamaan &amp; Pertidaksamaan
+ELEMEN: Persamaan & Pertidaksamaan
 LEVEL: Penalaran
 STIMULUS:
 Diketahui pertidaksamaan linear satu variabel berikut.
 $$4x + 14 \le 2 - 2x$$
 Perhatikan empat garis bilangan berikut ini.
 [SVG]
-&lt;svg viewBox=&quot;0 0 460 215&quot; width=&quot;460&quot; height=&quot;215&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;text x=&quot;16&quot; y=&quot;34&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(1)&lt;/text&gt;
-  &lt;line x1=&quot;65&quot; y1=&quot;30&quot; x2=&quot;210&quot; y2=&quot;30&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-  &lt;line x1=&quot;60&quot; y1=&quot;30&quot; x2=&quot;415&quot; y2=&quot;30&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;70,24 60,30 70,36&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;405,24 415,30 405,36&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-    &lt;line x1=&quot;90&quot; y1=&quot;26&quot; x2=&quot;90&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;48&quot;&gt;-5&lt;/text&gt;
-    &lt;line x1=&quot;130&quot; y1=&quot;26&quot; x2=&quot;130&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;48&quot;&gt;-4&lt;/text&gt;
-    &lt;line x1=&quot;170&quot; y1=&quot;26&quot; x2=&quot;170&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;48&quot;&gt;-3&lt;/text&gt;
-    &lt;line x1=&quot;210&quot; y1=&quot;26&quot; x2=&quot;210&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;48&quot;&gt;-2&lt;/text&gt;
-    &lt;line x1=&quot;250&quot; y1=&quot;26&quot; x2=&quot;250&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;48&quot;&gt;-1&lt;/text&gt;
-    &lt;line x1=&quot;290&quot; y1=&quot;26&quot; x2=&quot;290&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;48&quot;&gt;0&lt;/text&gt;
-    &lt;line x1=&quot;330&quot; y1=&quot;26&quot; x2=&quot;330&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;48&quot;&gt;1&lt;/text&gt;
-    &lt;line x1=&quot;370&quot; y1=&quot;26&quot; x2=&quot;370&quot; y2=&quot;34&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;48&quot;&gt;2&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;circle cx=&quot;210&quot; cy=&quot;30&quot; r=&quot;5&quot; fill=&quot;#ffffff&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
+<svg viewBox="0 0 460 215" width="460" height="215" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="16" y="34" font-size="13" font-weight="bold" fill="#0f172a">(1)</text>
+  <line x1="65" y1="30" x2="210" y2="30" stroke="#06b6d4" stroke-width="7"/>
+  <line x1="60" y1="30" x2="415" y2="30" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="70,24 60,30 70,36" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="405,24 415,30 405,36" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <g font-size="11" fill="#0f172a" text-anchor="middle">
+    <line x1="90" y1="26" x2="90" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="90" y="48">-5</text>
+    <line x1="130" y1="26" x2="130" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="130" y="48">-4</text>
+    <line x1="170" y1="26" x2="170" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="170" y="48">-3</text>
+    <line x1="210" y1="26" x2="210" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="210" y="48">-2</text>
+    <line x1="250" y1="26" x2="250" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="250" y="48">-1</text>
+    <line x1="290" y1="26" x2="290" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="290" y="48">0</text>
+    <line x1="330" y1="26" x2="330" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="330" y="48">1</text>
+    <line x1="370" y1="26" x2="370" y2="34" stroke="#0f172a" stroke-width="1.5"/><text x="370" y="48">2</text>
+  </g>
+  <circle cx="210" cy="30" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
 
-  &lt;text x=&quot;16&quot; y=&quot;84&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(2)&lt;/text&gt;
-  &lt;line x1=&quot;210&quot; y1=&quot;80&quot; x2=&quot;410&quot; y2=&quot;80&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-  &lt;line x1=&quot;60&quot; y1=&quot;80&quot; x2=&quot;415&quot; y2=&quot;80&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;70,74 60,80 70,86&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;405,74 415,80 405,86&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-    &lt;line x1=&quot;90&quot; y1=&quot;76&quot; x2=&quot;90&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;98&quot;&gt;-5&lt;/text&gt;
-    &lt;line x1=&quot;130&quot; y1=&quot;76&quot; x2=&quot;130&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;98&quot;&gt;-4&lt;/text&gt;
-    &lt;line x1=&quot;170&quot; y1=&quot;76&quot; x2=&quot;170&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;98&quot;&gt;-3&lt;/text&gt;
-    &lt;line x1=&quot;210&quot; y1=&quot;76&quot; x2=&quot;210&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;98&quot;&gt;-2&lt;/text&gt;
-    &lt;line x1=&quot;250&quot; y1=&quot;76&quot; x2=&quot;250&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;98&quot;&gt;-1&lt;/text&gt;
-    &lt;line x1=&quot;290&quot; y1=&quot;76&quot; x2=&quot;290&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;98&quot;&gt;0&lt;/text&gt;
-    &lt;line x1=&quot;330&quot; y1=&quot;76&quot; x2=&quot;330&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;98&quot;&gt;1&lt;/text&gt;
-    &lt;line x1=&quot;370&quot; y1=&quot;76&quot; x2=&quot;370&quot; y2=&quot;84&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;98&quot;&gt;2&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;circle cx=&quot;210&quot; cy=&quot;80&quot; r=&quot;5&quot; fill=&quot;#0f172a&quot;/&gt;
+  <text x="16" y="84" font-size="13" font-weight="bold" fill="#0f172a">(2)</text>
+  <line x1="210" y1="80" x2="410" y2="80" stroke="#06b6d4" stroke-width="7"/>
+  <line x1="60" y1="80" x2="415" y2="80" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="70,74 60,80 70,86" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="405,74 415,80 405,86" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <g font-size="11" fill="#0f172a" text-anchor="middle">
+    <line x1="90" y1="76" x2="90" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="90" y="98">-5</text>
+    <line x1="130" y1="76" x2="130" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="130" y="98">-4</text>
+    <line x1="170" y1="76" x2="170" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="170" y="98">-3</text>
+    <line x1="210" y1="76" x2="210" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="210" y="98">-2</text>
+    <line x1="250" y1="76" x2="250" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="250" y="98">-1</text>
+    <line x1="290" y1="76" x2="290" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="290" y="98">0</text>
+    <line x1="330" y1="76" x2="330" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="330" y="98">1</text>
+    <line x1="370" y1="76" x2="370" y2="84" stroke="#0f172a" stroke-width="1.5"/><text x="370" y="98">2</text>
+  </g>
+  <circle cx="210" cy="80" r="5" fill="#0f172a"/>
 
-  &lt;text x=&quot;16&quot; y=&quot;134&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(3)&lt;/text&gt;
-  &lt;line x1=&quot;65&quot; y1=&quot;130&quot; x2=&quot;210&quot; y2=&quot;130&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-  &lt;line x1=&quot;60&quot; y1=&quot;130&quot; x2=&quot;415&quot; y2=&quot;130&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;70,124 60,130 70,136&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;405,124 415,130 405,136&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-    &lt;line x1=&quot;90&quot; y1=&quot;126&quot; x2=&quot;90&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;148&quot;&gt;-5&lt;/text&gt;
-    &lt;line x1=&quot;130&quot; y1=&quot;126&quot; x2=&quot;130&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;148&quot;&gt;-4&lt;/text&gt;
-    &lt;line x1=&quot;170&quot; y1=&quot;126&quot; x2=&quot;170&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;148&quot;&gt;-3&lt;/text&gt;
-    &lt;line x1=&quot;210&quot; y1=&quot;126&quot; x2=&quot;210&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;148&quot;&gt;-2&lt;/text&gt;
-    &lt;line x1=&quot;250&quot; y1=&quot;126&quot; x2=&quot;250&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;148&quot;&gt;-1&lt;/text&gt;
-    &lt;line x1=&quot;290&quot; y1=&quot;126&quot; x2=&quot;290&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;148&quot;&gt;0&lt;/text&gt;
-    &lt;line x1=&quot;330&quot; y1=&quot;126&quot; x2=&quot;330&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;148&quot;&gt;1&lt;/text&gt;
-    &lt;line x1=&quot;370&quot; y1=&quot;126&quot; x2=&quot;370&quot; y2=&quot;134&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;148&quot;&gt;2&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;circle cx=&quot;210&quot; cy=&quot;130&quot; r=&quot;5&quot; fill=&quot;#0f172a&quot;/&gt;
+  <text x="16" y="134" font-size="13" font-weight="bold" fill="#0f172a">(3)</text>
+  <line x1="65" y1="130" x2="210" y2="130" stroke="#06b6d4" stroke-width="7"/>
+  <line x1="60" y1="130" x2="415" y2="130" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="70,124 60,130 70,136" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="405,124 415,130 405,136" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <g font-size="11" fill="#0f172a" text-anchor="middle">
+    <line x1="90" y1="126" x2="90" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="90" y="148">-5</text>
+    <line x1="130" y1="126" x2="130" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="130" y="148">-4</text>
+    <line x1="170" y1="126" x2="170" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="170" y="148">-3</text>
+    <line x1="210" y1="126" x2="210" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="210" y="148">-2</text>
+    <line x1="250" y1="126" x2="250" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="250" y="148">-1</text>
+    <line x1="290" y1="126" x2="290" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="290" y="148">0</text>
+    <line x1="330" y1="126" x2="330" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="330" y="148">1</text>
+    <line x1="370" y1="126" x2="370" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="370" y="148">2</text>
+  </g>
+  <circle cx="210" cy="130" r="5" fill="#0f172a"/>
 
-  &lt;text x=&quot;16&quot; y=&quot;184&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;(4)&lt;/text&gt;
-  &lt;line x1=&quot;65&quot; y1=&quot;180&quot; x2=&quot;370&quot; y2=&quot;180&quot; stroke=&quot;#06b6d4&quot; stroke-width=&quot;7&quot;/&gt;
-  &lt;line x1=&quot;60&quot; y1=&quot;180&quot; x2=&quot;415&quot; y2=&quot;180&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;70,174 60,180 70,186&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;405,174 415,180 405,186&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;g font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;
-    &lt;line x1=&quot;90&quot; y1=&quot;176&quot; x2=&quot;90&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;90&quot; y=&quot;198&quot;&gt;-5&lt;/text&gt;
-    &lt;line x1=&quot;130&quot; y1=&quot;176&quot; x2=&quot;130&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;130&quot; y=&quot;198&quot;&gt;-4&lt;/text&gt;
-    &lt;line x1=&quot;170&quot; y1=&quot;176&quot; x2=&quot;170&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;170&quot; y=&quot;198&quot;&gt;-3&lt;/text&gt;
-    &lt;line x1=&quot;210&quot; y1=&quot;176&quot; x2=&quot;210&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;210&quot; y=&quot;198&quot;&gt;-2&lt;/text&gt;
-    &lt;line x1=&quot;250&quot; y1=&quot;176&quot; x2=&quot;250&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;250&quot; y=&quot;198&quot;&gt;-1&lt;/text&gt;
-    &lt;line x1=&quot;290&quot; y1=&quot;176&quot; x2=&quot;290&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;290&quot; y=&quot;198&quot;&gt;0&lt;/text&gt;
-    &lt;line x1=&quot;330&quot; y1=&quot;176&quot; x2=&quot;330&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;330&quot; y=&quot;198&quot;&gt;1&lt;/text&gt;
-    &lt;line x1=&quot;370&quot; y1=&quot;176&quot; x2=&quot;370&quot; y2=&quot;184&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text x=&quot;370&quot; y=&quot;198&quot;&gt;2&lt;/text&gt;
-  &lt;/g&gt;
-  &lt;circle cx=&quot;370&quot; cy=&quot;180&quot; r=&quot;5&quot; fill=&quot;#0f172a&quot;/&gt;
-&lt;/svg&gt;
+  <text x="16" y="184" font-size="13" font-weight="bold" fill="#0f172a">(4)</text>
+  <line x1="65" y1="180" x2="370" y2="180" stroke="#06b6d4" stroke-width="7"/>
+  <line x1="60" y1="180" x2="415" y2="180" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="70,174 60,180 70,186" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="405,174 415,180 405,186" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <g font-size="11" fill="#0f172a" text-anchor="middle">
+    <line x1="90" y1="176" x2="90" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="90" y="198">-5</text>
+    <line x1="130" y1="176" x2="130" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="130" y="198">-4</text>
+    <line x1="170" y1="176" x2="170" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="170" y="198">-3</text>
+    <line x1="210" y1="176" x2="210" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="210" y="198">-2</text>
+    <line x1="250" y1="176" x2="250" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="250" y="198">-1</text>
+    <line x1="290" y1="176" x2="290" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="290" y="198">0</text>
+    <line x1="330" y1="176" x2="330" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="330" y="198">1</text>
+    <line x1="370" y1="176" x2="370" y2="184" stroke="#0f172a" stroke-width="1.5"/><text x="370" y="198">2</text>
+  </g>
+  <circle cx="370" cy="180" r="5" fill="#0f172a"/>
+</svg>
 [/SVG]
 SOAL:
 Garis bilangan yang tepat untuk menunjukkan himpunan penyelesaian pertidaksamaan tersebut adalah ....
@@ -443,34 +443,34 @@ LEVEL: Penerapan
 STIMULUS:
 Perhatikan harga dua paket tumpukan kotak jajanan tradisional berikut ini.
 [SVG]
-&lt;svg viewBox=&quot;0 0 440 205&quot; width=&quot;440&quot; height=&quot;205&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;text x=&quot;115&quot; y=&quot;22&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Paket 1&lt;/text&gt;
-  &lt;rect x=&quot;65&quot; y=&quot;34&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;115&quot; y=&quot;49&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-  &lt;rect x=&quot;65&quot; y=&quot;58&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;115&quot; y=&quot;73&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-  &lt;rect x=&quot;65&quot; y=&quot;82&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;115&quot; y=&quot;97&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-  &lt;rect x=&quot;65&quot; y=&quot;106&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;115&quot; y=&quot;121&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-  &lt;rect x=&quot;65&quot; y=&quot;130&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;115&quot; y=&quot;145&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-  &lt;text x=&quot;115&quot; y=&quot;178&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Rp58.000,00&lt;/text&gt;
+<svg viewBox="0 0 440 205" width="440" height="205" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="115" y="22" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">Paket 1</text>
+  <rect x="65" y="34" width="100" height="22" rx="3" fill="#166534" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="115" y="49" font-size="10" fill="#fef08a" text-anchor="middle" font-weight="bold">Putu Mayang</text>
+  <rect x="65" y="58" width="100" height="22" rx="3" fill="#166534" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="115" y="73" font-size="10" fill="#fef08a" text-anchor="middle" font-weight="bold">Putu Mayang</text>
+  <rect x="65" y="82" width="100" height="22" rx="3" fill="#dc2626" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="115" y="97" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Kue Pancong</text>
+  <rect x="65" y="106" width="100" height="22" rx="3" fill="#166534" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="115" y="121" font-size="10" fill="#fef08a" text-anchor="middle" font-weight="bold">Putu Mayang</text>
+  <rect x="65" y="130" width="100" height="22" rx="3" fill="#dc2626" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="115" y="145" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Kue Pancong</text>
+  <text x="115" y="178" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Rp58.000,00</text>
 
-  &lt;text x=&quot;325&quot; y=&quot;22&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Paket 2&lt;/text&gt;
-  &lt;rect x=&quot;275&quot; y=&quot;34&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;325&quot; y=&quot;49&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-  &lt;rect x=&quot;275&quot; y=&quot;58&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#166534&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;325&quot; y=&quot;73&quot; font-size=&quot;10&quot; fill=&quot;#fef08a&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Putu Mayang&lt;/text&gt;
-  &lt;rect x=&quot;275&quot; y=&quot;82&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;325&quot; y=&quot;97&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-  &lt;rect x=&quot;275&quot; y=&quot;106&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;325&quot; y=&quot;121&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-  &lt;rect x=&quot;275&quot; y=&quot;130&quot; width=&quot;100&quot; height=&quot;22&quot; rx=&quot;3&quot; fill=&quot;#dc2626&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;325&quot; y=&quot;145&quot; font-size=&quot;10&quot; fill=&quot;#ffffff&quot; text-anchor=&quot;middle&quot; font-weight=&quot;bold&quot;&gt;Kue Pancong&lt;/text&gt;
-  &lt;text x=&quot;325&quot; y=&quot;178&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Rp62.000,00&lt;/text&gt;
-&lt;/svg&gt;
+  <text x="325" y="22" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">Paket 2</text>
+  <rect x="275" y="34" width="100" height="22" rx="3" fill="#166534" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="325" y="49" font-size="10" fill="#fef08a" text-anchor="middle" font-weight="bold">Putu Mayang</text>
+  <rect x="275" y="58" width="100" height="22" rx="3" fill="#166534" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="325" y="73" font-size="10" fill="#fef08a" text-anchor="middle" font-weight="bold">Putu Mayang</text>
+  <rect x="275" y="82" width="100" height="22" rx="3" fill="#dc2626" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="325" y="97" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Kue Pancong</text>
+  <rect x="275" y="106" width="100" height="22" rx="3" fill="#dc2626" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="325" y="121" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Kue Pancong</text>
+  <rect x="275" y="130" width="100" height="22" rx="3" fill="#dc2626" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="325" y="145" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Kue Pancong</text>
+  <text x="325" y="178" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Rp62.000,00</text>
+</svg>
 [/SVG]
 - Paket 1 berisi $3$ kotak Kue Putu Mayang dan $2$ kotak Kue Pancong seharga Rp58.000,00.
 - Paket 2 berisi $2$ kotak Kue Putu Mayang dan $3$ kotak Kue Pancong seharga Rp62.000,00.
@@ -497,36 +497,36 @@ LEVEL: Penerapan
 STIMULUS:
 Sebuah kompleks membangun pagar rumah dengan susunan batu bata berbentuk segitiga dan persegi panjang seperti gambar berikut.
 [SVG]
-&lt;svg viewBox=&quot;0 0 420 200&quot; width=&quot;420&quot; height=&quot;200&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#fef9c3&quot;/&gt;
-  &lt;text x=&quot;160&quot; y=&quot;22&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Susunan Batu Bata&lt;/text&gt;
-  &lt;polygon points=&quot;160,36 135,76 185,76&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;rect x=&quot;135&quot; y=&quot;76&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;line x1=&quot;210&quot; y1=&quot;36&quot; x2=&quot;210&quot; y2=&quot;88&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;line x1=&quot;205&quot; y1=&quot;36&quot; x2=&quot;215&quot; y2=&quot;36&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;line x1=&quot;205&quot; y1=&quot;88&quot; x2=&quot;215&quot; y2=&quot;88&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;text x=&quot;222&quot; y=&quot;66&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Tingkat 1&lt;/text&gt;
+<svg viewBox="0 0 420 200" width="420" height="200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#fef9c3"/>
+  <text x="160" y="22" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">Susunan Batu Bata</text>
+  <polygon points="160,36 135,76 185,76" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="135" y="76" width="50" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="210" y1="36" x2="210" y2="88" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="205" y1="36" x2="215" y2="36" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="205" y1="88" x2="215" y2="88" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="222" y="66" font-size="11" font-weight="bold" fill="#0f172a">Tingkat 1</text>
 
-  &lt;polygon points=&quot;135,88 110,128 160,128&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;polygon points=&quot;185,88 160,128 210,128&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;rect x=&quot;110&quot; y=&quot;128&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;rect x=&quot;160&quot; y=&quot;128&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;line x1=&quot;235&quot; y1=&quot;88&quot; x2=&quot;235&quot; y2=&quot;140&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;line x1=&quot;230&quot; y1=&quot;88&quot; x2=&quot;240&quot; y2=&quot;88&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;line x1=&quot;230&quot; y1=&quot;140&quot; x2=&quot;240&quot; y2=&quot;140&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;text x=&quot;247&quot; y=&quot;118&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Tingkat 2&lt;/text&gt;
+  <polygon points="135,88 110,128 160,128" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="185,88 160,128 210,128" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="110" y="128" width="50" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="160" y="128" width="50" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="235" y1="88" x2="235" y2="140" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="230" y1="88" x2="240" y2="88" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="230" y1="140" x2="240" y2="140" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="247" y="118" font-size="11" font-weight="bold" fill="#0f172a">Tingkat 2</text>
 
-  &lt;polygon points=&quot;110,140 85,180 135,180&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;polygon points=&quot;160,140 135,180 185,180&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;polygon points=&quot;210,140 185,180 235,180&quot; fill=&quot;#cbd5e1&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;rect x=&quot;85&quot; y=&quot;180&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;rect x=&quot;135&quot; y=&quot;180&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;rect x=&quot;185&quot; y=&quot;180&quot; width=&quot;50&quot; height=&quot;12&quot; fill=&quot;#94a3b8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;line x1=&quot;260&quot; y1=&quot;140&quot; x2=&quot;260&quot; y2=&quot;192&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;line x1=&quot;255&quot; y1=&quot;140&quot; x2=&quot;265&quot; y2=&quot;140&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;line x1=&quot;255&quot; y1=&quot;192&quot; x2=&quot;265&quot; y2=&quot;192&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.2&quot;/&gt;
-  &lt;text x=&quot;272&quot; y=&quot;170&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Tingkat 3&lt;/text&gt;
-&lt;/svg&gt;
+  <polygon points="110,140 85,180 135,180" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="160,140 135,180 185,180" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="210,140 185,180 235,180" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="85" y="180" width="50" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="135" y="180" width="50" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="185" y="180" width="50" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="260" y1="140" x2="260" y2="192" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="255" y1="140" x2="265" y2="140" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="255" y1="192" x2="265" y2="192" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="272" y="170" font-size="11" font-weight="bold" fill="#0f172a">Tingkat 3</text>
+</svg>
 [/SVG]
 SOAL:
 Jika ingin dibuat pagar dengan $10$ tingkat, berapakah jumlah total batu bata (segitiga maupun persegi panjang) yang ada pada **tingkat ke-10**?
@@ -544,7 +544,7 @@ Maka tingkat ke-10 membutuhkan $2 \times 10 = 20$ batu bata.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Relasi, Fungsi &amp; Pola
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -570,20 +570,20 @@ LEVEL: Pemahaman
 STIMULUS:
 Garis $AB$ dan sinar $QP$ berpotongan di titik $Q$ seperti gambar berikut.
 [SVG]
-&lt;svg viewBox=&quot;0 0 360 190&quot; width=&quot;360&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;line x1=&quot;40&quot; y1=&quot;145&quot; x2=&quot;320&quot; y2=&quot;145&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-  &lt;polyline points=&quot;50,139 40,145 50,151&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;polyline points=&quot;310,139 320,145 310,151&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;line x1=&quot;165&quot; y1=&quot;145&quot; x2=&quot;128&quot; y2=&quot;30&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-  &lt;polyline points=&quot;124,41 128,30 136,37&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;text x=&quot;112&quot; y=&quot;36&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;P&lt;/text&gt;
-  &lt;text x=&quot;45&quot; y=&quot;168&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;A&lt;/text&gt;
-  &lt;text x=&quot;160&quot; y=&quot;168&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Q&lt;/text&gt;
-  &lt;text x=&quot;304&quot; y=&quot;168&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;B&lt;/text&gt;
-  &lt;text x=&quot;128&quot; y=&quot;135&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#1d4ed8&quot;&gt;72&amp;#176;&lt;/text&gt;
-  &lt;text x=&quot;176&quot; y=&quot;135&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#be185d&quot;&gt;(4x + 12)&amp;#176;&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 360 190" width="360" height="190" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="40" y1="145" x2="320" y2="145" stroke="#0f172a" stroke-width="2.5"/>
+  <polyline points="50,139 40,145 50,151" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <polyline points="310,139 320,145 310,151" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="165" y1="145" x2="128" y2="30" stroke="#0f172a" stroke-width="2.5"/>
+  <polyline points="124,41 128,30 136,37" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="112" y="36" font-size="15" font-weight="bold" fill="#0f172a">P</text>
+  <text x="45" y="168" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+  <text x="160" y="168" font-size="15" font-weight="bold" fill="#0f172a">Q</text>
+  <text x="304" y="168" font-size="15" font-weight="bold" fill="#0f172a">B</text>
+  <text x="128" y="135" font-size="13" font-weight="bold" fill="#1d4ed8">72&#176;</text>
+  <text x="176" y="135" font-size="13" font-weight="bold" fill="#be185d">(4x + 12)&#176;</text>
+</svg>
 [/SVG]
 SOAL:
 Nilai $x$ yang tepat adalah ....
@@ -605,25 +605,25 @@ LEVEL: Penalaran
 STIMULUS:
 Perhatikan gambar jaring-jaring prisma segitiga berikut.
 [SVG]
-&lt;svg viewBox=&quot;0 0 380 225&quot; width=&quot;380&quot; height=&quot;225&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;rect x=&quot;145&quot; y=&quot;75&quot; width=&quot;90&quot; height=&quot;80&quot; fill=&quot;#fbcfe8&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;text x=&quot;190&quot; y=&quot;120&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;1&lt;/text&gt;
-  &lt;circle cx=&quot;190&quot; cy=&quot;115&quot; r=&quot;14&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;polygon points=&quot;145,75 235,75 190,15&quot; fill=&quot;#fde68a&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;text x=&quot;190&quot; y=&quot;57&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;2&lt;/text&gt;
-  &lt;circle cx=&quot;190&quot; cy=&quot;52&quot; r=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;rect x=&quot;70&quot; y=&quot;75&quot; width=&quot;75&quot; height=&quot;80&quot; transform=&quot;rotate(-36.87 145 75)&quot; fill=&quot;#93c5fd&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;text x=&quot;90&quot; y=&quot;88&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;3&lt;/text&gt;
-  &lt;circle cx=&quot;90&quot; cy=&quot;83&quot; r=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;rect x=&quot;235&quot; y=&quot;75&quot; width=&quot;75&quot; height=&quot;80&quot; transform=&quot;rotate(36.87 235 75)&quot; fill=&quot;#86efac&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;text x=&quot;290&quot; y=&quot;88&quot; font-size=&quot;15&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;4&lt;/text&gt;
-  &lt;circle cx=&quot;290&quot; cy=&quot;83&quot; r=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;polygon points=&quot;145,155 235,155 190,210&quot; fill=&quot;#fdba74&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;text x=&quot;134&quot; y=&quot;162&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;A&lt;/text&gt;
-  &lt;text x=&quot;242&quot; y=&quot;162&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;B&lt;/text&gt;
-  &lt;text x=&quot;190&quot; y=&quot;222&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;C&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 380 225" width="380" height="225" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="145" y="75" width="90" height="80" fill="#fbcfe8" stroke="#0f172a" stroke-width="2"/>
+  <text x="190" y="120" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+  <circle cx="190" cy="115" r="14" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <polygon points="145,75 235,75 190,15" fill="#fde68a" stroke="#0f172a" stroke-width="2"/>
+  <text x="190" y="57" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">2</text>
+  <circle cx="190" cy="52" r="13" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <rect x="70" y="75" width="75" height="80" transform="rotate(-36.87 145 75)" fill="#93c5fd" stroke="#0f172a" stroke-width="2"/>
+  <text x="90" y="88" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">3</text>
+  <circle cx="90" cy="83" r="13" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <rect x="235" y="75" width="75" height="80" transform="rotate(36.87 235 75)" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+  <text x="290" y="88" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">4</text>
+  <circle cx="290" cy="83" r="13" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <polygon points="145,155 235,155 190,210" fill="#fdba74" stroke="#0f172a" stroke-width="2"/>
+  <text x="134" y="162" font-size="14" font-weight="bold" fill="#0f172a">A</text>
+  <text x="242" y="162" font-size="14" font-weight="bold" fill="#0f172a">B</text>
+  <text x="190" y="222" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">C</text>
+</svg>
 [/SVG]
 Sisi tutup pada prisma tersebut adalah segitiga $ABC$ (oranye), sedangkan sisi alas adalah segitiga nomor 2 (kuning).
 SOAL:
@@ -645,19 +645,19 @@ LEVEL: Penerapan
 STIMULUS:
 Dua garis sejajar $p$ dan $q$ dipotong oleh garis transversal $r$ seperti gambar berikut.
 [SVG]
-&lt;svg viewBox=&quot;0 0 360 190&quot; width=&quot;360&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;line x1=&quot;30&quot; y1=&quot;60&quot; x2=&quot;330&quot; y2=&quot;60&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;line x1=&quot;30&quot; y1=&quot;135&quot; x2=&quot;330&quot; y2=&quot;135&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;polyline points=&quot;295,54 306,60 295,66&quot; fill=&quot;none&quot; stroke=&quot;#1d4ed8&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;polyline points=&quot;295,129 306,135 295,141&quot; fill=&quot;none&quot; stroke=&quot;#1d4ed8&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;line x1=&quot;225&quot; y1=&quot;15&quot; x2=&quot;145&quot; y2=&quot;180&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;text x=&quot;38&quot; y=&quot;52&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;p&lt;/text&gt;
-  &lt;text x=&quot;38&quot; y=&quot;127&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;q&lt;/text&gt;
-  &lt;text x=&quot;233&quot; y=&quot;26&quot; font-size=&quot;14&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;r&lt;/text&gt;
-  &lt;text x=&quot;112&quot; y=&quot;50&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#be185d&quot;&gt;(3x + 15)&amp;#176;&lt;/text&gt;
-  &lt;text x=&quot;180&quot; y=&quot;126&quot; font-size=&quot;13&quot; font-weight=&quot;bold&quot; fill=&quot;#1d4ed8&quot;&gt;75&amp;#176;&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 360 190" width="360" height="190" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="30" y1="60" x2="330" y2="60" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="30" y1="135" x2="330" y2="135" stroke="#0f172a" stroke-width="2.2"/>
+  <polyline points="295,54 306,60 295,66" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <polyline points="295,129 306,135 295,141" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="225" y1="15" x2="145" y2="180" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="38" y="52" font-size="14" font-weight="bold" fill="#0f172a">p</text>
+  <text x="38" y="127" font-size="14" font-weight="bold" fill="#0f172a">q</text>
+  <text x="233" y="26" font-size="14" font-weight="bold" fill="#0f172a">r</text>
+  <text x="112" y="50" font-size="13" font-weight="bold" fill="#be185d">(3x + 15)&#176;</text>
+  <text x="180" y="126" font-size="13" font-weight="bold" fill="#1d4ed8">75&#176;</text>
+</svg>
 [/SVG]
 SOAL:
 Nilai $x$ yang tepat berdasarkan gambar tersebut adalah ....
@@ -677,19 +677,19 @@ LEVEL: Penerapan
 STIMULUS:
 Pak Anton akan memasang pagar pegangan tangga di **kedua sisi** (kiri dan kanan) sesuai garis putus-putus pada rancangan berikut.
 [SVG]
-&lt;svg viewBox=&quot;0 0 380 220&quot; width=&quot;380&quot; height=&quot;220&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;polygon points=&quot;80,45 105,45 105,65 130,65 130,85 155,85 155,105 180,105 180,125 205,125 205,145 230,145 230,165 255,165 255,185 80,185&quot; fill=&quot;#fed7aa&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;line x1=&quot;80&quot; y1=&quot;28&quot; x2=&quot;255&quot; y2=&quot;160&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;3&quot; stroke-dasharray=&quot;8,5&quot;/&gt;
-  &lt;line x1=&quot;80&quot; y1=&quot;28&quot; x2=&quot;80&quot; y2=&quot;45&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;4&quot;/&gt;
-  &lt;line x1=&quot;255&quot; y1=&quot;160&quot; x2=&quot;255&quot; y2=&quot;185&quot; stroke=&quot;#ca8a04&quot; stroke-width=&quot;4&quot;/&gt;
-  &lt;line x1=&quot;80&quot; y1=&quot;196&quot; x2=&quot;255&quot; y2=&quot;196&quot; stroke=&quot;#1d4ed8&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;167&quot; y=&quot;212&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#1d4ed8&quot; text-anchor=&quot;middle&quot;&gt;150 cm&lt;/text&gt;
-  &lt;text x=&quot;64&quot; y=&quot;120&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;end&quot;&gt;8 anak tangga&lt;/text&gt;
-  &lt;text x=&quot;64&quot; y=&quot;135&quot; font-size=&quot;11&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;end&quot;&gt;(@ 25 cm)&lt;/text&gt;
-  &lt;text x=&quot;200&quot; y=&quot;92&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Rancangan Pagar&lt;/text&gt;
-  &lt;text x=&quot;200&quot; y=&quot;106&quot; font-size=&quot;10&quot; fill=&quot;#475569&quot;&gt;(2 sisi kiri &amp;amp; kanan)&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 380 220" width="380" height="220" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="80,45 105,45 105,65 130,65 130,85 155,85 155,105 180,105 180,125 205,125 205,145 230,145 230,165 255,165 255,185 80,185" fill="#fed7aa" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="80" y1="28" x2="255" y2="160" stroke="#0f172a" stroke-width="3" stroke-dasharray="8,5"/>
+  <line x1="80" y1="28" x2="80" y2="45" stroke="#ca8a04" stroke-width="4"/>
+  <line x1="255" y1="160" x2="255" y2="185" stroke="#ca8a04" stroke-width="4"/>
+  <line x1="80" y1="196" x2="255" y2="196" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="167" y="212" font-size="12" font-weight="bold" fill="#1d4ed8" text-anchor="middle">150 cm</text>
+  <text x="64" y="120" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="end">8 anak tangga</text>
+  <text x="64" y="135" font-size="11" fill="#0f172a" text-anchor="end">(@ 25 cm)</text>
+  <text x="200" y="92" font-size="11" font-weight="bold" fill="#0f172a">Rancangan Pagar</text>
+  <text x="200" y="106" font-size="10" fill="#475569">(2 sisi kiri &amp; kanan)</text>
+</svg>
 [/SVG]
 Setiap anak tangga memiliki tinggi $25\text{ cm}$. Di toko tersedia $4$ pilihan bahan pagar:
 - Kayu jati: $6\text{ m}$
@@ -718,38 +718,38 @@ LEVEL: Penalaran
 STIMULUS:
 Perhatikan dua segitiga $PQR$ dan $KLM$ pada bidang kartesius berikut. Diketahui titik $Q = K(0, 6)$.
 [SVG]
-&lt;svg viewBox=&quot;0 0 360 240&quot; width=&quot;360&quot; height=&quot;240&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;g stroke=&quot;#e2e8f0&quot; stroke-width=&quot;0.9&quot;&gt;
-    &lt;line x1=&quot;40&quot; y1=&quot;20&quot; x2=&quot;40&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;60&quot; y1=&quot;20&quot; x2=&quot;60&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;80&quot; y1=&quot;20&quot; x2=&quot;80&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;100&quot; y1=&quot;20&quot; x2=&quot;100&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;120&quot; y1=&quot;20&quot; x2=&quot;120&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;140&quot; y1=&quot;20&quot; x2=&quot;140&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;160&quot; y1=&quot;20&quot; x2=&quot;160&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;180&quot; y1=&quot;20&quot; x2=&quot;180&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;200&quot; y1=&quot;20&quot; x2=&quot;200&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;220&quot; y1=&quot;20&quot; x2=&quot;220&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;240&quot; y1=&quot;20&quot; x2=&quot;240&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;260&quot; y1=&quot;20&quot; x2=&quot;260&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;280&quot; y1=&quot;20&quot; x2=&quot;280&quot; y2=&quot;210&quot;/&gt;&lt;line x1=&quot;300&quot; y1=&quot;20&quot; x2=&quot;300&quot; y2=&quot;210&quot;/&gt;
-    &lt;line x1=&quot;40&quot; y1=&quot;30&quot; x2=&quot;320&quot; y2=&quot;30&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;50&quot; x2=&quot;320&quot; y2=&quot;50&quot;/&gt;
-    &lt;line x1=&quot;40&quot; y1=&quot;70&quot; x2=&quot;320&quot; y2=&quot;70&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;90&quot; x2=&quot;320&quot; y2=&quot;90&quot;/&gt;
-    &lt;line x1=&quot;40&quot; y1=&quot;110&quot; x2=&quot;320&quot; y2=&quot;110&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;130&quot; x2=&quot;320&quot; y2=&quot;130&quot;/&gt;
-    &lt;line x1=&quot;40&quot; y1=&quot;150&quot; x2=&quot;320&quot; y2=&quot;150&quot;/&gt;&lt;line x1=&quot;40&quot; y1=&quot;170&quot; x2=&quot;320&quot; y2=&quot;170&quot;/&gt;
-    &lt;line x1=&quot;40&quot; y1=&quot;190&quot; x2=&quot;320&quot; y2=&quot;190&quot;/&gt;
-  &lt;/g&gt;
-  &lt;line x1=&quot;180&quot; y1=&quot;18&quot; x2=&quot;180&quot; y2=&quot;214&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.6&quot;/&gt;
-  &lt;line x1=&quot;36&quot; y1=&quot;190&quot; x2=&quot;325&quot; y2=&quot;190&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.6&quot;/&gt;
-  &lt;polygon points=&quot;60,30 180,70 120,130&quot; fill=&quot;#d97706&quot; fill-opacity=&quot;0.25&quot; stroke=&quot;#92400e&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;polygon points=&quot;180,70 300,110 240,170&quot; fill=&quot;#d97706&quot; fill-opacity=&quot;0.25&quot; stroke=&quot;#92400e&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;circle cx=&quot;60&quot; cy=&quot;30&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;52&quot; y=&quot;25&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;P(-6,8)&lt;/text&gt;
-  &lt;circle cx=&quot;180&quot; cy=&quot;70&quot; r=&quot;3.5&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;160&quot; y=&quot;64&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;Q = K(0,6)&lt;/text&gt;
-  &lt;circle cx=&quot;120&quot; cy=&quot;130&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;106&quot; y=&quot;144&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;R(-3,3)&lt;/text&gt;
-  &lt;circle cx=&quot;300&quot; cy=&quot;110&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;284&quot; y=&quot;104&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;L(6,4)&lt;/text&gt;
-  &lt;circle cx=&quot;240&quot; cy=&quot;170&quot; r=&quot;3&quot; fill=&quot;#1d4ed8&quot;/&gt;&lt;text x=&quot;242&quot; y=&quot;182&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot;&gt;M(3,1)&lt;/text&gt;
-  &lt;text x=&quot;172&quot; y=&quot;204&quot; font-size=&quot;10&quot;&gt;0&lt;/text&gt;
-  &lt;text x=&quot;320&quot; y=&quot;204&quot; font-size=&quot;10&quot;&gt;x&lt;/text&gt;
-  &lt;text x=&quot;186&quot; y=&quot;24&quot; font-size=&quot;10&quot;&gt;y&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 360 240" width="360" height="240" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g stroke="#e2e8f0" stroke-width="0.9">
+    <line x1="40" y1="20" x2="40" y2="210"/><line x1="60" y1="20" x2="60" y2="210"/>
+    <line x1="80" y1="20" x2="80" y2="210"/><line x1="100" y1="20" x2="100" y2="210"/>
+    <line x1="120" y1="20" x2="120" y2="210"/><line x1="140" y1="20" x2="140" y2="210"/>
+    <line x1="160" y1="20" x2="160" y2="210"/><line x1="180" y1="20" x2="180" y2="210"/>
+    <line x1="200" y1="20" x2="200" y2="210"/><line x1="220" y1="20" x2="220" y2="210"/>
+    <line x1="240" y1="20" x2="240" y2="210"/><line x1="260" y1="20" x2="260" y2="210"/>
+    <line x1="280" y1="20" x2="280" y2="210"/><line x1="300" y1="20" x2="300" y2="210"/>
+    <line x1="40" y1="30" x2="320" y2="30"/><line x1="40" y1="50" x2="320" y2="50"/>
+    <line x1="40" y1="70" x2="320" y2="70"/><line x1="40" y1="90" x2="320" y2="90"/>
+    <line x1="40" y1="110" x2="320" y2="110"/><line x1="40" y1="130" x2="320" y2="130"/>
+    <line x1="40" y1="150" x2="320" y2="150"/><line x1="40" y1="170" x2="320" y2="170"/>
+    <line x1="40" y1="190" x2="320" y2="190"/>
+  </g>
+  <line x1="180" y1="18" x2="180" y2="214" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="36" y1="190" x2="325" y2="190" stroke="#0f172a" stroke-width="1.6"/>
+  <polygon points="60,30 180,70 120,130" fill="#d97706" fill-opacity="0.25" stroke="#92400e" stroke-width="1.8"/>
+  <polygon points="180,70 300,110 240,170" fill="#d97706" fill-opacity="0.25" stroke="#92400e" stroke-width="1.8"/>
+  <circle cx="60" cy="30" r="3" fill="#1d4ed8"/><text x="52" y="25" font-size="11" font-weight="bold">P(-6,8)</text>
+  <circle cx="180" cy="70" r="3.5" fill="#1d4ed8"/><text x="160" y="64" font-size="11" font-weight="bold">Q = K(0,6)</text>
+  <circle cx="120" cy="130" r="3" fill="#1d4ed8"/><text x="106" y="144" font-size="11" font-weight="bold">R(-3,3)</text>
+  <circle cx="300" cy="110" r="3" fill="#1d4ed8"/><text x="284" y="104" font-size="11" font-weight="bold">L(6,4)</text>
+  <circle cx="240" cy="170" r="3" fill="#1d4ed8"/><text x="242" y="182" font-size="11" font-weight="bold">M(3,1)</text>
+  <text x="172" y="204" font-size="10">0</text>
+  <text x="320" y="204" font-size="10">x</text>
+  <text x="186" y="24" font-size="10">y</text>
+</svg>
 [/SVG]
 SOAL:
-Jika segitiga $PQR$ ditranslasikan oleh $T = (-4, -2)$, bagaimana posisi bayangan segitiga $P&#39;Q&#39;R&#39;$ terhadap segitiga $KLM$?
+Jika segitiga $PQR$ ditranslasikan oleh $T = (-4, -2)$, bagaimana posisi bayangan segitiga $P'Q'R'$ terhadap segitiga $KLM$?
 A: Berhimpit
 B: Sejajar dan terpisah
 C: Saling tegak lurus
@@ -758,7 +758,7 @@ KUNCI: B
 PEMBAHASAN:
 Titik sudut $PQR$: $P(-6,8), Q(0,6), R(-3,3)$.
 Setelah translasi $T(-4,-2)$:
-$P&#39;(-10,6), Q&#39;(-4,4), R&#39;(-7,1)$.
+$P'(-10,6), Q'(-4,4), R'(-7,1)$.
 Translasi menggeser bangun tanpa mengubah arah/bentuk, sehingga sisi-sisi yang bersesuaian tetap **sejajar** dan letaknya bergeser menjauh ke kiri bawah dari segitiga $KLM$ (sejajar dan terpisah).
 ===
 TIPE: PG
@@ -768,21 +768,21 @@ LEVEL: Penerapan
 STIMULUS:
 Perhatikan dua persegi panjang sebangun berikut ini.
 [SVG]
-&lt;svg viewBox=&quot;0 0 360 190&quot; width=&quot;360&quot; height=&quot;190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;rect x=&quot;65&quot; y=&quot;25&quot; width=&quot;128&quot; height=&quot;140&quot; fill=&quot;#eab308&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;line x1=&quot;50&quot; y1=&quot;25&quot; x2=&quot;50&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;line x1=&quot;45&quot; y1=&quot;25&quot; x2=&quot;55&quot; y2=&quot;25&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;line x1=&quot;45&quot; y1=&quot;165&quot; x2=&quot;55&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;text x=&quot;42&quot; y=&quot;95&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot; transform=&quot;rotate(-90 42 95)&quot;&gt;20 cm&lt;/text&gt;
-  &lt;text x=&quot;129&quot; y=&quot;100&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Luas = 320 cm&amp;#178;&lt;/text&gt;
+<svg viewBox="0 0 360 190" width="360" height="190" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="65" y="25" width="128" height="140" fill="#eab308" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="50" y1="25" x2="50" y2="165" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="45" y1="25" x2="55" y2="25" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="45" y1="165" x2="55" y2="165" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="42" y="95" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle" transform="rotate(-90 42 95)">20 cm</text>
+  <text x="129" y="100" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">Luas = 320 cm&#178;</text>
 
-  &lt;rect x=&quot;255&quot; y=&quot;115&quot; width=&quot;44&quot; height=&quot;50&quot; fill=&quot;#eab308&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;line x1=&quot;242&quot; y1=&quot;115&quot; x2=&quot;242&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;line x1=&quot;237&quot; y1=&quot;115&quot; x2=&quot;247&quot; y2=&quot;115&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;line x1=&quot;237&quot; y1=&quot;165&quot; x2=&quot;247&quot; y2=&quot;165&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.4&quot;/&gt;
-  &lt;text x=&quot;234&quot; y=&quot;140&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot; transform=&quot;rotate(-90 234 140)&quot;&gt;5 cm&lt;/text&gt;
-&lt;/svg&gt;
+  <rect x="255" y="115" width="44" height="50" fill="#eab308" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="242" y1="115" x2="242" y2="165" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="237" y1="115" x2="247" y2="115" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="237" y1="165" x2="247" y2="165" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="234" y="140" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle" transform="rotate(-90 234 140)">5 cm</text>
+</svg>
 [/SVG]
 SOAL:
 Keliling persegi panjang yang lebih kecil adalah ....
@@ -804,20 +804,20 @@ LEVEL: Penerapan
 STIMULUS:
 Perhatikan gambar juring pada lingkaran berjari-jari $14\text{ cm}$ berikut ini.
 [SVG]
-&lt;svg viewBox=&quot;0 0 280 220&quot; width=&quot;280&quot; height=&quot;220&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;path d=&quot;M 140 110 L 140 25 A 85 85 0 0 1 225 110 Z&quot; fill=&quot;#3b82f6&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;path d=&quot;M 140 110 L 66 67.5 A 85 85 0 0 1 140 25 Z&quot; fill=&quot;#d97706&quot; fill-opacity=&quot;0.7&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;path d=&quot;M 140 110 L 55 110 A 85 85 0 0 1 66 67.5 Z&quot; fill=&quot;#86efac&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2&quot;/&gt;
-  &lt;circle cx=&quot;140&quot; cy=&quot;110&quot; r=&quot;85&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;2.5&quot;/&gt;
-  &lt;polyline points=&quot;140,98 152,98 152,110&quot; fill=&quot;none&quot; stroke=&quot;#0f172a&quot; stroke-width=&quot;1.8&quot;/&gt;
-  &lt;text x=&quot;176&quot; y=&quot;76&quot; font-size=&quot;18&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;B&lt;/text&gt;
-  &lt;text x=&quot;108&quot; y=&quot;64&quot; font-size=&quot;18&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;A&lt;/text&gt;
-  &lt;text x=&quot;74&quot; y=&quot;102&quot; font-size=&quot;16&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;C&lt;/text&gt;
-  &lt;text x=&quot;115&quot; y=&quot;92&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;60&amp;#176;&lt;/text&gt;
-  &lt;text x=&quot;95&quot; y=&quot;106&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;30&amp;#176;&lt;/text&gt;
-  &lt;text x=&quot;180&quot; y=&quot;128&quot; font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;14 cm&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 280 220" width="280" height="220" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <path d="M 140 110 L 140 25 A 85 85 0 0 1 225 110 Z" fill="#3b82f6" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 140 110 L 66 67.5 A 85 85 0 0 1 140 25 Z" fill="#d97706" fill-opacity="0.7" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 140 110 L 55 110 A 85 85 0 0 1 66 67.5 Z" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="140" cy="110" r="85" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+  <polyline points="140,98 152,98 152,110" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="176" y="76" font-size="18" font-weight="bold" fill="#0f172a">B</text>
+  <text x="108" y="64" font-size="18" font-weight="bold" fill="#0f172a">A</text>
+  <text x="74" y="102" font-size="16" font-weight="bold" fill="#0f172a">C</text>
+  <text x="115" y="92" font-size="11" font-weight="bold" fill="#0f172a">60&#176;</text>
+  <text x="95" y="106" font-size="10" font-weight="bold" fill="#0f172a">30&#176;</text>
+  <text x="180" y="128" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">14 cm</text>
+</svg>
 [/SVG]
 SOAL:
 Manakah pernyataan yang **benar** terkait perbandingan luas juring $A$, $B$, dan $C$?
@@ -836,7 +836,7 @@ MAPEL: Matematika
 ELEMEN: Pengukuran
 LEVEL: Penerapan
 STIMULUS:
-&lt;img src=&quot;img/TKANUMERASI905/tka_smp_s23_tangki.png&quot; alt=&quot;Tangki Minyak Curah IBC Jenis A dan B&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
+[GAMBAR: img/TKANUMERASI905/tka_smp_s23_tangki.png | Tangki Minyak Curah IBC Jenis A dan B]
 [KARTU: Tangki Minyak Curah IBC]
 Pak Dodi memiliki dua jenis tangki minyak goreng curah yang terisi penuh:
 - **Jenis A (kiri, tangki hitam)**: ukuran $6\text{ dm} \times 2\text{ m} \times 0,8\text{ m}$
@@ -856,7 +856,7 @@ $8\text{ dm} \times 22\text{ dm} \times 10\text{ dm} = 1.760\text{ liter}$ (A Be
 Minyak dalam botol $= 300 \times 2 = 600$ liter.
 Sisa minyak $= 1.760 - 600 = 1.160$ liter.
 Banyak jeriken $5$ liter $= 1.160 \div 5 = 232$ jeriken tanpa sisa (B Benar, D Salah).
-Jumlah botol ($300$) $&gt;$ jumlah jeriken ($232$) (C Benar).
+Jumlah botol ($300$) $>$ jumlah jeriken ($232$) (C Benar).
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
@@ -878,7 +878,7 @@ Volume Jenis A $= 6 \times 20 \times 8 = 960$ liter. Volume Jenis B $= 8 \times 
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data &amp; Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penerapan
 STIMULUS:
 Berikut data produksi karet dan kelapa di Indonesia (dalam juta ton) tahun 2018-2024:
@@ -894,28 +894,28 @@ Berikut data produksi karet dan kelapa di Indonesia (dalam juta ton) tahun 2018-
 | 2024 | $2,60$ | $2,89$ |
 
 [SVG]
-&lt;svg viewBox=&quot;0 0 500 220&quot; width=&quot;500&quot; height=&quot;220&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;rect x=&quot;8&quot; y=&quot;8&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-  &lt;text x=&quot;20&quot; y=&quot;24&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (1) - Rentang 2,60 s/d 3,68&lt;/text&gt;
-  &lt;polyline points=&quot;35,40 65,48 95,58 125,67 155,75 185,84 215,92&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;35&quot; cy=&quot;40&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;65&quot; cy=&quot;48&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;95&quot; cy=&quot;58&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;125&quot; cy=&quot;67&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;155&quot; cy=&quot;75&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;185&quot; cy=&quot;84&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;215&quot; cy=&quot;92&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
+<svg viewBox="0 0 500 220" width="500" height="220" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="8" y="8" width="234" height="96" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="20" y="24" font-size="11" font-weight="bold" fill="#0f172a">Grafik (1) - Rentang 2,60 s/d 3,68</text>
+  <polyline points="35,40 65,48 95,58 125,67 155,75 185,84 215,92" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+  <g fill="#0f766e"><circle cx="35" cy="40" r="3"/><circle cx="65" cy="48" r="3"/><circle cx="95" cy="58" r="3"/><circle cx="125" cy="67" r="3"/><circle cx="155" cy="75" r="3"/><circle cx="185" cy="84" r="3"/><circle cx="215" cy="92" r="3"/></g>
 
-  &lt;rect x=&quot;258&quot; y=&quot;8&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-  &lt;text x=&quot;270&quot; y=&quot;24&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (2) - Rentang 2,60 s/d 3,68&lt;/text&gt;
-  &lt;polyline points=&quot;285,90 315,82 345,74 375,65 405,56 435,47 465,38&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;285&quot; cy=&quot;90&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;315&quot; cy=&quot;82&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;345&quot; cy=&quot;74&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;375&quot; cy=&quot;65&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;405&quot; cy=&quot;56&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;435&quot; cy=&quot;47&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;465&quot; cy=&quot;38&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
+  <rect x="258" y="8" width="234" height="96" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="270" y="24" font-size="11" font-weight="bold" fill="#0f172a">Grafik (2) - Rentang 2,60 s/d 3,68</text>
+  <polyline points="285,90 315,82 345,74 375,65 405,56 435,47 465,38" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+  <g fill="#0f766e"><circle cx="285" cy="90" r="3"/><circle cx="315" cy="82" r="3"/><circle cx="345" cy="74" r="3"/><circle cx="375" cy="65" r="3"/><circle cx="405" cy="56" r="3"/><circle cx="435" cy="47" r="3"/><circle cx="465" cy="38" r="3"/></g>
 
-  &lt;rect x=&quot;8&quot; y=&quot;114&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-  &lt;text x=&quot;20&quot; y=&quot;130&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (3) - Rentang 2,81 s/d 2,90&lt;/text&gt;
-  &lt;polyline points=&quot;35,175 65,148 95,142 125,160 155,168 185,192 215,175&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;35&quot; cy=&quot;175&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;65&quot; cy=&quot;148&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;95&quot; cy=&quot;142&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;125&quot; cy=&quot;160&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;155&quot; cy=&quot;168&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;185&quot; cy=&quot;192&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;215&quot; cy=&quot;175&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
+  <rect x="8" y="114" width="234" height="96" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="20" y="130" font-size="11" font-weight="bold" fill="#0f172a">Grafik (3) - Rentang 2,81 s/d 2,90</text>
+  <polyline points="35,175 65,148 95,142 125,160 155,168 185,192 215,175" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+  <g fill="#0f766e"><circle cx="35" cy="175" r="3"/><circle cx="65" cy="148" r="3"/><circle cx="95" cy="142" r="3"/><circle cx="125" cy="160" r="3"/><circle cx="155" cy="168" r="3"/><circle cx="185" cy="192" r="3"/><circle cx="215" cy="175" r="3"/></g>
 
-  &lt;rect x=&quot;258&quot; y=&quot;114&quot; width=&quot;234&quot; height=&quot;96&quot; fill=&quot;#f8fafc&quot; stroke=&quot;#cbd5e1&quot;/&gt;
-  &lt;text x=&quot;270&quot; y=&quot;130&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot;&gt;Grafik (4) - Rentang 2,81 s/d 2,90&lt;/text&gt;
-  &lt;polyline points=&quot;285,140 315,194 345,180 375,172 405,162 435,152 465,142&quot; fill=&quot;none&quot; stroke=&quot;#0f766e&quot; stroke-width=&quot;2.2&quot;/&gt;
-  &lt;g fill=&quot;#0f766e&quot;&gt;&lt;circle cx=&quot;285&quot; cy=&quot;140&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;315&quot; cy=&quot;194&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;345&quot; cy=&quot;180&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;375&quot; cy=&quot;172&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;405&quot; cy=&quot;162&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;435&quot; cy=&quot;152&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;465&quot; cy=&quot;142&quot; r=&quot;3&quot;/&gt;&lt;/g&gt;
-&lt;/svg&gt;
+  <rect x="258" y="114" width="234" height="96" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="270" y="130" font-size="11" font-weight="bold" fill="#0f172a">Grafik (4) - Rentang 2,81 s/d 2,90</text>
+  <polyline points="285,140 315,194 345,180 375,172 405,162 435,152 465,142" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+  <g fill="#0f766e"><circle cx="285" cy="140" r="3"/><circle cx="315" cy="194" r="3"/><circle cx="345" cy="180" r="3"/><circle cx="375" cy="172" r="3"/><circle cx="405" cy="162" r="3"/><circle cx="435" cy="152" r="3"/><circle cx="465" cy="142" r="3"/></g>
+</svg>
 [/SVG]
 SOAL:
 Diagram garis manakah yang secara akurat menyajikan data salah satu hasil produksi (karet atau kelapa) dari tabel tersebut?
@@ -929,7 +929,7 @@ Data produksi **karet** terus menurun secara konsisten dari $3,68$ juta ton (201
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data &amp; Peluang
+ELEMEN: Data & Peluang
 LEVEL: Pemahaman
 STIMULUS:
 Orang tua Tory memantau durasi bermain gim daring Tory selama $12$ minggu berturut-turut (dalam jam):
@@ -948,30 +948,30 @@ Modus (nilai yang paling sering muncul) adalah $14$ jam.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Data &amp; Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penalaran
 STIMULUS:
 [SVG]
-&lt;svg viewBox=&quot;0 0 520 110&quot; width=&quot;520&quot; height=&quot;110&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; font-family=&quot;system-ui, Arial, sans-serif&quot;&gt;
-  &lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;#ffffff&quot;/&gt;
-  &lt;polygon points=&quot;15,12 290,12 290,6 312,24 290,42 290,36 15,36&quot; fill=&quot;#fef3c7&quot; stroke=&quot;#d97706&quot; stroke-width=&quot;1&quot;/&gt;
-  &lt;text x=&quot;155&quot; y=&quot;28&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; fill=&quot;#0f172a&quot; text-anchor=&quot;middle&quot;&gt;Fase Penyembuhan (4 minggu pertama ke 4 minggu ketiga)&lt;/text&gt;
-  &lt;rect x=&quot;12&quot; y=&quot;54&quot; width=&quot;76&quot; height=&quot;40&quot; rx=&quot;4&quot; fill=&quot;#dcfce7&quot; stroke=&quot;#166534&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;50&quot; y=&quot;72&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;4 Minggu&lt;/text&gt;&lt;text x=&quot;50&quot; y=&quot;85&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;Pertama&lt;/text&gt;
-  &lt;polygon points=&quot;94,65 130,65 130,58 144,74 130,90 130,83 94,83&quot; fill=&quot;#fef3c7&quot;/&gt;
-  &lt;text x=&quot;114&quot; y=&quot;77&quot; font-size=&quot;9&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Fase 1&lt;/text&gt;
-  &lt;rect x=&quot;150&quot; y=&quot;54&quot; width=&quot;76&quot; height=&quot;40&quot; rx=&quot;4&quot; fill=&quot;#dcfce7&quot; stroke=&quot;#166534&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;188&quot; y=&quot;72&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;4 Minggu&lt;/text&gt;&lt;text x=&quot;188&quot; y=&quot;85&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;Kedua&lt;/text&gt;
-  &lt;polygon points=&quot;232,65 268,65 268,58 282,74 268,90 268,83 232,83&quot; fill=&quot;#fef3c7&quot;/&gt;
-  &lt;text x=&quot;252&quot; y=&quot;77&quot; font-size=&quot;9&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Fase 2&lt;/text&gt;
-  &lt;rect x=&quot;288&quot; y=&quot;54&quot; width=&quot;76&quot; height=&quot;40&quot; rx=&quot;4&quot; fill=&quot;#dcfce7&quot; stroke=&quot;#166534&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;326&quot; y=&quot;72&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;4 Minggu&lt;/text&gt;&lt;text x=&quot;326&quot; y=&quot;85&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;Ketiga&lt;/text&gt;
-  &lt;polygon points=&quot;370,65 408,65 408,58 422,74 408,90 408,83 370,83&quot; fill=&quot;#fef3c7&quot;/&gt;
-  &lt;text x=&quot;390&quot; y=&quot;77&quot; font-size=&quot;9&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Akhir&lt;/text&gt;
-  &lt;rect x=&quot;428&quot; y=&quot;48&quot; width=&quot;80&quot; height=&quot;52&quot; rx=&quot;4&quot; fill=&quot;#bbf7d0&quot; stroke=&quot;#15803d&quot; stroke-width=&quot;1.5&quot;/&gt;
-  &lt;text x=&quot;468&quot; y=&quot;69&quot; font-size=&quot;10&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;Target&lt;/text&gt;
-  &lt;text x=&quot;468&quot; y=&quot;82&quot; font-size=&quot;10&quot; text-anchor=&quot;middle&quot;&gt;7 jam/mgg&lt;/text&gt;
-&lt;/svg&gt;
+<svg viewBox="0 0 520 110" width="520" height="110" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="15,12 290,12 290,6 312,24 290,42 290,36 15,36" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="155" y="28" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">Fase Penyembuhan (4 minggu pertama ke 4 minggu ketiga)</text>
+  <rect x="12" y="54" width="76" height="40" rx="4" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <text x="50" y="72" font-size="10" font-weight="bold" text-anchor="middle">4 Minggu</text><text x="50" y="85" font-size="10" text-anchor="middle">Pertama</text>
+  <polygon points="94,65 130,65 130,58 144,74 130,90 130,83 94,83" fill="#fef3c7"/>
+  <text x="114" y="77" font-size="9" font-weight="bold" text-anchor="middle">Fase 1</text>
+  <rect x="150" y="54" width="76" height="40" rx="4" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <text x="188" y="72" font-size="10" font-weight="bold" text-anchor="middle">4 Minggu</text><text x="188" y="85" font-size="10" text-anchor="middle">Kedua</text>
+  <polygon points="232,65 268,65 268,58 282,74 268,90 268,83 232,83" fill="#fef3c7"/>
+  <text x="252" y="77" font-size="9" font-weight="bold" text-anchor="middle">Fase 2</text>
+  <rect x="288" y="54" width="76" height="40" rx="4" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <text x="326" y="72" font-size="10" font-weight="bold" text-anchor="middle">4 Minggu</text><text x="326" y="85" font-size="10" text-anchor="middle">Ketiga</text>
+  <polygon points="370,65 408,65 408,58 422,74 408,90 408,83 370,83" fill="#fef3c7"/>
+  <text x="390" y="77" font-size="9" font-weight="bold" text-anchor="middle">Akhir</text>
+  <rect x="428" y="48" width="80" height="52" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+  <text x="468" y="69" font-size="10" font-weight="bold" text-anchor="middle">Target</text>
+  <text x="468" y="82" font-size="10" text-anchor="middle">7 jam/mgg</text>
+</svg>
 [/SVG]
 Dokter membandingkan rata-rata jam bermain setiap $4$ minggu (dengan batas target maksimal $7$ jam/minggu):
 - 4 minggu pertama (M1-M4): $22, 20, 18, 20$
@@ -997,10 +997,10 @@ Cek tiap pernyataan:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data &amp; Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penerapan
 STIMULUS:
-&lt;img src=&quot;img/TKANUMERASI905/tka_smp_s28_karakter.png&quot; alt=&quot;Karakter Kotak Misteri Saka dan Kirana&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
+[GAMBAR: img/TKANUMERASI905/tka_smp_s28_karakter.png | Karakter Kotak Misteri Saka dan Kirana]
 [KARTU: Kotak Misteri Karakter]
 Satu paket berisi $20$ kotak misteri figur karakter **Saka** (kiri) dan **Kirana** (kanan):
 - Figur Saka: $8$ buah
@@ -1021,7 +1021,7 @@ Jadi, peluang Santi mendapatkan Saka adalah $\frac{7}{17}$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data &amp; Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penerapan
 STIMULUS:
 Masa penetasan telur puyuh di dalam mesin tetas adalah $18$ hari. Berikut rincian usia telur puyuh di dalam mesin saat ini.
@@ -1051,7 +1051,7 @@ MAPEL: Matematika
 ELEMEN: Data & Peluang
 LEVEL: Penalaran
 STIMULUS:
-&lt;img src=&quot;img/TKANUMERASI905/tka_smp_s30_guru.png&quot; alt=&quot;Ilustrasi Guru dan Papan Tulis&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;margin-bottom:8px;&quot;&gt;
+[GAMBAR: img/TKANUMERASI905/tka_smp_s30_guru.png | Ilustrasi Guru dan Papan Tulis]
 [KARTU: Kotak Kertas Kode Soal]
 Seorang guru menyiapkan sejumlah kertas soal yang digulung dan dimasukkan ke dalam sebuah kotak. Setiap kertas berisi kode soal **A**, **B**, atau **C**.
 [/KARTU]
