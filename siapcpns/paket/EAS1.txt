@@ -1026,7 +1026,7 @@ B: B
 C: C
 D: D
 E: E
-KUNCI: D
+KUNCI: B
 PEMBAHASAN: Pola serial pada gambar tersebut adalah penambahan **1 buah lingkaran hitam** yang tersusun berjajar ke kanan pada setiap langkah berikutnya ($1 \rightarrow 2 \rightarrow 3 \rightarrow 4 \rightarrow 5$). Warna dan bentuk objek tetap konsisten (lingkaran hitam).
 
 Jadi, gambar yang paling tepat untuk Kotak 5 adalah **5 lingkaran hitam berjajar ke kanan**.
