@@ -9,7 +9,7 @@ TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 STIMULUS:
 [KARTU: Pengumuman Lomba Kelas Asri SD Nusantara]
@@ -31,7 +31,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Alasan panitia melarang penggunaan hiasan berbahan plastik sekali pakai dalam Lomba Kelas Asri adalah ....
@@ -45,9 +45,9 @@ Lomba diadakan untuk memperingati Hari Bumi dan menilai pengelolaan sampah terpi
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pilih semua tindakan persiapan kelas yang paling tepat dilakukan siswa agar memenuhi seluruh ketentuan lomba!
@@ -63,7 +63,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Sepeda biru milik Bagas sudah dua bulan tersandar di sudut gudang. Rantainya berkarat dan ban belakangnya kempis. Setiap pagi, Bagas harus berangkat lebih awal agar tidak terlambat berjalan kaki ke sekolah.
 
@@ -82,7 +82,7 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Pilih semua sifat tokoh Bagas yang tergambar dalam cerita tersebut!
@@ -96,9 +96,9 @@ Bagas tidak meminta sepeda baru (mandiri, A benar), membersihkan karat dengan sa
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pesan moral yang paling tepat dipetik dari cerita tentang Bagas dan sepedanya adalah ....
@@ -114,7 +114,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 SD Tunas Karya menjalankan program **Lima Belas Menit Membaca** setiap pagi sebelum pelajaran dimulai. Setelah berjalan satu semester, petugas perpustakaan mencatat rata-rata jumlah buku yang dipinjam dan dibaca siswa per bulan pada tiap jenjang kelas sebagai berikut:
 
@@ -135,7 +135,7 @@ TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 LABEL_KOLOM: Benar | Salah
 SOAL:
@@ -149,9 +149,9 @@ Data meningkat berturut-turut dari 40, 55, 65, hingga 80 (P1 benar). Jumlah buku
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Jika sekolah ingin meningkatkan minat baca siswa Kelas 3 agar mendekati capaian kelas lainnya, langkah berikut yang paling relevan dengan isi teks adalah ....
@@ -167,7 +167,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Hujan deras semalam membuat anak sungai di pinggir hutan meluap. Pagi itu, Kancil, Rusa, dan Kura-Kura kebingungan karena jembatan kayu tua telah hanyut. Mereka harus menyeberang untuk mencari buah segar di kebun seberang.
 
@@ -186,7 +186,7 @@ TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 SOAL:
@@ -200,9 +200,9 @@ Sungai meluap menghanyutkan jembatan lama (P1 sesuai). Rusa awalnya meragukan Tu
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pilih semua pernyataan yang mencerminkan nilai keteladanan dari cerita fabel tersebut!
@@ -218,7 +218,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 [KARTU: Cara Membuat Kompos Daun Kering di Rumah]
 Bahan: ember bekas bertutup yang sudah dilubangi bagian bawahnya, daun kering, sisa sayuran mentah, sedikit tanah kebun, dan air secukupnya.
@@ -244,7 +244,7 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Berdasarkan prosedur pembuatan kompos tersebut, pilih semua akibat yang kemungkinan terjadi jika ember tidak dilubangi dan disiram air terlalu banyak!
@@ -258,9 +258,9 @@ Lubang di dasar ember berfungsi membuang kelebihan air, dan teks mengingatkan ag
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 LABEL_KOLOM: Tepat | Tidak Tepat
 SOAL:
@@ -276,7 +276,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 **Hujan Pertama di Musim Kemarau**
 
@@ -303,7 +303,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Makna larik *"akar-akar tua di kebun meneguk kesejukan"* pada bait kedua puisi tersebut adalah ....
@@ -317,9 +317,9 @@ Larik tersebut menggunakan majas personifikasi ("meneguk kesejukan") untuk mengg
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 SOAL:
@@ -335,7 +335,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Hutan bakau atau mangrove tumbuh subur di sepanjang garis pantai yang berlumpur. Berbeda dengan pohon darat biasa, bakau memiliki akar tunjang yang kokoh dan menjulang di atas permukaan air. Susunan akar yang rapat ini berfungsi memecah hantaman ombak besar sehingga tanah di pesisir tidak mudah terkikis atau mengalami abrasi.
 
@@ -354,7 +354,7 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Berdasarkan bacaan tersebut, pilih semua dampak yang dapat muncul jika hutan bakau di pesisir terus ditebangi secara liar!
@@ -368,9 +368,9 @@ Tanpa bakau, pesisir rawan abrasi dan banjir rob (A benar), biota laut kecil keh
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Judul lain yang paling tepat dan menggambarkan keseluruhan isi bacaan tersebut adalah ....
@@ -386,7 +386,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Musim kemarau panjang melanda Desa Bukit Batu. Warga harus berjalan jauh menuju mata air di lembah demi mendapatkan seember air bersih. Suatu siang, Raka berjalan pulang sambil memikul kendi tanah liat berisi air. Keringat membasahi keningnya, dan tenggorokannya terasa sangat kering.
 
@@ -405,7 +405,7 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Pilih semua pernyataan yang paling tepat menggambarkan alasan tindakan Raka disebut sangat mulia!
@@ -419,9 +419,9 @@ Raka sendiri merasa sangat haus setelah memikul kendi jauh-jauh, namun tetap tan
 ===
 TIPE: PG
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Ungkapan *"Kebaikan hatimu akan selalu mengalir seperti mata air yang tidak pernah kering"* pada akhir cerita memberikan kesan bahwa ....
@@ -437,7 +437,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Siswa kelas V SD Cendekia akan melakukan kunjungan belajar ke Kebun Raya Mini. Sebelum berkeliling, pemandu membagikan denah lokasi sebagai berikut:
 
@@ -477,7 +477,7 @@ TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Informasi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 LABEL_KOLOM: Benar | Salah
 SOAL:
@@ -491,9 +491,9 @@ Jalan lurus dari Gerbang Utama ke utara langsung mengarah ke Rumah Kaca (P1 bena
 ===
 TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Informasi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 SOAL:
 Pilih semua saran perbaikan informasi yang tepat jika pengelola ingin membuat denah Kebun Raya Mini tersebut semakin memudahkan pengunjung!
@@ -509,7 +509,7 @@ TIPE: PG
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Tekstual
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Tekstual
+LEVEL: Tekstual
 STIMULUS:
 Pagi itu, pukul 06.45 WIB, ruang kelas VI masih tampak berantakan. Nisa dan Rafi sedang sibuk menyapu lantai dan menghapus papan tulis. Tiba-tiba, Dito berlari masuk dengan napas tersengal-sengal.
 
@@ -531,7 +531,7 @@ TIPE: PGK_MCMA
 MAPEL: Bahasa Indonesia
 ELEMEN: Pemahaman Inferensial
 JENIS_TEKS: Fiksi
-LEVEL: Pemahaman Inferensial
+LEVEL: Inferensial
 STIMULUS: @SAMA
 SOAL:
 Berdasarkan percakapan tersebut, pilih semua sikap terpuji yang ditunjukkan para tokoh dalam menghadapi keterlambatan Dito!
@@ -545,9 +545,9 @@ Dito jujur meminta maaf (A benar) dan tetap bertanggung jawab menyelesaikan sisa
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Bahasa Indonesia
-ELEMEN: Evaluasi dan Apresiasi
+ELEMEN: Evaluasi & Apresiasi
 JENIS_TEKS: Fiksi
-LEVEL: Evaluasi dan Apresiasi
+LEVEL: Evaluasi
 STIMULUS: @SAMA
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 SOAL:
