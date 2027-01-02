@@ -7,8 +7,8 @@ SKEMA_PGK: PARSIAL
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Bilangan
-LEVEL: Penalaran
+ELEMEN: Bilangan Real
+LEVEL: Penerapan
 STIMULUS:
 [KARTU: Promo Akhir Tahun Toko Olahraga Prima]
 Daftar harga normal:
@@ -37,7 +37,7 @@ Harga termurah adalah Rp396.000,00 menggunakan Promo A.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Bilangan
+ELEMEN: Bilangan Real
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -55,7 +55,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Bilangan
+ELEMEN: Bilangan Real
 LEVEL: Penerapan
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -72,17 +72,17 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Bilangan
-LEVEL: Penalaran
+ELEMEN: Bilangan Real
+LEVEL: Penerapan
 STIMULUS:
 Sebuah proyek perbaikan jalan desa direncanakan selesai dalam waktu $30$ hari dengan mempekerjakan $24$ orang pekerja yang memiliki kecepatan kerja sama. Setelah proyek berjalan selama $10$ hari, hujan deras melanda desa sehingga pekerjaan terpaksa dihentikan total selama $4$ hari.
 SOAL:
 Agar proyek perbaikan jalan tersebut tetap selesai tepat sesuai jadwal semula, banyak pekerja tambahan yang harus didatangkan adalah ....
 A: 4 orang
-B: 6 orang
+B: 30 orang
 C: 8 orang
-D: 30 orang
-KUNCI: B
+D: 6 orang
+KUNCI: D
 PEMBAHASAN:
 Sisa beban pekerjaan setelah 10 hari $= (30 - 10) \times 24 = 20 \times 24 = 480$ orang-hari.
 Sisa waktu efektif setelah terhenti 4 hari $= 20 - 4 = 16$ hari.
@@ -91,7 +91,7 @@ Jadi, pekerja tambahan $= 30 - 24 = 6$ orang.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Bilangan
+ELEMEN: Bilangan Real
 LEVEL: Penalaran
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 STIMULUS: @SAMA
@@ -108,8 +108,8 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
-LEVEL: Penerapan
+ELEMEN: Persamaan & Pertidaksamaan
+LEVEL: Pemahaman
 STIMULUS:
 Dua layanan ojek daring di sebuah kota menetapkan struktur tarif perjalanan berdasarkan jarak tempuh $x$ (dalam kilometer) sebagai berikut:
 - **CepatGo:** Biaya awal Rp8.000,00 ditambah Rp2.500,00 per kilometer.
@@ -128,7 +128,7 @@ Agar sama: $8.000 + 2.500x = 5.000 + 3.000x \Rightarrow 3.000 = 500x \Rightarrow
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Aljabar
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -146,7 +146,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Aljabar
+ELEMEN: Persamaan & Pertidaksamaan
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -163,17 +163,17 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penerapan
 STIMULUS:
 Sebuah gedung teater sekolah memiliki $12$ baris kursi yang disusun melengkung menghadap panggung. Baris paling depan (baris ke-1) terdiri atas $18$ kursi. Setiap baris di belakangnya selalu bertambah $4$ kursi dari baris tepat di depannya.
 SOAL:
 Kapasitas total seluruh kursi di gedung teater sekolah tersebut adalah ....
-A: 456 kursi
-B: 480 kursi
+A: 480 kursi
+B: 456 kursi
 C: 504 kursi
 D: 528 kursi
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Barisan aritmetika dengan $a = 18$, $b = 4$, dan $n = 12$.
 $U_{12} = 18 + (12 - 1) \times 4 = 18 + 44 = 62$ kursi.
@@ -181,7 +181,7 @@ Jumlah total $S_{12} = \frac{12}{2}(18 + 62) = 6 \times 80 = 480$ kursi.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Aljabar
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -189,33 +189,33 @@ Panitia pentas seni menetapkan harga tiket untuk 4 baris terdepan (baris 1 sampa
 A: Banyak kursi pada 4 baris terdepan adalah $96$ kursi
 B: Banyak kursi pada baris ke-8 adalah $46$ kursi
 C: Total pendapatan dari 4 baris terdepan adalah Rp4.800.000,00
-D: Total pendapatan seluruh tiket pada malam pentas seni adalah Rp16.320.000,00
-KUNCI: A, B, C, D
+D: Total pendapatan seluruh tiket pada malam pentas seni adalah Rp16.500.000,00
+KUNCI: A, B, C
 PEMBAHASAN:
 - A benar: $S_4 = \frac{4}{2}(2(18) + 3(4)) = 2(36 + 12) = 96$ kursi.
 - B benar: $U_8 = 18 + 7(4) = 46$ kursi.
 - C benar: $96 \times 50.000 = \text{Rp4.800.000,00}$.
-- D benar: sisa kursi $= 480 - 96 = 384$ kursi; pendapatan baris 5-12 $= 384 \times 30.000 = \text{Rp11.520.000,00}$. Total $= 4.800.000 + 11.520.000 = \text{Rp16.320.000,00}$.
+- D salah: sisa kursi $= 480 - 96 = 384$ kursi; pendapatan baris 5-12 $= 384 \times 30.000 = \text{Rp11.520.000,00}$. Total $= 4.800.000 + 11.520.000 = \text{Rp16.320.000,00}$, bukan Rp16.500.000,00.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
-LEVEL: Penerapan
+ELEMEN: Bentuk Aljabar
+LEVEL: Pemahaman
 SOAL:
-Sebuah lift barang di gudang buku memiliki batas beban maksimal $600\text{ kg}$. Seorang petugas gudang dengan berat badan $70\text{ kg}$ akan mengangkut sejumlah kotak buku yang masing-masing memiliki berat $25\text{ kg}$ dalam satu kali angkut bersama dirinya di dalam lift. Banyak kotak buku terbanyak yang dapat diangkut dalam satu kali perjalanan adalah ....
-A: 20 kotak
-B: 21 kotak
-C: 22 kotak
-D: 24 kotak
-KUNCI: B
+Sebuah koperasi sekolah membeli $(3x + 5)$ dus buku tulis dengan harga masing-masing dus adalah Rp20.000,00, lalu menjualnya dengan total hasil penjualan sebesar $(80.000x + 150.000)$ rupiah. Bentuk aljabar paling sederhana yang menyatakan keuntungan koperasi tersebut (dalam rupiah) adalah ....
+A: $20.000x + 100.000$
+B: $20.000x + 250.000$
+C: $60.000x + 50.000$
+D: $20.000x + 50.000$
+KUNCI: D
 PEMBAHASAN:
-Model pertidaksamaan: $70 + 25x \le 600 \Rightarrow 25x \le 530 \Rightarrow x \le 21,2$.
-Karena banyak kotak harus bilangan bulat dan tidak boleh melebihi batas, maksimal adalah $21$ kotak.
+Modal pembelian $= 20.000(3x + 5) = 60.000x + 100.000$.
+Keuntungan $= \text{hasil penjualan} - \text{modal} = (80.000x + 150.000) - (60.000x + 100.000) = 20.000x + 50.000$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
-LEVEL: Penalaran
+ELEMEN: Persamaan & Pertidaksamaan
+LEVEL: Penerapan
 SOAL:
 Di sebuah museum sains, harga $3$ tiket dewasa dan $2$ tiket anak-anak adalah Rp170.000,00, sedangkan harga $2$ tiket dewasa dan $3$ tiket anak-anak adalah Rp155.000,00. Jika rombongan keluarga Pak Arif membeli $4$ tiket dewasa dan $5$ tiket anak-anak, jumlah uang yang harus dibayar adalah ....
 A: Rp275.000,00
@@ -233,8 +233,8 @@ Maka $4d + 5a = 4(40.000) + 5(25.000) = 160.000 + 125.000 = \text{Rp285.000,00}$
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Pengukuran
+LEVEL: Penerapan
 STIMULUS:
 Sebidang lahan taman kota berbentuk trapesium siku-siku $ABCD$ dengan ukuran seperti tampak pada sketsa berikut:
 
@@ -270,7 +270,7 @@ Karena disisakan $2\text{ m}$ untuk pintu gerbang, panjang pagar $= 48 - 2 = 46\
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Pengukuran
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -288,7 +288,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Objek Geometri
 LEVEL: Penerapan
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -305,8 +305,8 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penerapan
+ELEMEN: Objek Geometri
+LEVEL: Pemahaman
 STIMULUS:
 Pada suatu sore yang cerah, siswa kelas IX melakukan praktikum pengukuran tinggi menara pemancar tanpa memanjatnya menggunakan konsep kesebangunan. Sebatang tongkat setinggi $2\text{ m}$ diletakkan tegak lurus di atas tanah datar dan menghasilkan bayangan sepanjang $1,5\text{ m}$. Pada waktu yang sama, bayangan menara pemancar di dekatnya tercatat sepanjang $13,5\text{ m}$.
 SOAL:
@@ -322,7 +322,7 @@ $\frac{\text{Tinggi menara}}{\text{Tinggi tongkat}} = \frac{\text{Bayangan menar
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Objek Geometri
 LEVEL: Penalaran
 LABEL_KOLOM: Valid | Tidak Valid
 STIMULUS: @SAMA
@@ -339,7 +339,7 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Pengukuran
 LEVEL: Penerapan
 STIMULUS:
 Sebuah tandon air di asrama sekolah berbentuk tabung dengan diameter alas $140\text{ cm}$ dan tinggi $100\text{ cm}$ ($\pi = \frac{22}{7}$). Saat ini, tandon tersebut terisi air sebanyak $\frac{3}{4}$ dari kapasitas penuhnya.
@@ -357,7 +357,7 @@ Volume $\frac{3}{4}$ bagian $= \frac{3}{4} \times 1.540 = 1.155\text{ liter}$.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Pengukuran
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -375,15 +375,15 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Pengukuran
+LEVEL: Penerapan
 SOAL:
 Sebuah bandul logam padat dibuat dengan menggabungkan setengah bola di bagian bawah dan kerucut di bagian atas yang memiliki alas berimpit. Jika jari-jari alas $r = 7\text{ cm}$ dan tinggi kerucut $t = 24\text{ cm}$ ($\pi = \frac{22}{7}$), luas seluruh permukaan bandul tersebut adalah ....
 A: $550\text{ cm}^2$
 B: $704\text{ cm}^2$
-C: $858\text{ cm}^2$
-D: $1.012\text{ cm}^2$
-KUNCI: C
+C: $1.012\text{ cm}^2$
+D: $858\text{ cm}^2$
+KUNCI: D
 PEMBAHASAN:
 Garis pelukis kerucut $s = \sqrt{r^2 + t^2} = \sqrt{7^2 + 24^2} = \sqrt{49 + 576} = 25\text{ cm}$.
 Luas selimut kerucut $= \pi r s = \frac{22}{7} \times 7 \times 25 = 550\text{ cm}^2$.
@@ -392,25 +392,26 @@ Luas total $= 550 + 308 = 858\text{ cm}^2$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Bentuk Aljabar
+LEVEL: Penerapan
 STIMULUS:
-Sebuah taman bunga berbentuk lingkaran berjari-jari $14\text{ m}$. Di sekeliling luar taman bunga tersebut dibangun jalan setapak melingkar dengan lebar seragam $7\text{ m}$ menggunakan batu alam ($\pi = \frac{22}{7}$).
+Sebidang kebun berbentuk persegi panjang memiliki ukuran panjang $(2x + 5)\text{ m}$ dan lebar $(x + 3)\text{ m}$. Di dalam kebun tersebut dibuat sebuah kolam ikan berbentuk persegi dengan panjang sisi $x\text{ m}$.
 SOAL:
-Luas permukaan jalan setapak batu alam tersebut adalah ....
-A: $616\text{ m}^2$
-B: $770\text{ m}^2$
-C: $1.078\text{ m}^2$
-D: $1.386\text{ m}^2$
-KUNCI: B
+Bentuk aljabar yang menyatakan luas sisa kebun di luar kolam ikan (dalam $\text{m}^2$) adalah ....
+A: $2x^2 + 11x + 15$
+B: $x^2 + 8x + 15$
+C: $x^2 + 11x + 15$
+D: $x^2 + 11x + 8$
+KUNCI: C
 PEMBAHASAN:
-Jari-jari dalam $r = 14\text{ m}$, jari-jari luar $R = 14 + 7 = 21\text{ m}$.
-Luas jalan $= \pi(R^2 - r^2) = \frac{22}{7}(21^2 - 14^2) = \frac{22}{7}(441 - 196) = \frac{22}{7} \times 245 = 22 \times 35 = 770\text{ m}^2$.
+Luas kebun $= (2x + 5)(x + 3) = 2x^2 + 6x + 5x + 15 = 2x^2 + 11x + 15$.
+Luas kolam $= x \times x = x^2$.
+Luas sisa kebun $= (2x^2 + 11x + 15) - x^2 = x^2 + 11x + 15$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penerapan
+ELEMEN: Objek Geometri
+LEVEL: Pemahaman
 SOAL:
 Perhatikan gambar juring lingkaran berikut!
 
@@ -435,8 +436,8 @@ Keliling juring $= \text{panjang busur} + 2r = 44 + 2(21) = 44 + 42 = 86\text{ c
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penerapan
+ELEMEN: Data & Peluang
+LEVEL: Pemahaman
 STIMULUS:
 Hasil nilai ulangan harian Matematika $20$ siswa kelas IX-A disajikan pada diagram batang berikut:
 
@@ -444,17 +445,17 @@ Hasil nilai ulangan harian Matematika $20$ siswa kelas IX-A disajikan pada diagr
 SOAL:
 Rata-rata (mean) nilai ulangan Matematika kelas IX-A tersebut adalah ....
 A: $77,5$
-B: $78,0$
-C: $78,5$
+B: $78,5$
+C: $78,0$
 D: $80,0$
-KUNCI: C
+KUNCI: B
 PEMBAHASAN:
 Jumlah seluruh nilai $= (60 \times 3) + (70 \times 5) + (80 \times 6) + (90 \times 4) + (100 \times 2) = 180 + 350 + 480 + 360 + 200 = 1.570$.
 Rata-rata $= \frac{1.570}{20} = 78,5$.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -472,7 +473,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -489,24 +490,24 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penerapan
 STIMULUS:
 Dalam sebuah kotak undian bazar sekolah terdapat $10$ bola identik yang terdiri atas $5$ bola merah, $3$ bola biru, dan $2$ bola hijau. Panitia mengambil satu bola secara acak.
 SOAL:
 Jika pada pengambilan pertama terambil $1$ bola merah dan **tidak dikembalikan** ke dalam kotak, peluang terambilnya bola biru pada pengambilan kedua adalah ....
-A: $\frac{3}{10}$
-B: $\frac{1}{3}$
+A: $\frac{1}{3}$
+B: $\frac{3}{10}$
 C: $\frac{4}{9}$
 D: $\frac{5}{9}$
-KUNCI: B
+KUNCI: A
 PEMBAHASAN:
 Setelah 1 bola merah diambil tanpa pengembalian, sisa bola $= 9$ buah (4 merah, 3 biru, 2 hijau).
 Peluang terambil bola biru $= \frac{3}{9} = \frac{1}{3}$.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -524,8 +525,8 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Penerapan
 LABEL_KOLOM: Sesuai | Tidak Sesuai
 STIMULUS:
 Dua buah dadu bermata enam yang setimbang dilempar secara bersamaan satu kali dalam sebuah permainan papan.
@@ -543,8 +544,8 @@ Ruang sampel $n(S) = 36$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Penerapan
 STIMULUS:
 Grafik garis berikut menunjukkan jarak tempuh (dalam km) sebuah mobil yang melaju dari Kota P menuju Kota Q selama 4 jam perjalanan:
 
@@ -552,18 +553,18 @@ Grafik garis berikut menunjukkan jarak tempuh (dalam km) sebuah mobil yang melaj
 SOAL:
 Kecepatan rata-rata mobil selama keseluruhan 4 jam perjalanan (termasuk waktu berhenti) adalah ....
 A: $50\text{ km/jam}$
-B: $55\text{ km/jam}$
+B: $73,3\text{ km/jam}$
 C: $60\text{ km/jam}$
-D: $73,3\text{ km/jam}$
-KUNCI: B
+D: $55\text{ km/jam}$
+KUNCI: D
 PEMBAHASAN:
 Total jarak tempuh $= 220\text{ km}$ dalam total waktu $= 4\text{ jam}$.
 Kecepatan rata-rata $= \frac{220}{4} = 55\text{ km/jam}$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Pemahaman
 STIMULUS: @SAMA
 SOAL:
 Berdasarkan grafik perjalanan mobil tersebut, interpretasi yang paling tepat adalah ....
