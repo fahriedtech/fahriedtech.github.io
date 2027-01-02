@@ -7,8 +7,8 @@ SKEMA_PGK: PARSIAL
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Bilangan
-LEVEL: Penalaran
+ELEMEN: Bilangan Real
+LEVEL: Penerapan
 STIMULUS:
 [KARTU: Skema Tarif Air Bersih Progresif PDAM Tirta]
 Setiap pelanggan rumah tangga dikenakan **biaya pemeliharaan meteran tetap sebesar Rp15.000,00 per bulan** ditambah biaya pemakaian air berdasarkan blok progresif berikut:
@@ -18,11 +18,11 @@ Setiap pelanggan rumah tangga dikenakan **biaya pemeliharaan meteran tetap sebes
 [/KARTU]
 SOAL:
 Pada bulan ini, keluarga Pak Hendra menerima tagihan PDAM sebesar Rp150.000,00. Volume air yang digunakan oleh keluarga Pak Hendra pada bulan ini adalah ....
-A: $25\text{ m}^3$
+A: $30\text{ m}^3$
 B: $28\text{ m}^3$
-C: $30\text{ m}^3$
+C: $25\text{ m}^3$
 D: $32\text{ m}^3$
-KUNCI: C
+KUNCI: A
 PEMBAHASAN:
 Biaya pemakaian air (tanpa biaya meteran) $= 150.000 - 15.000 = \text{Rp135.000,00}$.
 - Blok I ($10\text{ m}^3$): $10 \times 3.000 = \text{Rp30.000,00}$. Sisa $= \text{Rp105.000,00}$.
@@ -32,7 +32,7 @@ Total volume air $= 10 + 10 + 10 = 30\text{ m}^3$.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Bilangan
+ELEMEN: Bilangan Real
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -50,7 +50,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Bilangan
+ELEMEN: Bilangan Real
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -67,8 +67,8 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Bilangan
-LEVEL: Penalaran
+ELEMEN: Bilangan Real
+LEVEL: Penerapan
 STIMULUS:
 Sebuah kultur bakteri jenis X membelah diri menjadi $2$ setiap $20$ menit. Pada pukul 08.00 WIB, peneliti menempatkan $500$ bakteri di dalam cawan petri. Tepat pada pukul 09.00 WIB, peneliti meneteskan antibiotik yang seketika membunuh $40\%$ bakteri yang ada saat itu. Sisa bakteri yang bertahan hidup tetap membelah diri menjadi $2$ setiap $20$ menit.
 SOAL:
@@ -85,7 +85,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Bilangan
+ELEMEN: Bilangan Real
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -102,8 +102,8 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
-LEVEL: Penalaran
+ELEMEN: Relasi, Fungsi & Pola
+LEVEL: Penerapan
 STIMULUS:
 Sebuah pabrik tas kulit memproduksi $x$ lusin tas per hari dengan fungsi biaya produksi total $B(x) = x^2 + 20x + 100$ (dalam ratusan ribu rupiah). Seluruh tas yang diproduksi habis terjual dengan harga jual Rp5.000.000,00 per lusin (setara dengan $50$ dalam ratusan ribu rupiah).
 SOAL:
@@ -121,7 +121,7 @@ $x = -\frac{b}{2a} = -\frac{30}{2(-1)} = 15$ lusin.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Aljabar
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -139,7 +139,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Aljabar
+ELEMEN: Relasi, Fungsi & Pola
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -156,17 +156,17 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
-LEVEL: Penalaran
+ELEMEN: Persamaan & Pertidaksamaan
+LEVEL: Penerapan
 STIMULUS:
 Tiga orang pekerja—Ardi, Bima, dan Candra—ditugaskan mengecat dinding gedung sekolah. Jika Ardi dan Bima bekerja bersama, pekerjaan selesai dalam $12$ hari. Jika Bima dan Candra bekerja bersama, pekerjaan selesai dalam $20$ hari. Jika Ardi dan Candra bekerja bersama, pekerjaan selesai dalam $15$ hari.
 SOAL:
 Jika Ardi, Bima, dan Candra bekerja bersama-sama sejak awal, pekerjaan pengecatan tersebut akan selesai dalam waktu ....
-A: $8$ hari
+A: $10$ hari
 B: $9$ hari
-C: $10$ hari
+C: $8$ hari
 D: $11$ hari
-KUNCI: C
+KUNCI: A
 PEMBAHASAN:
 Misalkan kecepatan kerja masing-masing adalah $a, b, c$ (bagian pekerjaan per hari).
 $a + b = \frac{1}{12}$, $b + c = \frac{1}{20}$, $a + c = \frac{1}{15}$.
@@ -177,7 +177,7 @@ Jadi, jika bekerja bersama-sama, pekerjaan selesai dalam $10$ hari.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Aljabar
+ELEMEN: Persamaan & Pertidaksamaan
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -196,8 +196,8 @@ Dari $a + b + c = \frac{1}{10} = \frac{6}{60}$:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
-LEVEL: Penalaran
+ELEMEN: Relasi, Fungsi & Pola
+LEVEL: Penerapan
 SOAL:
 Seutas tali dipotong menjadi $6$ bagian yang panjangnya membentuk barisan geometri. Jika potongan terpendek adalah $4\text{ cm}$ dan potongan terpanjang adalah $128\text{ cm}$, panjang tali mula-mula sebelum dipotong adalah ....
 A: $248\text{ cm}$
@@ -211,23 +211,23 @@ Panjang total $S_6 = \frac{a(r^6 - 1)}{r - 1} = \frac{4(64 - 1)}{1} = 4 \times 6
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Aljabar
-LEVEL: Penalaran
+ELEMEN: Bentuk Aljabar
+LEVEL: Pemahaman
 SOAL:
 Diketahui bilangan real $x \neq 0$ memenuhi persamaan $x + \frac{1}{x} = 5$. Nilai dari $x^2 + \frac{1}{x^2}$ adalah ....
 A: $21$
-B: $23$
+B: $27$
 C: $25$
-D: $27$
-KUNCI: B
+D: $23$
+KUNCI: D
 PEMBAHASAN:
 Kuadratkan kedua ruas:
 $\left(x + \frac{1}{x}\right)^2 = 5^2 \Rightarrow x^2 + 2(x)\left(\frac{1}{x}\right) + \frac{1}{x^2} = 25 \Rightarrow x^2 + 2 + \frac{1}{x^2} = 25 \Rightarrow x^2 + \frac{1}{x^2} = 23$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Pengukuran
+LEVEL: Penerapan
 STIMULUS:
 Tiga buah pipa paralon identik berdiameter $14\text{ cm}$ disusun rapat dan diikat erat menggunakan tali seperti tampak pada sketsa penampang berikut ($\pi = \frac{22}{7}$):
 
@@ -253,7 +253,7 @@ $L = 3d + \pi d = 3(14) + \frac{22}{7}(14) = 42 + 44 = 86\text{ cm}$.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Objek Geometri
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -271,8 +271,8 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Objek Geometri
+LEVEL: Penerapan
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
 SOAL:
@@ -288,17 +288,17 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Objek Geometri
+LEVEL: Penerapan
 STIMULUS:
 Sebuah foto berukuran lebar $30\text{ cm}$ dan tinggi $40\text{ cm}$ ditempel pada selembar karton. Di sebelah kiri, kanan, dan atas foto masih tersisa karton selebar $3\text{ cm}$. Diketahui bahwa foto dan karton tersebut sebangun.
 SOAL:
 Lebar karton yang tersisa di bagian bawah foto adalah ....
 A: $3\text{ cm}$
 B: $4\text{ cm}$
-C: $5\text{ cm}$
-D: $6\text{ cm}$
-KUNCI: C
+C: $6\text{ cm}$
+D: $5\text{ cm}$
+KUNCI: D
 PEMBAHASAN:
 Lebar karton $= 30 + 3 + 3 = 36\text{ cm}$.
 Karena sebangun: $\frac{\text{lebar foto}}{\text{lebar karton}} = \frac{\text{tinggi foto}}{\text{tinggi karton}} \Rightarrow \frac{30}{36} = \frac{40}{t_k} \Rightarrow t_k = \frac{40 \times 36}{30} = 48\text{ cm}$.
@@ -306,7 +306,7 @@ Sisa karton di bawah $= 48 - 40 - 3 = 5\text{ cm}$.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Objek Geometri
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -324,7 +324,7 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Objek Geometri
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -341,17 +341,17 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Pengukuran
+LEVEL: Penerapan
 STIMULUS:
 Sebuah wadah berbentuk tabung berdiameter $20\text{ cm}$ berisi air setinggi $18\text{ cm}$. Ke dalam wadah tersebut dimasukkan $3$ buah bola besi pejal identik berjari-jari $5\text{ cm}$ hingga seluruh bola tenggelam sempurna dan tidak ada air yang tumpah.
 SOAL:
 Tinggi permukaan air di dalam tabung setelah ketiga bola besi dimasukkan adalah ....
-A: $20\text{ cm}$
+A: $23\text{ cm}$
 B: $22\text{ cm}$
-C: $23\text{ cm}$
+C: $20\text{ cm}$
 D: $25\text{ cm}$
-KUNCI: C
+KUNCI: A
 PEMBAHASAN:
 Jari-jari tabung $R = 10\text{ cm}$ dan jari-jari bola $r = 5\text{ cm}$.
 Volume 3 bola $= 3 \times \frac{4}{3}\pi r^3 = 4\pi(5^3) = 500\pi\text{ cm}^3$.
@@ -360,7 +360,7 @@ Tinggi air sekarang $= 18 + 5 = 23\text{ cm}$.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
+ELEMEN: Pengukuran
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
@@ -377,8 +377,8 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Pengukuran
+LEVEL: Pemahaman
 SOAL:
 Sebuah balok kayu $ABCD.EFGH$ memiliki ukuran panjang $AB = 12\text{ cm}$, lebar $BC = 9\text{ cm}$, dan tinggi $CG = 8\text{ cm}$. Panjang diagonal ruang $AG$ balok tersebut adalah ....
 A: $15\text{ cm}$
@@ -391,23 +391,23 @@ Panjang diagonal ruang $AG = \sqrt{p^2 + l^2 + t^2} = \sqrt{12^2 + 9^2 + 8^2} = 
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Geometri dan Pengukuran
-LEVEL: Penalaran
+ELEMEN: Objek Geometri
+LEVEL: Pemahaman
 SOAL:
 Titik $P(-4, 6)$ dicerminkan terhadap garis $y = x$, kemudian bayangannya dirotasikan sebesar $90^\circ$ berlawanan arah jarum jam dengan pusat $O(0, 0)$. Koordinat bayangan akhir titik $P$ adalah ....
 A: $(-6, -4)$
-B: $(-4, -6)$
-C: $(4, 6)$
+B: $(4, 6)$
+C: $(-4, -6)$
 D: $(6, 4)$
-KUNCI: C
+KUNCI: B
 PEMBAHASAN:
 - Pencerminan terhadap $y = x$: $(x, y) \to (y, x)$, sehingga $P(-4, 6) \to P'(6, -4)$.
 - Rotasi $+90^\circ$ pusat $O(0, 0)$: $(x, y) \to (-y, x)$, sehingga $P'(6, -4) \to P''(4, 6)$.
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Pemahaman
 STIMULUS:
 Rata-rata nilai ujian Matematika suatu kelas yang terdiri atas $30$ siswa adalah $75$. Setelah diteliti, ternyata ada $2$ siswa susulan yang nilainya belum dimasukkan ke dalam perhitungan. Rata-rata nilai kedua siswa susulan tersebut adalah $91$.
 SOAL:
@@ -424,7 +424,7 @@ Rata-rata baru $= \frac{2.250 + 182}{30 + 2} = \frac{2.432}{32} = 76,0$.
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penalaran
 STIMULUS: @SAMA
 SOAL:
@@ -442,8 +442,8 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Penerapan
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
 SOAL:
@@ -459,8 +459,8 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penerapan
+ELEMEN: Data & Peluang
+LEVEL: Pemahaman
 STIMULUS:
 Data keikutsertaan $240$ siswa SMP Merdeka pada lima cabang ekstrakurikuler wajib disajikan pada diagram batang berikut:
 
@@ -477,8 +477,8 @@ Besar sudut pusat Robotika $= \frac{36}{240} \times 360^\circ = \frac{3}{20} \ti
 ===
 TIPE: PGK_MCMA
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Penerapan
 STIMULUS: @SAMA
 SOAL:
 Pilih semua pernyataan yang benar berdasarkan diagram peserta ekstrakurikuler SMP Merdeka tersebut!
@@ -495,8 +495,8 @@ PEMBAHASAN:
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Pemahaman
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
 SOAL:
@@ -512,8 +512,8 @@ PEMBAHASAN:
 ===
 TIPE: PG
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
-LEVEL: Penalaran
+ELEMEN: Data & Peluang
+LEVEL: Penerapan
 STIMULUS:
 Sebuah kantong tertutup berisi $6$ kelereng merah dan $4$ kelereng putih yang berukuran identik. Seorang siswa mengambil $2$ kelereng sekaligus secara acak dari dalam kantong tersebut.
 SOAL:
@@ -530,7 +530,7 @@ Peluang $= \frac{24}{45} = \frac{8}{15}$.
 ===
 TIPE: PGK_KATEGORI
 MAPEL: Matematika
-ELEMEN: Data dan Peluang
+ELEMEN: Data & Peluang
 LEVEL: Penalaran
 LABEL_KOLOM: Benar | Salah
 STIMULUS: @SAMA
